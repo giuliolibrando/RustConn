@@ -468,6 +468,11 @@ pub struct SecretSettings {
     /// its own, which is what lets two accounts be used side by side.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub bitwarden_data_dir: Option<PathBuf>,
+    /// Bitwarden server for this account (self-hosted or EU), applied with
+    /// `bw config server` before an API-key login. `None` leaves the server
+    /// `bw` already has.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bitwarden_server_url: Option<String>,
     /// Enable fallback to libsecret if `KeePassXC` unavailable
     #[serde(default = "default_true")]
     pub enable_fallback: bool,
@@ -669,6 +674,7 @@ impl std::fmt::Debug for SecretSettings {
             .field("default_profile_name", &self.default_profile_name)
             .field("backend_profiles", &self.backend_profiles)
             .field("bitwarden_data_dir", &self.bitwarden_data_dir)
+            .field("bitwarden_server_url", &self.bitwarden_server_url)
             .field("enable_fallback", &self.enable_fallback)
             .field("kdbx_path", &self.kdbx_path)
             .field("kdbx_enabled", &self.kdbx_enabled)
@@ -765,6 +771,7 @@ impl Default for SecretSettings {
             default_profile_name: None,
             backend_profiles: Vec::new(),
             bitwarden_data_dir: None,
+            bitwarden_server_url: None,
             enable_fallback: true,
             kdbx_path: None,
             kdbx_enabled: false,
@@ -818,6 +825,7 @@ impl PartialEq for SecretSettings {
             && self.default_profile_name == other.default_profile_name
             && self.backend_profiles == other.backend_profiles
             && self.bitwarden_data_dir == other.bitwarden_data_dir
+            && self.bitwarden_server_url == other.bitwarden_server_url
             && self.enable_fallback == other.enable_fallback
             && self.kdbx_path == other.kdbx_path
             && self.kdbx_enabled == other.kdbx_enabled
