@@ -5061,6 +5061,8 @@ Things to know:
 - The choice of profile stays on this computer: it is not written to Cloud Sync files, and a connection that names a profile missing here (for example after a sync, or after removing the profile) uses the default backend.
 - The backend transfer in Settings → Secrets and the command-line `rustconn-cli secret` commands use the default backend.
 
+**Using an entry you already have (Bitwarden).** Normally RustConn keeps a connection's password in an entry of its own. To use one you already keep in the vault instead, open the connection, set **Password Source** to **Vault**, and press **Vault Entry → Choose…**: the vault's login entries are listed with a search field (name, user or host). The chosen entry's username fills an empty **Username** field. RustConn only reads that entry — it never changes, renames or deletes it — and the **Value** field is unused while it is chosen; the ✕ button goes back to RustConn's own entry. Choosing another backend clears the choice, since its entries belong to another account. Like the backend, the choice stays on this computer.
+
 ### Choosing a Secret Backend
 
 | Backend | Best For | Security Level |
