@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:16+0100\n"
+"POT-Creation-Date: 2026-12-15 16:24+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Danish\n"
@@ -1424,7 +1424,7 @@ msgstr "f.eks. /sti/til/script.sh eller vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:440
 #: rustconn/src/dialogs/connection/automation_tab.rs:560
-#: rustconn/src/dialogs/connection/general_tab.rs:399
+#: rustconn/src/dialogs/connection/general_tab.rs:416
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2046
@@ -1779,7 +1779,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:601
 #: rustconn/src/dialogs/connection/dialog/populate.rs:493
-#: rustconn/src/dialogs/connection/general_tab.rs:452
+#: rustconn/src/dialogs/connection/general_tab.rs:461
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Rod)"
@@ -1878,7 +1878,7 @@ msgid "Testing…"
 msgstr "Tester…"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1492
-#: rustconn/src/dialogs/connection/general_tab.rs:395
+#: rustconn/src/dialogs/connection/general_tab.rs:412
 msgid "Test"
 msgstr "Test"
 
@@ -2002,72 +2002,72 @@ msgstr "Vært"
 msgid "hostname or IP"
 msgstr "værtsnavn eller IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:359
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:696
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
 msgid "Cannot Load Password"
 msgstr "Kan ikke indlæse adgangskode"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:360
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:783
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
 msgid "Enter a connection name or host first."
 msgstr "Indtast først et forbindelsesnavn eller en vært."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:667
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:675
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
 msgid "Password Not Found"
 msgstr "Adgangskode ikke fundet"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:668
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:676
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
 msgid "No password found in vault for this connection."
 msgstr "Ingen adgangskode fundet i boks for denne forbindelse."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:585
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:683
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
 msgid "Failed to Load Password"
 msgstr "Kunne ikke indlæse adgangskode"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:586
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:684
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
 msgid "Could not load password from vault."
 msgstr "Kunne ikke indlæse adgangskode fra boks."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:597
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:947
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
 msgid "Vault Not Configured"
 msgstr "Boks ikke konfigureret"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:598
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:948
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Konfigurér en hemmeligheds-backend i Indstillinger → Hemmeligheder."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:697
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
 msgid "Password loading is only available for Vault source."
 msgstr "Indlæsning af adgangskode er kun tilgængelig for Boks-kilde."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
 msgid "Test Not Available"
 msgstr "Test ikke tilgængelig"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "Legitimationstest er kun tilgængelig, når adgangskodekilde er sat til Vault."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:782
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
 msgid "Cannot Test"
 msgstr "Kan ikke teste"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:911
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:978
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
 msgid "Credential Test Passed"
 msgstr "Legitimationstest bestået"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:913
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:980
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2075,15 +2075,15 @@ msgstr ""
 "Adgangskode fundet i boks.\n"
 "Opslagnøgle: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:921
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:932
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:987
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:998
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
 msgid "Credential Test Failed"
 msgstr "Legitimationstest mislykkedes"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:923
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2091,7 +2091,7 @@ msgstr ""
 "Ingen adgangskode fundet i boks.\n"
 "Opslagnøgle: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:934
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2099,7 +2099,7 @@ msgstr ""
 "Boksfejl. Kontrollér din KeePass-konfiguration.\n"
 "Opslagnøgle: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:989
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2107,7 +2107,7 @@ msgstr ""
 "Post fundet, men indeholder ingen adgangskode.\n"
 "Opslagnøgle: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1000
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2115,7 +2115,7 @@ msgstr ""
 "Ingen post fundet i boks.\n"
 "Opslagnøgle: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1011
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2688,7 +2688,7 @@ msgid "Vault"
 msgstr "Boks"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:303
-#: rustconn/src/dialogs/connection/general_tab.rs:374
+#: rustconn/src/dialogs/connection/general_tab.rs:391
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259 rustconn/src/window/edit_group.rs:331
 msgid "Variable"
@@ -2718,49 +2718,49 @@ msgstr "Script"
 msgid "Password Source"
 msgstr "Adgangskodekilde"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:323
+#: rustconn/src/dialogs/connection/general_tab.rs:334
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:549
 #: rustconn/src/window/edit_group.rs:308
 msgid "Value"
 msgstr "Værdi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:330
-#: rustconn/src/dialogs/connection/general_tab.rs:334
+#: rustconn/src/dialogs/connection/general_tab.rs:341
+#: rustconn/src/dialogs/connection/general_tab.rs:345
 msgid "Load credentials from vault"
 msgstr "Indlæs legitimationsoplysninger fra boksen"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:338
-#: rustconn/src/dialogs/connection/general_tab.rs:342
+#: rustconn/src/dialogs/connection/general_tab.rs:349
+#: rustconn/src/dialogs/connection/general_tab.rs:353
 msgid "Test credential resolution"
 msgstr "Test legitimationsopsløsning"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:364
-#: rustconn/src/dialogs/connection/general_tab.rs:369
+#: rustconn/src/dialogs/connection/general_tab.rs:381
+#: rustconn/src/dialogs/connection/general_tab.rs:386
 #: rustconn/src/window/edit_group.rs:322 rustconn/src/window/edit_group.rs:327
 msgid "Manage global variables"
 msgstr "Administrer globale variabler"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:375
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 #: rustconn/src/window/edit_group.rs:332
 msgid "Create secret variables in Tools → Variables"
 msgstr "Opret hemmelige variabler i Værktøjer → Variabler"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:390
+#: rustconn/src/dialogs/connection/general_tab.rs:407
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "f.eks. vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:396
+#: rustconn/src/dialogs/connection/general_tab.rs:413
 msgid "Test the script command"
 msgstr "Test scriptkommandoen"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:416
+#: rustconn/src/dialogs/connection/general_tab.rs:433
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "KeePass-database"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:418
+#: rustconn/src/dialogs/connection/general_tab.rs:435
 #: rustconn/src/window/edit_group.rs:601
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
@@ -2768,28 +2768,28 @@ msgstr ""
 "Lad feltet stå tomt for at bruge den overordnede gruppes database eller den "
 "globale."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:437
+#: rustconn/src/dialogs/connection/general_tab.rs:446
 msgid "Organization"
 msgstr "Organisation"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:441
+#: rustconn/src/dialogs/connection/general_tab.rs:450
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "tag1, tag2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:448
+#: rustconn/src/dialogs/connection/general_tab.rs:457
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:632
 msgid "Tags"
 msgstr "Tags"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:460
+#: rustconn/src/dialogs/connection/general_tab.rs:469
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Gruppe"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:481
+#: rustconn/src/dialogs/connection/general_tab.rs:490
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:739
@@ -2797,15 +2797,15 @@ msgstr "Gruppe"
 msgid "Description"
 msgstr "Beskrivelse"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:581
+#: rustconn/src/dialogs/connection/general_tab.rs:590
 msgid "Well-Known"
 msgstr "Velkendt"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:583
+#: rustconn/src/dialogs/connection/general_tab.rs:592
 msgid "Registered"
 msgstr "Registreret"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:585
+#: rustconn/src/dialogs/connection/general_tab.rs:594
 #: rustconn/src/window/edit_group.rs:1697
 msgid "Dynamic"
 msgstr "Dynamisk"
@@ -4135,7 +4135,7 @@ msgstr "Ét regulært udtryk pr. linje; tom betyder de indbyggede mønstre"
 #: rustconn/src/dialogs/connection/ssh.rs:385
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:107
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:337
-#: rustconn/src/dialogs/template.rs:690
+#: rustconn/src/dialogs/template.rs:690 rustconn/src/dialogs/vault_entry.rs:44
 #: rustconn/src/window/connection_dialogs.rs:519
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:925
@@ -7054,7 +7054,7 @@ msgstr "Adgangsudtryk"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:255
 msgid "Unlock"
 msgstr "Lås op"
 
@@ -8948,7 +8948,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Konfigurer Bitwarden CLI-integration"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:202
+#: rustconn/src/dialogs/vault_entry.rs:247
 msgid "Master Password"
 msgstr "Hovedadgangskode"
 
@@ -9012,12 +9012,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Login med API-nøglen mislykkedes"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:262
+#: rustconn/src/dialogs/vault_entry.rs:307
 msgid "Invalid password"
 msgstr "Ugyldig adgangskode"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:266
+#: rustconn/src/dialogs/vault_entry.rs:311
 msgid "Unlock failed"
 msgstr "Oplåsning mislykkedes"
 
@@ -11805,54 +11805,59 @@ msgstr "Kunne ikke indlæse hemmelighed. Kontroller backend i Indstillinger."
 msgid "Fetched from vault at connect time"
 msgstr "Hentet fra boksen ved tilslutning"
 
-#: rustconn/src/dialogs/vault_entry.rs:37
-msgid "Vault Entry"
-msgstr "Boks-post"
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Gemt af RustConn"
 
-#: rustconn/src/dialogs/vault_entry.rs:41
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Eksisterende boks-post"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Post"
+
+#: rustconn/src/dialogs/vault_entry.rs:56
 msgid "Choose…"
 msgstr "Vælg…"
 
-#: rustconn/src/dialogs/vault_entry.rs:46
-#: rustconn/src/dialogs/vault_entry.rs:51
-msgid "Use RustConn's own entry"
-msgstr "Brug RustConns egen post"
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Ingen valgt endnu"
 
-#: rustconn/src/dialogs/vault_entry.rs:97
-msgid "RustConn's own entry, saved with the connection"
-msgstr "RustConns egen post, gemt med forbindelsen"
-
-#: rustconn/src/dialogs/vault_entry.rs:152
-#: rustconn/src/dialogs/vault_entry.rs:319
+#: rustconn/src/dialogs/vault_entry.rs:197
+#: rustconn/src/dialogs/vault_entry.rs:364
 msgid "Reading the vault…"
 msgstr "Læser boksen…"
 
-#: rustconn/src/dialogs/vault_entry.rs:165
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "No Login Entries"
 msgstr "Ingen login-poster"
 
-#: rustconn/src/dialogs/vault_entry.rs:167
+#: rustconn/src/dialogs/vault_entry.rs:212
 msgid "This vault holds no login entries."
 msgstr "Denne boks har ingen login-poster."
 
-#: rustconn/src/dialogs/vault_entry.rs:196
+#: rustconn/src/dialogs/vault_entry.rs:241
 msgid "The Vault Is Locked"
 msgstr "Boksen er låst"
 
-#: rustconn/src/dialogs/vault_entry.rs:198
+#: rustconn/src/dialogs/vault_entry.rs:243
 msgid "Enter the master password to list its entries."
 msgstr "Angiv hovedadgangskoden for at vise posterne."
 
-#: rustconn/src/dialogs/vault_entry.rs:264
+#: rustconn/src/dialogs/vault_entry.rs:309
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
-msgstr "Denne konto er ikke logget ind. Log den først ind under Backends til loginoplysninger."
+msgstr ""
+"Denne konto er ikke logget ind. Log den først ind under Backends til "
+"loginoplysninger."
 
-#: rustconn/src/dialogs/vault_entry.rs:292
+#: rustconn/src/dialogs/vault_entry.rs:337
 msgid "Choose a Vault Entry"
 msgstr "Vælg en boks-post"
 
-#: rustconn/src/dialogs/vault_entry.rs:298
+#: rustconn/src/dialogs/vault_entry.rs:343
 msgid "Search by name, user or host"
 msgstr "Søg efter navn, bruger eller vært"
 
@@ -17476,6 +17481,15 @@ msgstr "Forbindelsesstyring"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Vault Entry"
+#~ msgstr "Boks-post"
+
+#~ msgid "Use RustConn's own entry"
+#~ msgstr "Brug RustConns egen post"
+
+#~ msgid "RustConn's own entry, saved with the connection"
+#~ msgstr "RustConns egen post, gemt med forbindelsen"
 
 #~ msgid "Could Not Read the Vault"
 #~ msgstr "Boksen kunne ikke læses"

@@ -118,16 +118,20 @@ impl ConnectionDialog {
         let update: Rc<dyn Fn()> = {
             let entry_row = entry_row.clone();
             let password_row = self.password_row.clone();
+            let value_row = self.password_entry.clone();
             let effective = effective.clone();
             Rc::new(move || {
                 let offered = crate::vault_ops::lists_vault_entries(&effective());
-                entry_row
-                    .row
-                    .set_visible(password_row.is_visible() && offered);
-                // An entry of a vault no longer used means nothing.
-                if !offered && entry_row.get().is_some() {
+                let shown = password_row.is_visible();
+                // A vault that does not list entries keeps the password itself.
+                if !offered && entry_row.is_existing() {
                     entry_row.set(None);
                 }
+                let existing = offered && entry_row.is_existing();
+                entry_row.mode.set_visible(shown && offered);
+                entry_row.row.set_visible(shown && existing);
+                // One or the other: the value RustConn saves, or the entry.
+                value_row.set_visible(shown && !existing);
             })
         };
         update();
@@ -147,21 +151,22 @@ impl ConnectionDialog {
             adw::prelude::ComboRowExt::connect_selected_notify(
                 &self.secret_backend_picker.row,
                 move |_| {
-                    entry_row.set(None);
+                    entry_row.forget_entry();
                     update();
                 },
             );
         }
-
-        // While an entry is chosen the password comes from it: the value
-        // field, which would save into RustConn's own entry, is not used.
         {
+            // An existing entry replaces the value: drop what was typed, so
+            // nothing is saved into RustConn's own entry on the way out.
+            let update = update.clone();
+            let entry_row_c = entry_row.clone();
             let password_entry = self.password_entry.clone();
-            entry_row.connect_changed(move |chosen| {
-                if chosen.is_some() {
+            entry_row.connect_changed(move || {
+                if entry_row_c.is_existing() {
                     password_entry.set_text("");
                 }
-                password_entry.set_sensitive(chosen.is_none());
+                update();
             });
         }
 
@@ -171,10 +176,10 @@ impl ConnectionDialog {
             let entry_row = entry_row.clone();
             let username_entry = username_entry.clone();
             crate::dialogs::vault_entry::present_chooser(&window, effective(), move |picked| {
-                entry_row.set(Some(rustconn_core::models::VaultEntryRef {
+                entry_row.choose_entry(rustconn_core::models::VaultEntryRef {
                     id: picked.id.clone(),
                     name: picked.name.clone(),
-                }));
+                });
                 if username_entry.text().trim().is_empty()
                     && let Some(user) = picked.username.as_deref()
                 {

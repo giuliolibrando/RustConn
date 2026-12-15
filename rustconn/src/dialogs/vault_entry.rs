@@ -17,15 +17,22 @@ use rustconn_core::secret::VaultEntrySummary;
 
 use crate::i18n::i18n;
 
-type ChangeHandler = Box<dyn Fn(Option<&VaultEntryRef>)>;
+type ChangeHandler = Box<dyn Fn()>;
 
-/// The "Vault Entry" row of the connection dialog.
+/// "Password" choices: where the Vault password is kept.
+const KEPT_BY_RUSTCONN: u32 = 0;
+const EXISTING_ENTRY: u32 = 1;
+
+/// The rows of the connection dialog that say where a Vault password is
+/// kept: in an entry RustConn saves, or in one the user already has.
 #[derive(Clone)]
 pub struct VaultEntryRow {
+    /// "Password": saved by RustConn, or an existing vault entry.
+    pub mode: adw::ComboRow,
+    /// The existing entry chosen, with "Choose…"; shown in that mode only.
     pub row: adw::ActionRow,
     /// "Choose…": the dialog wires it once it knows the backend.
     pub choose: gtk4::Button,
-    clear: gtk4::Button,
     chosen: Rc<RefCell<Option<VaultEntryRef>>>,
     handlers: Rc<RefCell<Vec<ChangeHandler>>>,
 }
@@ -33,70 +40,108 @@ pub struct VaultEntryRow {
 impl VaultEntryRow {
     #[must_use]
     pub fn new() -> Self {
+        let mode = adw::ComboRow::builder()
+            .title(i18n("Password"))
+            .model(&gtk4::StringList::new(&[
+                &i18n("Saved by RustConn"),
+                &i18n("Existing vault entry"),
+            ]))
+            .visible(false)
+            .build();
         let row = adw::ActionRow::builder()
-            .title(i18n("Vault Entry"))
+            .title(i18n("Entry"))
             .visible(false)
             .build();
         let choose = gtk4::Button::builder()
             .label(i18n("Choose…"))
             .valign(gtk4::Align::Center)
             .build();
-        let clear = gtk4::Button::builder()
-            .icon_name("edit-clear-symbolic")
-            .tooltip_text(i18n("Use RustConn's own entry"))
-            .valign(gtk4::Align::Center)
-            .css_classes(["flat"])
-            .build();
-        clear.update_property(&[gtk4::accessible::Property::Label(&i18n(
-            "Use RustConn's own entry",
-        ))]);
-        row.add_suffix(&clear);
         row.add_suffix(&choose);
         let this = Self {
+            mode,
             row,
             choose,
-            clear,
             chosen: Rc::default(),
             handlers: Rc::default(),
         };
         {
             let this = this.clone();
-            this.clear.clone().connect_clicked(move |_| this.set(None));
+            this.mode.clone().connect_selected_notify(move |mode| {
+                if mode.selected() == KEPT_BY_RUSTCONN {
+                    this.chosen.borrow_mut().take();
+                }
+                this.changed();
+            });
         }
         this.show();
         this
     }
 
-    /// The entry chosen, `None` for RustConn's own.
+    /// Whether "Existing vault entry" is selected.
     #[must_use]
-    pub fn get(&self) -> Option<VaultEntryRef> {
-        self.chosen.borrow().clone()
+    pub fn is_existing(&self) -> bool {
+        self.mode.selected() == EXISTING_ENTRY
     }
 
-    /// Chooses `entry` (`None`: RustConn's own) and tells the handlers.
-    pub fn set(&self, entry: Option<VaultEntryRef>) {
-        *self.chosen.borrow_mut() = entry;
-        self.show();
-        let chosen = self.chosen.borrow().clone();
-        for handler in self.handlers.borrow().iter() {
-            handler(chosen.as_ref());
+    /// The entry chosen, `None` when RustConn keeps the password.
+    #[must_use]
+    pub fn get(&self) -> Option<VaultEntryRef> {
+        if self.is_existing() {
+            self.chosen.borrow().clone()
+        } else {
+            None
         }
     }
 
-    /// Calls `handler` whenever the choice changes.
-    pub fn connect_changed(&self, handler: impl Fn(Option<&VaultEntryRef>) + 'static) {
+    /// Shows `entry` (`None`: kept by RustConn), as a dialog is populated.
+    pub fn set(&self, entry: Option<VaultEntryRef>) {
+        let existing = entry.is_some();
+        *self.chosen.borrow_mut() = entry;
+        let wanted = if existing {
+            EXISTING_ENTRY
+        } else {
+            KEPT_BY_RUSTCONN
+        };
+        if self.mode.selected() == wanted {
+            self.changed();
+        } else {
+            // Its notify handler calls `changed`.
+            self.mode.set_selected(wanted);
+        }
+    }
+
+    /// Records the entry the user picked from the list.
+    pub fn choose_entry(&self, entry: VaultEntryRef) {
+        *self.chosen.borrow_mut() = Some(entry);
+        self.changed();
+    }
+
+    /// Forgets the entry but keeps the mode: after a change of backend the
+    /// entry belonged to another account, while the user's wish to use an
+    /// existing one still holds.
+    pub fn forget_entry(&self) {
+        if self.chosen.borrow_mut().take().is_some() {
+            self.changed();
+        }
+    }
+
+    /// Calls `handler` whenever the mode or the entry changes.
+    pub fn connect_changed(&self, handler: impl Fn() + 'static) {
         self.handlers.borrow_mut().push(Box::new(handler));
     }
 
-    fn show(&self) {
-        let chosen = self.chosen.borrow();
-        match chosen.as_ref() {
-            Some(entry) => self.row.set_subtitle(&glib_escape(&entry.name)),
-            None => self
-                .row
-                .set_subtitle(&i18n("RustConn's own entry, saved with the connection")),
+    fn changed(&self) {
+        self.show();
+        for handler in self.handlers.borrow().iter() {
+            handler();
         }
-        self.clear.set_visible(chosen.is_some());
+    }
+
+    fn show(&self) {
+        match self.chosen.borrow().as_ref() {
+            Some(entry) => self.row.set_subtitle(&glib_escape(&entry.name)),
+            None => self.row.set_subtitle(&i18n("None chosen yet")),
+        }
     }
 }
 

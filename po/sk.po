@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:16+0100\n"
+"POT-Creation-Date: 2026-12-15 16:24+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Slovak\n"
@@ -1423,7 +1423,7 @@ msgstr "napr. /cesta/ku/skriptu.sh alebo vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:440
 #: rustconn/src/dialogs/connection/automation_tab.rs:560
-#: rustconn/src/dialogs/connection/general_tab.rs:399
+#: rustconn/src/dialogs/connection/general_tab.rs:416
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2046
@@ -1781,7 +1781,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:601
 #: rustconn/src/dialogs/connection/dialog/populate.rs:493
-#: rustconn/src/dialogs/connection/general_tab.rs:452
+#: rustconn/src/dialogs/connection/general_tab.rs:461
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Koreň)"
@@ -1880,7 +1880,7 @@ msgid "Testing…"
 msgstr "Testovanie…"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1492
-#: rustconn/src/dialogs/connection/general_tab.rs:395
+#: rustconn/src/dialogs/connection/general_tab.rs:412
 msgid "Test"
 msgstr "Test"
 
@@ -2004,73 +2004,73 @@ msgstr "Hostiteľ"
 msgid "hostname or IP"
 msgstr "názov hostiteľa alebo IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:359
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:696
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
 msgid "Cannot Load Password"
 msgstr "Nie je možné načítať heslo"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:360
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:783
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
 msgid "Enter a connection name or host first."
 msgstr "Najprv zadajte názov pripojenia alebo host."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:667
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:675
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
 msgid "Password Not Found"
 msgstr "Heslo nenájdené"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:668
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:676
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
 msgid "No password found in vault for this connection."
 msgstr "Pre toto pripojenie nebolo v trezore nájdené heslo."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:585
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:683
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
 msgid "Failed to Load Password"
 msgstr "Načítanie hesla zlyhalo"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:586
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:684
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
 msgid "Could not load password from vault."
 msgstr "Nie je možné načítať heslo z trezoru."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:597
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:947
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
 msgid "Vault Not Configured"
 msgstr "Trezor nie je nakonfigurovaný"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:598
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:948
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Nakonfigurujte backend tajomstiev v Nastavenia → Tajomstvá."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:697
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
 msgid "Password loading is only available for Vault source."
 msgstr "Načítanie hesla je dostupné iba pre zdroj Trezor."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
 msgid "Test Not Available"
 msgstr "Test nie je dostupný"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "Test prihlasovacích údajov je dostupný iba ak je zdroj hesla nastavený na "
 "Vault."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:782
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
 msgid "Cannot Test"
 msgstr "Nie je možné testovať"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:911
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:978
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
 msgid "Credential Test Passed"
 msgstr "Test prihlasovacích údajov úspešný"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:913
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:980
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2078,15 +2078,15 @@ msgstr ""
 "Heslo nájdené v trezore.\n"
 "Vyhľadávací kľúč: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:921
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:932
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:987
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:998
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
 msgid "Credential Test Failed"
 msgstr "Test prihlasovacích údajov zlyhal"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:923
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2094,7 +2094,7 @@ msgstr ""
 "Heslo nebolo nájdené v trezore.\n"
 "Vyhľadávací kľúč: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:934
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2102,7 +2102,7 @@ msgstr ""
 "Chyba trezoru. Skontrolujte konfiguráciu KeePass.\n"
 "Vyhľadávací kľúč: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:989
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2110,7 +2110,7 @@ msgstr ""
 "Záznam nájdený, ale neobsahuje heslo.\n"
 "Vyhľadávací kľúč: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1000
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2118,7 +2118,7 @@ msgstr ""
 "Záznam nebol nájdený v trezore.\n"
 "Vyhľadávací kľúč: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1011
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2691,7 +2691,7 @@ msgid "Vault"
 msgstr "Trezor"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:303
-#: rustconn/src/dialogs/connection/general_tab.rs:374
+#: rustconn/src/dialogs/connection/general_tab.rs:391
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259 rustconn/src/window/edit_group.rs:331
 msgid "Variable"
@@ -2721,49 +2721,49 @@ msgstr "Skript"
 msgid "Password Source"
 msgstr "Zdroj hesla"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:323
+#: rustconn/src/dialogs/connection/general_tab.rs:334
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:549
 #: rustconn/src/window/edit_group.rs:308
 msgid "Value"
 msgstr "Hodnota"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:330
-#: rustconn/src/dialogs/connection/general_tab.rs:334
+#: rustconn/src/dialogs/connection/general_tab.rs:341
+#: rustconn/src/dialogs/connection/general_tab.rs:345
 msgid "Load credentials from vault"
 msgstr "Načítať prihlasovacie údaje z trezoru"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:338
-#: rustconn/src/dialogs/connection/general_tab.rs:342
+#: rustconn/src/dialogs/connection/general_tab.rs:349
+#: rustconn/src/dialogs/connection/general_tab.rs:353
 msgid "Test credential resolution"
 msgstr "Testovať rozlíšenie prihlasovacích údajov"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:364
-#: rustconn/src/dialogs/connection/general_tab.rs:369
+#: rustconn/src/dialogs/connection/general_tab.rs:381
+#: rustconn/src/dialogs/connection/general_tab.rs:386
 #: rustconn/src/window/edit_group.rs:322 rustconn/src/window/edit_group.rs:327
 msgid "Manage global variables"
 msgstr "Spravovať globálne premenné"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:375
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 #: rustconn/src/window/edit_group.rs:332
 msgid "Create secret variables in Tools → Variables"
 msgstr "Vytvorte tajné premenné v Nástroje → Premenné"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:390
+#: rustconn/src/dialogs/connection/general_tab.rs:407
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "napr. vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:396
+#: rustconn/src/dialogs/connection/general_tab.rs:413
 msgid "Test the script command"
 msgstr "Otestovať príkaz skriptu"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:416
+#: rustconn/src/dialogs/connection/general_tab.rs:433
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "KeePass databáza"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:418
+#: rustconn/src/dialogs/connection/general_tab.rs:435
 #: rustconn/src/window/edit_group.rs:601
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
@@ -2771,28 +2771,28 @@ msgstr ""
 "Nechajte prázdne, ak chcete použiť databázu nadradenej skupiny alebo "
 "globálnu."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:437
+#: rustconn/src/dialogs/connection/general_tab.rs:446
 msgid "Organization"
 msgstr "Organizácia"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:441
+#: rustconn/src/dialogs/connection/general_tab.rs:450
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "tag1, tag2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:448
+#: rustconn/src/dialogs/connection/general_tab.rs:457
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:632
 msgid "Tags"
 msgstr "Štítky"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:460
+#: rustconn/src/dialogs/connection/general_tab.rs:469
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Skupina"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:481
+#: rustconn/src/dialogs/connection/general_tab.rs:490
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:739
@@ -2800,15 +2800,15 @@ msgstr "Skupina"
 msgid "Description"
 msgstr "Popis"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:581
+#: rustconn/src/dialogs/connection/general_tab.rs:590
 msgid "Well-Known"
 msgstr "Známy"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:583
+#: rustconn/src/dialogs/connection/general_tab.rs:592
 msgid "Registered"
 msgstr "Registrovaný"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:585
+#: rustconn/src/dialogs/connection/general_tab.rs:594
 #: rustconn/src/window/edit_group.rs:1697
 msgid "Dynamic"
 msgstr "Dynamický"
@@ -4135,7 +4135,7 @@ msgstr "Jeden regulárny výraz na riadok; prázdne znamená vstavané vzory"
 #: rustconn/src/dialogs/connection/ssh.rs:385
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:107
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:337
-#: rustconn/src/dialogs/template.rs:690
+#: rustconn/src/dialogs/template.rs:690 rustconn/src/dialogs/vault_entry.rs:44
 #: rustconn/src/window/connection_dialogs.rs:519
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:925
@@ -7050,7 +7050,7 @@ msgstr "Prístupová fráza"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:255
 msgid "Unlock"
 msgstr "Odomknúť"
 
@@ -8954,7 +8954,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Nastaviť integráciu Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:202
+#: rustconn/src/dialogs/vault_entry.rs:247
 msgid "Master Password"
 msgstr "Hlavné heslo"
 
@@ -9016,12 +9016,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Prihlásenie kľúčom API zlyhalo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:262
+#: rustconn/src/dialogs/vault_entry.rs:307
 msgid "Invalid password"
 msgstr "Neplatné heslo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:266
+#: rustconn/src/dialogs/vault_entry.rs:311
 msgid "Unlock failed"
 msgstr "Odomknutie zlyhalo"
 
@@ -11809,54 +11809,59 @@ msgstr "Nepodarilo sa načítať tajomstvo. Skontrolujte backend v Nastaveniach.
 msgid "Fetched from vault at connect time"
 msgstr "Získané z trezora pri pripojení"
 
-#: rustconn/src/dialogs/vault_entry.rs:37
-msgid "Vault Entry"
-msgstr "Položka trezora"
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Uložené aplikáciou RustConn"
 
-#: rustconn/src/dialogs/vault_entry.rs:41
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Existujúca položka trezora"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Položka"
+
+#: rustconn/src/dialogs/vault_entry.rs:56
 msgid "Choose…"
 msgstr "Vybrať…"
 
-#: rustconn/src/dialogs/vault_entry.rs:46
-#: rustconn/src/dialogs/vault_entry.rs:51
-msgid "Use RustConn's own entry"
-msgstr "Použiť vlastnú položku RustConn"
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Zatiaľ nevybrané"
 
-#: rustconn/src/dialogs/vault_entry.rs:97
-msgid "RustConn's own entry, saved with the connection"
-msgstr "Vlastná položka RustConn, uložená s pripojením"
-
-#: rustconn/src/dialogs/vault_entry.rs:152
-#: rustconn/src/dialogs/vault_entry.rs:319
+#: rustconn/src/dialogs/vault_entry.rs:197
+#: rustconn/src/dialogs/vault_entry.rs:364
 msgid "Reading the vault…"
 msgstr "Čítanie trezora…"
 
-#: rustconn/src/dialogs/vault_entry.rs:165
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "No Login Entries"
 msgstr "Žiadne prihlasovacie položky"
 
-#: rustconn/src/dialogs/vault_entry.rs:167
+#: rustconn/src/dialogs/vault_entry.rs:212
 msgid "This vault holds no login entries."
 msgstr "Tento trezor neobsahuje žiadne prihlasovacie položky."
 
-#: rustconn/src/dialogs/vault_entry.rs:196
+#: rustconn/src/dialogs/vault_entry.rs:241
 msgid "The Vault Is Locked"
 msgstr "Trezor je zamknutý"
 
-#: rustconn/src/dialogs/vault_entry.rs:198
+#: rustconn/src/dialogs/vault_entry.rs:243
 msgid "Enter the master password to list its entries."
 msgstr "Zadajte hlavné heslo na zobrazenie položiek."
 
-#: rustconn/src/dialogs/vault_entry.rs:264
+#: rustconn/src/dialogs/vault_entry.rs:309
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
-msgstr "Tento účet nie je prihlásený. Najprv ho prihláste v Backendoch prihlasovacích údajov."
+msgstr ""
+"Tento účet nie je prihlásený. Najprv ho prihláste v Backendoch "
+"prihlasovacích údajov."
 
-#: rustconn/src/dialogs/vault_entry.rs:292
+#: rustconn/src/dialogs/vault_entry.rs:337
 msgid "Choose a Vault Entry"
 msgstr "Vybrať položku trezora"
 
-#: rustconn/src/dialogs/vault_entry.rs:298
+#: rustconn/src/dialogs/vault_entry.rs:343
 msgid "Search by name, user or host"
 msgstr "Hľadať podľa názvu, používateľa alebo hostiteľa"
 
@@ -17507,6 +17512,15 @@ msgstr "Správca pripojení"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;pripojenie;terminál;vzdialený;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Vault Entry"
+#~ msgstr "Položka trezora"
+
+#~ msgid "Use RustConn's own entry"
+#~ msgstr "Použiť vlastnú položku RustConn"
+
+#~ msgid "RustConn's own entry, saved with the connection"
+#~ msgstr "Vlastná položka RustConn, uložená s pripojením"
 
 #~ msgid "Could Not Read the Vault"
 #~ msgstr "Trezor sa nepodarilo prečítať"
