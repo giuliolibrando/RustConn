@@ -6,23 +6,25 @@
 //! wheel instead: the page stopped and the field's value changed, which for a
 //! port meant a connection silently saved with another port.
 //!
-//! [`install`] adds one capture-phase scroll controller to every toplevel
-//! window, not only the application's: the connection editor and other
-//! dialogs open in windows of their own, which `GtkApplication` never lists.
-//! The controller sees each scroll before any widget inside the window. When
-//! the pointer is over a spin button, focused or not, it scrolls the page
-//! that holds the button itself and stops the event there, so the button
-//! never receives it. Typing and the arrow keys still change the value. One
-//! hook for all windows, so a field added later behaves the same without a
-//! call of its own.
+//! A scroll controller on the window cannot stop this. A dialog's modal grab
+//! starts event propagation inside the window, so the window's own
+//! controllers never see the wheel. Each spin button therefore gets its own
+//! capture-phase scroll controller ([`guard`]). It runs before the button's
+//! controller, scrolls the page that holds the button and stops the event,
+//! focused or not. Typing and the arrow keys still change the value.
+//!
+//! [`install`] guards the spin buttons of every toplevel window: when the
+//! window is shown, and again once it has settled (pages are built lazily).
+//! A field the walks missed is guarded when it takes focus, which is the
+//! moment the wheel would start changing it.
 
 use gtk4::glib;
 use gtk4::prelude::*;
 
-/// CSS class marking a window that already has the controller.
+/// CSS class marking a window or spin button already handled.
 const HOOKED: &str = "rustconn-wheel-hooked";
 
-/// Hooks every toplevel window, open now or later.
+/// Guards the spin buttons of every toplevel window, open now or later.
 pub fn install() {
     let toplevels = gtk4::Window::toplevels();
     attach_range(&toplevels, 0, toplevels.n_items());
@@ -44,14 +46,51 @@ fn attach(window: &gtk4::Window) {
         return;
     }
     window.add_css_class(HOOKED);
+    window.connect_map(|window| {
+        guard_all(window);
+        let window = window.downgrade();
+        glib::timeout_add_local_once(std::time::Duration::from_millis(300), move || {
+            if let Some(window) = window.upgrade() {
+                guard_all(&window);
+            }
+        });
+    });
+    window.connect_focus_widget_notify(|window| {
+        if let Some(spin) = GtkWindowExt::focus(window)
+            .and_then(|focus| focus.ancestor(gtk4::SpinButton::static_type()))
+            .and_downcast::<gtk4::SpinButton>()
+        {
+            guard(&spin);
+        }
+    });
+}
+
+/// Guards every spin button inside `root`.
+fn guard_all(root: &impl IsA<gtk4::Widget>) {
+    let mut child = root.as_ref().first_child();
+    while let Some(widget) = child {
+        if let Some(spin) = widget.downcast_ref::<gtk4::SpinButton>() {
+            guard(spin);
+        } else {
+            guard_all(&widget);
+        }
+        child = widget.next_sibling();
+    }
+}
+
+/// Gives `spin` a capture-phase scroll controller that scrolls the page
+/// instead of the value. Safe to call more than once.
+pub fn guard(spin: &gtk4::SpinButton) {
+    if spin.has_css_class(HOOKED) {
+        return;
+    }
+    spin.add_css_class(HOOKED);
     let controller = gtk4::EventControllerScroll::new(gtk4::EventControllerScrollFlags::BOTH_AXES);
     controller.set_propagation_phase(gtk4::PropagationPhase::Capture);
     controller.connect_scroll(|controller, dx, dy| {
-        let Some(spin) = spin_button_under_pointer(controller) else {
-            return glib::Propagation::Proceed;
-        };
-        if let Some(page) = spin
-            .ancestor(gtk4::ScrolledWindow::static_type())
+        if let Some(page) = controller
+            .widget()
+            .and_then(|spin| spin.ancestor(gtk4::ScrolledWindow::static_type()))
             .and_downcast::<gtk4::ScrolledWindow>()
         {
             let wheel = controller.unit() == gtk4::gdk::ScrollUnit::Wheel;
@@ -60,21 +99,7 @@ fn attach(window: &gtk4::Window) {
         }
         glib::Propagation::Stop
     });
-    window.add_controller(controller);
-}
-
-/// The spin button the scroll event `controller` is handling points at.
-fn spin_button_under_pointer(controller: &gtk4::EventControllerScroll) -> Option<gtk4::SpinButton> {
-    let (x, y) = controller.current_event()?.position()?;
-    let window = controller.widget()?;
-    // The event is in surface coordinates; the window's own are shifted by
-    // its client-side decorations.
-    let (dx, dy) = window.native()?.surface_transform();
-    window
-        .pick(x - dx, y - dy, gtk4::PickFlags::DEFAULT)?
-        .ancestor(gtk4::SpinButton::static_type())?
-        .downcast()
-        .ok()
+    spin.add_controller(controller);
 }
 
 /// Moves `adjustment` by `delta`: pixels for a touchpad, or wheel clicks
