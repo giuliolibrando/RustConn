@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 22:38+0100\n"
+"POT-Creation-Date: 2026-12-15 23:06+0100\n"
 "PO-Revision-Date: 2026-11-04 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -465,7 +465,7 @@ msgstr "Gỡ bỏ"
 #: rustconn/src/dialogs/connection/advanced_tab.rs:918
 #: rustconn/src/dialogs/connection/general_tab.rs:113
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
-#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2133
+#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2137
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
 #: rustconn/src/dialogs/template.rs:571
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:78
@@ -1194,7 +1194,7 @@ msgstr "Đã bật"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:830
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:463
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3630
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3726
 msgid "Disabled"
 msgstr "Đã tắt"
 
@@ -1212,7 +1212,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:931
 #: rustconn/src/dialogs/connection/advanced_tab.rs:935
-#: rustconn/src/dialogs/settings/mod.rs:2153
+#: rustconn/src/dialogs/settings/mod.rs:2157
 msgid "Pattern (regex)"
 msgstr "Mẫu (regex)"
 
@@ -1224,22 +1224,22 @@ msgstr "Gạch chân"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:979
 #: rustconn/src/dialogs/connection/advanced_tab.rs:982
-#: rustconn/src/dialogs/settings/mod.rs:2097
-#: rustconn/src/dialogs/settings/mod.rs:2099
+#: rustconn/src/dialogs/settings/mod.rs:2101
+#: rustconn/src/dialogs/settings/mod.rs:2103
 msgid "Enable rule"
 msgstr "Bật quy tắc"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:987
 #: rustconn/src/dialogs/connection/dialog/rows.rs:288
 #: rustconn/src/dialogs/connection/dialog/rows.rs:290
-#: rustconn/src/dialogs/settings/mod.rs:2114
+#: rustconn/src/dialogs/settings/mod.rs:2118
 #: rustconn/src/window/edit_group.rs:2302
 #: rustconn/src/window/edit_group.rs:2304
 msgid "Delete rule"
 msgstr "Xóa quy tắc"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:991
-#: rustconn/src/dialogs/settings/mod.rs:2118
+#: rustconn/src/dialogs/settings/mod.rs:2122
 msgid "Delete highlight rule"
 msgstr "Xóa quy tắc tô sáng"
 
@@ -2611,7 +2611,7 @@ msgstr "Hiện kết nối này khi chọn máy chủ trung gian cho các kết 
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:390
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2511
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2557
 #: rustconn/src/dialogs/template.rs:685
 msgid "Authentication"
 msgstr "Xác thực"
@@ -2742,7 +2742,7 @@ msgid "Test the script command"
 msgstr "Kiểm tra lệnh của tập lệnh"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:433
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2451
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2497
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "Cơ sở dữ liệu KeePass"
@@ -4158,7 +4158,7 @@ msgid "How to authenticate with the server"
 msgstr "Cách xác thực với máy chủ"
 
 #: rustconn/src/dialogs/connection/ssh.rs:406
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:871
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:880
 #: rustconn/src/dialogs/template.rs:712
 msgid "File"
 msgstr "Tệp"
@@ -4184,8 +4184,8 @@ msgid "Path to SSH key"
 msgstr "Đường dẫn tới khóa SSH"
 
 #: rustconn/src/dialogs/connection/ssh.rs:432
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2569
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2572
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2618
 msgid "Browse for key file"
 msgstr "Duyệt tìm tệp khóa"
 
@@ -4197,7 +4197,7 @@ msgstr "Duyệt tìm tệp khóa SSH"
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:124
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
 #: rustconn/src/dialogs/key_setup.rs:515 rustconn/src/dialogs/key_setup.rs:539
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2582
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2628
 #: rustconn/src/dialogs/template.rs:736
 msgid "Key File"
 msgstr "Tệp khóa"
@@ -5354,7 +5354,7 @@ msgstr ""
 "tạo tệp."
 
 #: rustconn/src/dialogs/credential_transfer.rs:607
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2410
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2456
 msgid "Cannot open the portable file: {}"
 msgstr "Không thể mở tệp di động: {}"
 
@@ -5832,7 +5832,7 @@ msgid "Not available for download"
 msgstr "Không có để tải xuống"
 
 #: rustconn/src/dialogs/flatpak_components.rs:455
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1093
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1102
 msgid "Version"
 msgstr "Phiên bản"
 
@@ -6566,7 +6566,7 @@ msgstr ""
 "Mật khẩu sẽ chỉ được giữ trong bộ nhớ cho phiên này."
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:80
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2525
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2571
 msgid "Database password"
 msgstr "Mật khẩu cơ sở dữ liệu"
 
@@ -6586,7 +6586,7 @@ msgstr "Đang xác minh…"
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:188
 #: rustconn/src/dialogs/portable_unlock.rs:166
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3056
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3102
 msgid "Verification failed"
 msgstr "Xác minh thất bại"
 
@@ -6930,7 +6930,7 @@ msgid "Keep Current Settings"
 msgstr "Giữ cài đặt hiện tại"
 
 #: rustconn/src/dialogs/key_setup.rs:609
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1118
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1127
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:72
 msgid "Status"
 msgstr "Trạng thái"
@@ -7022,19 +7022,19 @@ msgstr "Mở khóa khóa SSH"
 
 #: rustconn/src/dialogs/key_unlock.rs:56
 #: rustconn/src/dialogs/portable_unlock.rs:75
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2043
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2303
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2089
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2349
 msgid "Passphrase"
 msgstr "Cụm mật khẩu"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1288
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1297
+#: rustconn/src/dialogs/vault_entry.rs:346
 msgid "Unlock"
 msgstr "Mở khóa"
 
 #: rustconn/src/dialogs/key_unlock.rs:148
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1348
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1357
 msgid "Unlocking…"
 msgstr "Đang mở khóa…"
 
@@ -7428,7 +7428,7 @@ msgstr ""
 "Bản gốc vẫn được giữ lại, nên không mất gì nếu bạn đổi ý."
 
 #: rustconn/src/dialogs/portable_migration.rs:59
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2314
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2360
 msgid "Copy Credentials"
 msgstr "Sao chép thông tin đăng nhập"
 
@@ -7520,7 +7520,7 @@ msgid "Could not change the passphrase. The file was not modified."
 msgstr "Không thể đổi cụm mật khẩu. Tệp chưa bị thay đổi."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:284
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1043
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1052
 msgid ""
 "A passphrase this short can be guessed quickly. This file is meant to be "
 "copied to your other computers, so the passphrase is the only thing "
@@ -7531,7 +7531,7 @@ msgstr ""
 "nó."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:288
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1047
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1056
 msgid ""
 "This passphrase would not take long to guess. Several unrelated words make a "
 "much stronger one, and are easier to remember than symbols."
@@ -7975,9 +7975,9 @@ msgstr "Làm mới việc phát hiện máy khách"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:346
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:87
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:867
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1112
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3029
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:876
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1121
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3075
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:68
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:210
 msgid "Checking…"
@@ -8070,14 +8070,14 @@ msgstr "Đang dùng {} nhúng (không tìm thấy bản bên ngoài)"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:606
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:86
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1858
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2736
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3208
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3217
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3225
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3242
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3249
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1904
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2782
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3255
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3264
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3311
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3328
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3335
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3341
 msgid "Not installed"
 msgstr "Chưa cài đặt"
 
@@ -8482,11 +8482,11 @@ msgstr "Đã đổi cụm mật khẩu. Số mật khẩu được mã hóa lạ
 msgid "Failed to start"
 msgstr "Khởi chạy thất bại"
 
-#: rustconn/src/dialogs/settings/mod.rs:1844
+#: rustconn/src/dialogs/settings/mod.rs:1848
 msgid "Passphrase was not saved"
 msgstr "Chưa lưu cụm mật khẩu"
 
-#: rustconn/src/dialogs/settings/mod.rs:1846
+#: rustconn/src/dialogs/settings/mod.rs:1850
 msgid ""
 "The passphrase for the portable file was not confirmed, so it was not saved. "
 "Everything else you changed was. Open Secrets again and type the passphrase "
@@ -8496,11 +8496,11 @@ msgstr ""
 "đổi khác của bạn đã được lưu. Hãy mở lại Bí mật và nhập cụm mật khẩu vào cả "
 "hai trường."
 
-#: rustconn/src/dialogs/settings/mod.rs:2080
+#: rustconn/src/dialogs/settings/mod.rs:2084
 msgid "Untitled rule"
 msgstr "Quy tắc chưa đặt tên"
 
-#: rustconn/src/dialogs/settings/mod.rs:2160
+#: rustconn/src/dialogs/settings/mod.rs:2164
 msgid ""
 "Regular expression, for example (?i)\\bINFO\\b. Set the colour in the fields "
 "below."
@@ -8652,8 +8652,8 @@ msgid "Ready"
 msgstr "Sẵn sàng"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:199
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:452
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:498
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:461
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:507
 msgid "No keyring service responding"
 msgstr "Không có dịch vụ chùm khóa nào phản hồi"
 
@@ -8710,7 +8710,7 @@ msgid "Error checking status"
 msgstr "Lỗi khi kiểm tra trạng thái"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:783
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1433
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1442
 msgid "Unlocked"
 msgstr "Đã mở khóa"
 
@@ -8719,7 +8719,7 @@ msgid "Locked"
 msgstr "Đã khóa"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:785
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1444
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1453
 msgid "Not logged in"
 msgstr "Chưa đăng nhập"
 
@@ -8732,7 +8732,7 @@ msgid "Session expired"
 msgstr "Phiên đã hết hạn"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:933
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3625
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3721
 msgid "Configured"
 msgstr "Đã cấu hình"
 
@@ -8746,65 +8746,65 @@ msgstr "Chưa cấu hình"
 msgid "Authentication failed"
 msgstr "Xác thực thất bại"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:425
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:434
 msgid "Don't save"
 msgstr "Không lưu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:426
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:435
 msgid "Encrypted file (machine-specific)"
 msgstr "Tệp mã hóa (gắn với máy)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:427
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:436
 msgid "System keyring (recommended)"
 msgstr "Chùm khóa hệ thống (khuyến nghị)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:431
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:440
 msgid "How to persist the credential between sessions"
 msgstr "Cách lưu giữ thông tin đăng nhập giữa các phiên"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:575
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:584
 msgid "This Mac's login keychain, unlocked with your session"
 msgstr "Chuỗi khóa đăng nhập của máy Mac này, được mở khóa cùng phiên của bạn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:581
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:590
 msgid "This computer's login keyring, unlocked with your session"
 msgstr "Chùm khóa đăng nhập của máy tính này, được mở khóa cùng phiên của bạn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:588
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:597
 msgid "A KeePass database, through the KeePassXC application"
 msgstr "Một cơ sở dữ liệu KeePass, thông qua ứng dụng KeePassXC"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:594
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:603
 msgid "Your Bitwarden vault, through the bw command line tool"
 msgstr "Kho Bitwarden của bạn, thông qua công cụ dòng lệnh bw"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:599
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:608
 msgid "Your 1Password vault, through the op command line tool"
 msgstr "Kho 1Password của bạn, thông qua công cụ dòng lệnh op"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:604
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:613
 msgid "Your Passbolt server, through the passbolt command line tool"
 msgstr "Máy chủ Passbolt của bạn, thông qua công cụ dòng lệnh passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:609
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:618
 msgid "The pass password store, encrypted with your GPG key"
 msgstr "Kho mật khẩu pass, được mã hóa bằng khóa GPG của bạn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:623
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:632
 #: rustconn/src/window/credentials.rs:412
 msgid "Encrypted file"
 msgstr "Tệp mã hóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:624
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:633
 msgid "A file on this computer, encrypted with a key tied to this machine"
 msgstr "Một tệp trên máy tính này, được mã hóa bằng khóa gắn với máy này"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:628
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:637
 #: rustconn/src/window/credentials.rs:416
 msgid "Portable encrypted file"
 msgstr "Tệp mã hóa di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:630
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:639
 msgid ""
 "A file encrypted with a passphrase you choose, so it opens on your other "
 "computers"
@@ -8812,41 +8812,41 @@ msgstr ""
 "Một tệp được mã hóa bằng cụm mật khẩu bạn chọn, để có thể mở trên các máy "
 "tính khác"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:636
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:645
 msgid "Your Proton Pass vault, through the pass-cli command line tool"
 msgstr "Kho Proton Pass của bạn, thông qua công cụ dòng lệnh pass-cli"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:802
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:811
 msgid "Not created yet"
 msgstr "Chưa được tạo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:803
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:812
 msgid "Ready, no passwords yet"
 msgstr "Sẵn sàng, chưa có mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:809
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:818
 msgid "Passwords stored: {}"
 msgstr "Số mật khẩu đã lưu: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:812
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:821
 msgid "Cannot read the file: {}"
 msgstr "Không thể đọc tệp: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:813
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:822
 msgid "Could not check the file"
 msgstr "Không thể kiểm tra tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:840
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:849
 msgid "Enter the passphrase that will protect the portable file"
 msgstr "Nhập cụm mật khẩu sẽ dùng để bảo vệ tệp di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:844
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2136
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:853
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2182
 msgid "The two passphrases do not match"
 msgstr "Hai cụm mật khẩu không khớp nhau"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:848
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2151
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:857
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2197
 msgid ""
 "Repeat the passphrase to confirm it. A new file cannot be recovered if the "
 "passphrase is wrong."
@@ -8854,27 +8854,27 @@ msgstr ""
 "Nhập lại cụm mật khẩu để xác nhận. Tệp mới sẽ không thể khôi phục nếu cụm "
 "mật khẩu sai."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1056
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1065
 msgid "Secrets"
 msgstr "Bí mật"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1062
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1071
 msgid "Secret Backend"
 msgstr "Trình lưu trữ bí mật"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1063
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1072
 msgid "Choose how passwords are stored"
 msgstr "Chọn cách lưu mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1077
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1086
 msgid "Backend"
 msgstr "Trình lưu trữ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1139
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1148
 msgid "Also read from the encrypted file"
 msgstr "Đọc thêm từ tệp mã hóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1141
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1150
 msgid ""
 "Look for passwords in this computer's encrypted file too, so ones saved "
 "before you switched backend still resolve"
@@ -8882,15 +8882,15 @@ msgstr ""
 "Tìm mật khẩu cả trong tệp mã hóa của máy tính này, để các mật khẩu đã lưu "
 "trước khi bạn đổi trình lưu trữ vẫn dùng được"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1156
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1165
 msgid "Copy Passwords…"
 msgstr "Sao chép mật khẩu…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1160
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1169
 msgid "Move between stores"
 msgstr "Chuyển giữa các kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1162
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1171
 msgid ""
 "Copy the passwords you already have from one store into another, for example "
 "into the portable file"
@@ -8898,129 +8898,129 @@ msgstr ""
 "Sao chép các mật khẩu bạn đang có từ kho này sang kho khác, ví dụ sang tệp "
 "di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1205
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1224
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1500
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1618
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1755
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1823
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2739
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1214
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1233
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1546
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1664
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1801
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1869
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2785
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:188
 msgid "Detecting…"
 msgstr "Đang phát hiện…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1210
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1219
 msgid "Bitwarden"
 msgstr "Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1211
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1220
 msgid "Configure Bitwarden CLI integration"
 msgstr "Cấu hình tích hợp Bitwarden CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1217
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1226
+#: rustconn/src/dialogs/vault_entry.rs:338
 msgid "Master Password"
 msgstr "Mật khẩu chính"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1218
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1227
 msgid "Required to unlock vault"
 msgstr "Cần để mở khóa kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1234
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1243
 msgid "Save master password"
 msgstr "Lưu mật khẩu chính"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1244
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1253
 msgid "Use API key authentication"
 msgstr "Dùng xác thực bằng khóa API"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1246
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1255
 msgid "For automation or 2FA methods not supported by CLI (FIDO2, Duo)"
 msgstr ""
 "Dành cho tự động hóa hoặc các phương thức 2FA mà CLI không hỗ trợ (FIDO2, "
 "Duo)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1253
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1262
 msgid "client_id"
 msgstr "client_id"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1258
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1267
 msgid "Client ID"
 msgstr "Client ID"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1260
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1269
 msgid "From Bitwarden web vault → Settings → Security → Keys"
 msgstr "Từ kho web Bitwarden → Settings → Security → Keys"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1269
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
 msgid "Client Secret"
 msgstr "Client Secret"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1270
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1279
 msgid "Keep this secret safe"
 msgstr "Hãy giữ bí mật này an toàn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1291
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1300
 msgid "Unlock Bitwarden vault"
 msgstr "Mở khóa kho Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1303
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1312
 msgid "Vault Status"
 msgstr "Trạng thái kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1304
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1313
 msgid "Login with 'bw login' in terminal first"
 msgstr "Hãy đăng nhập bằng 'bw login' trong terminal trước"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1340
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1419
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1349
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1428
 msgid "Enter password"
 msgstr "Nhập mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1440
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1449
 msgid "Sign-in with the API key failed"
 msgstr "Đăng nhập bằng khóa API thất bại"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1442
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1451
+#: rustconn/src/dialogs/vault_entry.rs:398
 msgid "Invalid password"
 msgstr "Mật khẩu không hợp lệ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1446
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1455
+#: rustconn/src/dialogs/vault_entry.rs:402
 msgid "Unlock failed"
 msgstr "Mở khóa thất bại"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1460
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1574
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1702
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1796
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1881
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2494
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1469
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1620
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1748
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1927
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2540
 msgid "Read-only mode"
 msgstr "Chế độ chỉ đọc"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1461
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1575
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1703
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1797
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1882
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2495
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1621
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1749
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1843
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1928
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2541
 msgid "Block writes to this vault; only read secrets"
 msgstr "Chặn ghi vào kho này; chỉ đọc bí mật"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1466
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1580
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1802
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1475
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1626
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1754
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1848
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2546
 msgid "Search from vault root"
 msgstr "Tìm từ gốc của kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1468
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1582
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1710
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2502
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1477
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1628
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1756
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2548
 msgid ""
 "Look up secrets anywhere in the vault, not just the RustConn folder. The "
 "first entry with a matching name is used"
@@ -9028,11 +9028,11 @@ msgstr ""
 "Tìm bí mật ở bất kỳ đâu trong kho, không chỉ trong thư mục RustConn. Mục đầu "
 "tiên có tên khớp sẽ được dùng"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1474
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1483
 msgid "Keep the CLI running (faster)"
 msgstr "Giữ CLI chạy liên tục (nhanh hơn)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
 msgid ""
 "Keep one Bitwarden CLI process running for the session instead of starting "
 "one per lookup. Much faster, but the unlocked vault stays in the CLI's "
@@ -9043,177 +9043,192 @@ msgstr ""
 "trong bộ nhớ của CLI trong lúc mở khóa. Tự động chuyển sang cách cũ với CLI "
 "phiên bản cũ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1495
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "Lưu vào"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1496
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "Kho cá nhân"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1499
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Chọn…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1531
 msgid "1Password"
 msgstr "1Password"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1532
 msgid "Configure 1Password CLI integration"
 msgstr "Cấu hình tích hợp 1Password CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1537
 msgid "Service Account Token"
 msgstr "Token tài khoản dịch vụ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1493
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1539
 msgid "For headless/automated access (OP_SERVICE_ACCOUNT_TOKEN)"
 msgstr "Dành cho truy cập không giao diện/tự động (OP_SERVICE_ACCOUNT_TOKEN)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1510
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1556
 msgid "Save token"
 msgstr "Lưu token"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1517
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1830
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1563
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1876
 msgid "Sign In"
 msgstr "Đăng nhập"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1520
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1566
 msgid "Sign in to 1Password (opens terminal)"
 msgstr "Đăng nhập vào 1Password (mở terminal)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1532
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1844
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1578
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1890
 msgid "Account Status"
 msgstr "Trạng thái tài khoản"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1534
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1580
 msgid "Sign in with 'op signin' in terminal or use biometric unlock"
 msgstr ""
 "Đăng nhập bằng 'op signin' trong terminal hoặc dùng mở khóa sinh trắc học"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1546
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1592
 msgid "Opening terminal…"
 msgstr "Đang mở terminal…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1559
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1872
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1605
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1918
 msgid "Check terminal"
 msgstr "Hãy xem terminal"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1565
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1874
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1611
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1920
 msgid "No terminal found"
 msgstr "Không tìm thấy terminal"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1591
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1637
 msgid "Passbolt"
 msgstr "Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1592
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1638
 msgid "Configure Passbolt CLI integration"
 msgstr "Cấu hình tích hợp Passbolt CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1602
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1648
 msgid "Server URL"
 msgstr "URL máy chủ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1603
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1649
 msgid "Passbolt web vault address"
 msgstr "Địa chỉ kho web Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1611
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1657
 msgid "GPG Passphrase"
 msgstr "Cụm mật khẩu GPG"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1612
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1658
 msgid "Required to decrypt credentials from Passbolt"
 msgstr "Cần để giải mã thông tin đăng nhập từ Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1627
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1673
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2241
 msgid "Save passphrase"
 msgstr "Lưu cụm mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1634
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1680
 msgid "Open Vault"
 msgstr "Mở kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1637
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1683
 msgid "Open Passbolt web vault in browser"
 msgstr "Mở kho web Passbolt trong trình duyệt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1649
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1695
 msgid "Server Status"
 msgstr "Trạng thái máy chủ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1650
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1696
 msgid "Configure with 'passbolt configure' in terminal"
 msgstr "Cấu hình bằng 'passbolt configure' trong terminal"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1684
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1730
 msgid "Failed to open browser"
 msgstr "Không thể mở trình duyệt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1693
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1739
 msgid "Enter server URL or run 'passbolt configure'"
 msgstr "Nhập URL máy chủ hoặc chạy 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1719
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1765
 msgid "Pass"
 msgstr "Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1720
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1766
 msgid "Configure Pass (passwordstore.org) integration"
 msgstr "Cấu hình tích hợp Pass (passwordstore.org)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1725
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1771
 msgid "~/.password-store"
 msgstr "~/.password-store"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1733
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1736
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1779
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1782
 msgid "Choose password store directory"
 msgstr "Chọn thư mục kho mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1747
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1793
 msgid "Store Directory"
 msgstr "Thư mục kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1748
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1794
 msgid "Location of password-store (leave empty for default)"
 msgstr "Vị trí của password-store (để trống để dùng mặc định)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1762
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1808
 msgid "Initialization Status"
 msgstr "Trạng thái khởi tạo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1763
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1809
 msgid "Run 'pass init &lt;gpg-id&gt;' to initialize"
 msgstr "Chạy 'pass init &lt;gpg-id&gt;' để khởi tạo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1774
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1820
 msgid "Select Password Store Directory"
 msgstr "Chọn thư mục kho mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1804
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1850
 msgid "Look up secrets anywhere in the vault, not just the RustConn folder"
 msgstr "Tìm bí mật ở bất kỳ đâu trong kho, không chỉ trong thư mục RustConn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1816
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1862
 msgid "Proton Pass"
 msgstr "Proton Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1818
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1864
 msgid ""
 "Credentials are kept in a vault named RustConn, created on the first save"
 msgstr ""
 "Thông tin đăng nhập được lưu trong kho tên RustConn, được tạo ở lần lưu đầu "
 "tiên"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1832
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1878
 msgid "Sign in to Proton Pass (opens terminal)"
 msgstr "Đăng nhập vào Proton Pass (mở terminal)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1845
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1891
 msgid "Sign in with 'pass-cli login' in a terminal"
 msgstr "Đăng nhập bằng 'pass-cli login' trong terminal"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1887
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1933
 msgid "Search all vaults"
 msgstr "Tìm trong mọi kho"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1889
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1935
 msgid ""
 "Look up secrets in every vault, not just RustConn. The first entry with a "
 "matching name is used"
@@ -9221,11 +9236,11 @@ msgstr ""
 "Tìm bí mật trong mọi kho, không chỉ RustConn. Mục đầu tiên có tên khớp sẽ "
 "được dùng"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1903
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1949
 msgid "Encrypted File"
 msgstr "Tệp mã hóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1905
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1951
 msgid ""
 "Credentials in a file on this computer. The key is derived from this "
 "machine, so the file cannot be opened anywhere else — and cannot be "
@@ -9235,16 +9250,16 @@ msgstr ""
 "chính máy này, nên tệp không thể mở ở nơi khác — và không thể khôi phục nếu "
 "mất máy."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1911
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1963
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1957
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2009
 msgid "File path"
 msgstr "Đường dẫn tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1931
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1977
 msgid "Portable Encrypted File"
 msgstr "Tệp mã hóa di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1933
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1979
 msgid ""
 "Credentials in a file encrypted with a passphrase you choose. Put it in a "
 "folder your cloud client syncs and the same file opens on your other "
@@ -9256,15 +9271,15 @@ msgstr ""
 "một tệp sẽ mở được trên các máy tính khác. Không có cách nào khôi phục cụm "
 "mật khẩu, nên bạn sẽ được hỏi hai lần."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1950
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1996
 msgid "Browse"
 msgstr "Duyệt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1954
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2000
 msgid "Browse for portable credential file"
 msgstr "Duyệt tìm tệp thông tin đăng nhập di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1964
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2010
 msgid ""
 "Name a file inside a folder your cloud client syncs. Leave empty for the "
 "default location."
@@ -9272,23 +9287,23 @@ msgstr ""
 "Đặt tên tệp trong một thư mục mà ứng dụng đám mây của bạn đồng bộ. Để trống "
 "để dùng vị trí mặc định."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2015
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2061
 msgid "Select Portable Credential File"
 msgstr "Chọn tệp thông tin đăng nhập di động"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2048
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2094
 msgid "Confirm passphrase"
 msgstr "Xác nhận cụm mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2211
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2257
 msgid "Create File"
 msgstr "Tạo tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2216
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2262
 msgid "Set up the file"
 msgstr "Thiết lập tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2218
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2264
 msgid ""
 "Create the file now, or check that your passphrase opens one that is already "
 "there"
@@ -9296,20 +9311,20 @@ msgstr ""
 "Tạo tệp ngay, hoặc kiểm tra xem cụm mật khẩu của bạn có mở được tệp đã có "
 "không"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2250
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2296
 msgid "Setting up the file…"
 msgstr "Đang thiết lập tệp…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2266
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2312
 msgid "Created {}"
 msgstr "Đã tạo {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2270
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2316
 msgid "That file is already there and your passphrase opens it"
 msgstr "Tệp đó đã có sẵn và cụm mật khẩu của bạn mở được nó"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2275
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2407
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2321
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2453
 msgid ""
 "That passphrase does not open the existing portable file. Enter the "
 "passphrase the file was created with."
@@ -9317,108 +9332,108 @@ msgstr ""
 "Cụm mật khẩu đó không mở được tệp di động hiện có. Hãy nhập cụm mật khẩu đã "
 "dùng khi tạo tệp."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2280
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2326
 msgid "Cannot set up the file: {}"
 msgstr "Không thể thiết lập tệp: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2283
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2329
 msgid "Could not set up the file"
 msgstr "Không thể thiết lập tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2298
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2344
 msgid "Change Passphrase…"
 msgstr "Đổi cụm mật khẩu…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2305
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2351
 msgid ""
 "Choose a new passphrase and encrypt every password in the file again under it"
 msgstr "Chọn cụm mật khẩu mới và mã hóa lại mọi mật khẩu trong tệp bằng cụm đó"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2316
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2362
 msgid ""
 "Copy passwords from the machine-bound encrypted file into this portable file"
 msgstr "Sao chép mật khẩu từ tệp mã hóa gắn với máy sang tệp di động này"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2322
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2368
 msgid "Existing passwords"
 msgstr "Mật khẩu hiện có"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2324
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
 msgid "Re-encrypt credentials from the machine-bound file with your passphrase"
 msgstr ""
 "Mã hóa lại thông tin đăng nhập từ tệp gắn với máy bằng cụm mật khẩu của bạn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2416
 msgid "No stored passwords to copy"
 msgstr "Không có mật khẩu đã lưu nào để sao chép"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2388
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2434
 msgid "Checking the passphrase…"
 msgstr "Đang kiểm tra cụm mật khẩu…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
 msgid "Could not check the passphrase"
 msgstr "Không thể kiểm tra cụm mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2453
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2499
 msgid ""
 "Configure KDBX file integration (works with KeePassXC, GNOME Secrets, etc.)"
 msgstr ""
 "Cấu hình tích hợp tệp KDBX (dùng được với KeePassXC, GNOME Secrets, v.v.)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2458
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2504
 msgid "KDBX Integration"
 msgstr "Tích hợp KDBX"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2505
 msgid "Enable direct database access"
 msgstr "Bật truy cập trực tiếp cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2465
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2511
 msgid "Select .kdbx file"
 msgstr "Chọn tệp .kdbx"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2472
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2518
 msgid "Browse for database file"
 msgstr "Duyệt tìm tệp cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2475
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2521
 msgid "Browse for KeePass database file"
 msgstr "Duyệt tìm tệp cơ sở dữ liệu KeePass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
 msgid "Database File"
 msgstr "Tệp cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2512
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2558
 msgid "Database unlock methods"
 msgstr "Phương thức mở khóa cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2517
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2563
 msgid "Use password"
 msgstr "Dùng mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2578
 msgid "Not connected"
 msgstr "Chưa kết nối"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2548
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2594
 msgid "Save password"
 msgstr "Lưu mật khẩu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2556
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2602
 msgid "Use key file"
 msgstr "Dùng tệp khóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2562
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2608
 msgid "Select .keyx or .key file"
 msgstr "Chọn tệp .keyx hoặc .key"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2591
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2637
 msgid "YubiKey slot (Challenge-Response)"
 msgstr "Khe YubiKey (Challenge-Response)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2594
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2640
 msgid ""
 "YubiKey Challenge-Response slot for unlocking, as slot or slot:serial (e.g. "
 "2 or 2:12345678). Touch the key when it blinks."
@@ -9426,70 +9441,70 @@ msgstr ""
 "Khe Challenge-Response của YubiKey để mở khóa, dạng slot hoặc slot:serial "
 "(ví dụ: 2 hoặc 2:12345678). Chạm vào khóa khi nó nhấp nháy."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2602
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2648
 msgid "KDBX Status"
 msgstr "Trạng thái KDBX"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2607
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2653
 msgid "Check"
 msgstr "Kiểm tra"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2609
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2655
 msgid "Test database connection"
 msgstr "Kiểm tra kết nối cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2621
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2667
 msgid "Connection Status"
 msgstr "Trạng thái kết nối"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2834
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3803
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2880
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3899
 msgid "Token loaded from keyring"
 msgstr "Đã tải token từ chùm khóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2903
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2949
 #: rustconn/src/dialogs/widgets.rs:1086 rustconn/src/dialogs/widgets.rs:1091
 #: rustconn/src/dialogs/widgets.rs:1103
 msgid "Select KeePass Database"
 msgstr "Chọn cơ sở dữ liệu KeePass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2909
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2955
 #: rustconn/src/dialogs/widgets.rs:1099
 msgid "KeePass Database (*.kdbx)"
 msgstr "Cơ sở dữ liệu KeePass (*.kdbx)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2937
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2983
 msgid "Select Key File"
 msgstr "Chọn tệp khóa"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2944
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2990
 msgid "Key Files (*.keyx, *.key)"
 msgstr "Tệp khóa (*.keyx, *.key)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2948
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2994
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:638
 msgid "All Files"
 msgstr "Tất cả tệp"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2985
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3031
 msgid "No database selected"
 msgstr "Chưa chọn cơ sở dữ liệu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3027
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3073
 msgid "Checking… touch your YubiKey when it blinks"
 msgstr "Đang kiểm tra… hãy chạm vào YubiKey khi nó nhấp nháy"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3050
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3096
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
 #: rustconn/src/sidebar/view.rs:891
 msgid "Connected"
 msgstr "Đã kết nối"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3275
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3361
 msgid "Other Backends"
 msgstr "Backend khác"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3277
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3363
 msgid ""
 "Each connection or group can take its passwords from one of these instead of "
 "the default backend above."
@@ -9497,7 +9512,7 @@ msgstr ""
 "Mỗi kết nối hoặc nhóm có thể lấy mật khẩu từ một trong số này thay cho "
 "backend mặc định ở trên."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3627
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3723
 msgid "Database path required"
 msgstr "Cần đường dẫn cơ sở dữ liệu"
 
@@ -9516,6 +9531,25 @@ msgstr "Đăng nhập vào Proton Pass"
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:123
 msgid "Could not start pass-cli"
 msgstr "Không thể khởi chạy pass-cli"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "Bộ sưu tập của tổ chức"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:455
+msgid "Reading the vault…"
+msgstr "Đang đọc kho…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "Chỉ bạn thấy các mục"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "Nhập mật khẩu chính để liệt kê các bộ sưu tập."
 
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:21
 msgid ""
@@ -11789,48 +11823,53 @@ msgstr "Mục có sẵn trong kho"
 msgid "Entry"
 msgstr "Mục"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "Chọn…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "Chưa chọn"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "Đang đọc kho…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Tất cả các mục"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "Cá nhân"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "Không có mục đăng nhập"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "Kho này không có mục đăng nhập nào."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
-msgid "The Vault Is Locked"
-msgstr "Kho đang bị khóa"
-
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:317
 msgid "Enter the master password to list its entries."
 msgstr "Nhập mật khẩu chính để liệt kê các mục."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:334
+msgid "The Vault Is Locked"
+msgstr "Kho đang bị khóa"
+
+#: rustconn/src/dialogs/vault_entry.rs:400
 msgid ""
 "This account is not signed in. Sign it in from Settings → Secrets first."
 msgstr ""
 "Tài khoản này chưa đăng nhập. Hãy đăng nhập trước trong Cài đặt → Bí mật."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:428
 msgid "Choose a Vault Entry"
 msgstr "Chọn một mục trong kho"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:434
 msgid "Search by name, user or host"
 msgstr "Tìm theo tên, người dùng hoặc máy chủ"
+
+#: rustconn/src/dialogs/vault_entry.rs:469
+#: rustconn/src/dialogs/vault_entry.rs:472
+msgid "Show entries of"
+msgstr "Hiện mục của"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17387,6 +17426,12 @@ msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubern
 msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "Không thể đọc kho"
+
+#~ msgid "Sign the account in and unlock it on this page, then try again."
+#~ msgstr "Đăng nhập tài khoản và mở khóa trên trang này, rồi thử lại."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Kết nối thất bại. Không thể truy cập máy chủ."

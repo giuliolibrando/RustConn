@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 22:38+0100\n"
+"POT-Creation-Date: 2026-12-15 23:06+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -473,7 +473,7 @@ msgstr "წაშლა"
 #: rustconn/src/dialogs/connection/advanced_tab.rs:918
 #: rustconn/src/dialogs/connection/general_tab.rs:113
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
-#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2133
+#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2137
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
 #: rustconn/src/dialogs/template.rs:571
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:78
@@ -1213,7 +1213,7 @@ msgstr "ჩართულია"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:830
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:463
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3630
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3726
 msgid "Disabled"
 msgstr "გამორთულია"
 
@@ -1232,7 +1232,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:931
 #: rustconn/src/dialogs/connection/advanced_tab.rs:935
-#: rustconn/src/dialogs/settings/mod.rs:2153
+#: rustconn/src/dialogs/settings/mod.rs:2157
 msgid "Pattern (regex)"
 msgstr "ნიმუში (რეგგამოსი)"
 
@@ -1244,22 +1244,22 @@ msgstr "ხაზგასმული"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:979
 #: rustconn/src/dialogs/connection/advanced_tab.rs:982
-#: rustconn/src/dialogs/settings/mod.rs:2097
-#: rustconn/src/dialogs/settings/mod.rs:2099
+#: rustconn/src/dialogs/settings/mod.rs:2101
+#: rustconn/src/dialogs/settings/mod.rs:2103
 msgid "Enable rule"
 msgstr "წესის ჩართვა"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:987
 #: rustconn/src/dialogs/connection/dialog/rows.rs:288
 #: rustconn/src/dialogs/connection/dialog/rows.rs:290
-#: rustconn/src/dialogs/settings/mod.rs:2114
+#: rustconn/src/dialogs/settings/mod.rs:2118
 #: rustconn/src/window/edit_group.rs:2302
 #: rustconn/src/window/edit_group.rs:2304
 msgid "Delete rule"
 msgstr "წესის წაშლა"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:991
-#: rustconn/src/dialogs/settings/mod.rs:2118
+#: rustconn/src/dialogs/settings/mod.rs:2122
 msgid "Delete highlight rule"
 msgstr "გამოკვეთის წესის წაშლა"
 
@@ -2639,7 +2639,7 @@ msgstr "აჩვენე ეს კავშირი სხვა კავ�
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:390
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2511
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2557
 #: rustconn/src/dialogs/template.rs:685
 msgid "Authentication"
 msgstr "ავთენტიკაცია"
@@ -2770,7 +2770,7 @@ msgid "Test the script command"
 msgstr "სკრიპტის ბრძანების შემოწმება"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:433
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2451
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2497
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "KeePass-ის მონაცემთა ბაზა"
@@ -4204,7 +4204,7 @@ msgid "How to authenticate with the server"
 msgstr "როგორ გავიაროთ ავთენტიკაცია სერვერზე"
 
 #: rustconn/src/dialogs/connection/ssh.rs:406
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:871
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:880
 #: rustconn/src/dialogs/template.rs:712
 msgid "File"
 msgstr "ფაილი"
@@ -4230,8 +4230,8 @@ msgid "Path to SSH key"
 msgstr "ბილიკი SSH გასაღებამდე"
 
 #: rustconn/src/dialogs/connection/ssh.rs:432
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2569
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2572
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2618
 msgid "Browse for key file"
 msgstr "გასაღების ფაილის პოვნა"
 
@@ -4243,7 +4243,7 @@ msgstr "SSH-ის გასაღების ფაილის პოვნ�
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:124
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
 #: rustconn/src/dialogs/key_setup.rs:515 rustconn/src/dialogs/key_setup.rs:539
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2582
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2628
 #: rustconn/src/dialogs/template.rs:736
 msgid "Key File"
 msgstr "გასაღების ფაილი"
@@ -5405,7 +5405,7 @@ msgstr ""
 "ეს პაროლი არ ხსნის პორტატულ ფაილს. შეიყვანეთ პაროლი, რომლითაც შეიქმნა ფაილი."
 
 #: rustconn/src/dialogs/credential_transfer.rs:607
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2410
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2456
 msgid "Cannot open the portable file: {}"
 msgstr "შეუძლებელია პორტატული ფაილის გახსნა: {}"
 
@@ -5889,7 +5889,7 @@ msgid "Not available for download"
 msgstr "გადმოსაწერად ხელმისაწვდომი არაა"
 
 #: rustconn/src/dialogs/flatpak_components.rs:455
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1093
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1102
 msgid "Version"
 msgstr "ვერსია"
 
@@ -6619,7 +6619,7 @@ msgstr ""
 "პაროლი მეხსიერებაში შეინახება მხოლოდ ამ სესიისთვის."
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:80
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2525
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2571
 msgid "Database password"
 msgstr "მონაცემთა ბაზის პაროლი"
 
@@ -6639,7 +6639,7 @@ msgstr "დადასტურება…"
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:188
 #: rustconn/src/dialogs/portable_unlock.rs:166
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3056
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3102
 msgid "Verification failed"
 msgstr "შემოწმების შეცდომა"
 
@@ -6983,7 +6983,7 @@ msgid "Keep Current Settings"
 msgstr "მიმდინარე პარამეტრების დატოვება"
 
 #: rustconn/src/dialogs/key_setup.rs:609
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1118
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1127
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:72
 msgid "Status"
 msgstr "სტატუსი"
@@ -7075,19 +7075,19 @@ msgstr "SSH გასაღების განბლოკვა"
 
 #: rustconn/src/dialogs/key_unlock.rs:56
 #: rustconn/src/dialogs/portable_unlock.rs:75
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2043
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2303
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2089
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2349
 msgid "Passphrase"
 msgstr "პაროლის ფრაზა"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1288
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1297
+#: rustconn/src/dialogs/vault_entry.rs:346
 msgid "Unlock"
 msgstr "განბლოკვა"
 
 #: rustconn/src/dialogs/key_unlock.rs:148
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1348
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1357
 msgid "Unlocking…"
 msgstr "განბლოკვა…"
 
@@ -7491,7 +7491,7 @@ msgstr ""
 "ორიგინალები ინახება, ასე რომ, თუ გადაიფიქრებთ, არაფერი დაიკარგება."
 
 #: rustconn/src/dialogs/portable_migration.rs:59
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2314
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2360
 msgid "Copy Credentials"
 msgstr "დააკოპირეთ რწმუნებათა სიგელები"
 
@@ -7583,7 +7583,7 @@ msgid "Could not change the passphrase. The file was not modified."
 msgstr "პაროლის შეცვლა ვერ მოხერხდა. ფაილი არ შეცვლილა."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:284
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1043
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1052
 msgid ""
 "A passphrase this short can be guessed quickly. This file is meant to be "
 "copied to your other computers, so the passphrase is the only thing "
@@ -7593,7 +7593,7 @@ msgstr ""
 "სხვა კომპიუტერებზე დასაკოპირებლად, ამიტომ პაროლი ერთადერთია, რაც მას იცავს."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:288
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1047
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1056
 msgid ""
 "This passphrase would not take long to guess. Several unrelated words make a "
 "much stronger one, and are easier to remember than symbols."
@@ -8038,9 +8038,9 @@ msgstr "კლიენტების აღმოჩენის განა�
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:346
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:87
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:867
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1112
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3029
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:876
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1121
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3075
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:68
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:210
 msgid "Checking…"
@@ -8132,14 +8132,14 @@ msgstr "გამოიყენება ჩაშენებული {} (გ
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:606
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:86
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1858
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2736
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3208
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3217
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3225
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3242
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3249
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1904
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2782
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3255
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3264
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3311
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3328
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3335
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3341
 msgid "Not installed"
 msgstr "დაყენებული არაა"
 
@@ -8546,11 +8546,11 @@ msgstr "პაროლი შეიცვალა. პაროლები �
 msgid "Failed to start"
 msgstr "გაშვების შეცდომა"
 
-#: rustconn/src/dialogs/settings/mod.rs:1844
+#: rustconn/src/dialogs/settings/mod.rs:1848
 msgid "Passphrase was not saved"
 msgstr "საიდუმლო ფრაზა არ შეინახა"
 
-#: rustconn/src/dialogs/settings/mod.rs:1846
+#: rustconn/src/dialogs/settings/mod.rs:1850
 msgid ""
 "The passphrase for the portable file was not confirmed, so it was not saved. "
 "Everything else you changed was. Open Secrets again and type the passphrase "
@@ -8560,11 +8560,11 @@ msgstr ""
 "ცვლილებები შეინახა. ხელახლა გახსენით საიდუმლოები და შეიყვანეთ საიდუმლო ფრაზა "
 "ორივე ველში."
 
-#: rustconn/src/dialogs/settings/mod.rs:2080
+#: rustconn/src/dialogs/settings/mod.rs:2084
 msgid "Untitled rule"
 msgstr "უსახელო წესი"
 
-#: rustconn/src/dialogs/settings/mod.rs:2160
+#: rustconn/src/dialogs/settings/mod.rs:2164
 msgid ""
 "Regular expression, for example (?i)\\bINFO\\b. Set the colour in the fields "
 "below."
@@ -8718,8 +8718,8 @@ msgid "Ready"
 msgstr "მზადაა"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:199
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:452
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:498
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:461
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:507
 msgid "No keyring service responding"
 msgstr "ბრელოკის სერვისი არ პასუხობს"
 
@@ -8776,7 +8776,7 @@ msgid "Error checking status"
 msgstr "შეცდომა სტატუსის შემოწმებისას"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:783
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1433
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1442
 msgid "Unlocked"
 msgstr "განბლოკილი"
 
@@ -8785,7 +8785,7 @@ msgid "Locked"
 msgstr "დაბლოკილია"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:785
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1444
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1453
 msgid "Not logged in"
 msgstr "შესული არ ბრძანდებით"
 
@@ -8798,7 +8798,7 @@ msgid "Session expired"
 msgstr "სესიის დრო გავიდა"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:933
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3625
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3721
 msgid "Configured"
 msgstr "მორგებულია"
 
@@ -8812,65 +8812,65 @@ msgstr "მორგებული არაა"
 msgid "Authentication failed"
 msgstr "ავთენტიკაცია ჩავარდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:425
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:434
 msgid "Don't save"
 msgstr "არ შეინახო"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:426
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:435
 msgid "Encrypted file (machine-specific)"
 msgstr "დაშიფრული ფაილი (მანქანის სპეციფიკური)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:427
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:436
 msgid "System keyring (recommended)"
 msgstr "სისტემური ბრელოკი (რეკომენდებულია)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:431
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:440
 msgid "How to persist the credential between sessions"
 msgstr "როგორ შევინახოთ ავტორიზაციის დეტალები სესიებს შორის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:575
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:584
 msgid "This Mac's login keychain, unlocked with your session"
 msgstr "ამ Mac-ის შესვლის გასაღების ჯაჭვი, განბლოკილია თქვენი სესიით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:581
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:590
 msgid "This computer's login keyring, unlocked with your session"
 msgstr "ამ კომპიუტერის შესვლის გასაღები, განბლოკილია თქვენი სესიით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:588
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:597
 msgid "A KeePass database, through the KeePassXC application"
 msgstr "KeePass მონაცემთა ბაზა, KeePassXC აპლიკაციის მეშვეობით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:594
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:603
 msgid "Your Bitwarden vault, through the bw command line tool"
 msgstr "თქვენი Bitwarden სარდაფით, bw ბრძანების ხაზის ხელსაწყოს მეშვეობით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:599
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:608
 msgid "Your 1Password vault, through the op command line tool"
 msgstr "თქვენი 1Password სარდაფით, op ბრძანების ხაზის ხელსაწყოს მეშვეობით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:604
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:613
 msgid "Your Passbolt server, through the passbolt command line tool"
 msgstr "თქვენი Passbolt სერვერი, passbolt ბრძანების ხაზის ხელსაწყოს მეშვეობით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:609
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:618
 msgid "The pass password store, encrypted with your GPG key"
 msgstr "პაროლის შენახვა, დაშიფრული თქვენი GPG გასაღებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:623
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:632
 #: rustconn/src/window/credentials.rs:412
 msgid "Encrypted file"
 msgstr "დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:624
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:633
 msgid "A file on this computer, encrypted with a key tied to this machine"
 msgstr "ფაილი ამ კომპიუტერზე, დაშიფრულია ამ მოწყობილობაზე მიბმული გასაღებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:628
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:637
 #: rustconn/src/window/credentials.rs:416
 msgid "Portable encrypted file"
 msgstr "პორტატული დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:630
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:639
 msgid ""
 "A file encrypted with a passphrase you choose, so it opens on your other "
 "computers"
@@ -8878,42 +8878,42 @@ msgstr ""
 "ფაილი, რომელიც დაშიფრულია თქვენს მიერ არჩეული პაროლით, ასე რომ, ის იხსნება "
 "თქვენს სხვა კომპიუტერებზე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:636
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:645
 msgid "Your Proton Pass vault, through the pass-cli command line tool"
 msgstr ""
 "თქვენი Proton Pass საცავი, pass-cli ბრძანების ხაზის ხელსაწყოს მეშვეობით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:802
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:811
 msgid "Not created yet"
 msgstr "ჯერ არ არის შექმნილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:803
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:812
 msgid "Ready, no passwords yet"
 msgstr "მზადაა, პაროლები ჯერ არ არის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:809
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:818
 msgid "Passwords stored: {}"
 msgstr "შენახული პაროლები: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:812
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:821
 msgid "Cannot read the file: {}"
 msgstr "ფაილის წაკითხვა შეუძლებელია: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:813
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:822
 msgid "Could not check the file"
 msgstr "ფაილის შემოწმება ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:840
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:849
 msgid "Enter the passphrase that will protect the portable file"
 msgstr "შეიყვანეთ პაროლი, რომელიც დაიცავს პორტატულ ფაილს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:844
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2136
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:853
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2182
 msgid "The two passphrases do not match"
 msgstr "ორი საიდუმლო ფრაზა არ ემთხვევა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:848
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2151
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:857
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2197
 msgid ""
 "Repeat the passphrase to confirm it. A new file cannot be recovered if the "
 "passphrase is wrong."
@@ -8921,27 +8921,27 @@ msgstr ""
 "გაიმეორეთ საიდუმლო ფრაზა მის დასადასტურებლად. ახალი ფაილის აღდგენა "
 "შეუძლებელია, თუ პაროლი არასწორია."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1056
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1065
 msgid "Secrets"
 msgstr "საიდუმლოები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1062
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1071
 msgid "Secret Backend"
 msgstr "საიდუმლო უკანაბოლო"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1063
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1072
 msgid "Choose how passwords are stored"
 msgstr "აირჩიეთ, როგორ ხდება პაროლების დამახსოვრება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1077
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1086
 msgid "Backend"
 msgstr "უკანაბოლო"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1139
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1148
 msgid "Also read from the encrypted file"
 msgstr "წაიკითხეთ დაშიფრული ფაილიდანაც"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1141
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1150
 msgid ""
 "Look for passwords in this computer's encrypted file too, so ones saved "
 "before you switched backend still resolve"
@@ -8949,15 +8949,15 @@ msgstr ""
 "მოძებნეთ პაროლები ამ კომპიუტერის დაშიფრულ ფაილშიც, რათა backend-ის შეცვლამდე "
 "შენახულები კვლავ მოიძებნოს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1156
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1165
 msgid "Copy Passwords…"
 msgstr "პაროლების კოპირება…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1160
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1169
 msgid "Move between stores"
 msgstr "გადაადგილება მაღაზიებს შორის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1162
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1171
 msgid ""
 "Copy the passwords you already have from one store into another, for example "
 "into the portable file"
@@ -8965,129 +8965,129 @@ msgstr ""
 "დააკოპირეთ პაროლები, რომლებიც უკვე გაქვთ ერთი მაღაზიიდან მეორეში, მაგალითად, "
 "პორტატულ ფაილში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1205
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1224
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1500
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1618
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1755
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1823
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2739
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1214
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1233
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1546
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1664
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1801
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1869
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2785
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:188
 msgid "Detecting…"
 msgstr "მიმდინარეობს აღმოჩენა…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1210
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1219
 msgid "Bitwarden"
 msgstr "Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1211
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1220
 msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden-ის CLI-ის ინტეგრაციის მორგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1217
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1226
+#: rustconn/src/dialogs/vault_entry.rs:338
 msgid "Master Password"
 msgstr "მთავარი პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1218
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1227
 msgid "Required to unlock vault"
 msgstr "აუცილებელია საცავის განბლოკვისთვის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1234
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1243
 msgid "Save master password"
 msgstr "მთავარი პაროლის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1244
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1253
 msgid "Use API key authentication"
 msgstr "API გასაღებით ავთენტიკაციის გამოყენება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1246
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1255
 msgid "For automation or 2FA methods not supported by CLI (FIDO2, Duo)"
 msgstr ""
 "ავტომატიზაციისთვის, ან 2FA-ის მეთოდებისთვის, რომლის მხარდაჭრაც CLI-ს არ აქვს "
 "(FIDO2, Duo)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1253
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1262
 msgid "client_id"
 msgstr "client_id"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1258
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1267
 msgid "Client ID"
 msgstr "კლიენტის ID"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1260
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1269
 msgid "From Bitwarden web vault → Settings → Security → Keys"
 msgstr "Bitwarden-ის ვებსაცავიდან → მორგება → უსაფრთხოება → გასაღებები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1269
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
 msgid "Client Secret"
 msgstr "კლიენტის საიდუმლო"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1270
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1279
 msgid "Keep this secret safe"
 msgstr "შეინახეთ ეს საიდუმლო უსაფრთხოდ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1291
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1300
 msgid "Unlock Bitwarden vault"
 msgstr "Bitwarden-ის საცავის განბლოკვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1303
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1312
 msgid "Vault Status"
 msgstr "საცავის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1304
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1313
 msgid "Login with 'bw login' in terminal first"
 msgstr "ჯერ შედით ტერმინალში ბრძანებიტ 'bw login'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1340
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1419
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1349
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1428
 msgid "Enter password"
 msgstr "შეიყვანეთ პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1440
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1449
 msgid "Sign-in with the API key failed"
 msgstr "API გასაღებით შესვლა ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1442
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1451
+#: rustconn/src/dialogs/vault_entry.rs:398
 msgid "Invalid password"
 msgstr "არასწორი პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1446
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1455
+#: rustconn/src/dialogs/vault_entry.rs:402
 msgid "Unlock failed"
 msgstr "განბლოკვა ჩავარდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1460
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1574
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1702
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1796
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1881
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2494
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1469
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1620
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1748
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1927
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2540
 msgid "Read-only mode"
 msgstr "მხოლოდ წაკითხვის რეჟიმი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1461
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1575
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1703
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1797
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1882
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2495
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1621
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1749
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1843
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1928
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2541
 msgid "Block writes to this vault; only read secrets"
 msgstr "დაბლოკეთ ჩაწერა ამ საცავში; მხოლოდ საიდუმლოების წაკითხვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1466
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1580
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1802
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1475
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1626
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1754
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1848
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2546
 msgid "Search from vault root"
 msgstr "ძებნა საცავის ძირიდან"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1468
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1582
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1710
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2502
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1477
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1628
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1756
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2548
 msgid ""
 "Look up secrets anywhere in the vault, not just the RustConn folder. The "
 "first entry with a matching name is used"
@@ -9095,11 +9095,11 @@ msgstr ""
 "მოძებნეთ საიდუმლოები საცავის ნებისმიერ ადგილას, არა მხოლოდ RustConn "
 "საქაღალდეში. გამოიყენება პირველი ჩანაწერი შესაბამისი სახელით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1474
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1483
 msgid "Keep the CLI running (faster)"
 msgstr "CLI-ის გაშვებულად დატოვება (უფრო სწრაფი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
 msgid ""
 "Keep one Bitwarden CLI process running for the session instead of starting "
 "one per lookup. Much faster, but the unlocked vault stays in the CLI's "
@@ -9110,180 +9110,195 @@ msgstr ""
 "განბლოკილი სარდაფი CLI-ის მეხსიერებაში რჩება, სანამ განბლოკილია. ძველი CLI-"
 "ის შემთხვევაში ავტომატურად გამოიყენება წინა რეჟიმი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1495
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "შენახვის ადგილი"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1496
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "პირადი საცავი"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1499
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "არჩევა…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1531
 msgid "1Password"
 msgstr "1Password"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1532
 msgid "Configure 1Password CLI integration"
 msgstr "1Password CLI-ის ინტეგრაციის მორგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1537
 msgid "Service Account Token"
 msgstr "სერვისის ანგარიშის ტოკენი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1493
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1539
 msgid "For headless/automated access (OP_SERVICE_ACCOUNT_TOKEN)"
 msgstr "უთავო/ავტომატიზებული წვდომისთვის (OP_SERVICE_ACCOUNT_TOKEN)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1510
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1556
 msgid "Save token"
 msgstr "ტოკენის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1517
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1830
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1563
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1876
 msgid "Sign In"
 msgstr "შესვლა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1520
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1566
 msgid "Sign in to 1Password (opens terminal)"
 msgstr "1Password-ში შესვლა (გახსნის ტერმინალს)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1532
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1844
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1578
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1890
 msgid "Account Status"
 msgstr "ანგარიშის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1534
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1580
 msgid "Sign in with 'op signin' in terminal or use biometric unlock"
 msgstr ""
 "შესვლა ბრძანებით 'op signin' ტერმინალში, ან ბიომეტრიული განბლოკვის "
 "გამოყენებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1546
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1592
 msgid "Opening terminal…"
 msgstr "ტერმინალის გახსნა…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1559
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1872
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1605
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1918
 msgid "Check terminal"
 msgstr "ტერმინალის შემოწმება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1565
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1874
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1611
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1920
 msgid "No terminal found"
 msgstr "ტერმინალი აღმოჩენილი არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1591
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1637
 msgid "Passbolt"
 msgstr "Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1592
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1638
 msgid "Configure Passbolt CLI integration"
 msgstr "Passbolt CLI-ის ინტეგრაციის მორგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1602
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1648
 msgid "Server URL"
 msgstr "სერვერის URL"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1603
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1649
 msgid "Passbolt web vault address"
 msgstr "Passbolt ვებსაცავის მისამართი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1611
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1657
 msgid "GPG Passphrase"
 msgstr "GPG-ის საკვანძო ფრაზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1612
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1658
 msgid "Required to decrypt credentials from Passbolt"
 msgstr "აუცილებელია Passbolt-ის ავტორიზაციის დეტალების გასაშიფრად"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1627
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1673
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2241
 msgid "Save passphrase"
 msgstr "საკვანძო ფრაზის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1634
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1680
 msgid "Open Vault"
 msgstr "საცავის გახსნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1637
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1683
 msgid "Open Passbolt web vault in browser"
 msgstr "Passbolt ვებსაცავის გახსნა ბრაუზერში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1649
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1695
 msgid "Server Status"
 msgstr "სერვერის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1650
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1696
 msgid "Configure with 'passbolt configure' in terminal"
 msgstr "მორგება ტერმინალში ბრძანებით 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1684
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1730
 msgid "Failed to open browser"
 msgstr "ბრაუზერის გახსნის შედომა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1693
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1739
 msgid "Enter server URL or run 'passbolt configure'"
 msgstr "შეიყვანეთ სერვერის URL, ან გაუსვით 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1719
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1765
 msgid "Pass"
 msgstr "ბილეთი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1720
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1766
 msgid "Configure Pass (passwordstore.org) integration"
 msgstr "Pass-ის (passwordstore.org) ინტეგრაციის მროგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1725
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1771
 msgid "~/.password-store"
 msgstr "~/.password-store"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1733
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1736
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1779
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1782
 msgid "Choose password store directory"
 msgstr "აირჩიეთ პაროლის შენახვის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1747
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1793
 msgid "Store Directory"
 msgstr "საცავის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1748
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1794
 msgid "Location of password-store (leave empty for default)"
 msgstr "პაროლის საცავის მდებარეობა (ნაგულისხმევისთვის დატოვეთ ცარიელი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1762
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1808
 msgid "Initialization Status"
 msgstr "ინიციალიზაციის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1763
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1809
 msgid "Run 'pass init &lt;gpg-id&gt;' to initialize"
 msgstr "ინიციალიზაციისთვის გაუშვით 'pass init &lt;gpg-id&gt;'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1774
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1820
 msgid "Select Password Store Directory"
 msgstr "აირჩიეთ პაროლის შენახვის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1804
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1850
 msgid "Look up secrets anywhere in the vault, not just the RustConn folder"
 msgstr ""
 "მოძებნეთ საიდუმლოები საცავის ნებისმიერ ადგილას, არა მხოლოდ RustConn "
 "საქაღალდეში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1816
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1862
 msgid "Proton Pass"
 msgstr "Proton Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1818
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1864
 msgid ""
 "Credentials are kept in a vault named RustConn, created on the first save"
 msgstr ""
 "ავტორიზაციის მონაცემები ინახება საცავში სახელად RustConn, რომელიც პირველი "
 "შენახვისას იქმნება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1832
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1878
 msgid "Sign in to Proton Pass (opens terminal)"
 msgstr "Proton Pass-ში შესვლა (გახსნის ტერმინალს)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1845
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1891
 msgid "Sign in with 'pass-cli login' in a terminal"
 msgstr "შედით ტერმინალში 'pass-cli login' ბრძანებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1887
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1933
 msgid "Search all vaults"
 msgstr "ძებნა ყველა საცავში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1889
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1935
 msgid ""
 "Look up secrets in every vault, not just RustConn. The first entry with a "
 "matching name is used"
@@ -9291,11 +9306,11 @@ msgstr ""
 "მოძებნეთ საიდუმლოები ყველა საცავში, არა მხოლოდ RustConn-ში. გამოიყენება "
 "პირველი ჩანაწერი შესაბამისი სახელით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1903
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1949
 msgid "Encrypted File"
 msgstr "დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1905
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1951
 msgid ""
 "Credentials in a file on this computer. The key is derived from this "
 "machine, so the file cannot be opened anywhere else — and cannot be "
@@ -9305,16 +9320,16 @@ msgstr ""
 "ამიტომ ფაილის სხვაგან გახსნა შეუძლებელია — და მისი აღდგენა შეუძლებელია, თუ "
 "მანქანა დაიკარგება."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1911
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1963
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1957
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2009
 msgid "File path"
 msgstr "ფაილის გზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1931
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1977
 msgid "Portable Encrypted File"
 msgstr "პორტატული დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1933
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1979
 msgid ""
 "Credentials in a file encrypted with a passphrase you choose. Put it in a "
 "folder your cloud client syncs and the same file opens on your other "
@@ -9326,15 +9341,15 @@ msgstr ""
 "იხსნება თქვენს სხვა კომპიუტერებზე. პაროლის აღდგენის გზა არ არსებობს, ამიტომ "
 "მას ორჯერ ითხოვენ."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1950
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1996
 msgid "Browse"
 msgstr "დათვალიერება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1954
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2000
 msgid "Browse for portable credential file"
 msgstr "დაათვალიერეთ პორტატული საკრედიტო ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1964
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2010
 msgid ""
 "Name a file inside a folder your cloud client syncs. Leave empty for the "
 "default location."
@@ -9342,23 +9357,23 @@ msgstr ""
 "დაასახელეთ ფაილი საქაღალდეში, რომელსაც თქვენი ღრუბლოვანი კლიენტი "
 "სინქრონიზებს. დატოვეთ ცარიელი ნაგულისხმევი ადგილისთვის."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2015
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2061
 msgid "Select Portable Credential File"
 msgstr "აირჩიეთ პორტატული საკრედიტო ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2048
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2094
 msgid "Confirm passphrase"
 msgstr "დაადასტურეთ პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2211
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2257
 msgid "Create File"
 msgstr "შექმენით ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2216
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2262
 msgid "Set up the file"
 msgstr "დააყენეთ ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2218
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2264
 msgid ""
 "Create the file now, or check that your passphrase opens one that is already "
 "there"
@@ -9366,20 +9381,20 @@ msgstr ""
 "შექმენით ფაილი ახლა, ან შეამოწმეთ, რომ თქვენი პაროლი ხსნის ისეთს, რომელიც "
 "უკვე არსებობს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2250
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2296
 msgid "Setting up the file…"
 msgstr "მიმდინარეობს ფაილის დაყენება…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2266
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2312
 msgid "Created {}"
 msgstr "შეიქმნა {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2270
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2316
 msgid "That file is already there and your passphrase opens it"
 msgstr "ეს ფაილი უკვე არის და თქვენი პაროლი ხსნის მას"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2275
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2407
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2321
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2453
 msgid ""
 "That passphrase does not open the existing portable file. Enter the "
 "passphrase the file was created with."
@@ -9387,111 +9402,111 @@ msgstr ""
 "ეს საიდუმლო ფრაზა არ ხსნის არსებულ პორტატულ ფაილს. შეიყვანეთ პაროლი, "
 "რომლითაც შეიქმნა ფაილი."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2280
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2326
 msgid "Cannot set up the file: {}"
 msgstr "ფაილის დაყენება შეუძლებელია: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2283
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2329
 msgid "Could not set up the file"
 msgstr "ფაილის დაყენება ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2298
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2344
 msgid "Change Passphrase…"
 msgstr "პაროლის შეცვლა…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2305
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2351
 msgid ""
 "Choose a new passphrase and encrypt every password in the file again under it"
 msgstr "აირჩიეთ ახალი პაროლი და დაშიფრეთ ყველა პაროლი ფაილში მის ქვეშ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2316
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2362
 msgid ""
 "Copy passwords from the machine-bound encrypted file into this portable file"
 msgstr ""
 "დააკოპირეთ პაროლები მანქანით შეკრული დაშიფრული ფაილიდან ამ პორტატულ ფაილში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2322
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2368
 msgid "Existing passwords"
 msgstr "არსებული პაროლები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2324
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
 msgid "Re-encrypt credentials from the machine-bound file with your passphrase"
 msgstr ""
 "ხელახლა დაშიფრეთ რწმუნებათა სიგელები მანქანით შეკრული ფაილიდან თქვენი "
 "საიდუმლო ფრაზით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2416
 msgid "No stored passwords to copy"
 msgstr "არ არის შენახული პაროლები კოპირებისთვის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2388
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2434
 msgid "Checking the passphrase…"
 msgstr "საიდუმლო ფრაზის შემოწმება…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
 msgid "Could not check the passphrase"
 msgstr "პაროლის შემოწმება ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2453
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2499
 msgid ""
 "Configure KDBX file integration (works with KeePassXC, GNOME Secrets, etc.)"
 msgstr ""
 "KDBX-ის ფაილთან ინტეგრაციის მორგება (მუშაობს KeePassXC-თან, GNOME Secrets-"
 "თან და ა.შ.)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2458
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2504
 msgid "KDBX Integration"
 msgstr "KDBX-თან Integration"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2505
 msgid "Enable direct database access"
 msgstr "მონაცემთა ბაზის პირდაპირი წვდომის ჩართვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2465
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2511
 msgid "Select .kdbx file"
 msgstr "აირჩიეთ .kdbx ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2472
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2518
 msgid "Browse for database file"
 msgstr "მონაცემთა ბაზის ფაილის პოვნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2475
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2521
 msgid "Browse for KeePass database file"
 msgstr "KeePass-ის მონაცემთა ბაზის ფაილის პოვნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
 msgid "Database File"
 msgstr "ბაზის ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2512
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2558
 msgid "Database unlock methods"
 msgstr "მონაცემთა ბაზის განბლოკვის მეთოდები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2517
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2563
 msgid "Use password"
 msgstr "პაროლის გამოყენება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2578
 msgid "Not connected"
 msgstr "დაკავშირებული არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2548
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2594
 msgid "Save password"
 msgstr "პაროლის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2556
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2602
 msgid "Use key file"
 msgstr "გასაღების ფაილის გამოყენება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2562
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2608
 msgid "Select .keyx or .key file"
 msgstr "აირჩიეთ .keyx ან .key ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2591
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2637
 msgid "YubiKey slot (Challenge-Response)"
 msgstr "YubiKey-ის სლოტი (გამოწვევა-პასუხი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2594
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2640
 msgid ""
 "YubiKey Challenge-Response slot for unlocking, as slot or slot:serial (e.g. "
 "2 or 2:12345678). Touch the key when it blinks."
@@ -9499,70 +9514,70 @@ msgstr ""
 "YubiKey-ის გამოწვევა-პასუხის სლოტი განსაბლოკად, ფორმატში slot ან slot:serial "
 "(მაგ., 2 ან 2:12345678). შეეხეთ გასაღებს, როცა ის ციმციმებს."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2602
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2648
 msgid "KDBX Status"
 msgstr "KDBX-ის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2607
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2653
 msgid "Check"
 msgstr "შემოწმება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2609
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2655
 msgid "Test database connection"
 msgstr "ბაზასთან მიერთების ტესტირება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2621
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2667
 msgid "Connection Status"
 msgstr "მიერთების სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2834
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3803
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2880
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3899
 msgid "Token loaded from keyring"
 msgstr "ტოკენი ჩაიტვირთა ბრელოკიდან"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2903
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2949
 #: rustconn/src/dialogs/widgets.rs:1086 rustconn/src/dialogs/widgets.rs:1091
 #: rustconn/src/dialogs/widgets.rs:1103
 msgid "Select KeePass Database"
 msgstr "აირჩიეთ KeePass-ის მონაცემთა ბაზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2909
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2955
 #: rustconn/src/dialogs/widgets.rs:1099
 msgid "KeePass Database (*.kdbx)"
 msgstr "KeePass-ის მონაცემთა ბაზა (*.kdbx)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2937
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2983
 msgid "Select Key File"
 msgstr "აირჩიეთ გასაღების ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2944
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2990
 msgid "Key Files (*.keyx, *.key)"
 msgstr "გასაღების ფაილები (*.keyx, *.key)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2948
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2994
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:638
 msgid "All Files"
 msgstr "ყველა ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2985
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3031
 msgid "No database selected"
 msgstr "მონაცემთა ბაზა არჩეული არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3027
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3073
 msgid "Checking… touch your YubiKey when it blinks"
 msgstr "მოწმდება… შეეხეთ თქვენს YubiKey-ს, როცა ის ციმციმებს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3050
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3096
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
 #: rustconn/src/sidebar/view.rs:891
 msgid "Connected"
 msgstr "დაკავშირებულია"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3275
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3361
 msgid "Other Backends"
 msgstr "სხვა ბექენდები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3277
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3363
 msgid ""
 "Each connection or group can take its passwords from one of these instead of "
 "the default backend above."
@@ -9570,7 +9585,7 @@ msgstr ""
 "ყოველ კავშირს ან ჯგუფს შეუძლია პაროლები ზემოთ მოცემული ნაგულისხმევი ბექენდის "
 "ნაცვლად ერთ-ერთი მათგანიდან აიღოს."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3627
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3723
 msgid "Database path required"
 msgstr "მონაცემთა ბაზის ბილიკი აუცილებელია"
 
@@ -9589,6 +9604,25 @@ msgstr "Proton Pass-ში შესვლა"
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:123
 msgid "Could not start pass-cli"
 msgstr "pass-cli-ის გაშვება ვერ მოხერხდა"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "ორგანიზაციის კოლექცია"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:455
+msgid "Reading the vault…"
+msgstr "საცავის კითხვა…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "ჩანაწერებს მხოლოდ თქვენ ხედავთ"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "შეიყვანეთ მთავარი პაროლი კოლექციების საჩვენებლად."
 
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:21
 msgid ""
@@ -11873,48 +11907,53 @@ msgstr "საცავის არსებული ჩანაწერი"
 msgid "Entry"
 msgstr "ჩანაწერი"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "არჩევა…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "ჯერ არ არის არჩეული"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "საცავის კითხვა…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "ყველა ჩანაწერი"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "პირადი"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "შესვლის ჩანაწერები არ არის"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "ამ საცავში შესვლის ჩანაწერები არ არის."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
-msgid "The Vault Is Locked"
-msgstr "საცავი ჩაკეტილია"
-
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:317
 msgid "Enter the master password to list its entries."
 msgstr "შეიყვანეთ მთავარი პაროლი ჩანაწერების საჩვენებლად."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:334
+msgid "The Vault Is Locked"
+msgstr "საცავი ჩაკეტილია"
+
+#: rustconn/src/dialogs/vault_entry.rs:400
 msgid ""
 "This account is not signed in. Sign it in from Settings → Secrets first."
 msgstr ""
 "ამ ანგარიშში შესვლა არ არის შესრულებული. ჯერ შედით მორგება → საიდუმლოები-დან."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:428
 msgid "Choose a Vault Entry"
 msgstr "აირჩიეთ საცავის ჩანაწერი"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:434
 msgid "Search by name, user or host"
 msgstr "ძებნა სახელით, მომხმარებლით ან ჰოსტით"
+
+#: rustconn/src/dialogs/vault_entry.rs:469
+#: rustconn/src/dialogs/vault_entry.rs:472
+msgid "Show entries of"
+msgstr "ჩანაწერების ჩვენება"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17523,6 +17562,12 @@ msgstr "კავშირების მმართველი"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "საცავის წაკითხვა ვერ მოხერხდა"
+
+#~ msgid "Sign the account in and unlock it on this page, then try again."
+#~ msgstr "შედით ანგარიშში და გახსენით ამ გვერდზე, შემდეგ სცადეთ თავიდან."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "კავშირი ჩავარდა. ჰოსტი ხელმიუწვდომელია."
