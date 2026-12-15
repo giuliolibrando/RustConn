@@ -308,51 +308,59 @@ fn show_editor(
     let server_row = adw::EntryRow::builder()
         .title(i18n("Bitwarden Server (optional)"))
         .tooltip_text(i18n(
-            "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied before an API key login.",
+            "Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU server enter its address, e.g. https://vault.bitwarden.eu.",
         ))
         .build();
     server_row.set_text(secrets.bitwarden_server_url.as_deref().unwrap_or_default());
     let login_row = adw::ActionRow::builder()
         .title(i18n("Sign In Command"))
-        .subtitle_selectable(true)
+        .subtitle(i18n("Run once in a terminal to sign this account in"))
         .build();
-    if let Some(dir) = secrets.bitwarden_data_dir.as_ref() {
-        login_row.set_subtitle(&glib_escape(&format!(
-            "BITWARDENCLI_APPDATA_DIR=\"{}\" bw login",
-            dir.display()
-        )));
-    }
+    let command_label = gtk4::Label::builder()
+        .xalign(0.0)
+        .wrap(true)
+        .wrap_mode(gtk4::pango::WrapMode::WordChar)
+        .selectable(true)
+        .css_classes(["monospace", "dim-label", "caption"])
+        .margin_bottom(10)
+        .margin_start(12)
+        .margin_end(12)
+        .build();
     let copy = gtk4::Button::builder()
         .icon_name("edit-copy-symbolic")
         .tooltip_text(i18n("Copy"))
         .valign(gtk4::Align::Center)
         .css_classes(["flat"])
         .build();
-    {
-        let dir = secrets.bitwarden_data_dir.clone();
-        copy.connect_clicked(move |button| {
-            if let Some(dir) = dir.as_ref() {
-                button.clipboard().set_text(&format!(
-                    "BITWARDENCLI_APPDATA_DIR=\"{}\" bw login",
-                    dir.display()
-                ));
+    login_row.add_suffix(&copy);
+    let data_dir = secrets.bitwarden_data_dir.clone();
+    let refresh_command = {
+        let command_label = command_label.clone();
+        let data_dir = data_dir.clone();
+        move |server: &str| {
+            if let Some(dir) = data_dir.as_ref() {
+                command_label.set_text(&sign_in_command(dir, server));
             }
+        }
+    };
+    refresh_command(&server_row.text());
+    server_row.connect_changed(move |row| refresh_command(&row.text()));
+    {
+        let command_label = command_label.clone();
+        copy.connect_clicked(move |button| {
+            button.clipboard().set_text(&command_label.text());
         });
     }
-    login_row.add_suffix(&copy);
-
-    let list = gtk4::ListBox::builder()
-        .selection_mode(gtk4::SelectionMode::None)
-        .css_classes(["boxed-list"])
-        .margin_top(12)
-        .margin_bottom(6)
-        .margin_start(12)
-        .margin_end(12)
+    let command_row = gtk4::ListBoxRow::builder()
+        .activatable(false)
+        .child(&command_label)
         .build();
-    list.append(&name_row);
-    list.append(&server_row);
-    list.append(&login_row);
-    let clamp = adw::Clamp::builder().maximum_size(600).child(&list).build();
+
+    let profile_group = adw::PreferencesGroup::new();
+    profile_group.add(&name_row);
+    profile_group.add(&server_row);
+    profile_group.add(&login_row);
+    profile_group.add(&command_row);
 
     let widgets = create_secrets_page();
     load_secret_settings(&widgets, &secrets);
@@ -364,10 +372,12 @@ fn show_editor(
     let sync_bitwarden_rows = {
         let server_row = server_row.clone();
         let login_row = login_row.clone();
+        let command_row = command_row.clone();
         move |dropdown: &adw::ComboRow| {
             let bitwarden = dropdown.selected() == backend_to_index(SecretBackendType::Bitwarden);
             server_row.set_visible(is_profile && bitwarden);
             login_row.set_visible(is_profile && bitwarden);
+            command_row.set_visible(is_profile && bitwarden);
         }
     };
     sync_bitwarden_rows(&widgets.secret_backend_dropdown);
@@ -377,7 +387,22 @@ fn show_editor(
 
     let toolbar = adw::ToolbarView::new();
     toolbar.add_top_bar(&header);
-    toolbar.add_top_bar(&clamp);
+    // The name scrolls with the rest of the page where libadwaita can put a
+    // group first; older releases keep it pinned above the page.
+    #[cfg(feature = "adw-1-8")]
+    widgets.page.insert(&profile_group, 0);
+    #[cfg(not(feature = "adw-1-8"))]
+    {
+        let clamp = adw::Clamp::builder()
+            .maximum_size(600)
+            .margin_top(12)
+            .margin_bottom(6)
+            .margin_start(12)
+            .margin_end(12)
+            .child(&profile_group)
+            .build();
+        toolbar.add_top_bar(&clamp);
+    }
     toolbar.set_content(Some(&widgets.page));
     dialog.set_child(Some(&toolbar));
 
@@ -432,7 +457,17 @@ fn show_editor(
                     settings.secrets.backend_profiles.push(profile);
                 }
             }
+            let server = matches!(target, EditTarget::Profile(_) | EditTarget::New(_))
+                .then(|| non_empty(&server_row.text()))
+                .flatten()
+                .filter(|_| {
+                    widgets.secret_backend_dropdown.selected()
+                        == backend_to_index(SecretBackendType::Bitwarden)
+                });
             apply(&dialog, &state, settings);
+            if let (Some(server), Some(dir)) = (server, data_dir.clone()) {
+                point_account_at_server(dir, server);
+            }
             if let Some(refresh) = &refresh {
                 refresh();
             }
@@ -441,6 +476,50 @@ fn show_editor(
     }
 
     dialog.present(Some(parent));
+}
+
+/// The shell command that signs a profile's Bitwarden account in, pointing it
+/// at `server` first when one is set. It runs in a subshell so the data
+/// directory does not stay set in the user's terminal.
+fn sign_in_command(dir: &std::path::Path, server: &str) -> String {
+    let dir = shell_quote(&dir.display().to_string());
+    let server = server.trim();
+    if server.is_empty() {
+        format!("BITWARDENCLI_APPDATA_DIR={dir} bw login")
+    } else {
+        format!(
+            "(export BITWARDENCLI_APPDATA_DIR={dir}; bw config server {} && bw login)",
+            shell_quote(server)
+        )
+    }
+}
+
+/// `text` in single quotes, safe to paste into a POSIX shell.
+fn shell_quote(text: &str) -> String {
+    format!("'{}'", text.replace('\'', r"'\''"))
+}
+
+/// Points the profile's `bw` account at its server, so the app and the sign-in
+/// command agree. `bw` refuses while an account of another server is signed
+/// in there; that is only logged, since the command shown says what to run.
+fn point_account_at_server(dir: std::path::PathBuf, server: String) {
+    gtk4::glib::spawn_future_local(async move {
+        let result = gtk4::gio::spawn_blocking(move || {
+            crate::async_utils::with_runtime(|rt| {
+                rt.block_on(rustconn_core::secret::configure_server_in(
+                    Some(&dir),
+                    &server,
+                ))
+            })
+        })
+        .await;
+        match result {
+            Ok(Ok(Ok(()))) => {}
+            Ok(Ok(Err(e))) => tracing::warn!(error = %e, "Could not set the Bitwarden server"),
+            Ok(Err(e)) => tracing::warn!(error = %e, "No runtime to set the Bitwarden server"),
+            Err(_) => tracing::warn!("Setting the Bitwarden server panicked"),
+        }
+    });
 }
 
 fn non_empty(text: &str) -> Option<String> {
@@ -562,5 +641,34 @@ impl BackendPicker {
 impl Default for BackendPicker {
     fn default() -> Self {
         Self::new()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::sign_in_command;
+    use std::path::Path;
+
+    #[test]
+    fn the_sign_in_command_names_the_account_directory() {
+        assert_eq!(
+            sign_in_command(
+                Path::new("/Users/me/Library/Application Support/rustconn/bitwarden/x"),
+                ""
+            ),
+            "BITWARDENCLI_APPDATA_DIR='/Users/me/Library/Application Support/rustconn/bitwarden/x' bw login"
+        );
+    }
+
+    #[test]
+    fn the_sign_in_command_sets_the_server_first() {
+        assert_eq!(
+            sign_in_command(Path::new("/d"), " https://vw.example.org "),
+            "(export BITWARDENCLI_APPDATA_DIR='/d'; bw config server 'https://vw.example.org' && bw login)"
+        );
+        assert_eq!(
+            sign_in_command(Path::new("/it's"), ""),
+            r"BITWARDENCLI_APPDATA_DIR='/it'\''s' bw login"
+        );
     }
 }

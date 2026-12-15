@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-11-04 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -389,7 +389,7 @@ msgid "Open Settings"
 msgstr "Mở Cài đặt"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -412,7 +412,9 @@ msgstr "Các backend"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Mỗi kết nối hoặc nhóm có thể lấy mật khẩu từ bất kỳ backend nào trong số này. Những cái không chọn sẽ dùng backend mặc định."
+msgstr ""
+"Mỗi kết nối hoặc nhóm có thể lấy mật khẩu từ bất kỳ backend nào trong số "
+"này. Những cái không chọn sẽ dùng backend mặc định."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -436,13 +438,17 @@ msgstr "Gỡ backend"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Các cài đặt của nó và mật khẩu nó giữ trong chùm khóa hệ thống cho RustConn sẽ bị xóa. Mật khẩu lưu trong chính backend không bị động đến."
+msgstr ""
+"Các cài đặt của nó và mật khẩu nó giữ trong chùm khóa hệ thống cho RustConn "
+"sẽ bị xóa. Mật khẩu lưu trong chính backend không bị động đến."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "{} kết nối hoặc nhóm đang dùng nó; chúng sẽ dùng backend mặc định thay thế. Mật khẩu lưu trong chính backend không bị động đến."
+msgstr ""
+"{} kết nối hoặc nhóm đang dùng nó; chúng sẽ dùng backend mặc định thay thế. "
+"Mật khẩu lưu trong chính backend không bị động đến."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -482,15 +488,19 @@ msgstr "Máy chủ Bitwarden (tùy chọn)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Cho máy chủ tự lưu trữ hoặc máy chủ EU, ví dụ https://vault.bitwarden.eu. Được áp dụng trước khi đăng nhập bằng khóa API."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Để trống cho bitwarden.com. Với Vaultwarden, máy chủ tự lưu trữ hoặc máy chủ EU, hãy nhập địa chỉ của nó, ví dụ https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Lệnh đăng nhập"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Chạy một lần trong terminal để đăng nhập tài khoản này"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -507,20 +517,20 @@ msgstr "Lệnh đăng nhập"
 msgid "Copy"
 msgstr "Sao chép"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Nhập tên cho backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Không thể lưu cài đặt"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Chưa lưu thông tin đăng nhập vào chùm khóa"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -531,15 +541,15 @@ msgstr ""
 "giữ cho phiên này và sẽ mất sau khi khởi động lại. Hãy kiểm tra dịch vụ chùm "
 "khóa có đang chạy và đã mở khóa không, rồi lưu lại cài đặt."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Backend mật khẩu"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Nơi mật khẩu được đọc và lưu"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Kế thừa ({})"
 
@@ -15124,7 +15134,9 @@ msgstr "Chưa cấu hình cơ sở dữ liệu KeePass"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Các kết nối trong nhóm này không chọn backend sẽ dùng backend này. Thay đổi nó sẽ chuyển các mật khẩu đã lưu của chúng."
+msgstr ""
+"Các kết nối trong nhóm này không chọn backend sẽ dùng backend này. Thay đổi "
+"nó sẽ chuyển các mật khẩu đã lưu của chúng."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17360,6 +17372,13 @@ msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubern
 msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Cho máy chủ tự lưu trữ hoặc máy chủ EU, ví dụ https://vault.bitwarden.eu. "
+#~ "Được áp dụng trước khi đăng nhập bằng khóa API."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Kết nối thất bại. Không thể truy cập máy chủ."

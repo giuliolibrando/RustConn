@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Danish\n"
@@ -391,7 +391,7 @@ msgid "Open Settings"
 msgstr "Åbn indstillinger"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -414,7 +414,9 @@ msgstr "Backends"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Hver forbindelse eller gruppe kan hente sine adgangskoder fra en hvilken som helst af disse. De, der ikke vælger en, bruger standard-backenden."
+msgstr ""
+"Hver forbindelse eller gruppe kan hente sine adgangskoder fra en hvilken som "
+"helst af disse. De, der ikke vælger en, bruger standard-backenden."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -438,13 +440,17 @@ msgstr "Fjern backend"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Dens indstillinger og de adgangskoder, den gemmer i systemets nøglering for RustConn, fjernes. Adgangskoder gemt i selve backenden røres ikke."
+msgstr ""
+"Dens indstillinger og de adgangskoder, den gemmer i systemets nøglering for "
+"RustConn, fjernes. Adgangskoder gemt i selve backenden røres ikke."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "{} forbindelser eller grupper bruger den; de vil bruge standard-backenden i stedet. Adgangskoder gemt i selve backenden røres ikke."
+msgstr ""
+"{} forbindelser eller grupper bruger den; de vil bruge standard-backenden i "
+"stedet. Adgangskoder gemt i selve backenden røres ikke."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -484,15 +490,19 @@ msgstr "Bitwarden-server (valgfri)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Til en selvhostet eller EU-server, f.eks. https://vault.bitwarden.eu. Anvendes før login med API-nøgle."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Lad stå tomt for bitwarden.com. For Vaultwarden, en selvhostet eller EU-server skal du angive dens adresse, f.eks. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Login-kommando"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Kør én gang i en terminal for at logge denne konto ind"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -509,20 +519,20 @@ msgstr "Login-kommando"
 msgid "Copy"
 msgstr "Kopiér"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Angiv et navn til backenden"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Indstillingerne kunne ikke gemmes"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Legitimationsoplysninger blev ikke gemt i nøgleringen"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -533,15 +543,15 @@ msgstr ""
 "kun for denne session og forsvinder efter en genstart. Kontrollér, at "
 "nøgleringstjenesten kører og er ulåst, og gem derefter indstillingerne igen."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Adgangskode-backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Hvor adgangskoden læses fra og gemmes"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Nedarvet ({})"
 
@@ -15186,7 +15196,9 @@ msgstr "KeePass-database ikke konfigureret"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Forbindelser i denne gruppe, der ikke vælger en backend, bruger denne. Ændres den, flyttes deres gemte adgangskoder."
+msgstr ""
+"Forbindelser i denne gruppe, der ikke vælger en backend, bruger denne. "
+"Ændres den, flyttes deres gemte adgangskoder."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17425,6 +17437,13 @@ msgstr "Forbindelsesstyring"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Til en selvhostet eller EU-server, f.eks. https://vault.bitwarden.eu. "
+#~ "Anvendes før login med API-nøgle."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Forbindelse mislykkedes. Vært utilgængelig."

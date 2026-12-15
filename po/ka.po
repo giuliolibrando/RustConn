@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -393,7 +393,7 @@ msgid "Open Settings"
 msgstr "პარამეტრების გახსნა"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -416,7 +416,9 @@ msgstr "ბექენდები"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "ყოველ კავშირს ან ჯგუფს შეუძლია პაროლები ნებისმიერი მათგანიდან აიღოს. ვინც არცერთს არ ირჩევს, ნაგულისხმევ ბექენდს იყენებს."
+msgstr ""
+"ყოველ კავშირს ან ჯგუფს შეუძლია პაროლები ნებისმიერი მათგანიდან აიღოს. ვინც "
+"არცერთს არ ირჩევს, ნაგულისხმევ ბექენდს იყენებს."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -440,13 +442,18 @@ msgstr "ბექენდის წაშლა"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "წაიშლება მისი პარამეტრები და პაროლები, რომლებსაც RustConn-ისთვის სისტემურ გასაღებების საცავში ინახავს. თავად ბექენდში შენახულ პაროლებს არაფერი ემართება."
+msgstr ""
+"წაიშლება მისი პარამეტრები და პაროლები, რომლებსაც RustConn-ისთვის სისტემურ "
+"გასაღებების საცავში ინახავს. თავად ბექენდში შენახულ პაროლებს არაფერი "
+"ემართება."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "მას {} კავშირი ან ჯგუფი იყენებს; ისინი მის ნაცვლად ნაგულისხმევ ბექენდს გამოიყენებენ. თავად ბექენდში შენახულ პაროლებს არაფერი ემართება."
+msgstr ""
+"მას {} კავშირი ან ჯგუფი იყენებს; ისინი მის ნაცვლად ნაგულისხმევ ბექენდს "
+"გამოიყენებენ. თავად ბექენდში შენახულ პაროლებს არაფერი ემართება."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -486,15 +493,19 @@ msgstr "Bitwarden სერვერი (არასავალდებულ
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "საკუთარი ან ევროკავშირის სერვერისთვის, მაგ. https://vault.bitwarden.eu. გამოიყენება API გასაღებით შესვლამდე."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "bitwarden.com-ისთვის დატოვეთ ცარიელი. Vaultwarden-ის, საკუთარი ან ევროკავშირის სერვერისთვის შეიყვანეთ მისი მისამართი, მაგ. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "შესვლის ბრძანება"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "გაუშვით ერთხელ ტერმინალში ამ ანგარიშში შესასვლელად"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -511,20 +522,20 @@ msgstr "შესვლის ბრძანება"
 msgid "Copy"
 msgstr "კოპირება"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "შეიყვანეთ ბექენდის სახელი"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "პარამეტრების შენახვა ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "ავტორიზაციის დეტალები ბრელოკში შენახული არაა"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -535,15 +546,15 @@ msgstr ""
 "ამ სესიისთვის და გაქრება გადატვირთვის შემდეგ. შეამოწმეთ, რომ თქვენი "
 "გასაღებების სერვისი მუშაობს და განბლოკილია, შემდეგ ისევ შეინახეთ პარამეტრები."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "პაროლების ბექენდი"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "საიდან იკითხება და სად ინახება პაროლი"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "მემკვიდრეობით ({})"
 
@@ -15232,7 +15243,9 @@ msgstr "KeePass-ის მონაცემთა ბაზა მორგე�
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "ამ ჯგუფის კავშირები, რომლებიც ბექენდს არ ირჩევენ, ამას იყენებენ. მისი შეცვლა მათ შენახულ პაროლებს გადაიტანს."
+msgstr ""
+"ამ ჯგუფის კავშირები, რომლებიც ბექენდს არ ირჩევენ, ამას იყენებენ. მისი შეცვლა "
+"მათ შენახულ პაროლებს გადაიტანს."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17488,6 +17501,13 @@ msgstr "კავშირების მმართველი"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "საკუთარი ან ევროკავშირის სერვერისთვის, მაგ. https://vault.bitwarden.eu. "
+#~ "გამოიყენება API გასაღებით შესვლამდე."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "კავშირი ჩავარდა. ჰოსტი ხელმიუწვდომელია."

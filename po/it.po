@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-06-14 09:46+0000\n"
 "Last-Translator: Albano Battistella\n"
 "Language-Team: Italian\n"
@@ -393,7 +393,7 @@ msgid "Open Settings"
 msgstr "Apri impostazioni"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -416,7 +416,9 @@ msgstr "Backend"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Ogni connessione o gruppo può prendere le password da uno qualsiasi di questi. Chi non ne sceglie uno usa il backend predefinito."
+msgstr ""
+"Ogni connessione o gruppo può prendere le password da uno qualsiasi di "
+"questi. Chi non ne sceglie uno usa il backend predefinito."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -440,13 +442,18 @@ msgstr "Rimuovi backend"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Vengono rimosse le sue impostazioni e le password che conserva nel portachiavi di sistema per RustConn. Le password salvate nel backend stesso non vengono toccate."
+msgstr ""
+"Vengono rimosse le sue impostazioni e le password che conserva nel "
+"portachiavi di sistema per RustConn. Le password salvate nel backend stesso "
+"non vengono toccate."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "{} connessioni o gruppi lo usano; useranno invece il backend predefinito. Le password salvate nel backend stesso non vengono toccate."
+msgstr ""
+"{} connessioni o gruppi lo usano; useranno invece il backend predefinito. Le "
+"password salvate nel backend stesso non vengono toccate."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -486,15 +493,19 @@ msgstr "Server Bitwarden (facoltativo)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Per un server self-hosted o UE, ad es. https://vault.bitwarden.eu. Applicato prima di un accesso con chiave API."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Lascia vuoto per bitwarden.com. Per Vaultwarden, un server self-hosted o UE inserisci il suo indirizzo, ad es. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Comando di accesso"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Da eseguire una volta in un terminale per accedere a questo account"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -511,20 +522,20 @@ msgstr "Comando di accesso"
 msgid "Copy"
 msgstr "Copia"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Inserisci un nome per il backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Impossibile salvare le impostazioni"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Credenziali non salvate nel portachiavi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -536,15 +547,15 @@ msgstr ""
 "che il servizio del portachiavi sia in esecuzione e sbloccato, poi salva di "
 "nuovo le impostazioni."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Backend password"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Dove la password viene letta e salvata"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Ereditato ({})"
 
@@ -15307,7 +15318,9 @@ msgstr "Database KeePass non configurato"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Le connessioni di questo gruppo che non scelgono un backend usano questo. Cambiarlo sposta le loro password salvate."
+msgstr ""
+"Le connessioni di questo gruppo che non scelgono un backend usano questo. "
+"Cambiarlo sposta le loro password salvate."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17575,6 +17588,13 @@ msgstr "Gestore connessioni"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connessione;terminal;remote;kubernetes;k8s;seriale;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Per un server self-hosted o UE, ad es. https://vault.bitwarden.eu. "
+#~ "Applicato prima di un accesso con chiave API."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Connessione fallita. Host irraggiungibile."

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Slovak\n"
@@ -390,7 +390,7 @@ msgid "Open Settings"
 msgstr "Otvoriť nastavenia"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -413,7 +413,9 @@ msgstr "Backendy"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Každé pripojenie alebo skupina môže brať heslá z ktoréhokoľvek z nich. Tie, ktoré si žiadny nevyberú, používajú predvolený backend."
+msgstr ""
+"Každé pripojenie alebo skupina môže brať heslá z ktoréhokoľvek z nich. Tie, "
+"ktoré si žiadny nevyberú, používajú predvolený backend."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -437,13 +439,17 @@ msgstr "Odstrániť backend"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Odstránia sa jeho nastavenia a heslá, ktoré pre RustConn uchováva v systémovej kľúčenke. Heslá uložené priamo v backende zostanú nedotknuté."
+msgstr ""
+"Odstránia sa jeho nastavenia a heslá, ktoré pre RustConn uchováva v "
+"systémovej kľúčenke. Heslá uložené priamo v backende zostanú nedotknuté."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "Používa ho {} pripojení alebo skupín; namiesto neho budú používať predvolený backend. Heslá uložené priamo v backende zostanú nedotknuté."
+msgstr ""
+"Používa ho {} pripojení alebo skupín; namiesto neho budú používať predvolený "
+"backend. Heslá uložené priamo v backende zostanú nedotknuté."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -483,15 +489,19 @@ msgstr "Server Bitwarden (voliteľné)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Pre vlastný server alebo server v EÚ, napr. https://vault.bitwarden.eu. Použije sa pred prihlásením kľúčom API."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Pre bitwarden.com nechajte prázdne. Pre Vaultwarden, vlastný server alebo server v EÚ zadajte jeho adresu, napr. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Príkaz na prihlásenie"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Spustite raz v termináli na prihlásenie tohto účtu"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -508,20 +518,20 @@ msgstr "Príkaz na prihlásenie"
 msgid "Copy"
 msgstr "Kopírovať"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Zadajte názov backendu"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Nastavenia sa nepodarilo uložiť"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Prihlasovacie údaje neboli uložené do kľúčenky"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -532,15 +542,15 @@ msgstr ""
 "túto reláciu a po restarte zmiznú. Skontrolujte, či služba kľúčenky beží a "
 "je odomknutá, a potom nastavenia uložte znova."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Backend hesiel"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Odkiaľ sa heslo číta a kam sa ukladá"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Zdedené ({})"
 
@@ -15196,7 +15206,9 @@ msgstr "Databáza KeePass nie je nakonfigurovaná"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Pripojenia v tejto skupine, ktoré si nevyberú backend, používajú tento. Jeho zmena presunie ich uložené heslá."
+msgstr ""
+"Pripojenia v tejto skupine, ktoré si nevyberú backend, používajú tento. Jeho "
+"zmena presunie ich uložené heslá."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17456,6 +17468,13 @@ msgstr "Správca pripojení"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;pripojenie;terminál;vzdialený;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Pre vlastný server alebo server v EÚ, napr. https://vault.bitwarden.eu. "
+#~ "Použije sa pred prihlásením kľúčom API."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Pripojenie zlyhalo. Hostiteľ nedostupný."

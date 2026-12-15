@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Swedish\n"
@@ -393,7 +393,7 @@ msgid "Open Settings"
 msgstr "Öppna inställningar"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -416,7 +416,9 @@ msgstr "Backends"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Varje anslutning eller grupp kan hämta sina lösenord från vilken som helst av dessa. De som inte väljer någon använder standardbackend."
+msgstr ""
+"Varje anslutning eller grupp kan hämta sina lösenord från vilken som helst "
+"av dessa. De som inte väljer någon använder standardbackend."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -440,13 +442,17 @@ msgstr "Ta bort backend"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Dess inställningar och lösenorden den sparar i systemets nyckelring för RustConn tas bort. Lösenord som lagras i själva backend rörs inte."
+msgstr ""
+"Dess inställningar och lösenorden den sparar i systemets nyckelring för "
+"RustConn tas bort. Lösenord som lagras i själva backend rörs inte."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "{} anslutningar eller grupper använder den; de kommer att använda standardbackend i stället. Lösenord som lagras i själva backend rörs inte."
+msgstr ""
+"{} anslutningar eller grupper använder den; de kommer att använda "
+"standardbackend i stället. Lösenord som lagras i själva backend rörs inte."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -486,15 +492,19 @@ msgstr "Bitwarden-server (valfritt)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "För en egen server eller EU-server, t.ex. https://vault.bitwarden.eu. Tillämpas före inloggning med API-nyckel."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Lämna tomt för bitwarden.com. För Vaultwarden, en egen server eller EU-server anger du dess adress, t.ex. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Inloggningskommando"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Kör en gång i en terminal för att logga in det här kontot"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -511,20 +521,20 @@ msgstr "Inloggningskommando"
 msgid "Copy"
 msgstr "Kopiera"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Ange ett namn för backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Det gick inte att spara inställningarna"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Autentiseringsuppgifterna sparades inte i nyckelringen"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -535,15 +545,15 @@ msgstr ""
 "för den här sessionen och försvinner efter en omstart. Kontrollera att "
 "nyckelringstjänsten körs och är upplåst och spara sedan inställningarna igen."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Lösenordsbackend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Var lösenordet läses och sparas"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Ärvd ({})"
 
@@ -15194,7 +15204,9 @@ msgstr "KeePass-databas inte konfigurerad"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Anslutningar i den här gruppen som inte väljer en backend använder denna. Att ändra den flyttar deras sparade lösenord."
+msgstr ""
+"Anslutningar i den här gruppen som inte väljer en backend använder denna. "
+"Att ändra den flyttar deras sparade lösenord."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17439,6 +17451,13 @@ msgstr "Anslutningshanterare"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;anslutning;terminal;fjärr;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "För en egen server eller EU-server, t.ex. https://vault.bitwarden.eu. "
+#~ "Tillämpas före inloggning med API-nyckel."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Anslutning misslyckades. Värd onåbar."

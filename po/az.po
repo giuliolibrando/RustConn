@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:13+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-11-08 19:05+0000\n"
 "Last-Translator: Naim Shafiev\n"
 "Language-Team: Azerbaijani\n"
@@ -391,7 +391,7 @@ msgid "Open Settings"
 msgstr "Tənzimləmələri aç"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -414,7 +414,9 @@ msgstr "Backendlər"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Hər bağlantı və ya qrup parollarını bunlardan istənilənindən götürə bilər. Heç birini seçməyənlər defolt backendi istifadə edir."
+msgstr ""
+"Hər bağlantı və ya qrup parollarını bunlardan istənilənindən götürə bilər. "
+"Heç birini seçməyənlər defolt backendi istifadə edir."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -438,13 +440,17 @@ msgstr "Backendi sil"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Onun ayarları və RustConn üçün sistem açar dəstəsində saxladığı parollar silinir. Backendin özündə saxlanmış parollara toxunulmur."
+msgstr ""
+"Onun ayarları və RustConn üçün sistem açar dəstəsində saxladığı parollar "
+"silinir. Backendin özündə saxlanmış parollara toxunulmur."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "Onu {} bağlantı və ya qrup istifadə edir; əvəzində defolt backendi istifadə edəcəklər. Backendin özündə saxlanmış parollara toxunulmur."
+msgstr ""
+"Onu {} bağlantı və ya qrup istifadə edir; əvəzində defolt backendi istifadə "
+"edəcəklər. Backendin özündə saxlanmış parollara toxunulmur."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -484,15 +490,19 @@ msgstr "Bitwarden serveri (istəyə bağlı)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Öz serveriniz və ya AB serveri üçün, məs. https://vault.bitwarden.eu. API açarı ilə girişdən əvvəl tətbiq olunur."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "bitwarden.com üçün boş buraxın. Vaultwarden, öz serveriniz və ya AB serveri üçün onun ünvanını daxil edin, məs. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Giriş əmri"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Bu hesaba daxil olmaq üçün terminalda bir dəfə işə salın"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -509,20 +519,20 @@ msgstr "Giriş əmri"
 msgid "Copy"
 msgstr "Kopyala"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Backend üçün ad daxil edin"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Ayarları saxlamaq mümkün olmadı"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Kimlik məlumatları açar qovluğuna saxlanılmadı"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -534,15 +544,15 @@ msgstr ""
 "xidmətinizin işlədiyini və kilidinin açıq olduğunu yoxlayın, sonra "
 "tənzimləmələri yenidən saxlayın."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Parol backendi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Parolun haradan oxunduğu və harada saxlandığı"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "İrsi ({})"
 
@@ -15175,7 +15185,9 @@ msgstr "KeePass verilənlər bazası konfiqurasiya edilməyib"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək saxlanmış parollarını köçürür."
+msgstr ""
+"Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək "
+"saxlanmış parollarını köçürür."
 
 #: rustconn/src/window/edit_group.rs:674
 msgid "SSH Settings"
@@ -17416,6 +17428,13 @@ msgstr "Bağlantı meneceri"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Öz serveriniz və ya AB serveri üçün, məs. https://vault.bitwarden.eu. API "
+#~ "açarı ilə girişdən əvvəl tətbiq olunur."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Qoşulma alınmadı. Host əlçatan deyil."
