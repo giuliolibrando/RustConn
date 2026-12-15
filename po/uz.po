@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:24+0100\n"
+"POT-Creation-Date: 2026-12-15 16:35+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Uzbek\n"
@@ -392,7 +392,7 @@ msgid "Open Settings"
 msgstr "Sozlamalarni ochish"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:440
+#: rustconn/src/dialogs/backend_profiles.rs:476
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -522,20 +522,56 @@ msgstr "Ushbu hisobga kirish uchun terminalda bir marta ishga tushiring"
 msgid "Copy"
 msgstr "Nusxalash"
 
-#: rustconn/src/dialogs/backend_profiles.rs:428
+#: rustconn/src/dialogs/backend_profiles.rs:362
+#: rustconn/src/dialogs/backend_profiles.rs:632
+msgid "Save In"
+msgstr "Saqlash joyi"
+
+#: rustconn/src/dialogs/backend_profiles.rs:366
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Tanlash…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:463
 msgid "Enter a name for the backend"
 msgstr "Backend uchun nom kiriting"
 
-#: rustconn/src/dialogs/backend_profiles.rs:543
+#: rustconn/src/dialogs/backend_profiles.rs:586
+msgid "Organization collection"
+msgstr "Tashkilot to‘plami"
+
+#: rustconn/src/dialogs/backend_profiles.rs:610
+msgid "Personal vault"
+msgstr "Shaxsiy ombor"
+
+#: rustconn/src/dialogs/backend_profiles.rs:647
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:437
+msgid "Reading the vault…"
+msgstr "Ombor o‘qilmoqda…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:694
+msgid "Only you see the entries"
+msgstr "Yozuvlarni faqat siz ko‘rasiz"
+
+#: rustconn/src/dialogs/backend_profiles.rs:705
+msgid "Could Not Read the Vault"
+msgstr "Omborni o‘qib bo‘lmadi"
+
+#: rustconn/src/dialogs/backend_profiles.rs:707
+msgid "Sign the account in and unlock it on this page, then try again."
+msgstr "Hisobga kiring va uni shu sahifada oching, so‘ng qayta urinib ko‘ring."
+
+#: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
 msgstr "Sozlamalarni saqlab bo‘lmadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:560
+#: rustconn/src/dialogs/backend_profiles.rs:746
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Hisob ma’lumotlari kalitlar to‘plamiga saqlanmadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:562
+#: rustconn/src/dialogs/backend_profiles.rs:748
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -547,15 +583,15 @@ msgstr ""
 "yo‘qoladi. Kalitlar to‘plami xizmati ishlayotganini va qulfi ochilganini "
 "tekshirib, sozlamalarni qayta saqlang."
 
-#: rustconn/src/dialogs/backend_profiles.rs:590
+#: rustconn/src/dialogs/backend_profiles.rs:776
 msgid "Password Backend"
 msgstr "Parol backendi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:591
+#: rustconn/src/dialogs/backend_profiles.rs:777
 msgid "Where the password is read from and saved to"
 msgstr "Parol qayerdan o‘qiladi va qayerga saqlanadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:603
+#: rustconn/src/dialogs/backend_profiles.rs:789
 msgid "Inherited ({})"
 msgstr "Meros ({})"
 
@@ -7116,7 +7152,7 @@ msgstr "Parol iborasi"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/vault_entry.rs:328
 msgid "Unlock"
 msgstr "Qulfdan chiqarish"
 
@@ -9008,7 +9044,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden CLI integratsiyasini sozlash"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/vault_entry.rs:320
 msgid "Master Password"
 msgstr "Asosiy parol"
 
@@ -9072,12 +9108,12 @@ msgid "Sign-in with the API key failed"
 msgstr "API kaliti bilan kirib bo‘lmadi"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/vault_entry.rs:380
 msgid "Invalid password"
 msgstr "Noto'g'ri parol"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/vault_entry.rs:384
 msgid "Unlock failed"
 msgstr "Ochish muvaffaqiyatsiz"
 
@@ -11888,47 +11924,52 @@ msgstr "Ombordagi mavjud yozuv"
 msgid "Entry"
 msgstr "Yozuv"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "Tanlash…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "Hali tanlanmagan"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "Ombor o‘qilmoqda…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Barcha yozuvlar"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "Shaxsiy"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "Kirish yozuvlari yo‘q"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "Bu omborda kirish yozuvlari yo‘q."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "The Vault Is Locked"
 msgstr "Ombor qulflangan"
 
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:316
 msgid "Enter the master password to list its entries."
 msgstr "Yozuvlarni ko‘rsatish uchun asosiy parolni kiriting."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:382
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr "Bu hisobga kirilmagan. Avval Hisob ma’lumotlari backendlaridan kiring."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:410
 msgid "Choose a Vault Entry"
 msgstr "Ombor yozuvini tanlash"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:416
 msgid "Search by name, user or host"
 msgstr "Nomi, foydalanuvchi yoki xost bo‘yicha qidirish"
+
+#: rustconn/src/dialogs/vault_entry.rs:451
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Show entries of"
+msgstr "Yozuvlarini ko‘rsatish"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17596,9 +17637,6 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ulanish;terminal;masofaviy;kuber
 
 #~ msgid "RustConn's own entry, saved with the connection"
 #~ msgstr "RustConn’ning o‘z yozuvi, ulanish bilan saqlanadi"
-
-#~ msgid "Could Not Read the Vault"
-#~ msgstr "Omborni o‘qib bo‘lmadi"
 
 #~ msgid "Unlock the vault in Credential Backends, then try again."
 #~ msgstr ""

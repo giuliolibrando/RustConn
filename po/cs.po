@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:24+0100\n"
+"POT-Creation-Date: 2026-12-15 16:35+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: p-bo <https://github.com/p-bo>\n"
 "Language-Team: Czech\n"
@@ -388,7 +388,7 @@ msgid "Open Settings"
 msgstr "Otevřít nastavení"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:440
+#: rustconn/src/dialogs/backend_profiles.rs:476
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -518,20 +518,56 @@ msgstr "Spusťte jednou v terminálu pro přihlášení tohoto účtu"
 msgid "Copy"
 msgstr "Zkopírovat"
 
-#: rustconn/src/dialogs/backend_profiles.rs:428
+#: rustconn/src/dialogs/backend_profiles.rs:362
+#: rustconn/src/dialogs/backend_profiles.rs:632
+msgid "Save In"
+msgstr "Uložit do"
+
+#: rustconn/src/dialogs/backend_profiles.rs:366
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Vybrat…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:463
 msgid "Enter a name for the backend"
 msgstr "Zadejte název backendu"
 
-#: rustconn/src/dialogs/backend_profiles.rs:543
+#: rustconn/src/dialogs/backend_profiles.rs:586
+msgid "Organization collection"
+msgstr "Kolekce organizace"
+
+#: rustconn/src/dialogs/backend_profiles.rs:610
+msgid "Personal vault"
+msgstr "Osobní trezor"
+
+#: rustconn/src/dialogs/backend_profiles.rs:647
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:437
+msgid "Reading the vault…"
+msgstr "Čtení trezoru…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:694
+msgid "Only you see the entries"
+msgstr "Položky vidíte jen vy"
+
+#: rustconn/src/dialogs/backend_profiles.rs:705
+msgid "Could Not Read the Vault"
+msgstr "Trezor nelze přečíst"
+
+#: rustconn/src/dialogs/backend_profiles.rs:707
+msgid "Sign the account in and unlock it on this page, then try again."
+msgstr "Přihlaste účet a odemkněte jej na této stránce, pak to zkuste znovu."
+
+#: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
 msgstr "Nastavení nelze uložit"
 
-#: rustconn/src/dialogs/backend_profiles.rs:560
+#: rustconn/src/dialogs/backend_profiles.rs:746
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Přihlašovací údaje nebyly uloženy do klíčenky"
 
-#: rustconn/src/dialogs/backend_profiles.rs:562
+#: rustconn/src/dialogs/backend_profiles.rs:748
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -542,15 +578,15 @@ msgstr ""
 "pro tuto relaci a po restartu zmizí. Zkontrolujte, že služba klíčenky běží a "
 "je odemčená, a poté nastavení uložte znovu."
 
-#: rustconn/src/dialogs/backend_profiles.rs:590
+#: rustconn/src/dialogs/backend_profiles.rs:776
 msgid "Password Backend"
 msgstr "Backend hesel"
 
-#: rustconn/src/dialogs/backend_profiles.rs:591
+#: rustconn/src/dialogs/backend_profiles.rs:777
 msgid "Where the password is read from and saved to"
 msgstr "Odkud se heslo čte a kam se ukládá"
 
-#: rustconn/src/dialogs/backend_profiles.rs:603
+#: rustconn/src/dialogs/backend_profiles.rs:789
 msgid "Inherited ({})"
 msgstr "Zděděno ({})"
 
@@ -7065,7 +7101,7 @@ msgstr "Přístupová fráze"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/vault_entry.rs:328
 msgid "Unlock"
 msgstr "Odemknout"
 
@@ -8956,7 +8992,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Nastavit integraci Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/vault_entry.rs:320
 msgid "Master Password"
 msgstr "Hlavní heslo"
 
@@ -9018,12 +9054,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Přihlášení klíčem API se nezdařilo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/vault_entry.rs:380
 msgid "Invalid password"
 msgstr "Neplatné heslo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/vault_entry.rs:384
 msgid "Unlock failed"
 msgstr "Odemknutí selhalo"
 
@@ -11823,49 +11859,54 @@ msgstr "Existující položka trezoru"
 msgid "Entry"
 msgstr "Položka"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "Vybrat…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "Zatím nevybráno"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "Čtení trezoru…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Všechny položky"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "Osobní"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "Žádné přihlašovací položky"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "Tento trezor neobsahuje žádné přihlašovací položky."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "The Vault Is Locked"
 msgstr "Trezor je zamčený"
 
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:316
 msgid "Enter the master password to list its entries."
 msgstr "Zadejte hlavní heslo pro zobrazení položek."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:382
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Tento účet není přihlášen. Nejprve jej přihlaste v Backendech přihlašovacích "
 "údajů."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:410
 msgid "Choose a Vault Entry"
 msgstr "Vybrat položku trezoru"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:416
 msgid "Search by name, user or host"
 msgstr "Hledat podle názvu, uživatele nebo hostitele"
+
+#: rustconn/src/dialogs/vault_entry.rs:451
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Show entries of"
+msgstr "Zobrazit položky z"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17509,9 +17550,6 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kuber
 
 #~ msgid "RustConn's own entry, saved with the connection"
 #~ msgstr "Vlastní položka RustConn, uložená s připojením"
-
-#~ msgid "Could Not Read the Vault"
-#~ msgstr "Trezor nelze přečíst"
 
 #~ msgid "Unlock the vault in Credential Backends, then try again."
 #~ msgstr ""

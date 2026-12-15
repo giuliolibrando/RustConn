@@ -473,6 +473,17 @@ pub struct SecretSettings {
     /// `bw` already has.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub bitwarden_server_url: Option<String>,
+    /// Organization a Bitwarden backend creates RustConn's entries in, with
+    /// `bitwarden_collection_id`; `None` (the default) is the personal vault.
+    /// Entries that already exist stay where they are.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bitwarden_organization_id: Option<String>,
+    /// The collection of `bitwarden_organization_id` new entries go to.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bitwarden_collection_id: Option<String>,
+    /// "Organization / Collection", as shown when it was chosen.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bitwarden_save_location: Option<String>,
     /// Suffix for this backend's system-keyring entries (its master password,
     /// token or passphrase): `None` for the default backend, the profile id
     /// for a profile, so two profiles of one type never share an entry.
@@ -680,6 +691,9 @@ impl std::fmt::Debug for SecretSettings {
             .field("backend_profiles", &self.backend_profiles)
             .field("bitwarden_data_dir", &self.bitwarden_data_dir)
             .field("bitwarden_server_url", &self.bitwarden_server_url)
+            .field("bitwarden_organization_id", &self.bitwarden_organization_id)
+            .field("bitwarden_collection_id", &self.bitwarden_collection_id)
+            .field("bitwarden_save_location", &self.bitwarden_save_location)
             .field("keyring_scope", &self.keyring_scope)
             .field("enable_fallback", &self.enable_fallback)
             .field("kdbx_path", &self.kdbx_path)
@@ -778,6 +792,9 @@ impl Default for SecretSettings {
             backend_profiles: Vec::new(),
             bitwarden_data_dir: None,
             bitwarden_server_url: None,
+            bitwarden_organization_id: None,
+            bitwarden_collection_id: None,
+            bitwarden_save_location: None,
             keyring_scope: None,
             enable_fallback: true,
             kdbx_path: None,
@@ -833,6 +850,9 @@ impl PartialEq for SecretSettings {
             && self.backend_profiles == other.backend_profiles
             && self.bitwarden_data_dir == other.bitwarden_data_dir
             && self.bitwarden_server_url == other.bitwarden_server_url
+            && self.bitwarden_organization_id == other.bitwarden_organization_id
+            && self.bitwarden_collection_id == other.bitwarden_collection_id
+            && self.bitwarden_save_location == other.bitwarden_save_location
             && self.keyring_scope == other.keyring_scope
             && self.enable_fallback == other.enable_fallback
             && self.kdbx_path == other.kdbx_path

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:24+0100\n"
+"POT-Creation-Date: 2026-12-15 16:35+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: Mykola Zubkov <zubkov139@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -397,7 +397,7 @@ msgid "Open Settings"
 msgstr "Відкрий устави"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:440
+#: rustconn/src/dialogs/backend_profiles.rs:476
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -527,20 +527,56 @@ msgstr "Виконайте один раз у терміналі, щоб уві�
 msgid "Copy"
 msgstr "Копіюй"
 
-#: rustconn/src/dialogs/backend_profiles.rs:428
+#: rustconn/src/dialogs/backend_profiles.rs:362
+#: rustconn/src/dialogs/backend_profiles.rs:632
+msgid "Save In"
+msgstr "Зберігати в"
+
+#: rustconn/src/dialogs/backend_profiles.rs:366
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Обрати…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:463
 msgid "Enter a name for the backend"
 msgstr "Введіть назву бекенду"
 
-#: rustconn/src/dialogs/backend_profiles.rs:543
+#: rustconn/src/dialogs/backend_profiles.rs:586
+msgid "Organization collection"
+msgstr "Колекція організації"
+
+#: rustconn/src/dialogs/backend_profiles.rs:610
+msgid "Personal vault"
+msgstr "Особисте сховище"
+
+#: rustconn/src/dialogs/backend_profiles.rs:647
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:437
+msgid "Reading the vault…"
+msgstr "Читання сховища…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:694
+msgid "Only you see the entries"
+msgstr "Записи бачите лише ви"
+
+#: rustconn/src/dialogs/backend_profiles.rs:705
+msgid "Could Not Read the Vault"
+msgstr "Не вдалося прочитати сховище"
+
+#: rustconn/src/dialogs/backend_profiles.rs:707
+msgid "Sign the account in and unlock it on this page, then try again."
+msgstr "Увійдіть в обліковий запис і розблокуйте його на цій сторінці, потім спробуйте ще раз."
+
+#: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
 msgstr "Не вдалося зберегти налаштування"
 
-#: rustconn/src/dialogs/backend_profiles.rs:560
+#: rustconn/src/dialogs/backend_profiles.rs:746
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Облікових даних не збережено у в'язці ключів"
 
-#: rustconn/src/dialogs/backend_profiles.rs:562
+#: rustconn/src/dialogs/backend_profiles.rs:748
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -551,15 +587,15 @@ msgstr ""
 "на цей сеанс і зникнуть після перезапуску. Перевір, чи запущено і "
 "розблоковано службу в'язки ключів, і збережи устави знову."
 
-#: rustconn/src/dialogs/backend_profiles.rs:590
+#: rustconn/src/dialogs/backend_profiles.rs:776
 msgid "Password Backend"
 msgstr "Бекенд паролів"
 
-#: rustconn/src/dialogs/backend_profiles.rs:591
+#: rustconn/src/dialogs/backend_profiles.rs:777
 msgid "Where the password is read from and saved to"
 msgstr "Звідки пароль читається і куди зберігається"
 
-#: rustconn/src/dialogs/backend_profiles.rs:603
+#: rustconn/src/dialogs/backend_profiles.rs:789
 msgid "Inherited ({})"
 msgstr "Успадкований ({})"
 
@@ -7078,7 +7114,7 @@ msgstr "Парольна фраза"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/vault_entry.rs:328
 msgid "Unlock"
 msgstr "Розблокуй"
 
@@ -8968,7 +9004,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Налаштуй інтеґрування з Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/vault_entry.rs:320
 msgid "Master Password"
 msgstr "Майстер-пароль"
 
@@ -9030,12 +9066,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Не вдалося увійти за ключем API"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/vault_entry.rs:380
 msgid "Invalid password"
 msgstr "Неправильний пароль"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/vault_entry.rs:384
 msgid "Unlock failed"
 msgstr "Розблокування не вдалося"
 
@@ -11842,48 +11878,53 @@ msgstr "Наявний запис сховища"
 msgid "Entry"
 msgstr "Запис"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "Обрати…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "Ще не обрано"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "Читання сховища…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Усі записи"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "Особисте"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "Немає записів входу"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "У цьому сховищі немає записів входу."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "The Vault Is Locked"
 msgstr "Сховище заблоковано"
 
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:316
 msgid "Enter the master password to list its entries."
 msgstr "Введіть головний пароль, щоб показати записи."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:382
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Цей обліковий запис не ввійшов. Спершу увійдіть у Бекендах облікових даних."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:410
 msgid "Choose a Vault Entry"
 msgstr "Обрати запис сховища"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:416
 msgid "Search by name, user or host"
 msgstr "Шукати за назвою, користувачем або вузлом"
+
+#: rustconn/src/dialogs/vault_entry.rs:451
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Show entries of"
+msgstr "Показати записи з"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17531,9 +17572,6 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;з'єднок;термінал;�
 
 #~ msgid "RustConn's own entry, saved with the connection"
 #~ msgstr "Власний запис RustConn, збережений із з’єднанням"
-
-#~ msgid "Could Not Read the Vault"
-#~ msgstr "Не вдалося прочитати сховище"
 
 #~ msgid "Unlock the vault in Credential Backends, then try again."
 #~ msgstr "Розблокуйте сховище в Бекендах облікових даних і спробуйте ще раз."

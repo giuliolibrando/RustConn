@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:24+0100\n"
+"POT-Creation-Date: 2026-12-15 16:35+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Swedish\n"
@@ -393,7 +393,7 @@ msgid "Open Settings"
 msgstr "Öppna inställningar"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:440
+#: rustconn/src/dialogs/backend_profiles.rs:476
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:713
@@ -523,20 +523,56 @@ msgstr "Kör en gång i en terminal för att logga in det här kontot"
 msgid "Copy"
 msgstr "Kopiera"
 
-#: rustconn/src/dialogs/backend_profiles.rs:428
+#: rustconn/src/dialogs/backend_profiles.rs:362
+#: rustconn/src/dialogs/backend_profiles.rs:632
+msgid "Save In"
+msgstr "Spara i"
+
+#: rustconn/src/dialogs/backend_profiles.rs:366
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Välj…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:463
 msgid "Enter a name for the backend"
 msgstr "Ange ett namn för backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:543
+#: rustconn/src/dialogs/backend_profiles.rs:586
+msgid "Organization collection"
+msgstr "Organisationens samling"
+
+#: rustconn/src/dialogs/backend_profiles.rs:610
+msgid "Personal vault"
+msgstr "Personligt valv"
+
+#: rustconn/src/dialogs/backend_profiles.rs:647
+#: rustconn/src/dialogs/vault_entry.rs:246
+#: rustconn/src/dialogs/vault_entry.rs:437
+msgid "Reading the vault…"
+msgstr "Läser valvet…"
+
+#: rustconn/src/dialogs/backend_profiles.rs:694
+msgid "Only you see the entries"
+msgstr "Bara du ser posterna"
+
+#: rustconn/src/dialogs/backend_profiles.rs:705
+msgid "Could Not Read the Vault"
+msgstr "Det gick inte att läsa valvet"
+
+#: rustconn/src/dialogs/backend_profiles.rs:707
+msgid "Sign the account in and unlock it on this page, then try again."
+msgstr "Logga in kontot och lås upp det på den här sidan, försök sedan igen."
+
+#: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
 msgstr "Det gick inte att spara inställningarna"
 
-#: rustconn/src/dialogs/backend_profiles.rs:560
+#: rustconn/src/dialogs/backend_profiles.rs:746
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Autentiseringsuppgifterna sparades inte i nyckelringen"
 
-#: rustconn/src/dialogs/backend_profiles.rs:562
+#: rustconn/src/dialogs/backend_profiles.rs:748
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -547,15 +583,15 @@ msgstr ""
 "för den här sessionen och försvinner efter en omstart. Kontrollera att "
 "nyckelringstjänsten körs och är upplåst och spara sedan inställningarna igen."
 
-#: rustconn/src/dialogs/backend_profiles.rs:590
+#: rustconn/src/dialogs/backend_profiles.rs:776
 msgid "Password Backend"
 msgstr "Lösenordsbackend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:591
+#: rustconn/src/dialogs/backend_profiles.rs:777
 msgid "Where the password is read from and saved to"
 msgstr "Var lösenordet läses och sparas"
 
-#: rustconn/src/dialogs/backend_profiles.rs:603
+#: rustconn/src/dialogs/backend_profiles.rs:789
 msgid "Inherited ({})"
 msgstr "Ärvd ({})"
 
@@ -7075,7 +7111,7 @@ msgstr "Lösenfras"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:255
+#: rustconn/src/dialogs/vault_entry.rs:328
 msgid "Unlock"
 msgstr "Lås upp"
 
@@ -8968,7 +9004,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Konfigurera Bitwarden CLI-integration"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:247
+#: rustconn/src/dialogs/vault_entry.rs:320
 msgid "Master Password"
 msgstr "Huvudlösenord"
 
@@ -9031,12 +9067,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Inloggning med API-nyckeln misslyckades"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:307
+#: rustconn/src/dialogs/vault_entry.rs:380
 msgid "Invalid password"
 msgstr "Ogiltigt lösenord"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:311
+#: rustconn/src/dialogs/vault_entry.rs:384
 msgid "Unlock failed"
 msgstr "Upplåsning misslyckades"
 
@@ -11836,49 +11872,54 @@ msgstr "Befintlig valvpost"
 msgid "Entry"
 msgstr "Post"
 
-#: rustconn/src/dialogs/vault_entry.rs:56
-msgid "Choose…"
-msgstr "Välj…"
-
 #: rustconn/src/dialogs/vault_entry.rs:143
 msgid "None chosen yet"
 msgstr "Ingen vald än"
 
-#: rustconn/src/dialogs/vault_entry.rs:197
-#: rustconn/src/dialogs/vault_entry.rs:364
-msgid "Reading the vault…"
-msgstr "Läser valvet…"
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Alla poster"
 
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:283
+msgid "Personal"
+msgstr "Personlig"
+
+#: rustconn/src/dialogs/vault_entry.rs:259
 msgid "No Login Entries"
 msgstr "Inga inloggningsposter"
 
-#: rustconn/src/dialogs/vault_entry.rs:212
+#: rustconn/src/dialogs/vault_entry.rs:261
 msgid "This vault holds no login entries."
 msgstr "Det här valvet har inga inloggningsposter."
 
-#: rustconn/src/dialogs/vault_entry.rs:241
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "The Vault Is Locked"
 msgstr "Valvet är låst"
 
-#: rustconn/src/dialogs/vault_entry.rs:243
+#: rustconn/src/dialogs/vault_entry.rs:316
 msgid "Enter the master password to list its entries."
 msgstr "Ange huvudlösenordet för att lista posterna."
 
-#: rustconn/src/dialogs/vault_entry.rs:309
+#: rustconn/src/dialogs/vault_entry.rs:382
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Det här kontot är inte inloggat. Logga in det först under Backends för "
 "inloggningsuppgifter."
 
-#: rustconn/src/dialogs/vault_entry.rs:337
+#: rustconn/src/dialogs/vault_entry.rs:410
 msgid "Choose a Vault Entry"
 msgstr "Välj en valvpost"
 
-#: rustconn/src/dialogs/vault_entry.rs:343
+#: rustconn/src/dialogs/vault_entry.rs:416
 msgid "Search by name, user or host"
 msgstr "Sök på namn, användare eller värd"
+
+#: rustconn/src/dialogs/vault_entry.rs:451
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Show entries of"
+msgstr "Visa poster från"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17526,9 +17567,6 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;anslutning;terminal;fjärr;kuber
 
 #~ msgid "RustConn's own entry, saved with the connection"
 #~ msgstr "RustConns egen post, sparad med anslutningen"
-
-#~ msgid "Could Not Read the Vault"
-#~ msgstr "Det gick inte att läsa valvet"
 
 #~ msgid "Unlock the vault in Credential Backends, then try again."
 #~ msgstr ""

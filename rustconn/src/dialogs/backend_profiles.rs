@@ -355,11 +355,25 @@ fn show_editor(
         .child(&command_label)
         .build();
 
+    // Where RustConn creates its entries in a Bitwarden account: the
+    // personal vault, or an organization collection the team shares.
+    let save_in = Rc::new(RefCell::new(SaveIn::of(&secrets)));
+    let save_in_row = adw::ActionRow::builder()
+        .title(i18n("Save In"))
+        .subtitle(glib_escape(&save_in.borrow().label()))
+        .build();
+    let save_in_choose = gtk4::Button::builder()
+        .label(i18n("Choose…"))
+        .valign(gtk4::Align::Center)
+        .build();
+    save_in_row.add_suffix(&save_in_choose);
+
     let profile_group = adw::PreferencesGroup::new();
     profile_group.add(&name_row);
     profile_group.add(&server_row);
     profile_group.add(&login_row);
     profile_group.add(&command_row);
+    profile_group.add(&save_in_row);
 
     let widgets = create_secrets_page();
     load_secret_settings(&widgets, &secrets);
@@ -378,11 +392,14 @@ fn show_editor(
         let server_row = server_row.clone();
         let login_row = login_row.clone();
         let command_row = command_row.clone();
+        let save_in_row = save_in_row.clone();
         move |dropdown: &adw::ComboRow| {
             let bitwarden = dropdown.selected() == backend_to_index(SecretBackendType::Bitwarden);
             server_row.set_visible(is_profile && bitwarden);
             login_row.set_visible(is_profile && bitwarden);
             command_row.set_visible(is_profile && bitwarden);
+            // The default account can share into an organization too.
+            save_in_row.set_visible(bitwarden);
         }
     };
     sync_bitwarden_rows(&widgets.secret_backend_dropdown);
@@ -418,6 +435,24 @@ fn show_editor(
         });
     }
 
+    {
+        let save_in = save_in.clone();
+        let save_in_row = save_in_row.clone();
+        let base = base.clone();
+        let dialog = dialog.clone();
+        save_in_choose.connect_clicked(move |_| {
+            // The account as saved, with this page's session: the listing
+            // needs it signed in and unlocked (the Unlock button above).
+            let secrets = base.borrow().secrets.clone();
+            let save_in = save_in.clone();
+            let save_in_row = save_in_row.clone();
+            present_save_in_chooser(&dialog, secrets, move |chosen| {
+                save_in_row.set_subtitle(&glib_escape(&chosen.label()));
+                *save_in.borrow_mut() = chosen;
+            });
+        });
+    }
+
     let widgets = Rc::new(widgets);
     {
         let dialog = dialog.clone();
@@ -429,6 +464,7 @@ fn show_editor(
                 return;
             }
             let mut collected = collect_secret_settings(&widgets, &base);
+            save_in.borrow().apply(&mut collected);
             let mut settings = state.borrow().settings().clone();
             match &target {
                 EditTarget::Default => {
@@ -525,6 +561,156 @@ fn point_account_at_server(dir: std::path::PathBuf, server: String) {
             Err(_) => tracing::warn!("Setting the Bitwarden server panicked"),
         }
     });
+}
+
+/// Where a Bitwarden backend creates RustConn's entries.
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+struct SaveIn {
+    /// Organization and collection ids, with "Organization / Collection";
+    /// `None` is the personal vault.
+    collection: Option<(String, String, String)>,
+}
+
+impl SaveIn {
+    fn of(secrets: &SecretSettings) -> Self {
+        let collection = match (
+            secrets.bitwarden_organization_id.clone(),
+            secrets.bitwarden_collection_id.clone(),
+        ) {
+            (Some(org), Some(collection)) => Some((
+                org,
+                collection,
+                secrets
+                    .bitwarden_save_location
+                    .clone()
+                    .unwrap_or_else(|| i18n("Organization collection")),
+            )),
+            _ => None,
+        };
+        Self { collection }
+    }
+
+    fn from_location(location: &rustconn_core::secret::SaveLocation) -> Self {
+        let collection = match (
+            &location.organization,
+            &location.collection,
+            location.label(),
+        ) {
+            (Some((org, _)), Some((collection, _)), Some(label)) => {
+                Some((org.clone(), collection.clone(), label))
+            }
+            _ => None,
+        };
+        Self { collection }
+    }
+
+    fn label(&self) -> String {
+        self.collection
+            .as_ref()
+            .map_or_else(|| i18n("Personal vault"), |(_, _, label)| label.clone())
+    }
+
+    fn apply(&self, secrets: &mut SecretSettings) {
+        let (org, collection, label) = self
+            .collection
+            .clone()
+            .map_or((None, None, None), |(o, c, l)| (Some(o), Some(c), Some(l)));
+        secrets.bitwarden_organization_id = org;
+        secrets.bitwarden_collection_id = collection;
+        secrets.bitwarden_save_location = label;
+    }
+}
+
+/// Lists the personal vault and the account's organization collections;
+/// `on_pick` gets the one the user activates.
+fn present_save_in_chooser(
+    parent: &impl IsA<gtk4::Widget>,
+    secrets: SecretSettings,
+    on_pick: impl Fn(SaveIn) + 'static,
+) {
+    let dialog = adw::Dialog::builder()
+        .title(i18n("Save In"))
+        .content_width(460)
+        .content_height(480)
+        .build();
+    let list = gtk4::ListBox::builder()
+        .selection_mode(gtk4::SelectionMode::None)
+        .css_classes(["boxed-list"])
+        .margin_top(12)
+        .margin_bottom(12)
+        .margin_start(12)
+        .margin_end(12)
+        .valign(gtk4::Align::Start)
+        .build();
+    let status = adw::StatusPage::builder()
+        .icon_name("dialog-password-symbolic")
+        .title(i18n("Reading the vault…"))
+        .child(&crate::spinner::sized(32, 32))
+        .build();
+    let stack = gtk4::Stack::new();
+    stack.add_named(&status, Some("status"));
+    stack.add_named(
+        &gtk4::ScrolledWindow::builder()
+            .hscrollbar_policy(gtk4::PolicyType::Never)
+            .vexpand(true)
+            .child(&list)
+            .build(),
+        Some("list"),
+    );
+    let toolbar = adw::ToolbarView::new();
+    toolbar.add_top_bar(&adw::HeaderBar::new());
+    toolbar.set_content(Some(&stack));
+    dialog.set_child(Some(&toolbar));
+
+    let choices: Rc<RefCell<Vec<SaveIn>>> = Rc::default();
+    {
+        let choices = choices.clone();
+        let dialog = dialog.clone();
+        list.connect_row_activated(move |_, row| {
+            let index = usize::try_from(row.index()).unwrap_or(usize::MAX);
+            let picked = choices.borrow().get(index).cloned();
+            if let Some(choice) = picked {
+                on_pick(choice);
+                dialog.close();
+            }
+        });
+    }
+
+    gtk4::glib::spawn_future_local(async move {
+        let result =
+            gtk4::gio::spawn_blocking(move || crate::vault_ops::list_save_locations(&secrets))
+                .await
+                .unwrap_or_else(|_| Err("the vault reader stopped unexpectedly".to_owned()));
+        match result {
+            Ok(locations) => {
+                let mut all = vec![SaveIn::default()];
+                all.extend(locations.iter().map(SaveIn::from_location));
+                for choice in &all {
+                    let row = adw::ActionRow::builder()
+                        .title(glib_escape(&choice.label()))
+                        .activatable(true)
+                        .build();
+                    if choice.collection.is_none() {
+                        row.set_subtitle(&i18n("Only you see the entries"));
+                    }
+                    list.append(&row);
+                }
+                *choices.borrow_mut() = all;
+                stack.set_visible_child_name("list");
+            }
+            Err(e) => {
+                tracing::warn!(error = %e, "Could not list the Bitwarden collections");
+                status.set_child(None::<&gtk4::Widget>);
+                status.set_icon_name(Some("dialog-warning-symbolic"));
+                status.set_title(&i18n("Could Not Read the Vault"));
+                status.set_description(Some(&i18n(
+                    "Sign the account in and unlock it on this page, then try again.",
+                )));
+            }
+        }
+    });
+
+    dialog.present(Some(parent));
 }
 
 fn non_empty(text: &str) -> Option<String> {
