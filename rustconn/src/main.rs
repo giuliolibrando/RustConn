@@ -97,6 +97,8 @@ pub mod script_runner;
 pub mod session;
 pub mod session_group_window;
 mod sharp_shadows;
+#[cfg(target_os = "macos")]
+mod sftp_opener;
 mod shutdown;
 mod sidebar;
 mod sidebar_types;
