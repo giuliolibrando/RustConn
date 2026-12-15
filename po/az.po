@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:08+0100\n"
+"POT-Creation-Date: 2026-12-15 16:17+0100\n"
 "PO-Revision-Date: 2026-11-08 19:05+0000\n"
 "Last-Translator: Naim Shafiev\n"
 "Language-Team: Azerbaijani\n"
@@ -7078,6 +7078,7 @@ msgstr "Parol ifadəsi"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "Unlock"
 msgstr "Kilidi aç"
 
@@ -8966,6 +8967,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden CLI inteqrasiyasını konfiqurasiya edin"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
+#: rustconn/src/dialogs/vault_entry.rs:202
 msgid "Master Password"
 msgstr "Əsas parol"
 
@@ -9029,10 +9031,12 @@ msgid "Sign-in with the API key failed"
 msgstr "API açarı ilə giriş uğursuz oldu"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
+#: rustconn/src/dialogs/vault_entry.rs:262
 msgid "Invalid password"
 msgstr "Yanlış parol"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
+#: rustconn/src/dialogs/vault_entry.rs:266
 msgid "Unlock failed"
 msgstr "Kilidin açılması alınmadı"
 
@@ -11830,33 +11834,39 @@ msgstr "RustConn-un öz qeydini istifadə et"
 msgid "RustConn's own entry, saved with the connection"
 msgstr "RustConn-un öz qeydi, bağlantı ilə saxlanılır"
 
-#: rustconn/src/dialogs/vault_entry.rs:144
-msgid "Choose a Vault Entry"
-msgstr "Anbar qeydini seçin"
-
-#: rustconn/src/dialogs/vault_entry.rs:150
-msgid "Search by name, user or host"
-msgstr "Ad, istifadəçi və ya host üzrə axtarın"
-
-#: rustconn/src/dialogs/vault_entry.rs:171
+#: rustconn/src/dialogs/vault_entry.rs:152
+#: rustconn/src/dialogs/vault_entry.rs:319
 msgid "Reading the vault…"
 msgstr "Anbar oxunur…"
 
-#: rustconn/src/dialogs/vault_entry.rs:227
+#: rustconn/src/dialogs/vault_entry.rs:165
 msgid "No Login Entries"
 msgstr "Giriş qeydi yoxdur"
 
-#: rustconn/src/dialogs/vault_entry.rs:228
+#: rustconn/src/dialogs/vault_entry.rs:167
 msgid "This vault holds no login entries."
 msgstr "Bu anbarda giriş qeydi yoxdur."
 
-#: rustconn/src/dialogs/vault_entry.rs:247
-msgid "Could Not Read the Vault"
-msgstr "Anbarı oxumaq mümkün olmadı"
+#: rustconn/src/dialogs/vault_entry.rs:196
+msgid "The Vault Is Locked"
+msgstr "Anbar kilidlidir"
 
-#: rustconn/src/dialogs/vault_entry.rs:249
-msgid "Unlock the vault in Credential Backends, then try again."
-msgstr "Anbarı Kimlik məlumatı backendlərində açın, sonra yenidən cəhd edin."
+#: rustconn/src/dialogs/vault_entry.rs:198
+msgid "Enter the master password to list its entries."
+msgstr "Qeydləri göstərmək üçün əsas parolu daxil edin."
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid ""
+"This account is not signed in. Sign it in from Credential Backends first."
+msgstr "Bu hesaba giriş edilməyib. Əvvəlcə Kimlik məlumatı backendlərindən daxil olun."
+
+#: rustconn/src/dialogs/vault_entry.rs:292
+msgid "Choose a Vault Entry"
+msgstr "Anbar qeydini seçin"
+
+#: rustconn/src/dialogs/vault_entry.rs:298
+msgid "Search by name, user or host"
+msgstr "Ad, istifadəçi və ya host üzrə axtarın"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17479,6 +17489,13 @@ msgstr "Bağlantı meneceri"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "Anbarı oxumaq mümkün olmadı"
+
+#~ msgid "Unlock the vault in Credential Backends, then try again."
+#~ msgstr ""
+#~ "Anbarı Kimlik məlumatı backendlərində açın, sonra yenidən cəhd edin."
 
 #~ msgid ""
 #~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "

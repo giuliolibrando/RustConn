@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:08+0100\n"
+"POT-Creation-Date: 2026-12-15 16:17+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Slovak\n"
@@ -7074,6 +7074,7 @@ msgstr "Prístupová fráza"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "Unlock"
 msgstr "Odomknúť"
 
@@ -8967,6 +8968,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Nastaviť integráciu Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
+#: rustconn/src/dialogs/vault_entry.rs:202
 msgid "Master Password"
 msgstr "Hlavné heslo"
 
@@ -9028,10 +9030,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Prihlásenie kľúčom API zlyhalo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
+#: rustconn/src/dialogs/vault_entry.rs:262
 msgid "Invalid password"
 msgstr "Neplatné heslo"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
+#: rustconn/src/dialogs/vault_entry.rs:266
 msgid "Unlock failed"
 msgstr "Odomknutie zlyhalo"
 
@@ -11836,33 +11840,39 @@ msgstr "Použiť vlastnú položku RustConn"
 msgid "RustConn's own entry, saved with the connection"
 msgstr "Vlastná položka RustConn, uložená s pripojením"
 
-#: rustconn/src/dialogs/vault_entry.rs:144
-msgid "Choose a Vault Entry"
-msgstr "Vybrať položku trezora"
-
-#: rustconn/src/dialogs/vault_entry.rs:150
-msgid "Search by name, user or host"
-msgstr "Hľadať podľa názvu, používateľa alebo hostiteľa"
-
-#: rustconn/src/dialogs/vault_entry.rs:171
+#: rustconn/src/dialogs/vault_entry.rs:152
+#: rustconn/src/dialogs/vault_entry.rs:319
 msgid "Reading the vault…"
 msgstr "Čítanie trezora…"
 
-#: rustconn/src/dialogs/vault_entry.rs:227
+#: rustconn/src/dialogs/vault_entry.rs:165
 msgid "No Login Entries"
 msgstr "Žiadne prihlasovacie položky"
 
-#: rustconn/src/dialogs/vault_entry.rs:228
+#: rustconn/src/dialogs/vault_entry.rs:167
 msgid "This vault holds no login entries."
 msgstr "Tento trezor neobsahuje žiadne prihlasovacie položky."
 
-#: rustconn/src/dialogs/vault_entry.rs:247
-msgid "Could Not Read the Vault"
-msgstr "Trezor sa nepodarilo prečítať"
+#: rustconn/src/dialogs/vault_entry.rs:196
+msgid "The Vault Is Locked"
+msgstr "Trezor je zamknutý"
 
-#: rustconn/src/dialogs/vault_entry.rs:249
-msgid "Unlock the vault in Credential Backends, then try again."
-msgstr "Odomknite trezor v Backendoch prihlasovacích údajov a skúste to znova."
+#: rustconn/src/dialogs/vault_entry.rs:198
+msgid "Enter the master password to list its entries."
+msgstr "Zadajte hlavné heslo na zobrazenie položiek."
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid ""
+"This account is not signed in. Sign it in from Credential Backends first."
+msgstr "Tento účet nie je prihlásený. Najprv ho prihláste v Backendoch prihlasovacích údajov."
+
+#: rustconn/src/dialogs/vault_entry.rs:292
+msgid "Choose a Vault Entry"
+msgstr "Vybrať položku trezora"
+
+#: rustconn/src/dialogs/vault_entry.rs:298
+msgid "Search by name, user or host"
+msgstr "Hľadať podľa názvu, používateľa alebo hostiteľa"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17519,6 +17529,13 @@ msgstr "Správca pripojení"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;pripojenie;terminál;vzdialený;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "Trezor sa nepodarilo prečítať"
+
+#~ msgid "Unlock the vault in Credential Backends, then try again."
+#~ msgstr ""
+#~ "Odomknite trezor v Backendoch prihlasovacích údajov a skúste to znova."
 
 #~ msgid ""
 #~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
