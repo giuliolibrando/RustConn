@@ -4290,6 +4290,10 @@ pub fn collect_secret_settings(
     };
     let keyring_scope = settings.borrow().secrets.keyring_scope.clone();
     let mut collected = SecretSettings {
+        // Chosen in the backend editor, not on this page: carried over.
+        bitwarden_collection_id: settings.borrow().secrets.bitwarden_collection_id.clone(),
+        bitwarden_organization_id: settings.borrow().secrets.bitwarden_organization_id.clone(),
+        bitwarden_save_location: settings.borrow().secrets.bitwarden_save_location.clone(),
         keyring_scope,
         bitwarden_server_url,
         bitwarden_data_dir,

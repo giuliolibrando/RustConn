@@ -164,6 +164,51 @@ fn entry_subtitle(entry: &VaultEntrySummary) -> String {
     }
 }
 
+/// A choice of the chooser's origin filter.
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum Origin {
+    All,
+    Personal,
+    Organization(String),
+}
+
+impl Origin {
+    fn label(&self) -> String {
+        match self {
+            Self::All => i18n("All Entries"),
+            Self::Personal => i18n("Personal"),
+            Self::Organization(name) => name.clone(),
+        }
+    }
+
+    fn admits(&self, entry: &VaultEntrySummary) -> bool {
+        match self {
+            Self::All => true,
+            Self::Personal => entry.organization.is_none(),
+            Self::Organization(name) => entry.organization.as_deref() == Some(name),
+        }
+    }
+}
+
+/// The filter's choices for `entries`: all, personal, then each organization
+/// by name.
+fn origins(entries: &[VaultEntrySummary]) -> Vec<Origin> {
+    let mut names: Vec<&str> = entries
+        .iter()
+        .filter_map(|e| e.organization.as_deref())
+        .collect();
+    names.sort_unstable_by_key(|name| name.to_lowercase());
+    names.dedup();
+    [Origin::All, Origin::Personal]
+        .into_iter()
+        .chain(
+            names
+                .into_iter()
+                .map(|n| Origin::Organization(n.to_owned())),
+        )
+        .collect()
+}
+
 /// Whether `entry` matches what is typed in the search field.
 fn matches(entry: &VaultEntrySummary, query: &str) -> bool {
     let query = query.trim().to_lowercase();
@@ -182,6 +227,10 @@ fn matches(entry: &VaultEntrySummary, query: &str) -> bool {
 #[derive(Clone)]
 struct ChooserUi {
     list: gtk4::ListBox,
+    /// "All / Personal / each organization"; shown when an entry belongs to
+    /// an organization.
+    origin_filter: gtk4::DropDown,
+    origins: Rc<RefCell<Vec<Origin>>>,
     stack: gtk4::Stack,
     status: adw::StatusPage,
     search: gtk4::SearchEntry,
@@ -215,14 +264,38 @@ fn load_entries(ui: ChooserUi) {
                 while let Some(row) = ui.list.first_child() {
                     ui.list.remove(&row);
                 }
+                let choices = origins(&found);
+                // Only worth a filter, and a label per row, when there is
+                // more than the personal vault to tell apart.
+                let shared = choices.len() > 2;
                 for entry in &found {
                     let row = adw::ActionRow::builder()
                         .title(glib_escape(&entry.name))
                         .subtitle(glib_escape(&entry_subtitle(entry)))
                         .activatable(true)
                         .build();
+                    if shared {
+                        let origin = gtk4::Label::builder()
+                            .label(
+                                entry
+                                    .organization
+                                    .clone()
+                                    .unwrap_or_else(|| i18n("Personal")),
+                            )
+                            .css_classes(["dim-label", "caption"])
+                            .valign(gtk4::Align::Center)
+                            .build();
+                        row.add_suffix(&origin);
+                    }
                     ui.list.append(&row);
                 }
+                let labels: Vec<String> = choices.iter().map(Origin::label).collect();
+                let labels: Vec<&str> = labels.iter().map(String::as_str).collect();
+                *ui.origins.borrow_mut() = choices;
+                ui.origin_filter
+                    .set_model(Some(&gtk4::StringList::new(&labels)));
+                ui.origin_filter.set_selected(0);
+                ui.origin_filter.set_visible(shared);
                 *ui.entries.borrow_mut() = found;
                 ui.stack.set_visible_child_name("list");
                 ui.search.grab_focus();
@@ -374,21 +447,40 @@ pub fn present_chooser(
     toolbar.set_content(Some(&stack));
     dialog.set_child(Some(&toolbar));
 
+    let origin_filter = gtk4::DropDown::builder()
+        .tooltip_text(i18n("Show entries of"))
+        .visible(false)
+        .build();
+    origin_filter.update_property(&[gtk4::accessible::Property::Label(&i18n("Show entries of"))]);
+    header.pack_end(&origin_filter);
+    let origins: Rc<RefCell<Vec<Origin>>> = Rc::default();
+
     let entries: Rc<RefCell<Vec<VaultEntrySummary>>> = Rc::default();
     {
         let entries = entries.clone();
         let search = search.clone();
+        let origins = origins.clone();
+        let origin_filter = origin_filter.clone();
         list.set_filter_func(move |row| {
             let index = usize::try_from(row.index()).unwrap_or(usize::MAX);
+            let origin = origins
+                .borrow()
+                .get(origin_filter.selected() as usize)
+                .cloned()
+                .unwrap_or(Origin::All);
             entries
                 .borrow()
                 .get(index)
-                .is_none_or(|entry| matches(entry, &search.text()))
+                .is_none_or(|entry| matches(entry, &search.text()) && origin.admits(entry))
         });
     }
     {
         let list = list.clone();
         search.connect_search_changed(move |_| list.invalidate_filter());
+    }
+    {
+        let list = list.clone();
+        origin_filter.connect_selected_notify(move |_| list.invalidate_filter());
     }
     {
         let entries = entries.clone();
@@ -405,6 +497,8 @@ pub fn present_chooser(
 
     load_entries(ChooserUi {
         list,
+        origin_filter,
+        origins,
         stack,
         status,
         search,
@@ -417,11 +511,12 @@ pub fn present_chooser(
 
 #[cfg(test)]
 mod tests {
-    use super::{entry_subtitle, matches};
+    use super::{Origin, entry_subtitle, matches, origins};
     use rustconn_core::secret::VaultEntrySummary;
 
     fn entry(name: &str, user: Option<&str>, host: Option<&str>) -> VaultEntrySummary {
         VaultEntrySummary {
+            organization: None,
             id: "1".to_owned(),
             name: name.to_owned(),
             username: user.map(str::to_owned),
@@ -437,6 +532,28 @@ mod tests {
         assert!(matches(&e, "ROOT"));
         assert!(matches(&e, "example"));
         assert!(!matches(&e, "db"));
+    }
+
+    #[test]
+    fn the_origin_filter_lists_each_organization_once() {
+        let mut team = entry("t", None, None);
+        team.organization = Some("Acme".to_owned());
+        let mine = entry("m", None, None);
+        let found = vec![team.clone(), mine.clone(), team.clone()];
+        let choices = origins(&found);
+        assert_eq!(
+            choices,
+            [
+                Origin::All,
+                Origin::Personal,
+                Origin::Organization("Acme".to_owned())
+            ]
+        );
+        assert!(Origin::Personal.admits(&mine));
+        assert!(!Origin::Personal.admits(&team));
+        assert!(choices[2].admits(&team));
+        assert!(!choices[2].admits(&mine));
+        assert!(Origin::All.admits(&team));
     }
 
     #[test]
