@@ -670,6 +670,7 @@ impl AppState {
                             merged_conn.kdbx_path_override = local.kdbx_path_override.clone();
                             // Likewise the device-local backend profile.
                             merged_conn.secret_backend = local.secret_backend;
+                            merged_conn.vault_entry.clone_from(&local.vault_entry);
                         }
                         match self
                             .connection_manager
