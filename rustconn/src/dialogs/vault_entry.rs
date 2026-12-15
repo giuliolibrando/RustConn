@@ -133,6 +133,154 @@ fn matches(entry: &VaultEntrySummary, query: &str) -> bool {
         .any(|field| field.to_lowercase().contains(&query))
 }
 
+/// The chooser's widgets and state, for loading (again, after an unlock).
+#[derive(Clone)]
+struct ChooserUi {
+    list: gtk4::ListBox,
+    stack: gtk4::Stack,
+    status: adw::StatusPage,
+    search: gtk4::SearchEntry,
+    entries: Rc<RefCell<Vec<VaultEntrySummary>>>,
+    secret_settings: Rc<SecretSettings>,
+}
+
+/// Reads the entries on a worker thread and shows them. A vault that cannot
+/// be read is usually locked: the master password field is offered right
+/// here, so the user does not have to leave the dialog to unlock it.
+fn load_entries(ui: ChooserUi) {
+    ui.status.set_icon_name(Some("dialog-password-symbolic"));
+    ui.status.set_title(&i18n("Reading the vault…"));
+    ui.status.set_description(None);
+    ui.status.set_child(Some(&crate::spinner::sized(32, 32)));
+    ui.stack.set_visible_child_name("status");
+    let settings = (*ui.secret_settings).clone();
+    gtk4::glib::spawn_future_local(async move {
+        let result =
+            gtk4::gio::spawn_blocking(move || crate::vault_ops::list_vault_entries(&settings))
+                .await
+                .unwrap_or_else(|_| Err("the vault reader stopped unexpectedly".to_owned()));
+        match result {
+            Ok(found) if found.is_empty() => {
+                ui.status.set_child(None::<&gtk4::Widget>);
+                ui.status.set_title(&i18n("No Login Entries"));
+                ui.status
+                    .set_description(Some(&i18n("This vault holds no login entries.")));
+            }
+            Ok(found) => {
+                while let Some(row) = ui.list.first_child() {
+                    ui.list.remove(&row);
+                }
+                for entry in &found {
+                    let row = adw::ActionRow::builder()
+                        .title(glib_escape(&entry.name))
+                        .subtitle(glib_escape(&entry_subtitle(entry)))
+                        .activatable(true)
+                        .build();
+                    ui.list.append(&row);
+                }
+                *ui.entries.borrow_mut() = found;
+                ui.stack.set_visible_child_name("list");
+                ui.search.grab_focus();
+            }
+            Err(e) => {
+                tracing::warn!(error = %e, "Could not list the vault's entries");
+                offer_unlock(&ui);
+            }
+        }
+    });
+}
+
+/// Shows the master password field in the chooser; unlocking loads the list.
+fn offer_unlock(ui: &ChooserUi) {
+    ui.status.set_icon_name(Some("system-lock-screen-symbolic"));
+    ui.status.set_title(&i18n("The Vault Is Locked"));
+    ui.status.set_description(Some(&i18n(
+        "Enter the master password to list its entries.",
+    )));
+
+    let password = adw::PasswordEntryRow::builder()
+        .title(i18n("Master Password"))
+        .build();
+    let fields = gtk4::ListBox::builder()
+        .selection_mode(gtk4::SelectionMode::None)
+        .css_classes(["boxed-list"])
+        .build();
+    fields.append(&password);
+    let unlock = gtk4::Button::builder()
+        .label(i18n("Unlock"))
+        .halign(gtk4::Align::Center)
+        .css_classes(["suggested-action", "pill"])
+        .build();
+    let error = gtk4::Label::builder()
+        .css_classes(["error"])
+        .wrap(true)
+        .visible(false)
+        .build();
+    let form = gtk4::Box::builder()
+        .orientation(gtk4::Orientation::Vertical)
+        .spacing(12)
+        .width_request(320)
+        .halign(gtk4::Align::Center)
+        .build();
+    form.append(&fields);
+    form.append(&error);
+    form.append(&unlock);
+    ui.status.set_child(Some(&form));
+
+    let submit = {
+        let ui = ui.clone();
+        let password = password.clone();
+        let unlock = unlock.clone();
+        let error = error.clone();
+        move || {
+            let typed = secrecy::SecretString::from(password.text().to_string());
+            if secrecy::ExposeSecret::expose_secret(&typed).is_empty() {
+                return;
+            }
+            unlock.set_sensitive(false);
+            error.set_visible(false);
+            let dir = ui.secret_settings.bitwarden_data_dir.clone();
+            let ui = ui.clone();
+            let unlock = unlock.clone();
+            let error = error.clone();
+            gtk4::glib::spawn_future_local(async move {
+                let worker_dir = dir.clone();
+                let result = gtk4::gio::spawn_blocking(move || {
+                    rustconn_core::secret::unlock_vault_blocking_in(worker_dir.as_deref(), &typed)
+                        .map_err(|e| e.to_string())
+                })
+                .await
+                .unwrap_or_else(|_| Err(String::new()));
+                match result {
+                    Ok(session) => {
+                        rustconn_core::secret::set_session_key_in(dir.as_deref(), session);
+                        load_entries(ui);
+                    }
+                    Err(reason) => {
+                        tracing::warn!(error = %reason, "Could not unlock the vault from the entry chooser");
+                        error.set_text(&if reason.contains("Invalid master password") {
+                            i18n("Invalid password")
+                        } else if reason.contains("not logged in") {
+                            i18n("This account is not signed in. Sign it in from Credential Backends first.")
+                        } else {
+                            i18n("Unlock failed")
+                        });
+                        error.set_visible(true);
+                        unlock.set_sensitive(true);
+                    }
+                }
+            });
+        }
+    };
+    let submit = Rc::new(submit);
+    {
+        let submit = submit.clone();
+        unlock.connect_clicked(move |_| submit());
+    }
+    password.connect_entry_activated(move |_| submit());
+    password.grab_focus();
+}
+
 /// Opens the list of the vault's login entries; `on_pick` gets the one the
 /// user activates. The vault is unlocked and read on a worker thread.
 pub fn present_chooser(
@@ -210,47 +358,13 @@ pub fn present_chooser(
         });
     }
 
-    gtk4::glib::spawn_future_local({
-        let list = list.clone();
-        let stack = stack.clone();
-        let status = status.clone();
-        let search = search.clone();
-        async move {
-            let result = gtk4::gio::spawn_blocking(move || {
-                crate::vault_ops::list_vault_entries(&secret_settings)
-            })
-            .await
-            .unwrap_or_else(|_| Err("the vault reader stopped unexpectedly".to_owned()));
-            match result {
-                Ok(found) if found.is_empty() => {
-                    status.set_child(None::<&gtk4::Widget>);
-                    status.set_title(&i18n("No Login Entries"));
-                    status.set_description(Some(&i18n("This vault holds no login entries.")));
-                }
-                Ok(found) => {
-                    for entry in &found {
-                        let row = adw::ActionRow::builder()
-                            .title(glib_escape(&entry.name))
-                            .subtitle(glib_escape(&entry_subtitle(entry)))
-                            .activatable(true)
-                            .build();
-                        list.append(&row);
-                    }
-                    *entries.borrow_mut() = found;
-                    stack.set_visible_child_name("list");
-                    search.grab_focus();
-                }
-                Err(e) => {
-                    tracing::warn!(error = %e, "Could not list the vault's entries");
-                    status.set_child(None::<&gtk4::Widget>);
-                    status.set_icon_name(Some("dialog-warning-symbolic"));
-                    status.set_title(&i18n("Could Not Read the Vault"));
-                    status.set_description(Some(&i18n(
-                        "Unlock the vault in Credential Backends, then try again.",
-                    )));
-                }
-            }
-        }
+    load_entries(ChooserUi {
+        list,
+        stack,
+        status,
+        search,
+        entries,
+        secret_settings: Rc::new(secret_settings),
     });
 
     dialog.present(Some(parent));

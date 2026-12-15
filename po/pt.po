@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:05+0100\n"
+"POT-Creation-Date: 2026-12-15 16:16+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Portuguese\n"
@@ -7087,6 +7087,7 @@ msgstr "Frase-passe"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "Unlock"
 msgstr "Desbloquear"
 
@@ -9002,6 +9003,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Configurar integração CLI do Bitwarden"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
+#: rustconn/src/dialogs/vault_entry.rs:202
 msgid "Master Password"
 msgstr "Palavra-passe Principal"
 
@@ -9063,10 +9065,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Falha no início de sessão com a chave de API"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
+#: rustconn/src/dialogs/vault_entry.rs:262
 msgid "Invalid password"
 msgstr "Palavra-passe inválida"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
+#: rustconn/src/dialogs/vault_entry.rs:266
 msgid "Unlock failed"
 msgstr "Desbloqueio falhou"
 
@@ -11884,33 +11888,39 @@ msgstr "Usar a entrada própria do RustConn"
 msgid "RustConn's own entry, saved with the connection"
 msgstr "Entrada própria do RustConn, guardada com a ligação"
 
-#: rustconn/src/dialogs/vault_entry.rs:144
-msgid "Choose a Vault Entry"
-msgstr "Escolher uma entrada do cofre"
-
-#: rustconn/src/dialogs/vault_entry.rs:150
-msgid "Search by name, user or host"
-msgstr "Pesquisar por nome, utilizador ou anfitrião"
-
-#: rustconn/src/dialogs/vault_entry.rs:171
+#: rustconn/src/dialogs/vault_entry.rs:152
+#: rustconn/src/dialogs/vault_entry.rs:319
 msgid "Reading the vault…"
 msgstr "A ler o cofre…"
 
-#: rustconn/src/dialogs/vault_entry.rs:227
+#: rustconn/src/dialogs/vault_entry.rs:165
 msgid "No Login Entries"
 msgstr "Sem entradas de início de sessão"
 
-#: rustconn/src/dialogs/vault_entry.rs:228
+#: rustconn/src/dialogs/vault_entry.rs:167
 msgid "This vault holds no login entries."
 msgstr "Este cofre não tem entradas de início de sessão."
 
-#: rustconn/src/dialogs/vault_entry.rs:247
-msgid "Could Not Read the Vault"
-msgstr "Não foi possível ler o cofre"
+#: rustconn/src/dialogs/vault_entry.rs:196
+msgid "The Vault Is Locked"
+msgstr "O cofre está bloqueado"
 
-#: rustconn/src/dialogs/vault_entry.rs:249
-msgid "Unlock the vault in Credential Backends, then try again."
-msgstr "Desbloqueie o cofre em Backends de credenciais e tente novamente."
+#: rustconn/src/dialogs/vault_entry.rs:198
+msgid "Enter the master password to list its entries."
+msgstr "Introduza a palavra-passe mestra para listar as entradas."
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid ""
+"This account is not signed in. Sign it in from Credential Backends first."
+msgstr "Esta conta não tem sessão iniciada. Inicie-a primeiro em Backends de credenciais."
+
+#: rustconn/src/dialogs/vault_entry.rs:292
+msgid "Choose a Vault Entry"
+msgstr "Escolher uma entrada do cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:298
+msgid "Search by name, user or host"
+msgstr "Pesquisar por nome, utilizador ou anfitrião"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17583,6 +17593,12 @@ msgstr "Gestor de ligações"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ligação;terminal;remoto;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "Não foi possível ler o cofre"
+
+#~ msgid "Unlock the vault in Credential Backends, then try again."
+#~ msgstr "Desbloqueie o cofre em Backends de credenciais e tente novamente."
 
 #~ msgid ""
 #~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:05+0100\n"
+"POT-Creation-Date: 2026-12-15 16:16+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Swedish\n"
@@ -7051,6 +7051,7 @@ msgstr "Lösenfras"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "Unlock"
 msgstr "Lås upp"
 
@@ -8953,6 +8954,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Konfigurera Bitwarden CLI-integration"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
+#: rustconn/src/dialogs/vault_entry.rs:202
 msgid "Master Password"
 msgstr "Huvudlösenord"
 
@@ -9015,10 +9017,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Inloggning med API-nyckeln misslyckades"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
+#: rustconn/src/dialogs/vault_entry.rs:262
 msgid "Invalid password"
 msgstr "Ogiltigt lösenord"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
+#: rustconn/src/dialogs/vault_entry.rs:266
 msgid "Unlock failed"
 msgstr "Upplåsning misslyckades"
 
@@ -11823,33 +11827,39 @@ msgstr "Använd RustConns egen post"
 msgid "RustConn's own entry, saved with the connection"
 msgstr "RustConns egen post, sparad med anslutningen"
 
-#: rustconn/src/dialogs/vault_entry.rs:144
-msgid "Choose a Vault Entry"
-msgstr "Välj en valvpost"
-
-#: rustconn/src/dialogs/vault_entry.rs:150
-msgid "Search by name, user or host"
-msgstr "Sök på namn, användare eller värd"
-
-#: rustconn/src/dialogs/vault_entry.rs:171
+#: rustconn/src/dialogs/vault_entry.rs:152
+#: rustconn/src/dialogs/vault_entry.rs:319
 msgid "Reading the vault…"
 msgstr "Läser valvet…"
 
-#: rustconn/src/dialogs/vault_entry.rs:227
+#: rustconn/src/dialogs/vault_entry.rs:165
 msgid "No Login Entries"
 msgstr "Inga inloggningsposter"
 
-#: rustconn/src/dialogs/vault_entry.rs:228
+#: rustconn/src/dialogs/vault_entry.rs:167
 msgid "This vault holds no login entries."
 msgstr "Det här valvet har inga inloggningsposter."
 
-#: rustconn/src/dialogs/vault_entry.rs:247
-msgid "Could Not Read the Vault"
-msgstr "Det gick inte att läsa valvet"
+#: rustconn/src/dialogs/vault_entry.rs:196
+msgid "The Vault Is Locked"
+msgstr "Valvet är låst"
 
-#: rustconn/src/dialogs/vault_entry.rs:249
-msgid "Unlock the vault in Credential Backends, then try again."
-msgstr "Lås upp valvet under Backends för inloggningsuppgifter och försök igen."
+#: rustconn/src/dialogs/vault_entry.rs:198
+msgid "Enter the master password to list its entries."
+msgstr "Ange huvudlösenordet för att lista posterna."
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid ""
+"This account is not signed in. Sign it in from Credential Backends first."
+msgstr "Det här kontot är inte inloggat. Logga in det först under Backends för inloggningsuppgifter."
+
+#: rustconn/src/dialogs/vault_entry.rs:292
+msgid "Choose a Vault Entry"
+msgstr "Välj en valvpost"
+
+#: rustconn/src/dialogs/vault_entry.rs:298
+msgid "Search by name, user or host"
+msgstr "Sök på namn, användare eller värd"
 
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
@@ -17480,6 +17490,13 @@ msgstr "Anslutningshanterare"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;anslutning;terminal;fjärr;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Could Not Read the Vault"
+#~ msgstr "Det gick inte att läsa valvet"
+
+#~ msgid "Unlock the vault in Credential Backends, then try again."
+#~ msgstr ""
+#~ "Lås upp valvet under Backends för inloggningsuppgifter och försök igen."
 
 #~ msgid ""
 #~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.27.10\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:05+0100\n"
+"POT-Creation-Date: 2026-12-15 16:16+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6720,6 +6720,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "Unlock"
 msgstr ""
 
@@ -8520,6 +8521,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr ""
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
+#: rustconn/src/dialogs/vault_entry.rs:202
 msgid "Master Password"
 msgstr ""
 
@@ -8581,10 +8583,12 @@ msgid "Sign-in with the API key failed"
 msgstr ""
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
+#: rustconn/src/dialogs/vault_entry.rs:262
 msgid "Invalid password"
 msgstr ""
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
+#: rustconn/src/dialogs/vault_entry.rs:266
 msgid "Unlock failed"
 msgstr ""
 
@@ -11269,32 +11273,38 @@ msgstr ""
 msgid "RustConn's own entry, saved with the connection"
 msgstr ""
 
-#: rustconn/src/dialogs/vault_entry.rs:144
-msgid "Choose a Vault Entry"
-msgstr ""
-
-#: rustconn/src/dialogs/vault_entry.rs:150
-msgid "Search by name, user or host"
-msgstr ""
-
-#: rustconn/src/dialogs/vault_entry.rs:171
+#: rustconn/src/dialogs/vault_entry.rs:152
+#: rustconn/src/dialogs/vault_entry.rs:319
 msgid "Reading the vault…"
 msgstr ""
 
-#: rustconn/src/dialogs/vault_entry.rs:227
+#: rustconn/src/dialogs/vault_entry.rs:165
 msgid "No Login Entries"
 msgstr ""
 
-#: rustconn/src/dialogs/vault_entry.rs:228
+#: rustconn/src/dialogs/vault_entry.rs:167
 msgid "This vault holds no login entries."
 msgstr ""
 
-#: rustconn/src/dialogs/vault_entry.rs:247
-msgid "Could Not Read the Vault"
+#: rustconn/src/dialogs/vault_entry.rs:196
+msgid "The Vault Is Locked"
 msgstr ""
 
-#: rustconn/src/dialogs/vault_entry.rs:249
-msgid "Unlock the vault in Credential Backends, then try again."
+#: rustconn/src/dialogs/vault_entry.rs:198
+msgid "Enter the master password to list its entries."
+msgstr ""
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid ""
+"This account is not signed in. Sign it in from Credential Backends first."
+msgstr ""
+
+#: rustconn/src/dialogs/vault_entry.rs:292
+msgid "Choose a Vault Entry"
+msgstr ""
+
+#: rustconn/src/dialogs/vault_entry.rs:298
+msgid "Search by name, user or host"
 msgstr ""
 
 #: rustconn/src/dialogs/widgets.rs:278
