@@ -6,8 +6,10 @@
 //! wheel instead: the page stopped and the field's value changed, which for a
 //! port meant a connection silently saved with another port.
 //!
-//! [`install`] adds one capture-phase scroll controller to every window of the
-//! application. It sees each scroll before any widget inside the window. When
+//! [`install`] adds one capture-phase scroll controller to every toplevel
+//! window, not only the application's: the connection editor and other
+//! dialogs open in windows of their own, which `GtkApplication` never lists.
+//! The controller sees each scroll before any widget inside the window. When
 //! the pointer is over a spin button, focused or not, it scrolls the page
 //! that holds the button itself and stops the event there, so the button
 //! never receives it. Typing and the arrow keys still change the value. One
@@ -16,17 +18,32 @@
 
 use gtk4::glib;
 use gtk4::prelude::*;
-use libadwaita as adw;
 
-/// Hooks every window `app` has now or opens later.
-pub fn install(app: &adw::Application) {
-    for window in app.windows() {
-        attach(&window);
+/// CSS class marking a window that already has the controller.
+const HOOKED: &str = "rustconn-wheel-hooked";
+
+/// Hooks every toplevel window, open now or later.
+pub fn install() {
+    let toplevels = gtk4::Window::toplevels();
+    attach_range(&toplevels, 0, toplevels.n_items());
+    toplevels.connect_items_changed(|toplevels, position, _removed, added| {
+        attach_range(toplevels, position, position + added);
+    });
+}
+
+fn attach_range(toplevels: &gtk4::gio::ListModel, from: u32, to: u32) {
+    for index in from..to {
+        if let Some(window) = toplevels.item(index).and_downcast::<gtk4::Window>() {
+            attach(&window);
+        }
     }
-    app.connect_window_added(|_, window| attach(window));
 }
 
 fn attach(window: &gtk4::Window) {
+    if window.has_css_class(HOOKED) {
+        return;
+    }
+    window.add_css_class(HOOKED);
     let controller = gtk4::EventControllerScroll::new(gtk4::EventControllerScrollFlags::BOTH_AXES);
     controller.set_propagation_phase(gtk4::PropagationPhase::Capture);
     controller.connect_scroll(|controller, dx, dy| {
