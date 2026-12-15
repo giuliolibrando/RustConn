@@ -102,6 +102,7 @@ pub mod session_group_window;
 mod sftp_linux;
 #[cfg(target_os = "macos")]
 mod sftp_opener;
+mod sharp_shadows;
 mod shutdown;
 mod sidebar;
 mod sidebar_types;
