@@ -344,7 +344,6 @@ fn show_editor(
         }
     };
     refresh_command(&server_row.text());
-    server_row.connect_changed(move |row| refresh_command(&row.text()));
     {
         let command_label = command_label.clone();
         copy.connect_clicked(move |button| {
@@ -364,6 +363,12 @@ fn show_editor(
 
     let widgets = create_secrets_page();
     load_secret_settings(&widgets, &secrets);
+    let keyring_target = widgets.keyring_target.clone();
+    server_row.connect_changed(move |row| {
+        refresh_command(&row.text());
+        // The Unlock button signs in against what is typed here, saved or not.
+        keyring_target.borrow_mut().bw_server = non_empty(&row.text());
+    });
     // Moving passwords between backends is the default backend's tool.
     widgets.transfer_button.set_visible(!is_profile);
 

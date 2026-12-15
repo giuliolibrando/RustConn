@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 15:37+0100\n"
+"POT-Creation-Date: 2026-12-15 15:45+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: p-bo <https://github.com/p-bo>\n"
 "Language-Team: Czech\n"
@@ -388,7 +388,7 @@ msgid "Open Settings"
 msgstr "Otevřít nastavení"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:435
+#: rustconn/src/dialogs/backend_profiles.rs:440
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:712
@@ -489,7 +489,9 @@ msgstr "Server Bitwarden (volitelné)"
 msgid ""
 "Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
 "server enter its address, e.g. https://vault.bitwarden.eu."
-msgstr "Pro bitwarden.com ponechte prázdné. Pro Vaultwarden, vlastní server nebo server v EU zadejte jeho adresu, např. https://vault.bitwarden.eu."
+msgstr ""
+"Pro bitwarden.com ponechte prázdné. Pro Vaultwarden, vlastní server nebo "
+"server v EU zadejte jeho adresu, např. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
@@ -516,20 +518,20 @@ msgstr "Spusťte jednou v terminálu pro přihlášení tohoto účtu"
 msgid "Copy"
 msgstr "Zkopírovat"
 
-#: rustconn/src/dialogs/backend_profiles.rs:423
+#: rustconn/src/dialogs/backend_profiles.rs:428
 msgid "Enter a name for the backend"
 msgstr "Zadejte název backendu"
 
-#: rustconn/src/dialogs/backend_profiles.rs:538
+#: rustconn/src/dialogs/backend_profiles.rs:543
 msgid "Could Not Save Settings"
 msgstr "Nastavení nelze uložit"
 
-#: rustconn/src/dialogs/backend_profiles.rs:555
+#: rustconn/src/dialogs/backend_profiles.rs:560
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Přihlašovací údaje nebyly uloženy do klíčenky"
 
-#: rustconn/src/dialogs/backend_profiles.rs:557
+#: rustconn/src/dialogs/backend_profiles.rs:562
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -540,15 +542,15 @@ msgstr ""
 "pro tuto relaci a po restartu zmizí. Zkontrolujte, že služba klíčenky běží a "
 "je odemčená, a poté nastavení uložte znovu."
 
-#: rustconn/src/dialogs/backend_profiles.rs:585
+#: rustconn/src/dialogs/backend_profiles.rs:590
 msgid "Password Backend"
 msgstr "Backend hesel"
 
-#: rustconn/src/dialogs/backend_profiles.rs:586
+#: rustconn/src/dialogs/backend_profiles.rs:591
 msgid "Where the password is read from and saved to"
 msgstr "Odkud se heslo čte a kam se ukládá"
 
-#: rustconn/src/dialogs/backend_profiles.rs:598
+#: rustconn/src/dialogs/backend_profiles.rs:603
 msgid "Inherited ({})"
 msgstr "Zděděno ({})"
 
@@ -1204,7 +1206,7 @@ msgstr "Zapnuto"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:828
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:463
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3606
 msgid "Disabled"
 msgstr "Zakázáno"
 
@@ -2617,7 +2619,7 @@ msgstr ""
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:390
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2422
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2499
 #: rustconn/src/dialogs/template.rs:685
 msgid "Authentication"
 msgstr "Ověření"
@@ -2748,7 +2750,7 @@ msgid "Test the script command"
 msgstr "Otestovat příkaz skriptu"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:413
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2362
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "Databáze KeePass"
@@ -4169,7 +4171,7 @@ msgid "How to authenticate with the server"
 msgstr "Způsob ověření na serveru"
 
 #: rustconn/src/dialogs/connection/ssh.rs:406
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:801
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:861
 #: rustconn/src/dialogs/template.rs:712
 msgid "File"
 msgstr "Soubor"
@@ -4195,8 +4197,8 @@ msgid "Path to SSH key"
 msgstr "Cesta ke klíči SSH"
 
 #: rustconn/src/dialogs/connection/ssh.rs:432
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2480
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2483
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2557
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2560
 msgid "Browse for key file"
 msgstr "Procházet soubory klíčů"
 
@@ -4208,7 +4210,7 @@ msgstr "Vyhledat soubor klíče SSH"
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:124
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
 #: rustconn/src/dialogs/key_setup.rs:515 rustconn/src/dialogs/key_setup.rs:539
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2493
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2570
 #: rustconn/src/dialogs/template.rs:736
 msgid "Key File"
 msgstr "Soubor klíče"
@@ -5367,7 +5369,7 @@ msgstr ""
 "soubor vytvořen."
 
 #: rustconn/src/dialogs/credential_transfer.rs:607
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2321
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2398
 msgid "Cannot open the portable file: {}"
 msgstr "Přenosný soubor nelze otevřít: {}"
 
@@ -5846,7 +5848,7 @@ msgid "Not available for download"
 msgstr "Není k dispozici ke stažení"
 
 #: rustconn/src/dialogs/flatpak_components.rs:455
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1023
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1083
 msgid "Version"
 msgstr "Verze"
 
@@ -6577,7 +6579,7 @@ msgstr ""
 "Heslo zůstane v paměti pouze pro toto sezení."
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:80
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2436
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2513
 msgid "Database password"
 msgstr "Heslo databáze"
 
@@ -6597,7 +6599,7 @@ msgstr "Ověřování…"
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:188
 #: rustconn/src/dialogs/portable_unlock.rs:166
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2966
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3043
 msgid "Verification failed"
 msgstr "Verifikace selhala"
 
@@ -6940,7 +6942,7 @@ msgid "Keep Current Settings"
 msgstr "Ponechat současné nastavení"
 
 #: rustconn/src/dialogs/key_setup.rs:609
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1048
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1108
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:72
 msgid "Status"
 msgstr "Stav"
@@ -7032,18 +7034,18 @@ msgstr "Odemknout klíč SSH"
 
 #: rustconn/src/dialogs/key_unlock.rs:56
 #: rustconn/src/dialogs/portable_unlock.rs:75
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1954
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2214
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2031
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2291
 msgid "Passphrase"
 msgstr "Přístupová fráze"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1218
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
 msgid "Unlock"
 msgstr "Odemknout"
 
 #: rustconn/src/dialogs/key_unlock.rs:148
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1266
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1336
 msgid "Unlocking…"
 msgstr "Odemykání…"
 
@@ -7452,7 +7454,7 @@ msgstr ""
 "Originály zůstávají zachovány, takže se nic neztratí, pokud si to rozmyslíte."
 
 #: rustconn/src/dialogs/portable_migration.rs:59
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2225
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2302
 msgid "Copy Credentials"
 msgstr "Kopírovat přihlašovací údaje"
 
@@ -7544,7 +7546,7 @@ msgid "Could not change the passphrase. The file was not modified."
 msgstr "Přístupovou frázi nelze změnit. Soubor nebyl upraven."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:284
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:973
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1033
 msgid ""
 "A passphrase this short can be guessed quickly. This file is meant to be "
 "copied to your other computers, so the passphrase is the only thing "
@@ -7555,7 +7557,7 @@ msgstr ""
 "chrání."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:288
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:977
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1037
 msgid ""
 "This passphrase would not take long to guess. Several unrelated words make a "
 "much stronger one, and are easier to remember than symbols."
@@ -7998,9 +8000,9 @@ msgstr "Znovu zjistit klienty"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:346
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:87
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:797
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1042
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2939
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:857
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1102
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3016
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:68
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:210
 msgid "Checking…"
@@ -8091,14 +8093,14 @@ msgstr "Používám vestavěný {} (externí nenalezen)"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:606
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:86
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1769
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2647
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3118
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3127
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3135
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3152
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3159
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3165
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1846
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2724
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3204
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3212
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3229
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3236
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3242
 msgid "Not installed"
 msgstr "Nenainstalováno"
 
@@ -8673,8 +8675,8 @@ msgid "Ready"
 msgstr "Připraveno"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:199
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:382
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:428
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:442
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:488
 msgid "No keyring service responding"
 msgstr "Služba klíčenky neodpovídá"
 
@@ -8731,7 +8733,7 @@ msgid "Error checking status"
 msgstr "Chyba při kontrole stavu"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:783
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1346
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1421
 msgid "Unlocked"
 msgstr "Odemčeno"
 
@@ -8740,7 +8742,7 @@ msgid "Locked"
 msgstr "Zamčeno"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:785
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1355
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1432
 msgid "Not logged in"
 msgstr "Nepřihlášen"
 
@@ -8753,7 +8755,7 @@ msgid "Session expired"
 msgstr "Relace vypršela"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:933
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3524
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3601
 msgid "Configured"
 msgstr "Nakonfigurováno"
 
@@ -8767,65 +8769,65 @@ msgstr "Nenakonfigurováno"
 msgid "Authentication failed"
 msgstr "Ověření selhalo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:355
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:415
 msgid "Don't save"
 msgstr "Neukládat"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:356
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:416
 msgid "Encrypted file (machine-specific)"
 msgstr "Šifrovaný soubor (závislý na zařízení)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:357
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:417
 msgid "System keyring (recommended)"
 msgstr "Systémová klíčenka (doporučeno)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:361
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:421
 msgid "How to persist the credential between sessions"
 msgstr "Jak uchovat přihlašovací údaje mezi relacemi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:505
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:565
 msgid "This Mac's login keychain, unlocked with your session"
 msgstr "Přihlašovací klíčenka tohoto Macu, odemčená se sezením"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:511
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:571
 msgid "This computer's login keyring, unlocked with your session"
 msgstr "Přihlašovací klíčenka tohoto počítače, odemčená se sezením"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:518
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:578
 msgid "A KeePass database, through the KeePassXC application"
 msgstr "Databáze KeePass přes aplikaci KeePassXC"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:524
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:584
 msgid "Your Bitwarden vault, through the bw command line tool"
 msgstr "Tvůj trezor Bitwarden přes nástroj příkazové řádky bw"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:589
 msgid "Your 1Password vault, through the op command line tool"
 msgstr "Tvůj trezor 1Password přes nástroj příkazové řádky op"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:534
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:594
 msgid "Your Passbolt server, through the passbolt command line tool"
 msgstr "Tvůj server Passbolt přes nástroj příkazové řádky passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:539
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:599
 msgid "The pass password store, encrypted with your GPG key"
 msgstr "Úložiště hesel pass, zašifrované tvým klíčem GPG"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:553
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:613
 #: rustconn/src/window/credentials.rs:412
 msgid "Encrypted file"
 msgstr "Šifrovaný soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:554
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:614
 msgid "A file on this computer, encrypted with a key tied to this machine"
 msgstr "Soubor v tomto počítači, zašifrovaný klíčem vázaným na tento stroj"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:558
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:618
 #: rustconn/src/window/credentials.rs:416
 msgid "Portable encrypted file"
 msgstr "Přenosný zašifrovaný soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:560
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:620
 msgid ""
 "A file encrypted with a passphrase you choose, so it opens on your other "
 "computers"
@@ -8833,41 +8835,41 @@ msgstr ""
 "Soubor zašifrovaný přístupovou frází, kterou si zvolíš, takže se otevře i na "
 "tvých dalších počítačích"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:566
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:626
 msgid "Your Proton Pass vault, through the pass-cli command line tool"
 msgstr "Tvůj trezor Proton Pass přes nástroj příkazové řádky pass-cli"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:732
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:792
 msgid "Not created yet"
 msgstr "Zatím nevytvořeno"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:733
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:793
 msgid "Ready, no passwords yet"
 msgstr "Připraven, zatím bez hesel"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:739
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:799
 msgid "Passwords stored: {}"
 msgstr "Uložených hesel: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:742
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:802
 msgid "Cannot read the file: {}"
 msgstr "Soubor nelze přečíst: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:743
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:803
 msgid "Could not check the file"
 msgstr "Soubor se nepodařilo zkontrolovat"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:770
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:830
 msgid "Enter the passphrase that will protect the portable file"
 msgstr "Zadejte přístupovou frázi, která bude chránit přenosný soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:774
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2047
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:834
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2124
 msgid "The two passphrases do not match"
 msgstr "Obě přístupové fráze se neshodují"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:778
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2062
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:838
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2139
 msgid ""
 "Repeat the passphrase to confirm it. A new file cannot be recovered if the "
 "passphrase is wrong."
@@ -8875,27 +8877,27 @@ msgstr ""
 "Zadejte přístupovou frázi znovu pro potvrzení. Nový soubor nelze obnovit, "
 "pokud je fráze nesprávná."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:986
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1046
 msgid "Secrets"
 msgstr "Tajemství"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:992
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1052
 msgid "Secret Backend"
 msgstr "Tajemství pro podpůrnou vrstvu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:993
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1053
 msgid "Choose how passwords are stored"
 msgstr "Zvolte způsob ukládání hesel"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1007
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1067
 msgid "Backend"
 msgstr "Podpůrná vrstva"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1069
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1129
 msgid "Also read from the encrypted file"
 msgstr "Číst také ze šifrovaného souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1071
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1131
 msgid ""
 "Look for passwords in this computer's encrypted file too, so ones saved "
 "before you switched backend still resolve"
@@ -8903,15 +8905,15 @@ msgstr ""
 "Hledat hesla také v šifrovaném souboru tohoto počítače, aby se ta uložená "
 "před změnou backendu stále našla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1086
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1146
 msgid "Copy Passwords…"
 msgstr "Kopíruj hesla…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1090
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1150
 msgid "Move between stores"
 msgstr "Přesun mezi úložišti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1092
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1152
 msgid ""
 "Copy the passwords you already have from one store into another, for example "
 "into the portable file"
@@ -8919,120 +8921,124 @@ msgstr ""
 "Zkopíruj stávající hesla z jednoho úložiště do jiného, například do "
 "přenosného souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1135
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1154
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1411
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1529
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1666
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1734
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2650
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1214
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1488
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1606
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1743
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1811
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2727
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:188
 msgid "Detecting…"
 msgstr "Zjišťování…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1140
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1200
 msgid "Bitwarden"
 msgstr "Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1141
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1201
 msgid "Configure Bitwarden CLI integration"
 msgstr "Nastavit integraci Bitwarden CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1147
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
 msgid "Master Password"
 msgstr "Hlavní heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1148
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1208
 msgid "Required to unlock vault"
 msgstr "Vyžadováno pro odemknutí trezoru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1164
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1224
 msgid "Save master password"
 msgstr "Uložit hlavní heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1174
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1234
 msgid "Use API key authentication"
 msgstr "Použít ověření API klíčem"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1176
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1236
 msgid "For automation or 2FA methods not supported by CLI (FIDO2, Duo)"
 msgstr "Pro automatizaci nebo metody 2FA nepodporované CLI (FIDO2, Duo)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1183
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1243
 msgid "client_id"
 msgstr "client_id"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1188
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1248
 msgid "Client ID"
 msgstr "Identif. klienta"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1190
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1250
 msgid "From Bitwarden web vault → Settings → Security → Keys"
 msgstr "Z webového trezoru Bitwarden → Nastavení → Zabezpečení → Klíče"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1199
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1259
 msgid "Client Secret"
 msgstr "Tajný klíč klienta"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1200
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1260
 msgid "Keep this secret safe"
 msgstr "Uchovávejte toto tajemství v bezpečí"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1221
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1281
 msgid "Unlock Bitwarden vault"
 msgstr "Odemknout trezor Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1233
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1293
 msgid "Vault Status"
 msgstr "Stav trezoru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1234
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1294
 msgid "Login with 'bw login' in terminal first"
 msgstr "Nejprve se přihlaste pomocí «bw login» v terminálu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1258
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1332
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1328
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1407
 msgid "Enter password"
 msgstr "Zadejte heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1353
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1428
+msgid "Sign-in with the API key failed"
+msgstr "Přihlášení klíčem API se nezdařilo"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
 msgid "Invalid password"
 msgstr "Neplatné heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1357
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
 msgid "Unlock failed"
 msgstr "Odemknutí selhalo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1371
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1613
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1707
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1792
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2405
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1448
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1562
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1690
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1784
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1869
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2482
 msgid "Read-only mode"
 msgstr "Režim jen pro čtení"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1372
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1486
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1614
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1793
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2406
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1449
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1563
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1691
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1785
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1870
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2483
 msgid "Block writes to this vault; only read secrets"
 msgstr "Blokovat zápis do tohoto trezoru; pouze číst tajemství"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1377
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1619
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1713
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2411
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1454
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1568
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1696
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1790
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2488
 msgid "Search from vault root"
 msgstr "Hledat od kořene trezoru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1379
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1493
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1621
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1456
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1570
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1698
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2490
 msgid ""
 "Look up secrets anywhere in the vault, not just the RustConn folder. The "
 "first entry with a matching name is used"
@@ -9040,11 +9046,11 @@ msgstr ""
 "Hledat tajemství kdekoli v trezoru, nejen ve složce RustConn. Použije se "
 "první položka s odpovídajícím názvem"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1385
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1462
 msgid "Keep the CLI running (faster)"
 msgstr "Ponechat CLI spuštěné (rychlejší)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1387
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1464
 msgid ""
 "Keep one Bitwarden CLI process running for the session instead of starting "
 "one per lookup. Much faster, but the unlocked vault stays in the CLI's "
@@ -9055,177 +9061,177 @@ msgstr ""
 "paměti CLI, dokud je odemčený. U starší verze CLI se automaticky použije "
 "původní způsob"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1396
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1473
 msgid "1Password"
 msgstr "1Password"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1397
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1474
 msgid "Configure 1Password CLI integration"
 msgstr "Nastavit napojení na 1Password CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1402
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1479
 msgid "Service Account Token"
 msgstr "Token servisního účtu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1404
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1481
 msgid "For headless/automated access (OP_SERVICE_ACCOUNT_TOKEN)"
 msgstr "Pro bezobslužný/automatizovaný přístup (OP_SERVICE_ACCOUNT_TOKEN)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1421
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1498
 msgid "Save token"
 msgstr "Uložit token"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1428
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1741
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1505
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1818
 msgid "Sign In"
 msgstr "Přihlásit se"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1431
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1508
 msgid "Sign in to 1Password (opens terminal)"
 msgstr "Přihlásit se do 1Password (otevře terminál)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1443
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1755
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1520
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1832
 msgid "Account Status"
 msgstr "Stav účtu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1445
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
 msgid "Sign in with 'op signin' in terminal or use biometric unlock"
 msgstr ""
 "Přihlaste se pomocí „op signin“ v terminálu nebo biometrickým odemknutím"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1457
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1534
 msgid "Opening terminal…"
 msgstr "Otevírání terminálu…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1783
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1547
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1860
 msgid "Check terminal"
 msgstr "Zkontrolovat terminál"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1785
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1553
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1862
 msgid "No terminal found"
 msgstr "Terminál nenalezen"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1502
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1579
 msgid "Passbolt"
 msgstr "Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1503
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1580
 msgid "Configure Passbolt CLI integration"
 msgstr "Nastavit napojení na Passbolt CLI"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1513
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1590
 msgid "Server URL"
 msgstr "URL serveru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1514
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1591
 msgid "Passbolt web vault address"
 msgstr "Adresa webového trezoru Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1599
 msgid "GPG Passphrase"
 msgstr "Heslo GPG"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1600
 msgid "Required to decrypt credentials from Passbolt"
 msgstr "Vyžadováno pro dešifrování přihlašovacích údajů z Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1538
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2106
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2183
 msgid "Save passphrase"
 msgstr "Uložit heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1545
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1622
 msgid "Open Vault"
 msgstr "Otevřít trezor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1548
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1625
 msgid "Open Passbolt web vault in browser"
 msgstr "Otevřít webový trezor Passbolt v prohlížeči"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1560
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1637
 msgid "Server Status"
 msgstr "Stav serveru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1561
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1638
 msgid "Configure with 'passbolt configure' in terminal"
 msgstr "Nastavte pomocí „passbolt configure“ v terminálu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1595
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1672
 msgid "Failed to open browser"
 msgstr "Nepodařilo se otevřít prohlížeč"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1604
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1681
 msgid "Enter server URL or run 'passbolt configure'"
 msgstr "Zadejte URL serveru nebo spusťte 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1630
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1707
 msgid "Pass"
 msgstr "Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1631
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
 msgid "Configure Pass (passwordstore.org) integration"
 msgstr "Konfigurovat integraci Pass (passwordstore.org)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1636
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1713
 msgid "~/.password-store"
 msgstr "~/.password-store"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1644
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1647
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1721
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1724
 msgid "Choose password store directory"
 msgstr "Vybrat adresář úložiště hesel"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1658
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1735
 msgid "Store Directory"
 msgstr "Adresář úložiště"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1659
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1736
 msgid "Location of password-store (leave empty for default)"
 msgstr "Umístění úložiště hesel (prázdné pro výchozí)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1673
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1750
 msgid "Initialization Status"
 msgstr "Stav inicializace"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1674
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1751
 msgid "Run 'pass init &lt;gpg-id&gt;' to initialize"
 msgstr "Spusťte 'pass init &lt;gpg-id&gt;' pro inicializaci"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1685
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1762
 msgid "Select Password Store Directory"
 msgstr "Vybrat adresář úložiště hesel"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1715
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1792
 msgid "Look up secrets anywhere in the vault, not just the RustConn folder"
 msgstr "Hledat tajemství kdekoli v trezoru, nejen ve složce RustConn"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1727
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1804
 msgid "Proton Pass"
 msgstr "Proton Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1729
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1806
 msgid ""
 "Credentials are kept in a vault named RustConn, created on the first save"
 msgstr ""
 "Přihlašovací údaje se ukládají do trezoru RustConn, který se vytvoří při "
 "prvním uložení"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1743
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1820
 msgid "Sign in to Proton Pass (opens terminal)"
 msgstr "Přihlásit se do Proton Pass (otevře terminál)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1756
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1833
 msgid "Sign in with 'pass-cli login' in a terminal"
 msgstr "Přihlásit se příkazem 'pass-cli login' v terminálu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1798
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1875
 msgid "Search all vaults"
 msgstr "Hledat ve všech trezorech"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1800
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1877
 msgid ""
 "Look up secrets in every vault, not just RustConn. The first entry with a "
 "matching name is used"
@@ -9233,11 +9239,11 @@ msgstr ""
 "Hledat tajemství ve všech trezorech, nejen v RustConn. Použije se první "
 "položka s odpovídajícím názvem"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1814
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1891
 msgid "Encrypted File"
 msgstr "Zašifrovaný soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1816
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1893
 msgid ""
 "Credentials in a file on this computer. The key is derived from this "
 "machine, so the file cannot be opened anywhere else — and cannot be "
@@ -9247,16 +9253,16 @@ msgstr ""
 "stroje, soubor tedy nelze otevřít nikde jinde — a nelze jej obnovit, pokud "
 "stroj zmizí."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1822
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1874
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1899
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1951
 msgid "File path"
 msgstr "Cesta k souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1919
 msgid "Portable Encrypted File"
 msgstr "Přenosný zašifrovaný soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1844
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1921
 msgid ""
 "Credentials in a file encrypted with a passphrase you choose. Put it in a "
 "folder your cloud client syncs and the same file opens on your other "
@@ -9268,15 +9274,15 @@ msgstr ""
 "tentýž soubor se otevře na tvých dalších počítačích. Přístupovou frázi nelze "
 "obnovit, proto se na ni ptáme dvakrát."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1861
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1938
 msgid "Browse"
 msgstr "Procházet"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1865
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1942
 msgid "Browse for portable credential file"
 msgstr "Vybrat přenosný soubor s přihlašovacími údaji"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1875
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1952
 msgid ""
 "Name a file inside a folder your cloud client syncs. Leave empty for the "
 "default location."
@@ -9284,23 +9290,23 @@ msgstr ""
 "Pojmenuj soubor ve složce, kterou synchronizuje tvůj cloudový klient. Ponech "
 "prázdné pro výchozí umístění."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1926
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2003
 msgid "Select Portable Credential File"
 msgstr "Vybrat přenosný soubor s přihlašovacími údaji"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1959
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2036
 msgid "Confirm passphrase"
 msgstr "Potvrdit přístupovou frázi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2122
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2199
 msgid "Create File"
 msgstr "Vytvoř soubor"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2127
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2204
 msgid "Set up the file"
 msgstr "Nastavení souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2129
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2206
 msgid ""
 "Create the file now, or check that your passphrase opens one that is already "
 "there"
@@ -9308,20 +9314,20 @@ msgstr ""
 "Vytvoř soubor nyní, nebo zkontroluj, že tvá přístupová fráze otevře už "
 "existující"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2161
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2238
 msgid "Setting up the file…"
 msgstr "Nastavuji soubor…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2177
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2254
 msgid "Created {}"
 msgstr "Vytvořeno {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2181
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2258
 msgid "That file is already there and your passphrase opens it"
 msgstr "Takový soubor už existuje a tvá přístupová fráze jej otevře"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2186
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2318
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2263
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2395
 msgid ""
 "That passphrase does not open the existing portable file. Enter the "
 "passphrase the file was created with."
@@ -9329,113 +9335,113 @@ msgstr ""
 "Tato přístupová fráze neotevírá existující přenosný soubor. Zadejte "
 "přístupovou frázi, se kterou byl soubor vytvořen."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2191
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2268
 msgid "Cannot set up the file: {}"
 msgstr "Soubor nelze nastavit: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2194
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2271
 msgid "Could not set up the file"
 msgstr "Soubor se nepodařilo nastavit"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2209
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2286
 msgid "Change Passphrase…"
 msgstr "Změnit přístupovou frázi…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2216
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2293
 msgid ""
 "Choose a new passphrase and encrypt every password in the file again under it"
 msgstr ""
 "Vyberte novou přístupovou frázi a znovu pod ní zašifrujte každé heslo v "
 "souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2227
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2304
 msgid ""
 "Copy passwords from the machine-bound encrypted file into this portable file"
 msgstr ""
 "Zkopírovat hesla ze zašifrovaného souboru vázaného na počítač do tohoto "
 "přenosného souboru"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2233
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2310
 msgid "Existing passwords"
 msgstr "Existující hesla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2235
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2312
 msgid "Re-encrypt credentials from the machine-bound file with your passphrase"
 msgstr ""
 "Znovu zašifrovat přihlašovací údaje ze souboru vázaného na počítač vaší "
 "přístupovou frází"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2281
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2358
 msgid "No stored passwords to copy"
 msgstr "Žádná uložená hesla ke zkopírování"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2299
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2376
 msgid "Checking the passphrase…"
 msgstr "Kontrola hesla…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2324
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2401
 msgid "Could not check the passphrase"
 msgstr "Heslo nelze zkontrolovat"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2364
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2441
 msgid ""
 "Configure KDBX file integration (works with KeePassXC, GNOME Secrets, etc.)"
 msgstr ""
 "Nastavit začlenění KDBX souborů (funguje s KeePassXC, GNOME Secrets atd.)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2369
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2446
 msgid "KDBX Integration"
 msgstr "Začlenění KDBX"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2447
 msgid "Enable direct database access"
 msgstr "Povolit přímý přístup k databázi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2376
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2453
 msgid "Select .kdbx file"
 msgstr "Vybrat soubor .kdbx"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2383
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2460
 msgid "Browse for database file"
 msgstr "Procházet databázové soubory"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2386
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2463
 msgid "Browse for KeePass database file"
 msgstr "Vybrat soubor databáze KeePass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2397
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2474
 msgid "Database File"
 msgstr "Soubor databáze"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2423
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
 msgid "Database unlock methods"
 msgstr "Metody odemknutí databáze"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2428
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2505
 msgid "Use password"
 msgstr "Použít heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2443
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2520
 msgid "Not connected"
 msgstr "Nepřipojeno"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2536
 msgid "Save password"
 msgstr "Uložit heslo"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2467
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2544
 msgid "Use key file"
 msgstr "Použít soubor klíče"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2473
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2550
 msgid "Select .keyx or .key file"
 msgstr "Vybrat soubor .keyx nebo .key"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2502
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2579
 msgid "YubiKey slot (Challenge-Response)"
 msgstr "Slot YubiKey (výzva-odpověď)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2505
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2582
 msgid ""
 "YubiKey Challenge-Response slot for unlocking, as slot or slot:serial (e.g. "
 "2 or 2:12345678). Touch the key when it blinks."
@@ -9443,66 +9449,66 @@ msgstr ""
 "Slot výzva-odpověď YubiKey pro odemčení ve formátu slot nebo slot:serial "
 "(např. 2 nebo 2:12345678). Dotkněte se klíče, když bliká."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2513
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2590
 msgid "KDBX Status"
 msgstr "Stav KDBX"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2518
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2595
 msgid "Check"
 msgstr "Zkontrolovat"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2520
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2597
 msgid "Test database connection"
 msgstr "Testovat připojení k databázi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2609
 msgid "Connection Status"
 msgstr "Stav připojení"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2744
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3701
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2821
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3778
 msgid "Token loaded from keyring"
 msgstr "Token načten z klíčenky"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2813
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2890
 #: rustconn/src/dialogs/widgets.rs:1086 rustconn/src/dialogs/widgets.rs:1091
 #: rustconn/src/dialogs/widgets.rs:1103
 msgid "Select KeePass Database"
 msgstr "Vybrat databázi KeePass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2819
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2896
 #: rustconn/src/dialogs/widgets.rs:1099
 msgid "KeePass Database (*.kdbx)"
 msgstr "Databáze KeePass (*.kdbx)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2847
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2924
 msgid "Select Key File"
 msgstr "Vybrat soubor klíče"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2854
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2931
 msgid "Key Files (*.keyx, *.key)"
 msgstr "Soubory klíčů (*.keyx, *.key)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2858
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2935
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:638
 msgid "All Files"
 msgstr "Všechny soubory"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2895
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2972
 msgid "No database selected"
 msgstr "Žádná databáze nevybrána"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2937
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3014
 msgid "Checking… touch your YubiKey when it blinks"
 msgstr "Ověřování… dotkněte se YubiKey, když bliká"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2960
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3037
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
 #: rustconn/src/sidebar/view.rs:891
 msgid "Connected"
 msgstr "Připojeno"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3526
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3603
 msgid "Database path required"
 msgstr "Vyžadována cesta k databázi"
 
