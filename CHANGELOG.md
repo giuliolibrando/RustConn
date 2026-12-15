@@ -113,6 +113,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Patch updates in `Cargo.lock`** — ironrdp-graphics 0.11.1 → 0.11.2, tar 0.4.46 → 0.4.47, tracing 0.1.44 → 0.1.45 and tracing-subscriber 0.3.23 → 0.3.24, each within its current requirement. The Flatpak and Flathub `cargo-sources.json` follow the lock file.
 - No new crates; `Cargo.lock` also changes the workspace version and one dependency edge (`rustconn-core` now lists `rustix`, which was already in the lock file). `cargo deny check advisories` reports no failure.
 
+### Changed
+- **macOS uses the Cairo renderer by default** — with **Settings → Interface → Rendering** on Automatic, RustConn now draws with Cairo on every Mac, not only inside a virtual machine. GTK's GPU renderer reaches the screen through OpenGL, which on Apple Silicon is a translation layer over Metal: each texture GSK updates (the glyph cache while a terminal scrolls, a session frame) goes through `glTexSubImage2D`, and the driver re-tiles that region on the CPU. A profile of a terminal printing at full speed on an M1 Pro (GTK 4.24.2, VTE 0.84.3) had 45% of the GTK thread in `gsk_renderer_render` and 27% in that re-tiling, against 4% in VTE; Cairo gave steadier frame times (95th percentile 17.8 ms against 40 ms in one run) and about 40% less CPU at startup, and the interface felt clearly smoother in use. The `kern.hv_vmm_present` probe that picked Cairo only inside a guest VM (#274) is gone with it, along with the `sysctl` it spawned at every start. **Hardware (GPU)** still selects the GPU renderer, and `GSK_RENDERER` still overrides both. Linux is unchanged. (`rustconn/src/renderer.rs`, `docs/MACOS_BUILD.md`, `docs/USER_GUIDE.md`)
+
 ## [0.27.9] - 2026-12-14
 
 ### Added
