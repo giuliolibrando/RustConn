@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 01:24+0100\n"
+"POT-Creation-Date: 2026-12-15 14:10+0100\n"
 "PO-Revision-Date: 2026-11-08 19:05+0000\n"
 "Last-Translator: Naim Shafiev\n"
 "Language-Team: Azerbaijani\n"
@@ -34,13 +34,14 @@ msgstr ""
 #: rustconn/src/window/mod.rs:592
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
-#: rustconn/src/window/network_tools/tftp.rs:245
+#: rustconn/src/window/network_tools/tftp.rs:401
 #: rustconn/src/window/theme_actions.rs:200
 msgid "Close"
 msgstr "Bağla"
 
 #: rustconn/src/alert.rs:34 rustconn/src/alert.rs:96
 #: rustconn/src/dialogs/ask_prompt.rs:150
+#: rustconn/src/dialogs/backend_profiles.rs:298
 #: rustconn/src/dialogs/connection/dialog/construction.rs:204
 #: rustconn/src/dialogs/credential_transfer.rs:144
 #: rustconn/src/dialogs/credential_transfer.rs:457
@@ -81,8 +82,8 @@ msgstr "Bağla"
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:993
-#: rustconn/src/window/edit_group.rs:2095
-#: rustconn/src/window/edit_group.rs:2144
+#: rustconn/src/window/edit_group.rs:2129
+#: rustconn/src/window/edit_group.rs:2178
 #: rustconn/src/window/group_broadcast.rs:267
 #: rustconn/src/window/key_setup.rs:1022 rustconn/src/window/mc_launch.rs:625
 #: rustconn/src/window/mod.rs:591
@@ -91,8 +92,9 @@ msgstr "Bağla"
 #: rustconn/src/window/network_tools/share.rs:98
 #: rustconn/src/window/network_tools/share.rs:376
 #: rustconn/src/window/network_tools/share.rs:649
-#: rustconn/src/window/network_tools/tftp.rs:100
-#: rustconn/src/window/network_tools/tftp.rs:160
+#: rustconn/src/window/network_tools/tftp.rs:101
+#: rustconn/src/window/network_tools/tftp.rs:161
+#: rustconn/src/window/network_tools/tftp.rs:279
 #: rustconn/src/window/operations.rs:119 rustconn/src/window/operations.rs:604
 #: rustconn/src/window/operations.rs:998 rustconn/src/window/operations.rs:1191
 #: rustconn/src/window/remote_script.rs:541
@@ -110,8 +112,8 @@ msgstr "Ləğv et"
 msgid "OK"
 msgstr "OK"
 
-#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:837
-#: rustconn/src/dialogs/connection/dialog/save.rs:850
+#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:840
+#: rustconn/src/dialogs/connection/dialog/save.rs:853
 msgid "Validation Error"
 msgstr "Doğrulama xətası"
 
@@ -119,7 +121,8 @@ msgstr "Doğrulama xətası"
 msgid "Don't Save"
 msgstr "Saxlama"
 
-#: rustconn/src/alert.rs:97 rustconn/src/dialogs/cluster.rs:467
+#: rustconn/src/alert.rs:97 rustconn/src/dialogs/backend_profiles.rs:300
+#: rustconn/src/dialogs/cluster.rs:467
 #: rustconn/src/dialogs/connection/dialog/populate.rs:88
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:177
 #: rustconn/src/dialogs/script.rs:262
@@ -309,17 +312,17 @@ msgstr "Əsas pəncərəyə köçür"
 #: rustconn/src/dialogs/command_palette.rs:705
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:58
 #: rustconn/src/dialogs/shortcuts.rs:182 rustconn/src/dialogs/shortcuts.rs:339
-#: rustconn/src/split_view/bridge.rs:2455 rustconn/src/window/ui.rs:356
+#: rustconn/src/split_view/bridge.rs:2455 rustconn/src/window/ui.rs:360
 msgid "Keyboard Shortcuts"
 msgstr "Klaviatura qısayolları"
 
 #: rustconn/src/detached_window.rs:596 rustconn/src/dialogs/shortcuts.rs:183
-#: rustconn/src/window/ui.rs:357
+#: rustconn/src/window/ui.rs:361
 msgid "Help"
 msgstr "Kömək"
 
 #: rustconn/src/detached_window.rs:597 rustconn/src/tray.rs:334
-#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:358
+#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:362
 msgid "About RustConn"
 msgstr "RustConn haqqında"
 
@@ -387,6 +390,162 @@ msgstr "Parolu əl ilə daxil edin"
 msgid "Open Settings"
 msgstr "Tənzimləmələri aç"
 
+#: rustconn/src/dialogs/backend_profiles.rs:35
+#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/connection/ssh.rs:405
+#: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
+#: rustconn/src/dialogs/template.rs:712
+msgid "Default"
+msgstr "Standart"
+
+#: rustconn/src/dialogs/backend_profiles.rs:59
+msgid "Credential Backends"
+msgstr "Kimlik məlumatı backendləri"
+
+#: rustconn/src/dialogs/backend_profiles.rs:67
+msgid "Add Backend"
+msgstr "Backend əlavə et"
+
+#: rustconn/src/dialogs/backend_profiles.rs:72
+msgid "Backends"
+msgstr "Backendlər"
+
+#: rustconn/src/dialogs/backend_profiles.rs:74
+msgid ""
+"Each connection or group can take its passwords from any of these. Those "
+"that do not choose one use the default backend."
+msgstr "Hər bağlantı və ya qrup parollarını bunlardan istənilənindən götürə bilər. Heç birini seçməyənlər defolt backendi istifadə edir."
+
+#: rustconn/src/dialogs/backend_profiles.rs:104
+msgid "Default · {}"
+msgstr "Defolt · {}"
+
+#: rustconn/src/dialogs/backend_profiles.rs:148
+#: rustconn/src/dialogs/backend_profiles.rs:286
+msgid "New Backend"
+msgstr "Yeni backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:177
+#: rustconn/src/dialogs/backend_profiles.rs:288
+msgid "Edit Backend"
+msgstr "Backendi redaktə et"
+
+#: rustconn/src/dialogs/backend_profiles.rs:198
+msgid "Remove Backend"
+msgstr "Backendi sil"
+
+#: rustconn/src/dialogs/backend_profiles.rs:217
+msgid ""
+"Its settings and the passwords it keeps in the system keyring for RustConn "
+"are removed. Passwords stored in the backend itself are not touched."
+msgstr "Onun ayarları və RustConn üçün sistem açar dəstəsində saxladığı parollar silinir. Backendin özündə saxlanmış parollara toxunulmur."
+
+#: rustconn/src/dialogs/backend_profiles.rs:220
+msgid ""
+"{} connections or groups use it; they will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgstr "Onu {} bağlantı və ya qrup istifadə edir; əvəzində defolt backendi istifadə edəcəklər. Backendin özündə saxlanmış parollara toxunulmur."
+
+#: rustconn/src/dialogs/backend_profiles.rs:229
+msgid "Remove “{}”?"
+msgstr "“{}” silinsin?"
+
+#: rustconn/src/dialogs/backend_profiles.rs:231
+#: rustconn/src/dialogs/connection/rdp.rs:899
+#: rustconn/src/dialogs/connection/spice.rs:266
+#: rustconn/src/dialogs/flatpak_components.rs:119
+#: rustconn/src/dialogs/flatpak_components.rs:366
+#: rustconn/src/dialogs/flatpak_components.rs:402
+#: rustconn/src/dialogs/flatpak_components.rs:594
+#: rustconn/src/dialogs/settings/clients_tab.rs:430
+#: rustconn/src/dialogs/widgets.rs:411
+msgid "Remove"
+msgstr "Çıxar"
+
+#: rustconn/src/dialogs/backend_profiles.rs:306
+#: rustconn/src/dialogs/cluster.rs:107
+#: rustconn/src/dialogs/connection/advanced_tab.rs:916
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+#: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
+#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2116
+#: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
+#: rustconn/src/dialogs/template.rs:571
+#: rustconn/src/dialogs/tunnel_builder/step_review.rs:78
+#: rustconn/src/i18n_markers.rs:110
+#: rustconn/src/window/connection_dialogs.rs:422
+#: rustconn/src/window/edit_dialogs.rs:375
+#: rustconn/src/window/edit_group.rs:112
+msgid "Name"
+msgstr "Ad"
+
+#: rustconn/src/dialogs/backend_profiles.rs:309
+msgid "Bitwarden Server (optional)"
+msgstr "Bitwarden serveri (istəyə bağlı)"
+
+#: rustconn/src/dialogs/backend_profiles.rs:311
+msgid ""
+"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+"before an API key login."
+msgstr "Öz serveriniz və ya AB serveri üçün, məs. https://vault.bitwarden.eu. API açarı ilə girişdən əvvəl tətbiq olunur."
+
+#: rustconn/src/dialogs/backend_profiles.rs:316
+msgid "Sign In Command"
+msgstr "Giriş əmri"
+
+#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/credential_transfer.rs:142
+#: rustconn/src/dialogs/credential_transfer.rs:458
+#: rustconn/src/dialogs/install_client.rs:283
+#: rustconn/src/dialogs/install_client.rs:293
+#: rustconn/src/dialogs/shortcuts.rs:208 rustconn/src/dialogs/widgets.rs:1145
+#: rustconn/src/embedded_session_toolbar.rs:309
+#: rustconn/src/embedded_session_toolbar.rs:785
+#: rustconn/src/embedded_session_toolbar.rs:1253
+#: rustconn/src/embedded_session_toolbar.rs:1266
+#: rustconn/src/embedded_session_toolbar.rs:1276 rustconn/src/sidebar_ui.rs:306
+#: rustconn/src/terminal/config.rs:343 rustconn/src/terminal/tab_menu.rs:1566
+#: rustconn/src/terminal/tab_menu_hosted.rs:180
+#: rustconn/src/window/connection_details.rs:151
+msgid "Copy"
+msgstr "Kopyala"
+
+#: rustconn/src/dialogs/backend_profiles.rs:398
+msgid "Enter a name for the backend"
+msgstr "Backend üçün ad daxil edin"
+
+#: rustconn/src/dialogs/backend_profiles.rs:459
+msgid "Could Not Save Settings"
+msgstr "Ayarları saxlamaq mümkün olmadı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/window/settings_glue.rs:308
+msgid "Credentials Not Saved to Keyring"
+msgstr "Kimlik məlumatları açar qovluğuna saxlanılmadı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/window/settings_glue.rs:310
+msgid ""
+"The system keyring did not accept the credentials, so they are kept for this "
+"session only and will be gone after a restart. Check that your keyring "
+"service is running and unlocked, then save the settings again."
+msgstr ""
+"Sistem açar qovluğu kimlik məlumatlarını qəbul etmədi, ona görə onlar yalnız "
+"bu sessiya üçün saxlanılır və yenidən başlatmadan sonra itəcək. Açar qovluğu "
+"xidmətinizin işlədiyini və kilidinin açıq olduğunu yoxlayın, sonra "
+"tənzimləmələri yenidən saxlayın."
+
+#: rustconn/src/dialogs/backend_profiles.rs:506
+msgid "Password Backend"
+msgstr "Parol backendi"
+
+#: rustconn/src/dialogs/backend_profiles.rs:507
+msgid "Where the password is read from and saved to"
+msgstr "Parolun haradan oxunduğu və harada saxlandığı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:519
+msgid "Inherited ({})"
+msgstr "İrsi ({})"
+
 #: rustconn/src/dialogs/cluster.rs:63 rustconn/src/dialogs/cluster.rs:567
 #: rustconn/src/dialogs/cluster.rs:568
 msgid "New Cluster"
@@ -409,21 +568,6 @@ msgstr "Yarat"
 #: rustconn/src/dialogs/cluster.rs:103
 msgid "Cluster Details"
 msgstr "Klaster məlumatları"
-
-#: rustconn/src/dialogs/cluster.rs:107
-#: rustconn/src/dialogs/connection/advanced_tab.rs:916
-#: rustconn/src/dialogs/connection/general_tab.rs:108
-#: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
-#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2115
-#: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
-#: rustconn/src/dialogs/template.rs:571
-#: rustconn/src/dialogs/tunnel_builder/step_review.rs:78
-#: rustconn/src/i18n_markers.rs:110
-#: rustconn/src/window/connection_dialogs.rs:422
-#: rustconn/src/window/edit_dialogs.rs:375
-#: rustconn/src/window/edit_group.rs:112
-msgid "Name"
-msgstr "Ad"
 
 #: rustconn/src/dialogs/cluster.rs:108
 msgid "Enter cluster name"
@@ -576,6 +720,7 @@ msgstr "Yeni qrup"
 #: rustconn/src/split_view/bridge.rs:2464 rustconn/src/tray.rs:312
 #: rustconn/src/tray.rs:707 rustconn/src/window/ui.rs:139
 #: rustconn/src/window/ui.rs:274
+#: rustconn/assets/io.github.totoshko88.RustConn.desktop:18
 msgid "Local Shell"
 msgstr "Lokal shell"
 
@@ -592,7 +737,7 @@ msgstr "Sürətli qoşulma"
 #: rustconn/src/dialogs/settings/cloud_sync_tab.rs:184
 #: rustconn/src/dialogs/shortcuts.rs:193 rustconn/src/dialogs/widgets.rs:1144
 #: rustconn/src/split_view/bridge.rs:2338
-#: rustconn/src/window/edit_group.rs:1011
+#: rustconn/src/window/edit_group.rs:1039
 msgid "Import"
 msgstr "İdxal"
 
@@ -902,7 +1047,7 @@ msgid "Send TCP/UDP packets to open firewall before connecting"
 msgstr "Qoşulmadan əvvəl firewall açmaq üçün TCP/UDP paketləri göndər"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:521
-#: rustconn/src/dialogs/connection/builders.rs:497
+#: rustconn/src/dialogs/connection/builders.rs:499
 msgid "Invalid format. Use: 7000 8000/tcp 9000/udp"
 msgstr "Etibarsız format. İstifadə edin: 7000 8000/tcp 9000/udp"
 
@@ -981,7 +1126,7 @@ msgstr "Vurğulama qaydası yoxdur"
 #: rustconn/src/dialogs/connection/advanced_tab.rs:638
 #: rustconn/src/dialogs/connection/automation_tab.rs:174
 #: rustconn/src/dialogs/settings/mod.rs:435
-#: rustconn/src/window/edit_group.rs:1372
+#: rustconn/src/window/edit_group.rs:1400
 msgid "Add Rule"
 msgstr "Qayda əlavə et"
 
@@ -1049,13 +1194,13 @@ msgstr "Qlobal ayardan istifadə et"
 #: rustconn/src/dialogs/connection/advanced_tab.rs:827
 #: rustconn/src/dialogs/connection/dialog/rows.rs:450
 #: rustconn/src/dialogs/settings/ui_tab.rs:701
-#: rustconn/src/window/edit_group.rs:2426
+#: rustconn/src/window/edit_group.rs:2460
 msgid "Enabled"
 msgstr "Aktiv"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:828
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:463
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3477
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3529
 msgid "Disabled"
 msgstr "Deaktiv"
 
@@ -1073,7 +1218,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:929
 #: rustconn/src/dialogs/connection/advanced_tab.rs:933
-#: rustconn/src/dialogs/settings/mod.rs:2135
+#: rustconn/src/dialogs/settings/mod.rs:2136
 msgid "Pattern (regex)"
 msgstr "Nümunə (regex)"
 
@@ -1085,37 +1230,37 @@ msgstr "Alt xətt"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:977
 #: rustconn/src/dialogs/connection/advanced_tab.rs:980
-#: rustconn/src/dialogs/settings/mod.rs:2079
-#: rustconn/src/dialogs/settings/mod.rs:2081
+#: rustconn/src/dialogs/settings/mod.rs:2080
+#: rustconn/src/dialogs/settings/mod.rs:2082
 msgid "Enable rule"
 msgstr "Qaydanı aktivləşdir"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:985
 #: rustconn/src/dialogs/connection/dialog/rows.rs:288
 #: rustconn/src/dialogs/connection/dialog/rows.rs:290
-#: rustconn/src/dialogs/settings/mod.rs:2096
-#: rustconn/src/window/edit_group.rs:2262
-#: rustconn/src/window/edit_group.rs:2264
+#: rustconn/src/dialogs/settings/mod.rs:2097
+#: rustconn/src/window/edit_group.rs:2296
+#: rustconn/src/window/edit_group.rs:2298
 msgid "Delete rule"
 msgstr "Qaydanı sil"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:989
-#: rustconn/src/dialogs/settings/mod.rs:2100
+#: rustconn/src/dialogs/settings/mod.rs:2101
 msgid "Delete highlight rule"
 msgstr "Vurğulama qaydasını sil"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:103
-#: rustconn/src/window/edit_group.rs:1263
+#: rustconn/src/window/edit_group.rs:1291
 msgid "Expect Rules"
 msgstr "Gözləmə qaydaları"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:104
-#: rustconn/src/window/edit_group.rs:1264
+#: rustconn/src/window/edit_group.rs:1292
 msgid "Auto-respond to terminal patterns (priority order)"
 msgstr "Terminal nümunələrinə avtomatik cavab ver (prioritet sırası)"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:115
-#: rustconn/src/window/edit_group.rs:1273
+#: rustconn/src/window/edit_group.rs:1301
 msgid ""
 "Responses support ${password}, ${username}, and ${VARIABLE_NAME} "
 "placeholders resolved at connection time"
@@ -1124,22 +1269,22 @@ msgstr ""
 "{VARIABLE_NAME} yer tutucularını dəstəkləyir"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:128
-#: rustconn/src/window/edit_group.rs:1286
+#: rustconn/src/window/edit_group.rs:1314
 msgid "No expect rules"
 msgstr "Gözləmə qaydası yoxdur"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:139
-#: rustconn/src/window/edit_group.rs:1302
+#: rustconn/src/window/edit_group.rs:1330
 msgid "From Template"
 msgstr "Şablondan"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:140
-#: rustconn/src/window/edit_group.rs:1303
+#: rustconn/src/window/edit_group.rs:1331
 msgid "Add rules from a built-in template"
 msgstr "Daxili şablondan qaydalar əlavə et"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:185
-#: rustconn/src/window/edit_group.rs:1537
+#: rustconn/src/window/edit_group.rs:1565
 msgid "Auto-run Scripts"
 msgstr "Avtomatik skriptlər"
 
@@ -1151,13 +1296,13 @@ msgstr ""
 "skriptlər"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:196
-#: rustconn/src/window/edit_group.rs:1547
+#: rustconn/src/window/edit_group.rs:1575
 msgid "No auto-run scripts"
 msgstr "Avtomatik skript yoxdur"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:202
-#: rustconn/src/window/edit_group.rs:1509
-#: rustconn/src/window/edit_group.rs:1552
+#: rustconn/src/window/edit_group.rs:1537
+#: rustconn/src/window/edit_group.rs:1580
 msgid "Add Script"
 msgstr "Skript əlavə et"
 
@@ -1182,7 +1327,7 @@ msgid "Add Macro"
 msgstr "Makro əlavə et"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:246
-#: rustconn/src/window/edit_group.rs:1418
+#: rustconn/src/window/edit_group.rs:1446
 msgid "Pattern Tester"
 msgstr "Nümunə sınağı"
 
@@ -1195,18 +1340,18 @@ msgid "Test text against patterns"
 msgstr "Mətni nümunələrə qarşı sına"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:257
-#: rustconn/src/window/edit_group.rs:1435
+#: rustconn/src/window/edit_group.rs:1463
 msgid "Test Input"
 msgstr "Sınaq girişi"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:262
-#: rustconn/src/window/edit_group.rs:1429
-#: rustconn/src/window/edit_group.rs:1450
+#: rustconn/src/window/edit_group.rs:1457
+#: rustconn/src/window/edit_group.rs:1478
 msgid "Enter text to test"
 msgstr "Sınamaq üçün mətn daxil edin"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:268
-#: rustconn/src/window/edit_group.rs:1439
+#: rustconn/src/window/edit_group.rs:1467
 msgid "Result"
 msgstr "Nəticə"
 
@@ -1274,7 +1419,7 @@ msgstr "məs., /path/to/script.sh və ya vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:440
 #: rustconn/src/dialogs/connection/automation_tab.rs:560
-#: rustconn/src/dialogs/connection/general_tab.rs:394
+#: rustconn/src/dialogs/connection/general_tab.rs:396
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2046
@@ -1340,7 +1485,7 @@ msgid "e.g., ChromaTerm for syntax highlighting"
 msgstr "məs., sintaksis vurğulaması üçün ChromaTerm"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:545
-#: rustconn/src/window/edit_group.rs:2096
+#: rustconn/src/window/edit_group.rs:2130
 msgid "Enable"
 msgstr "Aktivləşdir"
 
@@ -1363,43 +1508,43 @@ msgstr "Əmrə ötürüləcək boşluqla ayrılmış arqumentlər"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:622
 #: rustconn/src/dialogs/connection/automation_tab.rs:624
-#: rustconn/src/window/edit_group.rs:2731
-#: rustconn/src/window/edit_group.rs:2735
+#: rustconn/src/window/edit_group.rs:2765
+#: rustconn/src/window/edit_group.rs:2769
 msgid "Delete script from the library"
 msgstr "Skripti kitabxanadan sil"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:630
 #: rustconn/src/dialogs/connection/automation_tab.rs:632
-#: rustconn/src/window/edit_group.rs:2742
-#: rustconn/src/window/edit_group.rs:2746
+#: rustconn/src/window/edit_group.rs:2776
+#: rustconn/src/window/edit_group.rs:2780
 msgid "Remove from this list"
 msgstr "Bu siyahıdan çıxar"
 
-#: rustconn/src/dialogs/connection/builders.rs:360
+#: rustconn/src/dialogs/connection/builders.rs:362
 msgid "Connection name is required"
 msgstr "Bağlantı adı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:382
+#: rustconn/src/dialogs/connection/builders.rs:384
 msgid "Host is required"
 msgstr "Host tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:387
+#: rustconn/src/dialogs/connection/builders.rs:389
 msgid "Host cannot contain spaces"
 msgstr "Host boşluq ehtiva edə bilməz"
 
-#: rustconn/src/dialogs/connection/builders.rs:397
+#: rustconn/src/dialogs/connection/builders.rs:399
 msgid "Port must be greater than 0"
 msgstr "Port 0-dan böyük olmalıdır"
 
-#: rustconn/src/dialogs/connection/builders.rs:405
+#: rustconn/src/dialogs/connection/builders.rs:407
 msgid "Device path is required for serial connections"
 msgstr "Serial bağlantılar üçün cihaz yolu tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:424
+#: rustconn/src/dialogs/connection/builders.rs:426
 msgid "SSH key path is required for public key authentication"
 msgstr "Açıq açar autentifikasiyası üçün SSH açarının yolu tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:436
+#: rustconn/src/dialogs/connection/builders.rs:438
 msgid ""
 "Password source is 'None' but auth method is Password. Set source to Prompt "
 "or Vault."
@@ -1407,11 +1552,11 @@ msgstr ""
 "Parol mənbəyi 'Heç biri', lakin autentifikasiya üsulu Paroldur. Mənbəyi Sor "
 "və ya Anbar olaraq təyin edin."
 
-#: rustconn/src/dialogs/connection/builders.rs:446
+#: rustconn/src/dialogs/connection/builders.rs:448
 msgid "Pod name is required when Busybox mode is disabled"
 msgstr "Busybox rejimi deaktiv olduqda pod adı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:458
+#: rustconn/src/dialogs/connection/builders.rs:460
 msgid ""
 "The KDC address is not valid. Enter a host name, host:port, or a tcp://, "
 "udp://, http:// or https:// address."
@@ -1419,7 +1564,7 @@ msgstr ""
 "KDC ünvanı etibarlı deyil. Host adı, host:port və ya tcp://, udp://, http:// "
 "və ya https:// ünvanı daxil edin."
 
-#: rustconn/src/dialogs/connection/builders.rs:467
+#: rustconn/src/dialogs/connection/builders.rs:469
 msgid ""
 "The monitor numbers are not valid. Enter whole numbers separated by commas, "
 "for example 0,1."
@@ -1427,80 +1572,80 @@ msgstr ""
 "Monitor nömrələri etibarlı deyil. Vergüllə ayrılmış tam ədədlər daxil edin, "
 "məsələn 0,1."
 
-#: rustconn/src/dialogs/connection/builders.rs:476
+#: rustconn/src/dialogs/connection/builders.rs:478
 msgid "MAC address is required when WOL is enabled"
 msgstr "WOL aktiv olduqda MAC ünvanı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:481
+#: rustconn/src/dialogs/connection/builders.rs:483
 msgid "Invalid MAC address format. Use AA:BB:CC:DD:EE:FF or AA-BB-CC-DD-EE-FF"
 msgstr ""
 "Etibarsız MAC ünvan formatı. AA:BB:CC:DD:EE:FF və ya AA-BB-CC-DD-EE-FF "
 "istifadə edin"
 
-#: rustconn/src/dialogs/connection/builders.rs:507
+#: rustconn/src/dialogs/connection/builders.rs:509
 msgid "Both the Rijndael key and the HMAC key are required for fwknop SPA"
 msgstr "fwknop SPA üçün həm Rijndael açarı, həm də HMAC açarı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:518
+#: rustconn/src/dialogs/connection/builders.rs:520
 msgid "Enter the SOCKS5 proxy as host:port, with any login in its own fields"
 msgstr ""
 "SOCKS5 proksini host:port şəklində daxil edin, giriş məlumatlarını öz "
 "sahələrində yazın"
 
-#: rustconn/src/dialogs/connection/builders.rs:523
+#: rustconn/src/dialogs/connection/builders.rs:525
 msgid "Choose either an SSH tunnel or a SOCKS proxy, not both"
 msgstr "Ya SSH tuneli, ya da SOCKS proksi seçin, ikisini birlikdə yox"
 
-#: rustconn/src/dialogs/connection/builders.rs:531
+#: rustconn/src/dialogs/connection/builders.rs:533
 msgid "A SOCKS5 login needs a proxy, a username and a password variable"
 msgstr "SOCKS5 girişi üçün proksi, istifadəçi adı və parol dəyişəni lazımdır"
 
-#: rustconn/src/dialogs/connection/builders.rs:539
+#: rustconn/src/dialogs/connection/builders.rs:541
 msgid "Browser command is required when Custom mode is selected"
 msgstr "Fərdi rejim seçildikdə brauzer əmri tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:560
+#: rustconn/src/dialogs/connection/builders.rs:562
 msgid "AWS SSM target instance ID is required"
 msgstr "AWS SSM hədəf instansiya ID-si tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:565
+#: rustconn/src/dialogs/connection/builders.rs:567
 msgid "GCP instance name and zone are required"
 msgstr "GCP instansiya adı və zonası tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:574
+#: rustconn/src/dialogs/connection/builders.rs:576
 msgid ""
 "Azure Bastion resource ID, resource group, and bastion name are required"
 msgstr "Azure Bastion resurs ID-si, resurs qrupu və bastion adı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:580
+#: rustconn/src/dialogs/connection/builders.rs:582
 msgid "Azure VM name and resource group are required"
 msgstr "Azure VM adı və resurs qrupu tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:589
+#: rustconn/src/dialogs/connection/builders.rs:591
 msgid "OCI bastion OCID, target OCID, and target private IP are required"
 msgstr "OCI bastion OCID, hədəf OCID və hədəf özəl IP tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:595
+#: rustconn/src/dialogs/connection/builders.rs:597
 msgid "Cloudflare Access hostname is required"
 msgstr "Cloudflare Access host adı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:600
+#: rustconn/src/dialogs/connection/builders.rs:602
 msgid "Teleport host is required"
 msgstr "Teleport hostu tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:605
+#: rustconn/src/dialogs/connection/builders.rs:607
 msgid "Tailscale host is required"
 msgstr "Tailscale hostu tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:610
+#: rustconn/src/dialogs/connection/builders.rs:612
 msgid "Boundary target is required"
 msgstr "Boundary hədəfi tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:615
+#: rustconn/src/dialogs/connection/builders.rs:617
 msgid "Hoop.dev connection name is required"
 msgstr "Hoop.dev bağlantı adı tələb olunur"
 
-#: rustconn/src/dialogs/connection/builders.rs:621
+#: rustconn/src/dialogs/connection/builders.rs:623
 msgid "Command template is required for the Generic provider"
 msgstr "Generic provayderi üçün əmr şablonu tələb olunur"
 
@@ -1559,27 +1704,27 @@ msgstr "Bulud sinxronizasiyası ilə idarə olunur"
 msgid "Edit Connection (Synced)"
 msgstr "Bağlantını redaktə et (sinxronlaşdırılmış)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:80
+#: rustconn/src/dialogs/connection/dialog/build.rs:90
 #: rustconn/src/dialogs/template.rs:223
 msgid "Basic"
 msgstr "Əsas"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:414
+#: rustconn/src/dialogs/connection/dialog/build.rs:424
 msgid "Data"
 msgstr "Məlumat"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:424
+#: rustconn/src/dialogs/connection/dialog/build.rs:434
 #: rustconn/src/dialogs/settings/logging_tab.rs:27
 msgid "Logging"
 msgstr "Jurnal"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:434
-#: rustconn/src/i18n_markers.rs:34 rustconn/src/window/edit_group.rs:1187
-#: rustconn/src/window/edit_group.rs:1678
+#: rustconn/src/dialogs/connection/dialog/build.rs:444
+#: rustconn/src/i18n_markers.rs:34 rustconn/src/window/edit_group.rs:1215
+#: rustconn/src/window/edit_group.rs:1706
 msgid "Automation"
 msgstr "Avtomatlaşdırma"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:478
+#: rustconn/src/dialogs/connection/dialog/build.rs:488
 #: rustconn/src/dialogs/connection/kubernetes.rs:141
 #: rustconn/src/dialogs/connection/rdp.rs:1005
 #: rustconn/src/dialogs/connection/vnc.rs:390
@@ -1589,19 +1734,19 @@ msgstr "Avtomatlaşdırma"
 msgid "Advanced"
 msgstr "Qabaqcıl"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:494
+#: rustconn/src/dialogs/connection/dialog/build.rs:504
 msgid "No host set"
 msgstr "Host təyin edilməyib"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:495
+#: rustconn/src/dialogs/connection/dialog/build.rs:505
 msgid "Enter the host address first, then detect its MAC."
 msgstr "Əvvəlcə host ünvanını daxil edin, sonra MAC ünvanını aşkarlayın."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:513
+#: rustconn/src/dialogs/connection/dialog/build.rs:523
 msgid "MAC address may be temporary"
 msgstr "MAC ünvanı müvəqqəti ola bilər"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:515
+#: rustconn/src/dialogs/connection/dialog/build.rs:525
 msgid ""
 "This looks like a randomized (private) address, which changes periodically. "
 "Wake-on-LAN will stop working once it rotates — turn off the private address "
@@ -1611,11 +1756,11 @@ msgstr ""
 "Wake-on-LAN işləməyəcək — hədəf cihazda bu şəbəkə üçün özəl ünvanı söndürün "
 "və ya sonra yenidən oxuyun."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:523
+#: rustconn/src/dialogs/connection/dialog/build.rs:533
 msgid "MAC address not found"
 msgstr "MAC ünvanı tapılmadı"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:525
+#: rustconn/src/dialogs/connection/dialog/build.rs:535
 msgid ""
 "The host is not in this computer's ARP cache. It must be powered on and on "
 "the same local network. For a host beyond a router, read its MAC over an SSH "
@@ -1625,18 +1770,18 @@ msgstr ""
 "şəbəkədə olmalıdır. Marşrutlaşdırıcıdan kənardakı host üçün MAC ünvanını SSH "
 "sessiyası ilə oxuyun."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:590
-#: rustconn/src/dialogs/connection/dialog/populate.rs:487
-#: rustconn/src/dialogs/connection/general_tab.rs:439
+#: rustconn/src/dialogs/connection/dialog/build.rs:600
+#: rustconn/src/dialogs/connection/dialog/populate.rs:490
+#: rustconn/src/dialogs/connection/general_tab.rs:445
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Kök)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:592
-#: rustconn/src/dialogs/connection/dialog/build.rs:594
-#: rustconn/src/dialogs/connection/dialog/build.rs:598
-#: rustconn/src/dialogs/connection/dialog/build.rs:603
-#: rustconn/src/dialogs/connection/dialog/build.rs:605
+#: rustconn/src/dialogs/connection/dialog/build.rs:602
+#: rustconn/src/dialogs/connection/dialog/build.rs:604
+#: rustconn/src/dialogs/connection/dialog/build.rs:608
+#: rustconn/src/dialogs/connection/dialog/build.rs:613
+#: rustconn/src/dialogs/connection/dialog/build.rs:615
 #: rustconn/src/dialogs/connection/rdp.rs:834
 #: rustconn/src/dialogs/connection/spice.rs:336
 #: rustconn/src/dialogs/connection/ssh.rs:668
@@ -1651,50 +1796,50 @@ msgstr "(Kök)"
 msgid "(None)"
 msgstr "(Yoxdur)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:903
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1228
+#: rustconn/src/dialogs/connection/dialog/build.rs:915
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1231
 #: rustconn/src/dialogs/connection/ssh.rs:689
 #: rustconn/src/dialogs/template.rs:758
 msgid "Jump host for tunneling (-J)"
 msgstr "Tunelləşdirmə üçün jump host (-J)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1251
+#: rustconn/src/dialogs/connection/dialog/build.rs:1263
 msgid "Username Loaded"
 msgstr "İstifadəçi adı yükləndi"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1252
+#: rustconn/src/dialogs/connection/dialog/build.rs:1264
 msgid "Username loaded from group"
 msgstr "İstifadəçi adı qrupdan yükləndi"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1258
+#: rustconn/src/dialogs/connection/dialog/build.rs:1270
 msgid "No Username"
 msgstr "İstifadəçi adı yoxdur"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1259
+#: rustconn/src/dialogs/connection/dialog/build.rs:1271
 msgid "Group has no username defined"
 msgstr "Qrupda istifadəçi adı təyin edilməyib"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1285
+#: rustconn/src/dialogs/connection/dialog/build.rs:1297
 msgid "Domain Loaded"
 msgstr "Domen yükləndi"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1286
+#: rustconn/src/dialogs/connection/dialog/build.rs:1298
 msgid "Domain loaded from group"
 msgstr "Domen qrupdan yükləndi"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1292
+#: rustconn/src/dialogs/connection/dialog/build.rs:1304
 msgid "No Domain"
 msgstr "Domen yoxdur"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1293
+#: rustconn/src/dialogs/connection/dialog/build.rs:1305
 msgid "Group has no domain defined"
 msgstr "Qrupda domen təyin edilməyib"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1321
+#: rustconn/src/dialogs/connection/dialog/build.rs:1333
 msgid "Zero Trust Connection Test"
 msgstr "Zero Trust bağlantı sınağı"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1322
+#: rustconn/src/dialogs/connection/dialog/build.rs:1334
 msgid ""
 "Zero Trust connections require provider-specific authentication.\n"
 "\n"
@@ -1710,40 +1855,40 @@ msgstr ""
 "2. Bağlantını başlatmaq üçün Qoşul düyməsindən istifadə edin\n"
 "3. Autentifikasiyanı provayder CLI-ı həll edəcək"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1330
-#: rustconn/src/dialogs/connection/dialog/build.rs:1505
-#: rustconn/src/dialogs/connection/dialog/build.rs:1510
+#: rustconn/src/dialogs/connection/dialog/build.rs:1342
+#: rustconn/src/dialogs/connection/dialog/build.rs:1517
+#: rustconn/src/dialogs/connection/dialog/build.rs:1522
 msgid "Connection Test Failed"
 msgstr "Bağlantı sınağı uğursuz oldu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1331
+#: rustconn/src/dialogs/connection/dialog/build.rs:1343
 msgid "Fill in the required fields (name and host)"
 msgstr "Tələb olunan sahələri doldurun (ad və host)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1373
-#: rustconn/src/dialogs/connection/dialog/build.rs:1556
+#: rustconn/src/dialogs/connection/dialog/build.rs:1385
+#: rustconn/src/dialogs/connection/dialog/build.rs:1568
 msgid "Testing…"
 msgstr "Sınanılır…"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1477
-#: rustconn/src/dialogs/connection/general_tab.rs:390
+#: rustconn/src/dialogs/connection/dialog/build.rs:1489
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 msgid "Test"
 msgstr "Yoxla"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1484
+#: rustconn/src/dialogs/connection/dialog/build.rs:1496
 msgid "Connection Test Successful"
 msgstr "Bağlantı sınağı uğurlu oldu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1486
+#: rustconn/src/dialogs/connection/dialog/build.rs:1498
 msgid "Connection successful. Latency: {} ms"
 msgstr "Bağlantı uğurludur. Gecikmə: {} ms"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1495
+#: rustconn/src/dialogs/connection/dialog/build.rs:1507
 #: rustconn/src/dialogs/export.rs:770
 msgid "Skipped"
 msgstr "Keçildi"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1503
+#: rustconn/src/dialogs/connection/dialog/build.rs:1515
 msgid ""
 "The test failed without a specific error. Check the host address and port, "
 "then try again."
@@ -1751,52 +1896,52 @@ msgstr ""
 "Sınaq konkret xəta olmadan uğursuz oldu. Host ünvanını və portu yoxlayıb "
 "yenidən cəhd edin."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1511
+#: rustconn/src/dialogs/connection/dialog/build.rs:1523
 msgid "Test timed out"
 msgstr "Sınaq vaxt aşımına uğradı"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1529
-#: rustconn/src/dialogs/connection/dialog/build.rs:1539
-#: rustconn/src/dialogs/connection/dialog/build.rs:1548
-#: rustconn/src/dialogs/connection/dialog/build.rs:1609
-#: rustconn/src/dialogs/connection/dialog/build.rs:1614
+#: rustconn/src/dialogs/connection/dialog/build.rs:1541
+#: rustconn/src/dialogs/connection/dialog/build.rs:1551
+#: rustconn/src/dialogs/connection/dialog/build.rs:1560
+#: rustconn/src/dialogs/connection/dialog/build.rs:1621
+#: rustconn/src/dialogs/connection/dialog/build.rs:1626
 msgid "Script Test Failed"
 msgstr "Skript sınağı uğursuz oldu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1530
+#: rustconn/src/dialogs/connection/dialog/build.rs:1542
 msgid "Script command is empty"
 msgstr "Skript əmri boşdur"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1540
+#: rustconn/src/dialogs/connection/dialog/build.rs:1552
 msgid "Script command is empty after parsing"
 msgstr "Skript əmri təhlildən sonra boşdur"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1549
+#: rustconn/src/dialogs/connection/dialog/build.rs:1561
 msgid "Failed to parse command"
 msgstr "Əmri təhlil etmək mümkün olmadı"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1579
+#: rustconn/src/dialogs/connection/dialog/build.rs:1591
 msgid "Test Script"
 msgstr "Skripti sına"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1586
+#: rustconn/src/dialogs/connection/dialog/build.rs:1598
 msgid "(empty output)"
 msgstr "(çıxış boşdur)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1592
+#: rustconn/src/dialogs/connection/dialog/build.rs:1604
 msgid "Script Test Successful"
 msgstr "Skript sınağı uğurlu oldu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1593
+#: rustconn/src/dialogs/connection/dialog/build.rs:1605
 #: rustconn/src/dialogs/export.rs:322
 msgid "Output"
 msgstr "Çıxış"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1600
+#: rustconn/src/dialogs/connection/dialog/build.rs:1612
 msgid "Command failed"
 msgstr "Əmr uğursuz oldu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1615
+#: rustconn/src/dialogs/connection/dialog/build.rs:1627
 msgid "Script timed out after 30 seconds"
 msgstr "Skript 30 saniyədən sonra vaxt aşımına uğradı"
 
@@ -1812,7 +1957,7 @@ msgid "Test Connection"
 msgstr "Bağlantını yoxla"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:267
-#: rustconn/src/dialogs/connection/general_tab.rs:149
+#: rustconn/src/dialogs/connection/general_tab.rs:151
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:72
 #: rustconn/src/dialogs/export.rs:401 rustconn/src/dialogs/template.rs:234
 #: rustconn/src/dialogs/template.rs:591 rustconn/src/split_view/bridge.rs:2070
@@ -1832,7 +1977,7 @@ msgid "https://example.com"
 msgstr "https://example.com"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:430
-#: rustconn/src/dialogs/connection/general_tab.rs:168
+#: rustconn/src/dialogs/connection/general_tab.rs:170
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:75
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:111
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:785
@@ -1845,76 +1990,76 @@ msgid "Host"
 msgstr "Host"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:433
-#: rustconn/src/dialogs/connection/general_tab.rs:161
+#: rustconn/src/dialogs/connection/general_tab.rs:163
 #: rustconn/src/dialogs/template.rs:1929
 msgid "hostname or IP"
 msgstr "host adı və ya IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:184
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:522
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:255
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:592
 msgid "Cannot Load Password"
 msgstr "Parolu yükləmək mümkün deyil"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:185
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:584
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:256
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:679
 msgid "Enter a connection name or host first."
 msgstr "Əvvəlcə bağlantı adı və ya host daxil edin."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:401
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:493
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:501
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:471
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:563
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:571
 msgid "Password Not Found"
 msgstr "Parol tapılmadı"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:402
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:494
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:502
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:472
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:564
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:572
 msgid "No password found in vault for this connection."
 msgstr "Bu bağlantı üçün anbarda parol tapılmadı."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:411
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:509
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:481
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:579
 msgid "Failed to Load Password"
 msgstr "Parolu yükləmək mümkün olmadı"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:412
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:510
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:482
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
 msgid "Could not load password from vault."
 msgstr "Anbardan parolu yükləmək mümkün olmadı."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:423
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:748
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:493
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:843
 msgid "Vault Not Configured"
 msgstr "Anbar konfiqurasiya edilməyib"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:424
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:749
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:494
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:844
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Tənzimləmələr → Sirlər bölməsində sirr backend-i konfiqurasiya edin."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:523
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:593
 msgid "Password loading is only available for Vault source."
 msgstr "Parolun yüklənməsi yalnız Anbar mənbəyi üçün mövcuddur."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:564
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:659
 msgid "Test Not Available"
 msgstr "Sınaq mövcud deyil"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:565
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:660
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr "Etimadnamə sınağı yalnız Parol mənbəyi Anbar olduqda mövcuddur."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:583
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:678
 msgid "Cannot Test"
 msgstr "Sınamaq mümkün deyil"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:712
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:779
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:807
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:874
 msgid "Credential Test Passed"
 msgstr "Etimadnamə sınağı keçdi"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:714
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:781
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:876
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -1922,15 +2067,15 @@ msgstr ""
 "Anbarda parol tapıldı.\n"
 "Axtarış açarı: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:722
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:733
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:799
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:810
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:817
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:828
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:883
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:894
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:905
 msgid "Credential Test Failed"
 msgstr "Etimadnamə sınağı uğursuz oldu"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:724
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:819
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -1938,7 +2083,7 @@ msgstr ""
 "Anbarda parol tapılmadı.\n"
 "Axtarış açarı: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:735
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:830
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -1946,7 +2091,7 @@ msgstr ""
 "Anbar xətası. KeePass konfiqurasiyanızı yoxlayın.\n"
 "Axtarış açarı: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:790
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:885
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -1954,7 +2099,7 @@ msgstr ""
 "Giriş tapıldı, lakin parol ehtiva etmir.\n"
 "Axtarış açarı: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:801
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:896
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -1962,7 +2107,7 @@ msgstr ""
 "Anbarda giriş tapılmadı.\n"
 "Axtarış açarı: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:812
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:907
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -1971,7 +2116,7 @@ msgstr ""
 "Axtarış açarı: {}"
 
 #: rustconn/src/dialogs/connection/dialog/populate.rs:45
-#: rustconn/src/window/edit_group.rs:791 rustconn/src/window/key_setup.rs:389
+#: rustconn/src/window/edit_group.rs:819 rustconn/src/window/key_setup.rs:389
 msgid "Select SSH Key"
 msgstr "SSH açarı seç"
 
@@ -1979,67 +2124,67 @@ msgstr "SSH açarı seç"
 msgid "Edit Connection"
 msgstr "Bağlantını redaktə et"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:235
+#: rustconn/src/dialogs/connection/dialog/populate.rs:238
 #: rustconn/src/dialogs/connection/winrm.rs:58
 msgid "Tunnel WinRM through an SSH connection"
 msgstr "WinRM-i SSH bağlantısı üzərindən tunelləyin"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:391
+#: rustconn/src/dialogs/connection/dialog/populate.rs:394
 msgid "Rijndael Key (in vault)"
 msgstr "Rijndael açarı (anbarda)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:397
+#: rustconn/src/dialogs/connection/dialog/populate.rs:400
 msgid "HMAC Key (in vault)"
 msgstr "HMAC açarı (anbarda)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1077
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1080
 #: rustconn/src/dialogs/connection/ssh.rs:682
-#: rustconn/src/window/edit_group.rs:873
+#: rustconn/src/window/edit_group.rs:901
 msgid "Connect via another SSH connection"
 msgstr "Başqa SSH bağlantısı vasitəsilə qoşul"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1189
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1260
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1192
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1263
 msgid "Inherited: {}"
 msgstr "Miras alınıb: {}"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1193
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1197
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1196
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1200
 msgid "Inherited from parent group"
 msgstr "Valideyn qrupdan miras alınıb"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1202
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1205
 #: rustconn/src/dialogs/connection/ssh.rs:418
 msgid "Default tries ~/.ssh/id_rsa, id_ed25519, id_ecdsa automatically"
 msgstr "Standart olaraq ~/.ssh/id_rsa, id_ed25519, id_ecdsa avtomatik sınanır"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1268
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1285
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1271
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1288
 msgid "Direct — an inherited jump host is ignored"
 msgstr "Birbaşa — miras alınan jump host nəzərə alınmır"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1514
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1517
 #: rustconn/src/dialogs/connection/rdp.rs:848
 msgid "Tunnel RDP through an SSH connection"
 msgstr "RDP-ni SSH bağlantısı vasitəsilə tunellə"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1584
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1587
 #: rustconn/src/dialogs/connection/vnc.rs:427
 msgid "Tunnel VNC through an SSH connection"
 msgstr "VNC-ni SSH bağlantısı vasitəsilə tunellə"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1650
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1653
 #: rustconn/src/dialogs/connection/spice.rs:351
 msgid "Tunnel SPICE through an SSH connection"
 msgstr "SPICE-i SSH bağlantısı vasitəsilə tunellə"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1908
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1911
 msgid ""
 "Set to this connection itself, which is ignored — pick another jump host"
 msgstr ""
 "Bu bağlantının özünə təyin edilib, nəzərə alınmır — başqa jump host seçin"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1911
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
 msgid ""
 "Saved jump host no longer exists and is skipped when connecting — pick "
 "another"
@@ -2100,52 +2245,52 @@ msgid "Protected value (masked)"
 msgstr "Qorunan dəyər (maskalanmış)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:275
-#: rustconn/src/window/edit_group.rs:2250
+#: rustconn/src/window/edit_group.rs:2284
 msgid "Move up (higher priority)"
 msgstr "Yuxarı köçür (daha yüksək prioritet)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:277
-#: rustconn/src/window/edit_group.rs:2252
+#: rustconn/src/window/edit_group.rs:2286
 msgid "Move rule up"
 msgstr "Qaydanı yuxarı köçür"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:281
-#: rustconn/src/window/edit_group.rs:2256
+#: rustconn/src/window/edit_group.rs:2290
 msgid "Move down (lower priority)"
 msgstr "Aşağı köçür (daha aşağı prioritet)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:284
-#: rustconn/src/window/edit_group.rs:2258
+#: rustconn/src/window/edit_group.rs:2292
 msgid "Move rule down"
 msgstr "Qaydanı aşağı köçür"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:299
-#: rustconn/src/window/edit_group.rs:2273
+#: rustconn/src/window/edit_group.rs:2307
 msgid "Pattern:"
 msgstr "Nümunə:"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:305
-#: rustconn/src/window/edit_group.rs:2279
+#: rustconn/src/window/edit_group.rs:2313
 msgid "Regex pattern (e.g., password:\\s*$)"
 msgstr "Regex nümunəsi (məs., password:\\s*$)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:306
-#: rustconn/src/window/edit_group.rs:2280
+#: rustconn/src/window/edit_group.rs:2314
 msgid "Regular expression to match against terminal output"
 msgstr "Terminal çıxışına uyğunlaşdırılacaq requlyar ifadə"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:315
-#: rustconn/src/window/edit_group.rs:2289
+#: rustconn/src/window/edit_group.rs:2323
 msgid "Response:"
 msgstr "Cavab:"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:321
-#: rustconn/src/window/edit_group.rs:2295
+#: rustconn/src/window/edit_group.rs:2329
 msgid "Text to send (e.g., ${password}\\n)"
 msgstr "Göndəriləcək mətn (məs., ${password}\\n)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:323
-#: rustconn/src/window/edit_group.rs:2297
+#: rustconn/src/window/edit_group.rs:2331
 msgid ""
 "Response to send when pattern matches. Use ${password}, ${username}, or $"
 "{VAR_NAME} for variables."
@@ -2154,78 +2299,78 @@ msgstr ""
 "{username} və ya ${VAR_NAME} istifadə edin."
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:331
-#: rustconn/src/window/edit_group.rs:2305
+#: rustconn/src/window/edit_group.rs:2339
 msgid "Insert a variable placeholder"
 msgstr "Dəyişən yer tutucusu əlavə et"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:334
-#: rustconn/src/window/edit_group.rs:2307
+#: rustconn/src/window/edit_group.rs:2341
 msgid "Insert variable"
 msgstr "Dəyişən əlavə et"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:345
-#: rustconn/src/window/edit_group.rs:2319
+#: rustconn/src/window/edit_group.rs:2353
 msgid "Built-in"
 msgstr "Daxili"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:352
-#: rustconn/src/window/edit_group.rs:2326
+#: rustconn/src/window/edit_group.rs:2360
 msgid "Connection password"
 msgstr "Bağlantı parolu"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:353
-#: rustconn/src/window/edit_group.rs:2327
+#: rustconn/src/window/edit_group.rs:2361
 msgid "Connection username"
 msgstr "Bağlantı istifadəçi adı"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:354
-#: rustconn/src/window/edit_group.rs:2328
+#: rustconn/src/window/edit_group.rs:2362
 msgid "Connection host"
 msgstr "Bağlantı hostu"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:355
-#: rustconn/src/window/edit_group.rs:2329
+#: rustconn/src/window/edit_group.rs:2363
 msgid "Connection port"
 msgstr "Bağlantı portu"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:383
 #: rustconn/src/dialogs/password_generator.rs:225
-#: rustconn/src/window/edit_group.rs:2359
+#: rustconn/src/window/edit_group.rs:2393
 msgid "Special"
 msgstr "Xüsusi"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:393
-#: rustconn/src/window/edit_group.rs:2369
+#: rustconn/src/window/edit_group.rs:2403
 msgid "Newline (Enter key)"
 msgstr "Sətir keçidi (Enter düyməsi)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:424
-#: rustconn/src/window/edit_group.rs:2400
+#: rustconn/src/window/edit_group.rs:2434
 msgid "Priority:"
 msgstr "Prioritet:"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:433
-#: rustconn/src/window/edit_group.rs:2409
+#: rustconn/src/window/edit_group.rs:2443
 msgid "Higher priority rules are checked first"
 msgstr "Daha yüksək prioritetli qaydalar əvvəl yoxlanılır"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:437
-#: rustconn/src/window/edit_group.rs:2413
+#: rustconn/src/window/edit_group.rs:2447
 msgid "Timeout:"
 msgstr "Fasilə:"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:446
-#: rustconn/src/window/edit_group.rs:2422
+#: rustconn/src/window/edit_group.rs:2456
 msgid "Timeout in milliseconds (0 = no timeout)"
 msgstr "Millisaniyə ilə fasilə (0 = fasilə yoxdur)"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:455
-#: rustconn/src/window/edit_group.rs:2430
+#: rustconn/src/window/edit_group.rs:2464
 msgid "One-shot"
 msgstr "Bir dəfəlik"
 
 #: rustconn/src/dialogs/connection/dialog/rows.rs:457
-#: rustconn/src/window/edit_group.rs:2432
+#: rustconn/src/window/edit_group.rs:2466
 msgid "Fire only once, then remove the rule"
 msgstr "Yalnız bir dəfə işlə, sonra qaydanı sil"
 
@@ -2352,43 +2497,43 @@ msgstr "İstəyə bağlı təsvir"
 msgid "(Inherited from global - override value below)"
 msgstr "(Qlobaldan miras alınıb - dəyəri aşağıda üstələyin)"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:918
+#: rustconn/src/dialogs/connection/dialog/save.rs:921
 msgid "Discard Changes?"
 msgstr "Dəyişikliklər rədd edilsin?"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:919
+#: rustconn/src/dialogs/connection/dialog/save.rs:922
 msgid "Your changes to this connection will be lost."
 msgstr "Bu bağlantıdakı dəyişikliklər itəcək."
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:921
+#: rustconn/src/dialogs/connection/dialog/save.rs:924
 msgid "Keep Editing"
 msgstr "Redaktəni davam et"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:922
+#: rustconn/src/dialogs/connection/dialog/save.rs:925
 #: rustconn/src/window/network_tools/remote_edit.rs:250
 msgid "Discard"
 msgstr "Rədd et"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:98
-#: rustconn/src/window/edit_group.rs:1634
+#: rustconn/src/dialogs/connection/general_tab.rs:100
+#: rustconn/src/window/edit_group.rs:1662
 msgid "Identity"
 msgstr "Kimlik"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:102
+#: rustconn/src/dialogs/connection/general_tab.rs:104
 msgid "Connection name"
 msgstr "Bağlantı adı"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:114
+#: rustconn/src/dialogs/connection/general_tab.rs:116
 msgid "Emoji or icon name"
 msgstr "Emoji və ya ikon adı"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:120
+#: rustconn/src/dialogs/connection/general_tab.rs:122
 #: rustconn/src/window/connection_dialogs.rs:431
 #: rustconn/src/window/edit_group.rs:123
 msgid "Enter an emoji (e.g. 🇺🇦) or GTK icon name (e.g. starred-symbolic)"
 msgstr "Emoji (məs. 🇺🇦) və ya GTK ikon adı (məs. starred-symbolic) daxil edin"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:123
+#: rustconn/src/dialogs/connection/general_tab.rs:125
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:151
 #: rustconn/src/dialogs/smart_folder.rs:124
 #: rustconn/src/dialogs/template.rs:579
@@ -2397,17 +2542,17 @@ msgstr "Emoji (məs. 🇺🇦) və ya GTK ikon adı (məs. starred-symbolic) dax
 msgid "Icon"
 msgstr "İkon"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:124
+#: rustconn/src/dialogs/connection/general_tab.rs:126
 msgid "Optional"
 msgstr "İstəyə bağlı"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:135
+#: rustconn/src/dialogs/connection/general_tab.rs:137
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:222
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:650
 msgid "Zero Trust"
 msgstr "Zero Trust"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:157
+#: rustconn/src/dialogs/connection/general_tab.rs:159
 #: rustconn/src/dialogs/connection/rdp.rs:831
 #: rustconn/src/dialogs/connection/spice.rs:299
 #: rustconn/src/dialogs/connection/ssh.rs:659
@@ -2422,58 +2567,58 @@ msgstr "Zero Trust"
 msgid "Connection"
 msgstr "Bağlantı"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:180
+#: rustconn/src/dialogs/connection/general_tab.rs:182
 msgid "SSH, Well-Known"
 msgstr "SSH, Well-Known"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:187
+#: rustconn/src/dialogs/connection/general_tab.rs:189
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:78
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:116
 #: rustconn/src/dialogs/export.rs:395 rustconn/src/dialogs/template.rs:617
 #: rustconn/src/dialogs/wol.rs:93 rustconn/src/window/copy_field_actions.rs:187
 #: rustconn/src/window/edit_dialogs.rs:909
-#: rustconn/src/window/network_tools/tftp.rs:123
-#: rustconn/src/window/network_tools/tftp.rs:126
+#: rustconn/src/window/network_tools/tftp.rs:124
+#: rustconn/src/window/network_tools/tftp.rs:127
 msgid "Port"
 msgstr "Port"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:197
+#: rustconn/src/dialogs/connection/general_tab.rs:199
 msgid "Inherit from group or global"
 msgstr "Qrupdan və ya qlobaldan miras al"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:198
+#: rustconn/src/dialogs/connection/general_tab.rs:200
 msgid "Direct"
 msgstr "Birbaşa"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:201
+#: rustconn/src/dialogs/connection/general_tab.rs:203
 msgid "Network Mode"
 msgstr "Şəbəkə rejimi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:203
+#: rustconn/src/dialogs/connection/general_tab.rs:205
 msgid "Direct ignores a jump host inherited from a group or globally"
 msgstr "Birbaşa qrupdan və ya qlobaldan miras alınan jump hostu nəzərə almır"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:212
-#: rustconn/src/window/edit_group.rs:987
+#: rustconn/src/dialogs/connection/general_tab.rs:214
+#: rustconn/src/window/edit_group.rs:1015
 msgid "Offer as Jump Host"
 msgstr "Keçid hostu kimi təklif et"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:214
+#: rustconn/src/dialogs/connection/general_tab.rs:216
 msgid "List this connection when choosing a jump host for other connections"
 msgstr "Digər bağlantılar üçün keçid hostu seçərkən bu bağlantını göstər"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:235
+#: rustconn/src/dialogs/connection/general_tab.rs:237
 #: rustconn/src/dialogs/connection/ssh.rs:380
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:390
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2390
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2422
 #: rustconn/src/dialogs/template.rs:685
 msgid "Authentication"
 msgstr "Autentifikasiya"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:242
-#: rustconn/src/dialogs/connection/general_tab.rs:263
+#: rustconn/src/dialogs/connection/general_tab.rs:244
+#: rustconn/src/dialogs/connection/general_tab.rs:265
 #: rustconn/src/dialogs/connection/web.rs:150
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:124
 #: rustconn/src/dialogs/export.rs:407 rustconn/src/dialogs/template.rs:624
@@ -2485,177 +2630,177 @@ msgstr "Autentifikasiya"
 msgid "Username"
 msgstr "İstifadəçi adı"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:244
+#: rustconn/src/dialogs/connection/general_tab.rs:246
 msgid "(default: {})"
 msgstr "(standart: {})"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:256
-#: rustconn/src/dialogs/connection/general_tab.rs:279
+#: rustconn/src/dialogs/connection/general_tab.rs:258
+#: rustconn/src/dialogs/connection/general_tab.rs:281
 msgid "Load from selected group"
 msgstr "Seçilmiş qrupdan yüklə"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:261
+#: rustconn/src/dialogs/connection/general_tab.rs:263
 msgid "Load username from selected group"
 msgstr "İstifadəçi adını seçilmiş qrupdan yüklə"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:270
+#: rustconn/src/dialogs/connection/general_tab.rs:272
 msgid "Optional (e.g., WORKGROUP)"
 msgstr "İstəyə bağlı (məs., WORKGROUP)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:284
+#: rustconn/src/dialogs/connection/general_tab.rs:286
 msgid "Load domain from selected group"
 msgstr "Domeni seçilmiş qrupdan yüklə"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:287
+#: rustconn/src/dialogs/connection/general_tab.rs:289
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:132
 #: rustconn/src/dialogs/template.rs:628
 #: rustconn/src/window/connection_dialogs.rs:732
-#: rustconn/src/window/edit_group.rs:573
+#: rustconn/src/window/edit_group.rs:589
 msgid "Domain"
 msgstr "Domen"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:288
+#: rustconn/src/dialogs/connection/general_tab.rs:290
 msgid "Windows authentication"
 msgstr "Windows autentifikasiyası"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:296
+#: rustconn/src/dialogs/connection/general_tab.rs:298
 #: rustconn/src/window/connection_dialogs.rs:505
 #: rustconn/src/window/edit_group.rs:257
 msgid "Prompt"
 msgstr "Sor"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:297
+#: rustconn/src/dialogs/connection/general_tab.rs:299
 #: rustconn/src/window/connection_dialogs.rs:506
 #: rustconn/src/window/edit_group.rs:258
 msgid "Vault"
 msgstr "Anbar"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:298
-#: rustconn/src/dialogs/connection/general_tab.rs:369
+#: rustconn/src/dialogs/connection/general_tab.rs:300
+#: rustconn/src/dialogs/connection/general_tab.rs:371
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259 rustconn/src/window/edit_group.rs:331
 msgid "Variable"
 msgstr "Dəyişən"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:299
+#: rustconn/src/dialogs/connection/general_tab.rs:301
 #: rustconn/src/window/connection_dialogs.rs:508
-#: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:985
+#: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:1013
 msgid "Inherit"
 msgstr "Miras al"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:300
+#: rustconn/src/dialogs/connection/general_tab.rs:302
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:439
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:276
 #: rustconn/src/window/connection_dialogs.rs:509
-#: rustconn/src/window/edit_group.rs:261 rustconn/src/window/edit_group.rs:725
+#: rustconn/src/window/edit_group.rs:261 rustconn/src/window/edit_group.rs:753
 msgid "None"
 msgstr "Heç biri"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:301
-#: rustconn/src/dialogs/script.rs:240 rustconn/src/window/edit_group.rs:1115
+#: rustconn/src/dialogs/connection/general_tab.rs:303
+#: rustconn/src/dialogs/script.rs:240 rustconn/src/window/edit_group.rs:1143
 #: rustconn/src/window/remote_script.rs:644
 msgid "Script"
 msgstr "Skript"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:311
+#: rustconn/src/dialogs/connection/general_tab.rs:313
 msgid "Password Source"
 msgstr "Parol mənbəyi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:318
+#: rustconn/src/dialogs/connection/general_tab.rs:320
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:549
 #: rustconn/src/window/edit_group.rs:308
 msgid "Value"
 msgstr "Dəyər"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:325
-#: rustconn/src/dialogs/connection/general_tab.rs:329
+#: rustconn/src/dialogs/connection/general_tab.rs:327
+#: rustconn/src/dialogs/connection/general_tab.rs:331
 msgid "Load credentials from vault"
 msgstr "Etimadnamələri anbardan yüklə"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:333
-#: rustconn/src/dialogs/connection/general_tab.rs:337
+#: rustconn/src/dialogs/connection/general_tab.rs:335
+#: rustconn/src/dialogs/connection/general_tab.rs:339
 msgid "Test credential resolution"
 msgstr "Etimadnamə həllini sına"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:359
-#: rustconn/src/dialogs/connection/general_tab.rs:364
+#: rustconn/src/dialogs/connection/general_tab.rs:361
+#: rustconn/src/dialogs/connection/general_tab.rs:366
 #: rustconn/src/window/edit_group.rs:322 rustconn/src/window/edit_group.rs:327
 msgid "Manage global variables"
 msgstr "Qlobal dəyişənləri idarə et"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:370
+#: rustconn/src/dialogs/connection/general_tab.rs:372
 #: rustconn/src/window/edit_group.rs:332
 msgid "Create secret variables in Tools → Variables"
 msgstr "Alətlər → Dəyişənlər bölməsində gizli dəyişənlər yaradın"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:385
+#: rustconn/src/dialogs/connection/general_tab.rs:387
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "məs. vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:391
+#: rustconn/src/dialogs/connection/general_tab.rs:393
 msgid "Test the script command"
 msgstr "Skript əmrini sına"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:411
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2330
-#: rustconn/src/window/edit_group.rs:589
+#: rustconn/src/dialogs/connection/general_tab.rs:413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2362
+#: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "KeePass verilənlər bazası"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:413
-#: rustconn/src/window/edit_group.rs:585
+#: rustconn/src/dialogs/connection/general_tab.rs:415
+#: rustconn/src/window/edit_group.rs:601
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
 msgstr ""
 "Əhatə edən qrupun verilənlər bazasını və ya qlobal olanı istifadə etmək üçün "
 "boş buraxın."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:424
+#: rustconn/src/dialogs/connection/general_tab.rs:430
 msgid "Organization"
 msgstr "Təşkilat"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:428
+#: rustconn/src/dialogs/connection/general_tab.rs:434
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "tag1, tag2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:435
+#: rustconn/src/dialogs/connection/general_tab.rs:441
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:632
 msgid "Tags"
 msgstr "Etiketlər"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:447
+#: rustconn/src/dialogs/connection/general_tab.rs:453
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Qrup"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:468
+#: rustconn/src/dialogs/connection/general_tab.rs:474
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:739
-#: rustconn/src/window/edit_group.rs:1601
+#: rustconn/src/window/edit_group.rs:1629
 msgid "Description"
 msgstr "Təsvir"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:566
+#: rustconn/src/dialogs/connection/general_tab.rs:573
 msgid "Well-Known"
 msgstr "Well-Known"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:568
+#: rustconn/src/dialogs/connection/general_tab.rs:575
 msgid "Registered"
 msgstr "Qeydiyyatdan keçmiş"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:570
-#: rustconn/src/window/edit_group.rs:1669
+#: rustconn/src/dialogs/connection/general_tab.rs:577
+#: rustconn/src/window/edit_group.rs:1697
 msgid "Dynamic"
 msgstr "Dinamik"
 
 #: rustconn/src/dialogs/connection/kubernetes.rs:50
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:197
-#: rustconn/src/sidebar/mod.rs:1050
+#: rustconn/src/sidebar/mod.rs:1049
 msgid "Kubernetes"
 msgstr "Kubernetes"
 
@@ -3402,7 +3547,7 @@ msgstr "Bağlantı istifadəçi adından fərqlidirsə"
 #: rustconn/src/dialogs/tunnel_builder/step_connection.rs:102
 #: rustconn/src/dialogs/tunnel_builder/step_connection.rs:119
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:90
-#: rustconn/src/window/edit_group.rs:857 rustconn/src/window/edit_group.rs:872
+#: rustconn/src/window/edit_group.rs:885 rustconn/src/window/edit_group.rs:900
 msgid "Jump Host"
 msgstr "Keçid hostu"
 
@@ -3434,17 +3579,6 @@ msgstr "Paylaşılan qovluq yoxdur"
 #: rustconn/src/dialogs/connection/spice.rs:262
 msgid "Add"
 msgstr "Əlavə et"
-
-#: rustconn/src/dialogs/connection/rdp.rs:899
-#: rustconn/src/dialogs/connection/spice.rs:266
-#: rustconn/src/dialogs/flatpak_components.rs:119
-#: rustconn/src/dialogs/flatpak_components.rs:366
-#: rustconn/src/dialogs/flatpak_components.rs:402
-#: rustconn/src/dialogs/flatpak_components.rs:594
-#: rustconn/src/dialogs/settings/clients_tab.rs:430
-#: rustconn/src/dialogs/widgets.rs:411
-msgid "Remove"
-msgstr "Çıxar"
 
 #: rustconn/src/dialogs/connection/rdp.rs:932
 msgid "RemoteApp"
@@ -3991,20 +4125,20 @@ msgstr "Hər sətirdə bir regex; boş = daxili nümunələr"
 #: rustconn/src/window/connection_dialogs.rs:519
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:925
-#: rustconn/src/window/edit_group.rs:278 rustconn/src/window/edit_group.rs:726
-#: rustconn/src/window/edit_group.rs:749 rustconn/src/window/mc_launch.rs:619
+#: rustconn/src/window/edit_group.rs:278 rustconn/src/window/edit_group.rs:754
+#: rustconn/src/window/edit_group.rs:777 rustconn/src/window/mc_launch.rs:619
 msgid "Password"
 msgstr "Parol"
 
 #: rustconn/src/dialogs/connection/ssh.rs:386
-#: rustconn/src/dialogs/template.rs:691 rustconn/src/window/edit_group.rs:727
-#: rustconn/src/window/edit_group.rs:750
+#: rustconn/src/dialogs/template.rs:691 rustconn/src/window/edit_group.rs:755
+#: rustconn/src/window/edit_group.rs:778
 msgid "Public Key"
 msgstr "Açıq açar"
 
 #: rustconn/src/dialogs/connection/ssh.rs:387
-#: rustconn/src/dialogs/template.rs:692 rustconn/src/window/edit_group.rs:729
-#: rustconn/src/window/edit_group.rs:752
+#: rustconn/src/dialogs/template.rs:692 rustconn/src/window/edit_group.rs:757
+#: rustconn/src/window/edit_group.rs:780
 msgid "Keyboard Interactive"
 msgstr "Klaviatura ilə qarşılıqlı"
 
@@ -4032,21 +4166,15 @@ msgstr "Üsul"
 msgid "How to authenticate with the server"
 msgstr "Serverlə necə autentifikasiya olunmalı"
 
-#: rustconn/src/dialogs/connection/ssh.rs:405
-#: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
-#: rustconn/src/dialogs/template.rs:712
-msgid "Default"
-msgstr "Standart"
-
 #: rustconn/src/dialogs/connection/ssh.rs:406
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:777
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:801
 #: rustconn/src/dialogs/template.rs:712
 msgid "File"
 msgstr "Fayl"
 
 #: rustconn/src/dialogs/connection/ssh.rs:407
-#: rustconn/src/dialogs/template.rs:712 rustconn/src/window/edit_group.rs:728
-#: rustconn/src/window/edit_group.rs:751
+#: rustconn/src/dialogs/template.rs:712 rustconn/src/window/edit_group.rs:756
+#: rustconn/src/window/edit_group.rs:779
 msgid "Agent"
 msgstr "Agent"
 
@@ -4065,8 +4193,8 @@ msgid "Path to SSH key"
 msgstr "SSH açarının yolu"
 
 #: rustconn/src/dialogs/connection/ssh.rs:432
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2448
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2451
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2480
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2483
 msgid "Browse for key file"
 msgstr "Açar faylını seç"
 
@@ -4078,7 +4206,7 @@ msgstr "SSH açar faylını seç"
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:124
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
 #: rustconn/src/dialogs/key_setup.rs:515 rustconn/src/dialogs/key_setup.rs:539
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2461
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2493
 #: rustconn/src/dialogs/template.rs:736
 msgid "Key File"
 msgstr "Açar faylı"
@@ -4282,7 +4410,7 @@ msgid "Key=Value, comma-separated (-o flags)"
 msgstr "Key=Value, vergüllə ayrılmış (-o bayraqları)"
 
 #: rustconn/src/dialogs/connection/ssh.rs:889
-#: rustconn/src/window/edit_group.rs:925
+#: rustconn/src/window/edit_group.rs:953
 msgid "SSH Agent Socket"
 msgstr "SSH agent soketi"
 
@@ -5146,22 +5274,6 @@ msgstr "Köçürüləcək qeydlər"
 msgid "Portable file passphrase"
 msgstr "Portativ faylın keçid ifadəsi"
 
-#: rustconn/src/dialogs/credential_transfer.rs:142
-#: rustconn/src/dialogs/credential_transfer.rs:458
-#: rustconn/src/dialogs/install_client.rs:283
-#: rustconn/src/dialogs/install_client.rs:293
-#: rustconn/src/dialogs/shortcuts.rs:208 rustconn/src/dialogs/widgets.rs:1145
-#: rustconn/src/embedded_session_toolbar.rs:309
-#: rustconn/src/embedded_session_toolbar.rs:785
-#: rustconn/src/embedded_session_toolbar.rs:1253
-#: rustconn/src/embedded_session_toolbar.rs:1266
-#: rustconn/src/embedded_session_toolbar.rs:1276 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:343 rustconn/src/terminal/tab_menu.rs:1566
-#: rustconn/src/terminal/tab_menu_hosted.rs:180
-#: rustconn/src/window/connection_details.rs:151
-msgid "Copy"
-msgstr "Kopyala"
-
 #: rustconn/src/dialogs/credential_transfer.rs:152
 #: rustconn/src/dialogs/key_setup.rs:628
 #: rustconn/src/dialogs/network_scan.rs:268 rustconn/src/dialogs/script.rs:266
@@ -5251,7 +5363,7 @@ msgstr ""
 "daxil edin."
 
 #: rustconn/src/dialogs/credential_transfer.rs:607
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2289
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2321
 msgid "Cannot open the portable file: {}"
 msgstr "Portativ fayl açıla bilmir: {}"
 
@@ -5609,7 +5721,7 @@ msgstr ""
 "yoxlayın."
 
 #: rustconn/src/dialogs/flatpak_components.rs:75
-#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:344
+#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:348
 msgid "Components"
 msgstr "Komponentlər"
 
@@ -5733,7 +5845,7 @@ msgid "Not available for download"
 msgstr "Yükləmə üçün mövcud deyil"
 
 #: rustconn/src/dialogs/flatpak_components.rs:455
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:998
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1023
 msgid "Version"
 msgstr "Versiya"
 
@@ -5803,8 +5915,8 @@ msgstr "Bütün bağlantı tarixçəsi qeydləri birdəfəlik silinəcək."
 
 #: rustconn/src/dialogs/history.rs:200
 #: rustconn/src/embedded_web/navigation.rs:531
-#: rustconn/src/terminal/playback.rs:255 rustconn/src/window/edit_group.rs:706
-#: rustconn/src/window/edit_group.rs:1223
+#: rustconn/src/terminal/playback.rs:255 rustconn/src/window/edit_group.rs:734
+#: rustconn/src/window/edit_group.rs:1251
 msgid "Clear"
 msgstr "Təmizlə"
 
@@ -6300,9 +6412,9 @@ msgstr "RustConn yerli faylını seç"
 
 #: rustconn/src/dialogs/import/sources.rs:680
 #: rustconn/src/dialogs/settings/cloud_sync_tab.rs:38
-#: rustconn/src/window/edit_group.rs:1013
-#: rustconn/src/window/edit_group.rs:1064
-#: rustconn/src/window/edit_group.rs:1653
+#: rustconn/src/window/edit_group.rs:1041
+#: rustconn/src/window/edit_group.rs:1092
+#: rustconn/src/window/edit_group.rs:1681
 msgid "Cloud Sync"
 msgstr "Bulud sinxronizasiyası"
 
@@ -6465,7 +6577,7 @@ msgstr ""
 "Parol yalnız bu sessiya üçün yaddaşda saxlanılacaq."
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:80
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2404
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2436
 msgid "Database password"
 msgstr "Verilənlər bazası parolu"
 
@@ -6485,7 +6597,7 @@ msgstr "Yoxlanılır…"
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:188
 #: rustconn/src/dialogs/portable_unlock.rs:166
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2916
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2966
 msgid "Verification failed"
 msgstr "Yoxlama uğursuz oldu"
 
@@ -6800,7 +6912,7 @@ msgid "No keys found. Choose a key file."
 msgstr "Açar tapılmadı. Açar faylı seçin."
 
 #: rustconn/src/dialogs/key_setup.rs:546 rustconn/src/dialogs/key_setup.rs:548
-#: rustconn/src/window/edit_group.rs:771 rustconn/src/window/edit_group.rs:773
+#: rustconn/src/window/edit_group.rs:799 rustconn/src/window/edit_group.rs:801
 msgid "Select SSH key file"
 msgstr "SSH açar faylını seç"
 
@@ -6829,7 +6941,7 @@ msgid "Keep Current Settings"
 msgstr "Cari tənzimləmələri saxla"
 
 #: rustconn/src/dialogs/key_setup.rs:609
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1023
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1048
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:72
 msgid "Status"
 msgstr "Vəziyyət"
@@ -6923,18 +7035,18 @@ msgstr "SSH açarının kilidini aç"
 
 #: rustconn/src/dialogs/key_unlock.rs:56
 #: rustconn/src/dialogs/portable_unlock.rs:75
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1922
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2182
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1954
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2214
 msgid "Passphrase"
 msgstr "Parol ifadəsi"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1193
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1218
 msgid "Unlock"
 msgstr "Kilidi aç"
 
 #: rustconn/src/dialogs/key_unlock.rs:148
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1238
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1266
 msgid "Unlocking…"
 msgstr "Kilid açılır…"
 
@@ -7338,7 +7450,7 @@ msgstr ""
 "Orijinallar saxlanılır, ona görə fikrinizi dəyişsəniz heç nə itirilmir."
 
 #: rustconn/src/dialogs/portable_migration.rs:59
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2193
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2225
 msgid "Copy Credentials"
 msgstr "Etimad məlumatlarını kopyala"
 
@@ -7429,7 +7541,7 @@ msgid "Could not change the passphrase. The file was not modified."
 msgstr "Parol ifadəsi dəyişdirilə bilmədi. Fayl dəyişdirilmədi."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:284
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:949
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:973
 msgid ""
 "A passphrase this short can be guessed quickly. This file is meant to be "
 "copied to your other computers, so the passphrase is the only thing "
@@ -7440,7 +7552,7 @@ msgstr ""
 "ifadəsidir."
 
 #: rustconn/src/dialogs/portable_passphrase_change.rs:288
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:953
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:977
 msgid ""
 "This passphrase would not take long to guess. Several unrelated words make a "
 "much stronger one, and are easier to remember than symbols."
@@ -7636,7 +7748,7 @@ msgstr "İdxal uğursuz oldu"
 #: rustconn/src/window/connection_dialogs.rs:939
 #: rustconn/src/window/edit_dialogs.rs:434
 #: rustconn/src/window/edit_dialogs.rs:538
-#: rustconn/src/window/edit_group.rs:2019 rustconn/src/window/workspaces.rs:375
+#: rustconn/src/window/edit_group.rs:2052 rustconn/src/window/workspaces.rs:375
 #: rustconn/src/window/workspaces.rs:390
 msgid "Error"
 msgstr "Xəta"
@@ -7884,9 +7996,9 @@ msgstr "Klient aşkarlanmasını yenilə"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:346
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:87
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:773
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1017
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2889
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:797
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1042
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2939
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:68
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:210
 msgid "Checking…"
@@ -7979,14 +8091,14 @@ msgstr "Daxili {} istifadə olunur (xarici tapılmadı)"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:606
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:86
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1737
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2612
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3068
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3077
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3085
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3102
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3109
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3115
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1769
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2647
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3118
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3127
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3135
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3152
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3159
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3165
 msgid "Not installed"
 msgstr "Quraşdırılmayıb"
 
@@ -8029,7 +8141,7 @@ msgid "Choose sync directory"
 msgstr "Sinxronizasiya qovluğunu seçin"
 
 #: rustconn/src/dialogs/settings/cloud_sync_tab.rs:69
-#: rustconn/src/window/edit_group.rs:2163
+#: rustconn/src/window/edit_group.rs:2197
 msgid "Select Sync Directory"
 msgstr "Sinxronizasiya qovluğunu seç"
 
@@ -8392,11 +8504,11 @@ msgstr "Parol ifadəsi dəyişdirildi. Yenidən şifrələnmiş parollar: {}"
 msgid "Failed to start"
 msgstr "Başlamaq mümkün olmadı"
 
-#: rustconn/src/dialogs/settings/mod.rs:1826
+#: rustconn/src/dialogs/settings/mod.rs:1827
 msgid "Passphrase was not saved"
 msgstr "Parol ifadəsi saxlanılmadı"
 
-#: rustconn/src/dialogs/settings/mod.rs:1828
+#: rustconn/src/dialogs/settings/mod.rs:1829
 msgid ""
 "The passphrase for the portable file was not confirmed, so it was not saved. "
 "Everything else you changed was. Open Secrets again and type the passphrase "
@@ -8406,11 +8518,11 @@ msgstr ""
 "Dəyişdirdiyiniz hər şey saxlanıldı. Sirlər bölməsini yenidən açın və parol "
 "ifadəsini hər iki sahəyə yazın."
 
-#: rustconn/src/dialogs/settings/mod.rs:2062
+#: rustconn/src/dialogs/settings/mod.rs:2063
 msgid "Untitled rule"
 msgstr "Adsız qayda"
 
-#: rustconn/src/dialogs/settings/mod.rs:2142
+#: rustconn/src/dialogs/settings/mod.rs:2143
 msgid ""
 "Regular expression, for example (?i)\\bINFO\\b. Set the colour in the fields "
 "below."
@@ -8563,8 +8675,8 @@ msgid "Ready"
 msgstr "Hazır"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:199
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:358
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:404
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:382
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:428
 msgid "No keyring service responding"
 msgstr "Heç bir keyring xidməti cavab vermir"
 
@@ -8597,31 +8709,31 @@ msgid "Cannot determine store directory"
 msgstr "Anbar qovluğunu müəyyən etmək mümkün deyil"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:680
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:900
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:907
 msgid "Signed in: {}"
 msgstr "Daxil olunub: {}"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:681
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:902
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:909
 msgid "Signed in"
 msgstr "Daxil olunub"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:685
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:907
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:911
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:914
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:918
 msgid "Not signed in"
 msgstr "Daxil olunmayıb"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:686
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:788
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:914
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:937
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:921
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:944
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:199
 msgid "Error checking status"
 msgstr "Vəziyyəti yoxlayarkən xəta"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:783
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1314
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1346
 msgid "Unlocked"
 msgstr "Kilidi açılıb"
 
@@ -8630,7 +8742,7 @@ msgid "Locked"
 msgstr "Kilidlənib"
 
 #: rustconn/src/dialogs/settings/secrets_tab/detection.rs:785
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1323
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1355
 msgid "Not logged in"
 msgstr "Daxil olunmayıb"
 
@@ -8638,125 +8750,125 @@ msgstr "Daxil olunmayıb"
 msgid "Status: {}"
 msgstr "Vəziyyət: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:909
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:916
 msgid "Session expired"
 msgstr "Sessiyanın müddəti bitib"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:926
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3472
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:933
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3524
 msgid "Configured"
 msgstr "Konfiqurasiya edilib"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:930
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:934
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:937
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:941
 #: rustconn/src/embedded_vnc/ui.rs:345
 msgid "Not configured"
 msgstr "Konfiqurasiya edilməyib"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:932
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:939
 msgid "Authentication failed"
 msgstr "Doğrulama uğursuz oldu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:331
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:355
 msgid "Don't save"
 msgstr "Yadda saxlamayın"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:332
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:356
 msgid "Encrypted file (machine-specific)"
 msgstr "Şifrələnmiş fayl (kompüterə xas)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:333
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:357
 msgid "System keyring (recommended)"
 msgstr "Sistem keyring-i (tövsiyə olunur)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:337
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:361
 msgid "How to persist the credential between sessions"
 msgstr "Kimlik məlumatının sessiyalar arasında necə saxlanılacağı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:505
 msgid "This Mac's login keychain, unlocked with your session"
 msgstr "Bu Mac-in giriş keychain-i, sessiyanızla birlikdə açılır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:487
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:511
 msgid "This computer's login keyring, unlocked with your session"
 msgstr "Bu kompüterin giriş keyring-i, sessiyanızla birlikdə açılır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:494
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:518
 msgid "A KeePass database, through the KeePassXC application"
 msgstr "KeePassXC tətbiqi vasitəsilə KeePass verilənlər bazası"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:500
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:524
 msgid "Your Bitwarden vault, through the bw command line tool"
 msgstr "bw əmr sətri aləti vasitəsilə Bitwarden anbarınız"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:505
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:529
 msgid "Your 1Password vault, through the op command line tool"
 msgstr "op əmr sətri aləti vasitəsilə 1Password anbarınız"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:510
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:534
 msgid "Your Passbolt server, through the passbolt command line tool"
 msgstr "passbolt əmr sətri aləti vasitəsilə Passbolt serveriniz"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:515
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:539
 msgid "The pass password store, encrypted with your GPG key"
 msgstr "GPG açarınızla şifrələnmiş pass parol anbarı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:553
 #: rustconn/src/window/credentials.rs:412
 msgid "Encrypted file"
 msgstr "Şifrələnmiş fayl"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:530
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:554
 msgid "A file on this computer, encrypted with a key tied to this machine"
 msgstr "Bu kompüterdəki fayl, bu maşına bağlı açarla şifrələnib"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:534
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:558
 #: rustconn/src/window/credentials.rs:416
 msgid "Portable encrypted file"
 msgstr "Daşınan şifrələnmiş fayl"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:536
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:560
 msgid ""
 "A file encrypted with a passphrase you choose, so it opens on your other "
 "computers"
 msgstr ""
 "Seçdiyiniz parolla şifrələnmiş fayl, beləliklə digər kompüterlərinizdə açılır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:542
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:566
 msgid "Your Proton Pass vault, through the pass-cli command line tool"
 msgstr "pass-cli əmr sətri aləti vasitəsilə Proton Pass anbarınız"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:708
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:732
 msgid "Not created yet"
 msgstr "Hələ yaradılmayıb"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:709
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:733
 msgid "Ready, no passwords yet"
 msgstr "Hazır, hələ parol yoxdur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:715
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:739
 msgid "Passwords stored: {}"
 msgstr "Saxlanılan parollar: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:718
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:742
 msgid "Cannot read the file: {}"
 msgstr "Faylı oxumaq mümkün deyil: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:719
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:743
 msgid "Could not check the file"
 msgstr "Faylı yoxlamaq mümkün olmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:746
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:770
 msgid "Enter the passphrase that will protect the portable file"
 msgstr "Daşınan faylı qoruyacaq parolu daxil edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:750
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2015
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:774
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2047
 msgid "The two passphrases do not match"
 msgstr "İki parol uyğun gəlmir"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:754
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2030
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:778
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2062
 msgid ""
 "Repeat the passphrase to confirm it. A new file cannot be recovered if the "
 "passphrase is wrong."
@@ -8764,27 +8876,27 @@ msgstr ""
 "Təsdiqləmək üçün parolu təkrarlayın. Parol səhv olarsa, yeni fayl bərpa "
 "edilə bilməz."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:961
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:986
 msgid "Secrets"
 msgstr "Sirlər"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:967
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:992
 msgid "Secret Backend"
 msgstr "Sirr backend-i"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:968
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:993
 msgid "Choose how passwords are stored"
 msgstr "Parolların necə saxlanacağını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:982
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1007
 msgid "Backend"
 msgstr "Backend"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1044
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1069
 msgid "Also read from the encrypted file"
 msgstr "Şifrələnmiş fayldan da oxu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1046
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1071
 msgid ""
 "Look for passwords in this computer's encrypted file too, so ones saved "
 "before you switched backend still resolve"
@@ -8792,15 +8904,15 @@ msgstr ""
 "Parolları bu kompüterin şifrələnmiş faylında da axtar ki, backend-i "
 "dəyişməzdən əvvəl saxlanılanlar hələ də tapılsın"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1061
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1086
 msgid "Copy Passwords…"
 msgstr "Parolları köçür…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1065
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1090
 msgid "Move between stores"
 msgstr "Anbarlar arasında köçürmə"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1067
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1092
 msgid ""
 "Copy the passwords you already have from one store into another, for example "
 "into the portable file"
@@ -8808,122 +8920,122 @@ msgstr ""
 "Artıq mövcud olan parolları bir anbardan digərinə, məsələn daşınan fayla "
 "köçürün"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1110
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1129
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1379
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1497
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1634
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1702
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1135
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1154
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1411
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1666
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1734
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2650
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:188
 msgid "Detecting…"
 msgstr "Aşkarlanır…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1115
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1140
 msgid "Bitwarden"
 msgstr "Bitwarden"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1116
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1141
 msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden CLI inteqrasiyasını konfiqurasiya edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1122
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1147
 msgid "Master Password"
 msgstr "Əsas parol"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1123
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1148
 msgid "Required to unlock vault"
 msgstr "Anbarın kilidini açmaq üçün tələb olunur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1139
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1164
 msgid "Save master password"
 msgstr "Əsas parolu saxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1149
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1174
 msgid "Use API key authentication"
 msgstr "API açarı ilə doğrulamadan istifadə et"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1151
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1176
 msgid "For automation or 2FA methods not supported by CLI (FIDO2, Duo)"
 msgstr ""
 "Avtomatlaşdırma və ya CLI tərəfindən dəstəklənməyən 2FA üsulları üçün "
 "(FIDO2, Duo)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1158
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1183
 msgid "client_id"
 msgstr "client_id"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1163
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1188
 msgid "Client ID"
 msgstr "Client ID"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1165
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1190
 msgid "From Bitwarden web vault → Settings → Security → Keys"
 msgstr "Bitwarden veb anbarından → Settings → Security → Keys"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1174
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1199
 msgid "Client Secret"
 msgstr "Client Secret"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1175
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1200
 msgid "Keep this secret safe"
 msgstr "Bu sirri təhlükəsiz saxlayın"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1196
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1221
 msgid "Unlock Bitwarden vault"
 msgstr "Bitwarden anbarının kilidini aç"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1208
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1233
 msgid "Vault Status"
 msgstr "Anbar vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1209
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1234
 msgid "Login with 'bw login' in terminal first"
 msgstr "Əvvəlcə terminalda 'bw login' ilə daxil olun"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1230
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1300
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1258
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1332
 msgid "Enter password"
 msgstr "Parolu daxil edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1321
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1353
 msgid "Invalid password"
 msgstr "Yanlış parol"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1325
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1357
 msgid "Unlock failed"
 msgstr "Kilidin açılması alınmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1339
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1453
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1581
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1675
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1760
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2373
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1371
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1485
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1613
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1707
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1792
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2405
 msgid "Read-only mode"
 msgstr "Yalnız oxunma rejimi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1340
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1454
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1582
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1676
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1761
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2374
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1372
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1614
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1793
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2406
 msgid "Block writes to this vault; only read secrets"
 msgstr "Bu anbara yazmanı blokla; yalnız sirləri oxu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1345
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1459
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1587
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1681
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2379
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1377
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1619
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1713
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2411
 msgid "Search from vault root"
 msgstr "Anbar kökündən axtar"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1347
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1461
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1589
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2381
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1379
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1493
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1621
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2413
 msgid ""
 "Look up secrets anywhere in the vault, not just the RustConn folder. The "
 "first entry with a matching name is used"
@@ -8931,11 +9043,11 @@ msgstr ""
 "Sirləri yalnız RustConn qovluğunda deyil, anbarın hər yerində axtar. Adı "
 "uyğun gələn ilk giriş istifadə olunur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1353
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1385
 msgid "Keep the CLI running (faster)"
 msgstr "CLI-ni işlək saxla (daha sürətli)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1355
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1387
 msgid ""
 "Keep one Bitwarden CLI process running for the session instead of starting "
 "one per lookup. Much faster, but the unlocked vault stays in the CLI's "
@@ -8945,176 +9057,176 @@ msgstr ""
 "prosesini işlək saxla. Daha sürətlidir, lakin kilidi açılmış anbar açıq "
 "olduğu müddətdə CLI-nin yaddaşında qalır. Köhnə CLI-də avtomatik geri qayıdır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1364
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1396
 msgid "1Password"
 msgstr "1Password"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1365
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1397
 msgid "Configure 1Password CLI integration"
 msgstr "1Password CLI inteqrasiyasını konfiqurasiya edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1370
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1402
 msgid "Service Account Token"
 msgstr "Xidmət hesabı tokeni"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1372
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1404
 msgid "For headless/automated access (OP_SERVICE_ACCOUNT_TOKEN)"
 msgstr "Başsız/avtomatlaşdırılmış giriş üçün (OP_SERVICE_ACCOUNT_TOKEN)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1389
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1421
 msgid "Save token"
 msgstr "Tokeni saxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1396
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1709
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1428
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1741
 msgid "Sign In"
 msgstr "Daxil ol"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1399
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1431
 msgid "Sign in to 1Password (opens terminal)"
 msgstr "1Password-a daxil ol (terminal açılır)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1411
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1723
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1443
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1755
 msgid "Account Status"
 msgstr "Hesab vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1445
 msgid "Sign in with 'op signin' in terminal or use biometric unlock"
 msgstr ""
 "Terminalda 'op signin' ilə daxil olun və ya biometrik açmadan istifadə edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1425
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1457
 msgid "Opening terminal…"
 msgstr "Terminal açılır…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1438
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1751
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1783
 msgid "Check terminal"
 msgstr "Terminalı yoxlayın"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1444
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1753
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1785
 msgid "No terminal found"
 msgstr "Terminal tapılmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1502
 msgid "Passbolt"
 msgstr "Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1471
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1503
 msgid "Configure Passbolt CLI integration"
 msgstr "Passbolt CLI inteqrasiyasını konfiqurasiya edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1513
 msgid "Server URL"
 msgstr "Server URL-i"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1482
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1514
 msgid "Passbolt web vault address"
 msgstr "Passbolt veb anbar ünvanı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1490
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
 msgid "GPG Passphrase"
 msgstr "GPG parolu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
 msgid "Required to decrypt credentials from Passbolt"
 msgstr "Passbolt-dan kimlik məlumatlarının şifrəsini açmaq üçün tələb olunur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1506
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2074
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1538
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2106
 msgid "Save passphrase"
 msgstr "Parolu saxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1513
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1545
 msgid "Open Vault"
 msgstr "Anbarı aç"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1516
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1548
 msgid "Open Passbolt web vault in browser"
 msgstr "Passbolt veb anbarını brauzerdə aç"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1528
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1560
 msgid "Server Status"
 msgstr "Server vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1561
 msgid "Configure with 'passbolt configure' in terminal"
 msgstr "Terminalda 'passbolt configure' ilə konfiqurasiya edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1563
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1595
 msgid "Failed to open browser"
 msgstr "Brauzeri açmaq alınmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1572
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1604
 msgid "Enter server URL or run 'passbolt configure'"
 msgstr "Server URL-ni daxil edin və ya 'passbolt configure' icra edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1598
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1630
 msgid "Pass"
 msgstr "Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1599
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1631
 msgid "Configure Pass (passwordstore.org) integration"
 msgstr "Pass (passwordstore.org) inteqrasiyasını konfiqurasiya edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1604
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1636
 msgid "~/.password-store"
 msgstr "~/.password-store"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1612
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1644
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1647
 msgid "Choose password store directory"
 msgstr "Parol anbarı qovluğunu seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1626
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1658
 msgid "Store Directory"
 msgstr "Anbar qovluğu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1627
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1659
 msgid "Location of password-store (leave empty for default)"
 msgstr "password-store-un yerləşdiyi yer (standart üçün boş buraxın)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1641
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1673
 msgid "Initialization Status"
 msgstr "İşə salınma vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1642
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1674
 msgid "Run 'pass init &lt;gpg-id&gt;' to initialize"
 msgstr "İşə salmaq üçün 'pass init &lt;gpg-id&gt;' icra edin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1653
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1685
 msgid "Select Password Store Directory"
 msgstr "Parol anbarı qovluğunu seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1683
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1715
 msgid "Look up secrets anywhere in the vault, not just the RustConn folder"
 msgstr "Sirləri yalnız RustConn qovluğunda deyil, anbarın hər yerində axtar"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1695
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1727
 msgid "Proton Pass"
 msgstr "Proton Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1697
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1729
 msgid ""
 "Credentials are kept in a vault named RustConn, created on the first save"
 msgstr ""
 "Kimlik məlumatları RustConn adlı anbarda saxlanılır, ilk saxlamada yaradılır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1711
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1743
 msgid "Sign in to Proton Pass (opens terminal)"
 msgstr "Proton Pass-a daxil ol (terminal açılır)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1724
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1756
 msgid "Sign in with 'pass-cli login' in a terminal"
 msgstr "Terminalda 'pass-cli login' ilə daxil olun"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1766
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1798
 msgid "Search all vaults"
 msgstr "Bütün anbarlarda axtar"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1768
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1800
 msgid ""
 "Look up secrets in every vault, not just RustConn. The first entry with a "
 "matching name is used"
@@ -9122,11 +9234,11 @@ msgstr ""
 "Sirləri yalnız RustConn-da deyil, bütün anbarlarda axtar. Adı uyğun gələn "
 "ilk giriş istifadə olunur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1782
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1814
 msgid "Encrypted File"
 msgstr "Şifrələnmiş fayl"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1784
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1816
 msgid ""
 "Credentials in a file on this computer. The key is derived from this "
 "machine, so the file cannot be opened anywhere else — and cannot be "
@@ -9135,16 +9247,16 @@ msgstr ""
 "Bu kompüterdəki faylda kimlik məlumatları. Açar bu maşından törədilir, buna "
 "görə fayl başqa yerdə açıla bilməz — və maşın itirilsə, bərpa edilə bilməz."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1790
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1822
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1874
 msgid "File path"
 msgstr "Fayl yolu"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1810
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
 msgid "Portable Encrypted File"
 msgstr "Daşınan şifrələnmiş fayl"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1812
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1844
 msgid ""
 "Credentials in a file encrypted with a passphrase you choose. Put it in a "
 "folder your cloud client syncs and the same file opens on your other "
@@ -9156,15 +9268,15 @@ msgstr ""
 "kompüterlərinizdə açılacaq. Parolu bərpa etməyin heç bir yolu yoxdur, buna "
 "görə iki dəfə soruşulur."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1829
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1861
 msgid "Browse"
 msgstr "Gözdən keçir"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1833
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1865
 msgid "Browse for portable credential file"
 msgstr "Daşınan kimlik məlumat faylını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1843
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1875
 msgid ""
 "Name a file inside a folder your cloud client syncs. Leave empty for the "
 "default location."
@@ -9172,23 +9284,23 @@ msgstr ""
 "Bulud müştərinizin sinxronlaşdırdığı qovluqda fayl adlandırın. Standart yer "
 "üçün boş buraxın."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1894
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1926
 msgid "Select Portable Credential File"
 msgstr "Daşınan kimlik məlumat faylını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1927
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1959
 msgid "Confirm passphrase"
 msgstr "Parolu təsdiqləyin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2090
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2122
 msgid "Create File"
 msgstr "Fayl yarat"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2095
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2127
 msgid "Set up the file"
 msgstr "Faylı quraşdır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2097
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2129
 msgid ""
 "Create the file now, or check that your passphrase opens one that is already "
 "there"
@@ -9196,129 +9308,129 @@ msgstr ""
 "Faylı indi yaradın və ya parolunuzun artıq mövcud olan faylı açdığını "
 "yoxlayın"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2129
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2161
 msgid "Setting up the file…"
 msgstr "Fayl quraşdırılır…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2145
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2177
 msgid "Created {}"
 msgstr "Yaradıldı: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2149
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2181
 msgid "That file is already there and your passphrase opens it"
 msgstr "Həmin fayl artıq mövcuddur və parolunuz onu açır"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2154
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2286
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2186
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2318
 msgid ""
 "That passphrase does not open the existing portable file. Enter the "
 "passphrase the file was created with."
 msgstr ""
 "Bu parol mövcud daşınan faylı açmır. Faylın yaradıldığı parolu daxil edin."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2159
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2191
 msgid "Cannot set up the file: {}"
 msgstr "Faylı quraşdırmaq mümkün deyil: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2162
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2194
 msgid "Could not set up the file"
 msgstr "Faylı quraşdırmaq mümkün olmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2177
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2209
 msgid "Change Passphrase…"
 msgstr "Parolu dəyiş…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2184
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2216
 msgid ""
 "Choose a new passphrase and encrypt every password in the file again under it"
 msgstr "Yeni parol seçin və fayldakı bütün parolları onunla yenidən şifrələyin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2227
 msgid ""
 "Copy passwords from the machine-bound encrypted file into this portable file"
 msgstr "Parolları maşına bağlı şifrələnmiş fayldan bu daşınan fayla köçürün"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2201
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2233
 msgid "Existing passwords"
 msgstr "Mövcud parollar"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2203
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2235
 msgid "Re-encrypt credentials from the machine-bound file with your passphrase"
 msgstr ""
 "Maşına bağlı fayldakı kimlik məlumatlarını parolunuzla yenidən şifrələyin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2249
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2281
 msgid "No stored passwords to copy"
 msgstr "Köçürüləcək saxlanılan parol yoxdur"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2267
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2299
 msgid "Checking the passphrase…"
 msgstr "Parol yoxlanılır…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2292
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2324
 msgid "Could not check the passphrase"
 msgstr "Parolu yoxlamaq mümkün olmadı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2332
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2364
 msgid ""
 "Configure KDBX file integration (works with KeePassXC, GNOME Secrets, etc.)"
 msgstr ""
 "KDBX fayl inteqrasiyasını konfiqurasiya edin (KeePassXC, GNOME Secrets və s. "
 "ilə işləyir)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2337
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2369
 msgid "KDBX Integration"
 msgstr "KDBX inteqrasiyası"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2338
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2370
 msgid "Enable direct database access"
 msgstr "Birbaşa verilənlər bazası girişini aktivləşdirin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2344
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2376
 msgid "Select .kdbx file"
 msgstr ".kdbx faylı seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2351
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2383
 msgid "Browse for database file"
 msgstr "Verilənlər bazası faylını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2354
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2386
 msgid "Browse for KeePass database file"
 msgstr "KeePass verilənlər bazası faylını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2365
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2397
 msgid "Database File"
 msgstr "Verilənlər bazası faylı"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2391
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2423
 msgid "Database unlock methods"
 msgstr "Verilənlər bazasının açılma üsulları"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2396
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2428
 msgid "Use password"
 msgstr "Paroldan istifadə et"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2411
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2443
 msgid "Not connected"
 msgstr "Qoşulmayıb"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2427
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2459
 msgid "Save password"
 msgstr "Parolu saxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2435
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2467
 msgid "Use key file"
 msgstr "Açar faylından istifadə et"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2441
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2473
 msgid "Select .keyx or .key file"
 msgstr ".keyx və ya .key faylı seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2502
 msgid "YubiKey slot (Challenge-Response)"
 msgstr "YubiKey slotu (Challenge-Response)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2473
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2505
 msgid ""
 "YubiKey Challenge-Response slot for unlocking, as slot or slot:serial (e.g. "
 "2 or 2:12345678). Touch the key when it blinks."
@@ -9326,66 +9438,66 @@ msgstr ""
 "Kilidi açmaq üçün YubiKey Challenge-Response slotu, slot və ya slot:serial "
 "kimi (məs. 2 və ya 2:12345678). Açar yanıb-sönəndə ona toxunun."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2513
 msgid "KDBX Status"
 msgstr "KDBX vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2518
 msgid "Check"
 msgstr "Yoxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2488
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2520
 msgid "Test database connection"
 msgstr "Verilənlər bazası bağlantısını yoxla"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2532
 msgid "Connection Status"
 msgstr "Bağlantı vəziyyəti"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2700
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3640
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2744
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3701
 msgid "Token loaded from keyring"
 msgstr "Token keyring-dən yükləndi"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2763
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2813
 #: rustconn/src/dialogs/widgets.rs:1086 rustconn/src/dialogs/widgets.rs:1091
 #: rustconn/src/dialogs/widgets.rs:1103
 msgid "Select KeePass Database"
 msgstr "KeePass verilənlər bazasını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2769
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2819
 #: rustconn/src/dialogs/widgets.rs:1099
 msgid "KeePass Database (*.kdbx)"
 msgstr "KeePass verilənlər bazası (*.kdbx)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2797
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2847
 msgid "Select Key File"
 msgstr "Açar faylını seçin"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2804
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2854
 msgid "Key Files (*.keyx, *.key)"
 msgstr "Açar faylları (*.keyx, *.key)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2808
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2858
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:638
 msgid "All Files"
 msgstr "Bütün fayllar"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2845
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2895
 msgid "No database selected"
 msgstr "Verilənlər bazası seçilməyib"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2887
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2937
 msgid "Checking… touch your YubiKey when it blinks"
 msgstr "Yoxlanılır… YubiKey yanıb-sönəndə ona toxunun"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2910
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2960
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
-#: rustconn/src/sidebar/view.rs:892
+#: rustconn/src/sidebar/view.rs:891
 msgid "Connected"
 msgstr "Qoşulub"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3474
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3526
 msgid "Database path required"
 msgstr "Verilənlər bazası yolu tələb olunur"
 
@@ -9831,7 +9943,8 @@ msgstr "Təkər PageUp/PageDown göndərir"
 
 #: rustconn/src/dialogs/settings/terminal_tab.rs:497
 msgid "On full-screen programs, send page keys instead of arrow keys"
-msgstr "Tam ekran proqramlarda ox düymələri əvəzinə səhifə düymələri göndərilsin"
+msgstr ""
+"Tam ekran proqramlarda ox düymələri əvəzinə səhifə düymələri göndərilsin"
 
 #: rustconn/src/dialogs/settings/terminal_tab.rs:504
 msgid "Confirm multi-line paste"
@@ -10450,7 +10563,7 @@ msgid "View"
 msgstr "Görünüş"
 
 #: rustconn/src/dialogs/shortcuts.rs:181 rustconn/src/tray.rs:341
-#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:359
+#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:363
 msgid "Quit"
 msgstr "Çıx"
 
@@ -10486,7 +10599,7 @@ msgid "Command Palette (Commands)"
 msgstr "Əmr palitrası (Əmrlər)"
 
 #: rustconn/src/dialogs/shortcuts.rs:209
-#: rustconn/src/window/network_tools/tftp.rs:243
+#: rustconn/src/window/network_tools/tftp.rs:399
 msgid "Copy Address"
 msgstr "Ünvanı kopyala"
 
@@ -11082,20 +11195,20 @@ msgstr "Protokola görə süz:"
 msgid "All"
 msgstr "Hamısı"
 
-#: rustconn/src/dialogs/template_manager.rs:70 rustconn/src/sidebar/mod.rs:1042
-#: rustconn/src/window/edit_group.rs:1645
+#: rustconn/src/dialogs/template_manager.rs:70 rustconn/src/sidebar/mod.rs:1041
+#: rustconn/src/window/edit_group.rs:1673
 msgid "SSH"
 msgstr "SSH"
 
-#: rustconn/src/dialogs/template_manager.rs:71 rustconn/src/sidebar/mod.rs:1043
+#: rustconn/src/dialogs/template_manager.rs:71 rustconn/src/sidebar/mod.rs:1042
 msgid "RDP"
 msgstr "RDP"
 
-#: rustconn/src/dialogs/template_manager.rs:72 rustconn/src/sidebar/mod.rs:1044
+#: rustconn/src/dialogs/template_manager.rs:72 rustconn/src/sidebar/mod.rs:1043
 msgid "VNC"
 msgstr "VNC"
 
-#: rustconn/src/dialogs/template_manager.rs:73 rustconn/src/sidebar/mod.rs:1045
+#: rustconn/src/dialogs/template_manager.rs:73 rustconn/src/sidebar/mod.rs:1044
 msgid "SPICE"
 msgstr "SPICE"
 
@@ -11686,7 +11799,7 @@ msgstr "Əlavə ediləcək ehtiyat keçid hostu"
 msgid "Add Fallback Jump Host"
 msgstr "Ehtiyat keçid hostu əlavə et"
 
-#: rustconn/src/dialogs/widgets.rs:365 rustconn/src/window/edit_group.rs:878
+#: rustconn/src/dialogs/widgets.rs:365 rustconn/src/window/edit_group.rs:906
 msgid "(unknown connection)"
 msgstr "(naməlum bağlantı)"
 
@@ -12515,7 +12628,7 @@ msgid "Connection may have been lost while the computer slept"
 msgstr "Kompüter yuxuda olarkən bağlantı itmiş ola bilər"
 
 #: rustconn/src/embedded_rdp/polling_handlers.rs:182
-#: rustconn/src/embedded_vnc/mod.rs:790
+#: rustconn/src/embedded_vnc/mod.rs:803
 msgid "Copy remote clipboard to local"
 msgstr "Uzaq buferi lokala kopyala"
 
@@ -12575,7 +12688,7 @@ msgid "RDP session running in external window"
 msgstr "RDP sessiyası xarici pəncərədə işləyir"
 
 #: rustconn/src/embedded_rdp/ui.rs:178 rustconn/src/session/vnc.rs:354
-#: rustconn/src/sidebar/view.rs:903 rustconn/src/window/remote_script.rs:589
+#: rustconn/src/sidebar/view.rs:902 rustconn/src/window/remote_script.rs:589
 #: rustconn/src/window/session_start.rs:32
 msgid "Connection failed"
 msgstr "Bağlantı alınmadı"
@@ -12673,7 +12786,7 @@ msgstr "Həqiqi ölçüdə göstər və miqyaslamaq əvəzinə sürüşdür"
 msgid "Show session toolbar"
 msgstr "Sessiya panelini göstər"
 
-#: rustconn/src/embedded_vnc/mod.rs:663
+#: rustconn/src/embedded_vnc/mod.rs:676
 msgid ""
 "VNC encryption not supported. Install TigerVNC and enable 'Accept "
 "Certificate'."
@@ -12681,7 +12794,7 @@ msgstr ""
 "VNC şifrələməsi dəstəklənmir. TigerVNC quraşdırın və 'Sertifikatı qəbul et' "
 "seçimini aktivləşdirin."
 
-#: rustconn/src/embedded_vnc/mod.rs:753
+#: rustconn/src/embedded_vnc/mod.rs:766
 msgid "Using external viewer (unsupported encryption)"
 msgstr "Xarici görüntüləyici istifadə olunur (dəstəklənməyən şifrələmə)"
 
@@ -12926,7 +13039,7 @@ msgstr "Sürət"
 msgid "Fit to screen"
 msgstr "Ekrana uyğunlaşdır"
 
-#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:350
+#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:354
 msgid "Fullscreen"
 msgstr "Tam ekran"
 
@@ -13168,51 +13281,51 @@ msgstr "Hələ bağlantı yoxdur"
 msgid "Add a connection or import existing ones."
 msgstr "Bağlantı əlavə edin və ya mövcud olanları idxal edin."
 
-#: rustconn/src/sidebar/mod.rs:1046
+#: rustconn/src/sidebar/mod.rs:1045
 msgid "Telnet"
 msgstr "Telnet"
 
-#: rustconn/src/sidebar/mod.rs:1047
+#: rustconn/src/sidebar/mod.rs:1046
 msgid "WinRM"
 msgstr "WinRM"
 
-#: rustconn/src/sidebar/mod.rs:1048
+#: rustconn/src/sidebar/mod.rs:1047
 msgid "Serial"
 msgstr "Serial"
 
-#: rustconn/src/sidebar/mod.rs:1049
+#: rustconn/src/sidebar/mod.rs:1048
 msgid "ZeroTrust"
 msgstr "ZeroTrust"
 
-#: rustconn/src/sidebar/mod.rs:1051
+#: rustconn/src/sidebar/mod.rs:1050
 msgid "Web"
 msgstr "Web"
 
-#: rustconn/src/sidebar/mod.rs:1068
+#: rustconn/src/sidebar/mod.rs:1067
 msgid "Filter by {} protocol"
 msgstr "{} protokoluna görə süz"
 
-#: rustconn/src/sidebar/mod.rs:1120 rustconn/src/sidebar/mod.rs:1138
+#: rustconn/src/sidebar/mod.rs:1119 rustconn/src/sidebar/mod.rs:1137
 msgid "Filter by protocol"
 msgstr "Protokola görə süz"
 
-#: rustconn/src/sidebar/mod.rs:1135
+#: rustconn/src/sidebar/mod.rs:1134
 msgid "Filter by protocol (filters active)"
 msgstr "Protokola görə süz (süzgəclər aktivdir)"
 
-#: rustconn/src/sidebar/mod.rs:1258
+#: rustconn/src/sidebar/mod.rs:1257
 msgid "Trash"
 msgstr "Zibil qutusu"
 
-#: rustconn/src/sidebar/mod.rs:2185
+#: rustconn/src/sidebar/mod.rs:2184
 msgid "Open Password Vault (Active)"
 msgstr "Parol anbarını aç (aktiv)"
 
-#: rustconn/src/sidebar/mod.rs:2190
+#: rustconn/src/sidebar/mod.rs:2189
 msgid "Password Vault Not Found"
 msgstr "Parol anbarı tapılmadı"
 
-#: rustconn/src/sidebar/mod.rs:2193
+#: rustconn/src/sidebar/mod.rs:2192
 msgid "Password Vault Disabled"
 msgstr "Parol anbarı deaktivdir"
 
@@ -13305,27 +13418,27 @@ msgstr "Xarici pəncərədə işləyir"
 msgid "Part of a split view"
 msgstr "Bölünmüş görünüşün hissəsi"
 
-#: rustconn/src/sidebar/view.rs:580
+#: rustconn/src/sidebar/view.rs:579
 msgid "Trash, {} deleted items"
 msgstr "Zibil qutusu, {} silinmiş element"
 
-#: rustconn/src/sidebar/view.rs:585
+#: rustconn/src/sidebar/view.rs:584
 msgid "{}, deleted"
 msgstr "{}, silinib"
 
-#: rustconn/src/sidebar/view.rs:762
+#: rustconn/src/sidebar/view.rs:761
 msgid "Master — synced to cloud"
 msgstr "Master — buludla sinxronlaşdırılıb"
 
-#: rustconn/src/sidebar/view.rs:764
+#: rustconn/src/sidebar/view.rs:763
 msgid "Import — synced from cloud"
 msgstr "İmport — buluddan sinxronlaşdırılıb"
 
-#: rustconn/src/sidebar/view.rs:788
+#: rustconn/src/sidebar/view.rs:787
 msgid "Sync error: {}"
 msgstr "Sinxronizasiya xətası: {}"
 
-#: rustconn/src/sidebar/view.rs:897
+#: rustconn/src/sidebar/view.rs:896
 msgid "Connecting"
 msgstr "Qoşulur"
 
@@ -14230,7 +14343,7 @@ msgstr ""
 msgid "Save to This Computer"
 msgstr "Bu kompüterə saxla"
 
-#: rustconn/src/vault_ops.rs:2436
+#: rustconn/src/vault_ops.rs:2736
 msgid ""
 "SPA keys moved to the secret store. connections.toml.pre-spa-vault.bak still "
 "holds them. It is deleted after the first successful SPA connection"
@@ -14238,16 +14351,16 @@ msgstr ""
 "SPA açarları sirlər anbarına köçürüldü. connections.toml.pre-spa-vault.bak "
 "onları hələ də saxlayır. O, ilk uğurlu SPA bağlantısından sonra silinir"
 
-#: rustconn/src/vault_ops.rs:2444
+#: rustconn/src/vault_ops.rs:2744
 msgid ""
 "SPA keys could not be moved to the vault and stay in the connection file"
 msgstr "SPA açarları anbara köçürülə bilmədi və bağlantı faylında qaldı"
 
-#: rustconn/src/vault_ops.rs:2499
+#: rustconn/src/vault_ops.rs:2799
 msgid "Unused SPA keys could not be removed from the vault"
 msgstr "İstifadə olunmayan SPA açarları anbardan silinə bilmədi"
 
-#: rustconn/src/vault_ops.rs:2564
+#: rustconn/src/vault_ops.rs:2864
 msgid ""
 "SPA keys were not copied to the new connection; open it and enter them again"
 msgstr ""
@@ -14488,29 +14601,29 @@ msgstr "Anbar konfiqurasiya edilməyib"
 #: rustconn/src/window/connection_dialogs.rs:668
 #: rustconn/src/window/connection_dialogs.rs:707
 #: rustconn/src/window/connection_dialogs.rs:714
-#: rustconn/src/window/edit_group.rs:515 rustconn/src/window/edit_group.rs:552
-#: rustconn/src/window/edit_group.rs:559
+#: rustconn/src/window/edit_group.rs:531 rustconn/src/window/edit_group.rs:568
+#: rustconn/src/window/edit_group.rs:575
 msgid "No password found for this group"
 msgstr "Bu qrup üçün parol tapılmadı"
 
 #: rustconn/src/window/connection_dialogs.rs:674
 #: rustconn/src/window/connection_dialogs.rs:719
-#: rustconn/src/window/edit_group.rs:521 rustconn/src/window/edit_group.rs:564
+#: rustconn/src/window/edit_group.rs:537 rustconn/src/window/edit_group.rs:580
 msgid "Load Error"
 msgstr "Yükləmə xətası"
 
 #: rustconn/src/window/connection_dialogs.rs:728
-#: rustconn/src/window/edit_group.rs:460
+#: rustconn/src/window/edit_group.rs:476
 msgid "Select Vault to load password"
 msgstr "Parolu yükləmək üçün Anbar seçin"
 
 #: rustconn/src/window/connection_dialogs.rs:740
-#: rustconn/src/window/edit_group.rs:1602
+#: rustconn/src/window/edit_group.rs:1630
 msgid "Notes, contacts, project info"
 msgstr "Qeydlər, kontaktlar, layihə məlumatları"
 
 #: rustconn/src/window/connection_dialogs.rs:782
-#: rustconn/src/window/edit_group.rs:1722
+#: rustconn/src/window/edit_group.rs:1751
 msgid "Group name cannot be empty"
 msgstr "Qrup adı boş ola bilməz"
 
@@ -15004,7 +15117,7 @@ msgid "Name cannot be empty"
 msgstr "Ad boş ola bilməz"
 
 #: rustconn/src/window/edit_dialogs.rs:413
-#: rustconn/src/window/edit_group.rs:1781
+#: rustconn/src/window/edit_group.rs:1810
 msgid "Group with name '{}' already exists"
 msgstr "'{}' adlı qrup artıq mövcuddur"
 
@@ -15032,132 +15145,138 @@ msgstr "Qrupu redaktə et"
 msgid "Moving a group moves all its content"
 msgstr "Qrupun köçürülməsi onun bütün məzmununu köçürür"
 
-#: rustconn/src/window/edit_group.rs:478
+#: rustconn/src/window/edit_group.rs:494
 msgid "KeePass database not configured"
 msgstr "KeePass verilənlər bazası konfiqurasiya edilməyib"
 
-#: rustconn/src/window/edit_group.rs:645
+#: rustconn/src/window/edit_group.rs:636
+msgid ""
+"Connections in this group that do not choose a backend use this one. "
+"Changing it moves their saved passwords."
+msgstr "Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək saxlanmış parollarını köçürür."
+
+#: rustconn/src/window/edit_group.rs:673
 msgid "SSH Settings"
 msgstr "SSH tənzimləmələri"
 
-#: rustconn/src/window/edit_group.rs:646
+#: rustconn/src/window/edit_group.rs:674
 msgid "SSH settings inherited by connections in this group"
 msgstr "Bu qrupdakı bağlantıların miras aldığı SSH tənzimləmələri"
 
-#: rustconn/src/window/edit_group.rs:698
+#: rustconn/src/window/edit_group.rs:726
 msgid "Clear SSH Settings?"
 msgstr "SSH tənzimləmələri təmizlənsin?"
 
-#: rustconn/src/window/edit_group.rs:700
+#: rustconn/src/window/edit_group.rs:728
 msgid ""
 "Disabling will clear all SSH settings for this group. This cannot be undone."
 msgstr ""
 "Söndürmə bu qrup üçün bütün SSH tənzimləmələrini təmizləyəcək. Bu geri "
 "qaytarıla bilməz."
 
-#: rustconn/src/window/edit_group.rs:705 rustconn/src/window/edit_group.rs:1222
+#: rustconn/src/window/edit_group.rs:733 rustconn/src/window/edit_group.rs:1250
 msgid "Keep"
 msgstr "Saxla"
 
-#: rustconn/src/window/edit_group.rs:730 rustconn/src/window/edit_group.rs:753
+#: rustconn/src/window/edit_group.rs:758 rustconn/src/window/edit_group.rs:781
 msgid "Security Key"
 msgstr "Təhlükəsizlik açarı"
 
-#: rustconn/src/window/edit_group.rs:733
+#: rustconn/src/window/edit_group.rs:761
 msgid "SSH Authentication Method"
 msgstr "SSH autentifikasiya üsulu"
 
-#: rustconn/src/window/edit_group.rs:755 rustconn/src/window/edit_group.rs:780
-#: rustconn/src/window/edit_group.rs:879 rustconn/src/window/edit_group.rs:916
-#: rustconn/src/window/edit_group.rs:932
+#: rustconn/src/window/edit_group.rs:783 rustconn/src/window/edit_group.rs:808
+#: rustconn/src/window/edit_group.rs:907 rustconn/src/window/edit_group.rs:944
+#: rustconn/src/window/edit_group.rs:960
 msgid "Inherited from a parent group: {}"
 msgstr "Üst qrupdan miras alınıb: {}"
 
-#: rustconn/src/window/edit_group.rs:761
+#: rustconn/src/window/edit_group.rs:789
 msgid "SSH Key Path"
 msgstr "SSH açar yolu"
 
-#: rustconn/src/window/edit_group.rs:910
+#: rustconn/src/window/edit_group.rs:938
 msgid "SSH Proxy Jump"
 msgstr "SSH proxy jump"
 
-#: rustconn/src/window/edit_group.rs:918
+#: rustconn/src/window/edit_group.rs:946
 msgid "Manual ProxyJump (-J) — used when Jump Host is (None)"
 msgstr "Əllə ProxyJump (-J) — Jump Host (Yoxdur) olduqda istifadə olunur"
 
-#: rustconn/src/window/edit_group.rs:985
+#: rustconn/src/window/edit_group.rs:1013
 msgid "Offer"
 msgstr "Təklif et"
 
-#: rustconn/src/window/edit_group.rs:985
+#: rustconn/src/window/edit_group.rs:1013
 msgid "Don't offer"
 msgstr "Təklif etmə"
 
-#: rustconn/src/window/edit_group.rs:997
+#: rustconn/src/window/edit_group.rs:1025
 msgid "Inherited from a parent group: not offered"
 msgstr "Üst qrupdan miras alınıb: təklif edilmir"
 
-#: rustconn/src/window/edit_group.rs:999
+#: rustconn/src/window/edit_group.rs:1027
 msgid ""
 "Whether SSH connections in this group are listed when choosing a jump host"
 msgstr ""
 "Keçid hostu seçilərkən bu qrupdakı SSH bağlantılarının siyahıda göstərilib-"
 "göstərilməməsi"
 
-#: rustconn/src/window/edit_group.rs:1011
+#: rustconn/src/window/edit_group.rs:1039
 msgid "Not synced"
 msgstr "Sinxronlaşdırılmayıb"
 
-#: rustconn/src/window/edit_group.rs:1011
+#: rustconn/src/window/edit_group.rs:1039
 msgid "Master"
 msgstr "Əsas"
 
-#: rustconn/src/window/edit_group.rs:1080
+#: rustconn/src/window/edit_group.rs:1108
 msgid "Sync File"
 msgstr "Sinxronizasiya faylı"
 
-#: rustconn/src/window/edit_group.rs:1088
+#: rustconn/src/window/edit_group.rs:1116
 msgid "Last Synced"
 msgstr "Son sinxronizasiya"
 
-#: rustconn/src/window/edit_group.rs:1107
+#: rustconn/src/window/edit_group.rs:1135
 msgid "Dynamic Folder"
 msgstr "Dinamik qovluq"
 
-#: rustconn/src/window/edit_group.rs:1108
+#: rustconn/src/window/edit_group.rs:1136
 msgid "Generate connections from a script"
 msgstr "Skriptdən bağlantılar yarat"
 
-#: rustconn/src/window/edit_group.rs:1123
+#: rustconn/src/window/edit_group.rs:1151
 msgid "Shell command executed via sh -c"
 msgstr "sh -c vasitəsilə icra olunan shell əmri"
 
-#: rustconn/src/window/edit_group.rs:1127
+#: rustconn/src/window/edit_group.rs:1155
 msgid "Working Directory"
 msgstr "İşçi qovluq"
 
-#: rustconn/src/window/edit_group.rs:1139
+#: rustconn/src/window/edit_group.rs:1167
 msgid "Timeout (seconds)"
 msgstr "Taym-aut (saniyə)"
 
-#: rustconn/src/window/edit_group.rs:1155
+#: rustconn/src/window/edit_group.rs:1183
 msgid "Refresh Interval (seconds)"
 msgstr "Yeniləmə intervalı (saniyə)"
 
-#: rustconn/src/window/edit_group.rs:1156
+#: rustconn/src/window/edit_group.rs:1184
 msgid "0 = manual only"
 msgstr "0 = yalnız əl ilə"
 
-#: rustconn/src/window/edit_group.rs:1189
+#: rustconn/src/window/edit_group.rs:1217
 msgid "Expect rules and post-login scripts inherited by connections"
 msgstr ""
 "Bağlantıların miras aldığı expect qaydaları və girişdən sonrakı skriptlər"
 
-#: rustconn/src/window/edit_group.rs:1215
+#: rustconn/src/window/edit_group.rs:1243
 msgid "Clear Automation?"
 msgstr "Avtomatlaşdırma təmizlənsin?"
 
-#: rustconn/src/window/edit_group.rs:1217
+#: rustconn/src/window/edit_group.rs:1245
 msgid ""
 "Disabling will clear all expect rules and post-login scripts for this group. "
 "This cannot be undone."
@@ -15165,43 +15284,43 @@ msgstr ""
 "Söndürmə bu qrup üçün bütün expect qaydalarını və girişdən sonrakı "
 "skriptləri təmizləyəcək. Bu geri qaytarıla bilməz."
 
-#: rustconn/src/window/edit_group.rs:1384
+#: rustconn/src/window/edit_group.rs:1412
 msgid "Clear All"
 msgstr "Hamısını təmizlə"
 
-#: rustconn/src/window/edit_group.rs:1386
+#: rustconn/src/window/edit_group.rs:1414
 msgid "Remove all expect rules"
 msgstr "Bütün expect qaydalarını sil"
 
-#: rustconn/src/window/edit_group.rs:1419
+#: rustconn/src/window/edit_group.rs:1447
 msgid "Test text against your expect rules"
 msgstr "Mətni expect qaydalarınıza qarşı yoxlayın"
 
-#: rustconn/src/window/edit_group.rs:1426
+#: rustconn/src/window/edit_group.rs:1454
 msgid "Enter text to test against patterns"
 msgstr "Şablonlara qarşı yoxlamaq üçün mətn daxil edin"
 
-#: rustconn/src/window/edit_group.rs:1463
+#: rustconn/src/window/edit_group.rs:1491
 msgid "Match: pattern '{}' → response '{}'"
 msgstr "Uyğunluq: şablon '{}' → cavab '{}'"
 
-#: rustconn/src/window/edit_group.rs:1475
+#: rustconn/src/window/edit_group.rs:1503
 msgid "No match"
 msgstr "Uyğunluq yoxdur"
 
-#: rustconn/src/window/edit_group.rs:1490
+#: rustconn/src/window/edit_group.rs:1518
 msgid "Post-login Scripts"
 msgstr "Girişdən sonrakı skriptlər"
 
-#: rustconn/src/window/edit_group.rs:1492
+#: rustconn/src/window/edit_group.rs:1520
 msgid "Commands executed after login (inherited by connections)"
 msgstr "Girişdən sonra icra olunan əmrlər (bağlantılar miras alır)"
 
-#: rustconn/src/window/edit_group.rs:1500
+#: rustconn/src/window/edit_group.rs:1528
 msgid "No post-login scripts"
 msgstr "Girişdən sonrakı skript yoxdur"
 
-#: rustconn/src/window/edit_group.rs:1539
+#: rustconn/src/window/edit_group.rs:1567
 msgid ""
 "Script library ids run after a connection in this group starts (inherited by "
 "connections)"
@@ -15209,15 +15328,15 @@ msgstr ""
 "Bu qrupdakı bağlantı başladıqdan sonra işə salınan skript kitabxanası id-"
 "ləri (bağlantılar miras alır)"
 
-#: rustconn/src/window/edit_group.rs:1755
+#: rustconn/src/window/edit_group.rs:1784
 msgid "Select a variable"
 msgstr "Dəyişən seçin"
 
-#: rustconn/src/window/edit_group.rs:1925
+#: rustconn/src/window/edit_group.rs:1957
 msgid "Dynamic Folder script cannot be empty"
 msgstr "Dinamik qovluq skripti boş ola bilməz"
 
-#: rustconn/src/window/edit_group.rs:2090
+#: rustconn/src/window/edit_group.rs:2124
 msgid ""
 "This group will be exported to {}. Other team members with read access can "
 "import it."
@@ -15225,19 +15344,19 @@ msgstr ""
 "Bu qrup {} ünvanına eksport ediləcək. Oxuma icazəsi olan digər komanda "
 "üzvləri onu idxal edə bilər."
 
-#: rustconn/src/window/edit_group.rs:2094
+#: rustconn/src/window/edit_group.rs:2128
 msgid "Enable Cloud Sync?"
 msgstr "Bulud sinxronizasiyası aktivləşdirilsin?"
 
-#: rustconn/src/window/edit_group.rs:2128
+#: rustconn/src/window/edit_group.rs:2162
 msgid "Choose Directory"
 msgstr "Qovluq seç"
 
-#: rustconn/src/window/edit_group.rs:2135
+#: rustconn/src/window/edit_group.rs:2169
 msgid "Set Up Cloud Sync"
 msgstr "Bulud sinxronizasiyasını qur"
 
-#: rustconn/src/window/edit_group.rs:2137
+#: rustconn/src/window/edit_group.rs:2171
 msgid ""
 "Choose a directory synced with your cloud service (Google Drive, Nextcloud, "
 "Syncthing, etc.)"
@@ -15245,16 +15364,16 @@ msgstr ""
 "Bulud xidmətinizlə sinxronlaşan qovluq seçin (Google Drive, Nextcloud, "
 "Syncthing və s.)"
 
-#: rustconn/src/window/edit_group.rs:2652
+#: rustconn/src/window/edit_group.rs:2686
 msgid "Shell command (e.g., export TERM=xterm-256color)"
 msgstr "Shell əmri (məs., export TERM=xterm-256color)"
 
-#: rustconn/src/window/edit_group.rs:2653
+#: rustconn/src/window/edit_group.rs:2687
 msgid "Command to execute after login"
 msgstr "Girişdən sonra icra olunacaq əmr"
 
-#: rustconn/src/window/edit_group.rs:2663
-#: rustconn/src/window/edit_group.rs:2666
+#: rustconn/src/window/edit_group.rs:2697
+#: rustconn/src/window/edit_group.rs:2700
 msgid "Delete script"
 msgstr "Skripti sil"
 
@@ -15897,11 +16016,11 @@ msgstr "Paylaşılan sessiya"
 msgid "Read-only from {}"
 msgstr "{} tərəfindən yalnız oxumaq üçün"
 
-#: rustconn/src/window/network_tools/tftp.rs:92
+#: rustconn/src/window/network_tools/tftp.rs:93
 msgid "Share this folder?"
 msgstr "Bu qovluq paylaşılsın?"
 
-#: rustconn/src/window/network_tools/tftp.rs:94
+#: rustconn/src/window/network_tools/tftp.rs:95
 msgid ""
 "{} is your home folder or holds your SSH keys. Anyone who can reach the "
 "server could read private files in it. Choose a folder that has only the "
@@ -15911,19 +16030,19 @@ msgstr ""
 "kəs içindəki məxfi faylları oxuya bilər. Yalnız paylaşmaq istədiyiniz "
 "faylları olan qovluq seçin."
 
-#: rustconn/src/window/network_tools/tftp.rs:101
+#: rustconn/src/window/network_tools/tftp.rs:102
 msgid "Share Anyway"
 msgstr "Yenə də paylaş"
 
-#: rustconn/src/window/network_tools/tftp.rs:117
+#: rustconn/src/window/network_tools/tftp.rs:118
 msgid "6969 — unprivileged"
 msgstr "6969 — imtiyazsız"
 
-#: rustconn/src/window/network_tools/tftp.rs:118
+#: rustconn/src/window/network_tools/tftp.rs:119
 msgid "69 — standard TFTP (needs privileges)"
 msgstr "69 — standart TFTP (imtiyaz tələb edir)"
 
-#: rustconn/src/window/network_tools/tftp.rs:132
+#: rustconn/src/window/network_tools/tftp.rs:133
 msgid ""
 "Port 69 is the standard; Linux, macOS and FreeBSD require elevated rights "
 "for it."
@@ -15931,43 +16050,97 @@ msgstr ""
 "69 standart portdur; Linux, macOS və FreeBSD bunun üçün yüksək hüquqlar "
 "tələb edir."
 
-#: rustconn/src/window/network_tools/tftp.rs:143
+#: rustconn/src/window/network_tools/tftp.rs:144
 msgid "Bind loopback or the interface a device connects to."
 msgstr "Loopback-ə və ya cihazın qoşulduğu interfeysə bağlayın."
 
-#: rustconn/src/window/network_tools/tftp.rs:151
+#: rustconn/src/window/network_tools/tftp.rs:152
 msgid "TFTP server"
 msgstr "TFTP serveri"
 
-#: rustconn/src/window/network_tools/tftp.rs:153
+#: rustconn/src/window/network_tools/tftp.rs:154
 msgid ""
 "Serve {} read-only. Choose the port and the interface a device will reach."
 msgstr ""
 "{} qovluğunu yalnız oxumaq üçün təqdim et. Portu və cihazın çatacağı "
 "interfeysi seçin."
 
-#: rustconn/src/window/network_tools/tftp.rs:161
+#: rustconn/src/window/network_tools/tftp.rs:162
 msgid "Start Server"
 msgstr "Serveri işə sal"
 
-#: rustconn/src/window/network_tools/tftp.rs:193
-#: rustconn/src/window/network_tools/tftp.rs:217
+#: rustconn/src/window/network_tools/tftp.rs:198
+#: rustconn/src/window/network_tools/tftp.rs:242
+#: rustconn/src/window/network_tools/tftp.rs:252
 msgid "Could not start TFTP server"
 msgstr "TFTP serverini işə salmaq mümkün olmadı"
 
-#: rustconn/src/window/network_tools/tftp.rs:235
+#: rustconn/src/window/network_tools/tftp.rs:272
+msgid "Port 69 needs administrator rights"
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:274
+msgid ""
+"RustConn can ask for administrator rights once to open port 69. Only the "
+"port is opened with those rights; files are still served with your own "
+"permissions."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:280
+msgid "Start with Administrator Rights"
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:304
+#: rustconn/src/window/network_tools/tftp.rs:312
+#: rustconn/src/window/network_tools/tftp.rs:344
+#: rustconn/src/window/network_tools/tftp.rs:348
+msgid "Could not open port 69"
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:360
+msgid ""
+"Administrator rights were not granted. Approve the prompt, or choose port "
+"6969."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:363
+msgid ""
+"The administrator prompt did not answer in time. Try again or choose port "
+"6969."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:366
+msgid ""
+"No administrator prompt is available here. Choose port 6969 or start "
+"RustConn with the needed rights."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:369
+msgid ""
+"The rustconn-cli helper is missing from this installation. Reinstall "
+"RustConn, or choose port 6969."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:372
+msgid ""
+"Administrator rights are only offered for a system-wide RustConn "
+"installation (for example a distribution package). Choose port 6969 or "
+"install RustConn system-wide."
+msgstr ""
+
+#: rustconn/src/window/network_tools/tftp.rs:391
 msgid "TFTP server running"
 msgstr "TFTP serveri işləyir"
 
-#: rustconn/src/window/network_tools/tftp.rs:237
+#: rustconn/src/window/network_tools/tftp.rs:393
 msgid "Read-only TFTP is listening on {} for the chosen folder."
 msgstr "Yalnız oxumaq üçün TFTP seçilmiş qovluq üçün {} ünvanında dinləyir."
 
-#: rustconn/src/window/network_tools/tftp.rs:244
+#: rustconn/src/window/network_tools/tftp.rs:400
 msgid "Stop Server"
 msgstr "Serveri dayandır"
 
-#: rustconn/src/window/network_tools/tftp.rs:272
+#: rustconn/src/window/network_tools/tftp.rs:428
 msgid ""
 "Port 69 needs elevated rights. Start RustConn as root/administrator, grant "
 "CAP_NET_BIND_SERVICE on Linux, or choose port 6969."
@@ -16868,21 +17041,6 @@ msgstr ""
 "Əvəzinə \"System keyring\" seçin və ya RustConn-un öz məlumat qovluğuna yaza "
 "bildiyini yoxlayın."
 
-#: rustconn/src/window/settings_glue.rs:308
-msgid "Credentials Not Saved to Keyring"
-msgstr "Kimlik məlumatları açar qovluğuna saxlanılmadı"
-
-#: rustconn/src/window/settings_glue.rs:310
-msgid ""
-"The system keyring did not accept the credentials, so they are kept for this "
-"session only and will be gone after a restart. Check that your keyring "
-"service is running and unlocked, then save the settings again."
-msgstr ""
-"Sistem açar qovluğu kimlik məlumatlarını qəbul etmədi, ona görə onlar yalnız "
-"bu sessiya üçün saxlanılır və yenidən başlatmadan sonra itəcək. Açar qovluğu "
-"xidmətinizin işlədiyini və kilidinin açıq olduğunu yoxlayın, sonra "
-"tənzimləmələri yenidən saxlayın."
-
 #: rustconn/src/window/settings_glue.rs:441
 msgid ""
 "The passphrase you saved does not decrypt the portable credential file, so "
@@ -17189,11 +17347,15 @@ msgstr "Bağlantıları idxal et…"
 msgid "Export Connections…"
 msgstr "Bağlantıları eksport et…"
 
-#: rustconn/src/window/ui.rs:351
+#: rustconn/src/window/ui.rs:341
+msgid "Credential Backends…"
+msgstr "Kimlik məlumatı backendləri…"
+
+#: rustconn/src/window/ui.rs:355
 msgid "Compact Interface"
 msgstr "Yığcam interfeys"
 
-#: rustconn/src/window/ui.rs:353
+#: rustconn/src/window/ui.rs:357
 msgid "Keyboard Passthrough"
 msgstr "Klaviatura ötürməsi"
 
