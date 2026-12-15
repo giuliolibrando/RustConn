@@ -353,6 +353,43 @@ impl CredentialResolutionContext {
         self
     }
 
+    /// Narrows the context to the backend profile the connection's
+    /// credential lives in (its own, else its group chain's).
+    ///
+    /// The resolver below reads the store to query and every backend option
+    /// from `secret_settings`, so handing it the profile's settings — and a
+    /// manager and KeePass fields built from them — is all a profile needs. A
+    /// connection on the default backend, or naming a profile that does not
+    /// exist here, keeps the context as it is.
+    fn for_connection_profile(mut self) -> Self {
+        let Some(profile) =
+            rustconn_core::secret::resolve_secret_backend(&self.connection, &self.groups)
+        else {
+            return self;
+        };
+        if !self
+            .secret_settings
+            .backend_profiles
+            .iter()
+            .any(|p| p.id == profile)
+        {
+            tracing::warn!(
+                %profile,
+                connection = %self.connection.name,
+                "backend profile not configured on this computer; using the default backend"
+            );
+            return self;
+        }
+        let settings = self.secret_settings.for_profile(Some(profile)).clone();
+        self.kdbx_enabled = settings.kdbx_enabled;
+        self.kdbx_path.clone_from(&settings.kdbx_path);
+        self.kdbx_password.clone_from(&settings.kdbx_password);
+        self.kdbx_key_file.clone_from(&settings.kdbx_key_file);
+        self.secret_manager = SecretManager::build_from_settings(&settings);
+        self.secret_settings = settings;
+        self
+    }
+
     fn overlay(&mut self, snapshot: StartupSnapshot) {
         if self.kdbx_password.is_none() {
             self.kdbx_password = snapshot.secrets.kdbx_password.clone();
@@ -1374,6 +1411,7 @@ impl AppState {
         use rustconn_core::sync::CredentialResolutionResult;
         use secrecy::ExposeSecret;
 
+        let ctx = ctx.for_connection_profile();
         let connection = &ctx.connection;
         let groups = &ctx.groups;
         let kdbx_enabled = ctx.kdbx_enabled;

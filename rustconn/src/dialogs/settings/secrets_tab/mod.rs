@@ -4126,10 +4126,23 @@ pub fn collect_secret_settings(
     // collected settings.
     let kdbx_storage = storage_combo_value(&widgets.kdbx_storage_combo);
 
+    // Fields this page does not show: the backend profiles (edited in their
+    // own dialog) and the account fields a profile sets up. Carried over, so
+    // saving the page never drops them.
+    let (bitwarden_server_url, bitwarden_data_dir, default_profile_name, backend_profiles) = {
+        let base = &settings.borrow().secrets;
+        (
+            base.bitwarden_server_url.clone(),
+            base.bitwarden_data_dir.clone(),
+            base.default_profile_name.clone(),
+            base.backend_profiles.clone(),
+        )
+    };
     let mut collected = SecretSettings {
-        bitwarden_data_dir: None,
-        default_profile_name: None,
-        backend_profiles: Vec::new(),
+        bitwarden_server_url,
+        bitwarden_data_dir,
+        default_profile_name,
+        backend_profiles,
         preferred_backend,
         enable_fallback: widgets.enable_fallback.is_active(),
         kdbx_path,
