@@ -3261,25 +3261,6 @@ pub fn dispatch_vault_op(
     )
 }
 
-/// Constructs one backend of the named type from `secret_settings`.
-///
-/// Split out of [`dispatch_vault_op_for`] so a caller that performs many
-/// operations against the same backend can build it **once**. That is not a
-/// micro-optimisation for the portable file: its `store` derives the data key
-/// from the passphrase with Argon2id, and the derivation is cached *per backend
-/// instance*, so a fresh instance per credential means a full ~0.5 s KDF pass
-/// each time. Its `write_lock` is per instance too, so separate instances
-/// serialise nothing against each other.
-///
-/// `KeePassXc` / `KdbxFile` deliberately resolve to the system keyring here,
-/// because KDBX proper is not a [`rustconn_core::SecretBackend`] — it goes through
-/// `KeePassStatus` and the `keepassxc-cli` binary. Callers that mean the database
-/// itself must intercept those two variants before calling this.
-///
-/// # Errors
-///
-/// Returns a human-readable error when the backend cannot be constructed, which
-/// today only happens for Bitwarden, whose construction includes an unlock.
 /// Whether the connection dialog can offer entries of the vault that
 /// `secret_settings` describe (see `Connection::vault_entry`).
 #[must_use]
@@ -3311,12 +3292,57 @@ fn with_bitwarden<T>(
             .await
             .map_err(|_| "Bitwarden auto-unlock timed out after 30s".to_string())?
             .map_err(|e| format!("{e}"))?;
-            tokio::time::timeout(budget, op(&backend))
+            let result = tokio::time::timeout(budget, op(&backend))
                 .await
                 .map_err(|_| vault_op_timed_out("list", budget))?
-                .map_err(|e| format!("{e}"))
+                .map_err(|e| format!("{e}"));
+            refresh_in_background(secret_settings);
+            result
         })
     })?
+}
+
+/// Set while a background `bw sync` runs, so reads in a row start one only.
+static REFRESHING: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+
+/// Brings the Bitwarden account's local copy up to date after a read, when
+/// [`rustconn_core::secret::refresh_due_in`] says it is old, on a thread of its
+/// own: reads answer from the local copy and never wait for the download of
+/// the whole vault that `bw sync` is.
+///
+/// The thread takes [`VAULT_OP_LOCK`] like every vault op, so its `bw sync`
+/// never runs alongside another `bw` of this account.
+fn refresh_in_background(secret_settings: &rustconn_core::config::SecretSettings) {
+    use std::sync::atomic::Ordering;
+
+    if !rustconn_core::secret::refresh_due_in(secret_settings.bitwarden_data_dir.as_deref())
+        || REFRESHING.swap(true, Ordering::AcqRel)
+    {
+        return;
+    }
+    let settings = secret_settings.clone();
+    let spawned = std::thread::Builder::new()
+        .name("bw-refresh".to_owned())
+        .spawn(move || {
+            let _serial = VAULT_OP_LOCK
+                .lock()
+                .unwrap_or_else(std::sync::PoisonError::into_inner);
+            let outcome = crate::async_utils::with_runtime(|rt| {
+                rt.block_on(async {
+                    let backend = rustconn_core::secret::auto_unlock(&settings).await?;
+                    backend.sync_if_due().await
+                })
+            });
+            match outcome {
+                Ok(Ok(())) => tracing::debug!("Bitwarden: background sync done"),
+                Ok(Err(e)) => tracing::debug!(error = %e, "Bitwarden: background sync failed"),
+                Err(e) => tracing::debug!(error = %e, "Bitwarden: no runtime for the sync"),
+            }
+            REFRESHING.store(false, Ordering::Release);
+        });
+    if spawned.is_err() {
+        REFRESHING.store(false, Ordering::Release);
+    }
 }
 
 /// Every login entry of the vault `secret_settings` describe, for the
@@ -3359,6 +3385,25 @@ pub fn retrieve_vault_entry(
     })
 }
 
+/// Constructs one backend of the named type from `secret_settings`.
+///
+/// Split out of [`dispatch_vault_op_for`] so a caller that performs many
+/// operations against the same backend can build it **once**. That is not a
+/// micro-optimisation for the portable file: its `store` derives the data key
+/// from the passphrase with Argon2id, and the derivation is cached *per backend
+/// instance*, so a fresh instance per credential means a full ~0.5 s KDF pass
+/// each time. Its `write_lock` is per instance too, so separate instances
+/// serialise nothing against each other.
+///
+/// `KeePassXc` / `KdbxFile` deliberately resolve to the system keyring here,
+/// because KDBX proper is not a [`rustconn_core::SecretBackend`] — it goes through
+/// `KeePassStatus` and the `keepassxc-cli` binary. Callers that mean the database
+/// itself must intercept those two variants before calling this.
+///
+/// # Errors
+///
+/// Returns a human-readable error when the backend cannot be constructed, which
+/// today only happens for Bitwarden, whose construction includes an unlock.
 fn build_single_backend(
     secret_settings: &rustconn_core::config::SecretSettings,
     backend_type: rustconn_core::config::SecretBackendType,
@@ -3540,6 +3585,9 @@ pub fn dispatch_vault_op_for(
                     found = result.is_some(),
                     "dispatch_vault_op: retrieve completed"
                 );
+                if backend_type == rustconn_core::config::SecretBackendType::Bitwarden {
+                    refresh_in_background(secret_settings);
+                }
                 Ok(result)
             }
             VaultOp::Delete => {
