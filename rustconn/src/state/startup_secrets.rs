@@ -119,7 +119,7 @@ impl StartupKeyringJobs {
 #[derive(Default)]
 pub struct KeyringSecrets {
     /// What was read for each backend profile.
-    pub profiles: Vec<(uuid::Uuid, KeyringSecrets)>,
+    pub profiles: Vec<(uuid::Uuid, Self)>,
     kdbx: Option<SecretString>,
     onepassword: Option<SecretString>,
     passbolt: Option<SecretString>,

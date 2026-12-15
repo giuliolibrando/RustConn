@@ -689,11 +689,11 @@ pub fn save_password_to_vault(
     password: &secrecy::SecretString,
     conn_id: uuid::Uuid,
 ) {
+    use secrecy::ExposeSecret;
     let settings = &*settings_for_profile(
         settings,
         conn.and_then(|c| rustconn_core::secret::resolve_secret_backend(c, groups)),
     );
-    use secrecy::ExposeSecret;
     let protocol_str = protocol.as_str().to_lowercase();
 
     // A password is about to exist where the connect path may have recorded that
@@ -911,11 +911,11 @@ pub fn save_group_password_to_vault(
     username: &str,
     password: &secrecy::SecretString,
 ) {
+    use secrecy::ExposeSecret;
     let settings = &*settings_for_profile(
         settings,
         rustconn_core::secret::resolve_group_secret_backend(Some(group_id), groups),
     );
-    use secrecy::ExposeSecret;
 
     if settings.secrets.kdbx_enabled
         && matches!(
@@ -2578,11 +2578,11 @@ pub fn delete_vault_credential(
     groups: &[rustconn_core::models::ConnectionGroup],
     connection: &rustconn_core::models::Connection,
 ) -> Result<(), String> {
+    use rustconn_core::config::SecretBackendType;
     let settings = &*settings_for_profile(
         settings,
         rustconn_core::secret::resolve_secret_backend(connection, groups),
     );
-    use rustconn_core::config::SecretBackendType;
 
     let protocol_str = connection
         .protocol_config
@@ -2992,11 +2992,11 @@ pub fn delete_group_vault_credential(
     groups: &[rustconn_core::models::ConnectionGroup],
     group: &rustconn_core::models::ConnectionGroup,
 ) -> Result<(), String> {
+    use rustconn_core::config::SecretBackendType;
     let settings = &*settings_for_profile(
         settings,
         rustconn_core::secret::resolve_group_secret_backend(Some(group.id), groups),
     );
-    use rustconn_core::config::SecretBackendType;
 
     let backend_type = select_backend_for_load(&settings.secrets);
 
@@ -3058,6 +3058,7 @@ pub fn copy_vault_credential(
     old_conn: &rustconn_core::models::Connection,
     new_conn: &rustconn_core::models::Connection,
 ) -> Result<(), String> {
+    use rustconn_core::config::SecretBackendType;
     let old_profile = rustconn_core::secret::resolve_secret_backend(old_conn, groups);
     let new_profile = rustconn_core::secret::resolve_secret_backend(new_conn, groups);
     if old_profile != new_profile {
@@ -3074,7 +3075,6 @@ pub fn copy_vault_credential(
         );
     }
     let settings = &*settings_for_profile(settings, old_profile);
-    use rustconn_core::config::SecretBackendType;
 
     let protocol_str = old_conn
         .protocol_config
@@ -4269,6 +4269,43 @@ mod tests {
     use rustconn_core::secret::generate_store_key_with_group;
 
     use super::*;
+
+    #[test]
+    fn settings_for_profile_narrows_to_the_profile() {
+        let profile = rustconn_core::config::SecretBackendProfile::new(
+            "Work".into(),
+            SecretBackendType::Bitwarden,
+            std::path::Path::new("/data"),
+        );
+        let id = profile.id;
+        let mut settings = rustconn_core::config::AppSettings::default();
+        settings.secrets.preferred_backend = SecretBackendType::LibSecret;
+        settings.secrets.backend_profiles.push(profile);
+
+        let narrowed = settings_for_profile(&settings, Some(id));
+        assert_eq!(
+            narrowed.secrets.preferred_backend,
+            SecretBackendType::Bitwarden
+        );
+        assert!(matches!(narrowed, std::borrow::Cow::Owned(_)));
+        // Narrowing again changes nothing: a profile lists no profiles.
+        let twice = settings_for_profile(&narrowed, Some(id));
+        assert_eq!(
+            twice.secrets.preferred_backend,
+            SecretBackendType::Bitwarden
+        );
+
+        assert!(matches!(
+            settings_for_profile(&settings, None),
+            std::borrow::Cow::Borrowed(_)
+        ));
+        assert_eq!(
+            settings_for_profile(&settings, Some(uuid::Uuid::new_v4()))
+                .secrets
+                .preferred_backend,
+            SecretBackendType::LibSecret
+        );
+    }
 
     fn default_secret_settings(backend: SecretBackendType) -> SecretSettings {
         SecretSettings {

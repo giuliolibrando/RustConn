@@ -383,7 +383,6 @@ impl ConnectionDialog {
                     let window = window.clone();
                     let btn = btn.clone();
                     let state = state.clone();
-                    let kdbx_enabled = kdbx_enabled;
                     let selected_group_id = groups_data
                         .borrow()
                         .get(group_dropdown.selected() as usize)

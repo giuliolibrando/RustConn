@@ -49,7 +49,7 @@ fn type_label(settings: &SecretSettings) -> String {
 enum EditTarget {
     Default,
     Profile(Uuid),
-    New(SecretBackendProfile),
+    New(Box<SecretBackendProfile>),
 }
 
 /// Shows the list of credential backends, where profiles are added, edited,
@@ -152,7 +152,7 @@ pub fn show_backend_profiles_dialog(parent: &impl IsA<gtk4::Widget>, state: Shar
             show_editor(
                 &dialog,
                 &state,
-                EditTarget::New(profile),
+                EditTarget::New(Box::new(profile)),
                 Some(refresh.clone()),
             );
         });
@@ -426,7 +426,7 @@ fn show_editor(
                 }
                 EditTarget::New(profile) => {
                     collected.bitwarden_server_url = non_empty(&server_row.text());
-                    let mut profile = profile.clone();
+                    let mut profile = (**profile).clone();
                     profile.name = name;
                     profile.settings = collected;
                     settings.secrets.backend_profiles.push(profile);
