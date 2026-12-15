@@ -29,7 +29,7 @@ use rustconn_core::workspace::WorkspaceProfileManager;
 use secrecy::SecretString;
 use uuid::Uuid;
 
-use startup_secrets::{KEYRING_WAIT, KeyringGate, KeyringJobs, StartupSnapshot};
+use startup_secrets::{KEYRING_WAIT, KeyringGate, StartupKeyringJobs, StartupSnapshot};
 
 /// Internal clipboard for connection copy/paste operations
 ///
@@ -272,7 +272,7 @@ pub struct AppState {
     kdbx_keyring_failed: bool,
     /// Keyring reads still to do after the window is shown; taken once by
     /// [`Self::take_startup_keyring_jobs`].
-    keyring_jobs: KeyringJobs,
+    keyring_jobs: StartupKeyringJobs,
     /// Opens when those reads are over (already open when none were needed).
     keyring_gate: Arc<KeyringGate>,
     /// What startup found wrong with the config files, if anything. Taken once
@@ -523,7 +523,7 @@ impl AppState {
 
         // What the keyring still has to supply. Read after the window is shown;
         // until then the gate is closed and credential lookups wait for it.
-        let keyring_jobs = KeyringJobs::for_settings(&settings.secrets);
+        let keyring_jobs = StartupKeyringJobs::for_settings(&settings.secrets);
         let keyring_gate: Arc<KeyringGate> = Arc::new(if keyring_jobs.any() {
             StartupGate::pending()
         } else {
@@ -2191,7 +2191,7 @@ impl AppState {
     }
 
     /// Takes the keyring reads startup still has to do, once.
-    pub fn take_startup_keyring_jobs(&mut self) -> KeyringJobs {
+    pub fn take_startup_keyring_jobs(&mut self) -> StartupKeyringJobs {
         std::mem::take(&mut self.keyring_jobs)
     }
 
