@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Belarusian\n"
@@ -546,8 +546,6 @@ msgid "Personal vault"
 msgstr "Асабістае сховішча"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "Чытанне сховішча…"
 
@@ -561,7 +559,9 @@ msgstr "Не ўдалося прачытаць сховішча"
 
 #: rustconn/src/dialogs/backend_profiles.rs:707
 msgid "Sign the account in and unlock it on this page, then try again."
-msgstr "Увайдзіце ва ўліковы запіс і разблакуйце яго на гэтай старонцы, потым паспрабуйце зноў."
+msgstr ""
+"Увайдзіце ва ўліковы запіс і разблакуйце яго на гэтай старонцы, потым "
+"паспрабуйце зноў."
 
 #: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
@@ -7091,7 +7091,7 @@ msgstr "Парольная фраза"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "Разблакіраваць"
 
@@ -8998,7 +8998,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Наладзіць інтэграцыю з Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "Майстар-пароль"
 
@@ -9060,12 +9060,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Не ўдалося ўвайсці па ключы API"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "Няправільны пароль"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "Разблакоўка не ўдалася"
 
@@ -11873,42 +11873,58 @@ msgid "All Entries"
 msgstr "Усе запісы"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "Асабістае"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "Няма запісаў уваходу"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "Пошук у сховішчы"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "У гэтым сховішчы няма запісаў уваходу."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "Увядзіце частку назвы, імя карыстальніка або адраса, каб знайсці запіс."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "Пошук у сховішчы…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "Няма адпаведных запісаў"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "Ніводзін запіс уваходу гэтага сховішча не адпавядае пошуку."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "Супадае больш запісаў: увядзіце больш, каб звузіць пошук."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "Сховішча заблакавана"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "Увядзіце галоўны пароль, каб паказаць запісы."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Гэты ўліковы запіс не ўвайшоў. Спачатку ўвайдзіце ў Бэкендах уліковых даных."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "Выбраць запіс сховішча"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "Шукаць па назве, карыстальніку або вузле"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "Паказаць запісы з"
 
@@ -17553,6 +17569,12 @@ msgstr "Менеджар злучэнняў"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "Няма запісаў уваходу"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "У гэтым сховішчы няма запісаў уваходу."
 
 #~ msgid "Vault Entry"
 #~ msgstr "Запіс сховішча"

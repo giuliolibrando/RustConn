@@ -87,6 +87,9 @@ struct InstanceMarks {
     /// Titles a search just found nothing for. Cleared by a sync, which is
     /// when an item made in another client can appear.
     missing: std::collections::HashSet<String>,
+    /// The account's organizations by id, read once per sync: every search
+    /// of the entry chooser labels its results with them.
+    organizations: Option<std::collections::HashMap<String, String>>,
 }
 
 /// Reads `dir`'s marks.
@@ -463,6 +466,7 @@ fn mark_synced(dir: Option<&std::path::Path>) {
         m.synced = Some(std::time::SystemTime::now());
         m.sync_forced = false;
         m.missing.clear();
+        m.organizations = None;
     });
 }
 
@@ -2025,20 +2029,29 @@ impl BitwardenBackend {
         })
     }
 
-    /// Every login entry in the vault, for the connection dialog to choose
-    /// from (see `Connection::vault_entry`).
+    /// The login entries whose name, user name or address contains
+    /// `search` (`bw list items --search`), for the connection dialog to
+    /// choose from. Searching instead of listing them all: a large vault has
+    /// thousands, and the dialog shows only what the user looks for.
     ///
     /// # Errors
     /// Returns `SecretError` if the vault is locked or the CLI fails.
-    pub async fn list_login_entries(&self) -> SecretResult<Vec<VaultEntrySummary>> {
+    pub async fn list_login_entries(&self, search: &str) -> SecretResult<Vec<VaultEntrySummary>> {
         self.sync_if_forced().await;
-        // Two `bw` processes side by side: each pays its own start and vault
-        // load, so running them one after the other doubled the wait.
-        let (items, organizations) = tokio::join!(
-            self.run_command(&["list", "items"]),
-            self.organization_names()
-        );
-        entry_summaries(&items?, &organizations)
+        let args = ["list", "items", "--search", search];
+        let known = read_marks(self.dir(), |m| m.organizations.clone());
+        if let Some(organizations) = known {
+            entry_summaries(&self.run_command(&args).await?, &organizations)
+        } else {
+            // Two `bw` processes side by side: each pays its own start and
+            // vault load, so one after the other doubled the first wait.
+            let (items, organizations) =
+                tokio::join!(self.run_command(&args), self.organization_names());
+            write_marks(self.dir(), |m| {
+                m.organizations = Some(organizations.clone());
+            });
+            entry_summaries(&items?, &organizations)
+        }
     }
 
     /// The account's organizations by id, for labelling entries. Empty when

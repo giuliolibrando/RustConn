@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-11-04 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -542,8 +542,6 @@ msgid "Personal vault"
 msgstr "Kho cá nhân"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "Đang đọc kho…"
 
@@ -7071,7 +7069,7 @@ msgstr "Cụm mật khẩu"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "Mở khóa"
 
@@ -8960,7 +8958,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Cấu hình tích hợp Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "Mật khẩu chính"
 
@@ -9024,12 +9022,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Đăng nhập bằng khóa API thất bại"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "Mật khẩu không hợp lệ"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "Mở khóa thất bại"
 
@@ -11828,43 +11826,59 @@ msgid "All Entries"
 msgstr "Tất cả các mục"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "Cá nhân"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "Không có mục đăng nhập"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "Tìm trong kho"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "Kho này không có mục đăng nhập nào."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "Gõ một phần tên, tên người dùng hoặc địa chỉ để tìm mục."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "Đang tìm trong kho…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "Không có mục phù hợp"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "Không có mục đăng nhập nào trong kho này khớp với tìm kiếm."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "Còn nhiều mục khớp: hãy gõ thêm để thu hẹp tìm kiếm."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "Kho đang bị khóa"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "Nhập mật khẩu chính để liệt kê các mục."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Tài khoản này chưa đăng nhập. Hãy đăng nhập trước trong Backend thông tin "
 "đăng nhập."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "Chọn một mục trong kho"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "Tìm theo tên, người dùng hoặc máy chủ"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "Hiện mục của"
 
@@ -17457,6 +17471,12 @@ msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubern
 msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "Không có mục đăng nhập"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "Kho này không có mục đăng nhập nào."
 
 #~ msgid "Vault Entry"
 #~ msgstr "Mục trong kho"

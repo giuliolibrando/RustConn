@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Spanish\n"
@@ -546,8 +546,6 @@ msgid "Personal vault"
 msgstr "Bóveda personal"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "Leyendo la bóveda…"
 
@@ -561,7 +559,9 @@ msgstr "No se pudo leer la bóveda"
 
 #: rustconn/src/dialogs/backend_profiles.rs:707
 msgid "Sign the account in and unlock it on this page, then try again."
-msgstr "Inicie sesión en la cuenta y desbloquéela en esta página, luego vuelva a intentarlo."
+msgstr ""
+"Inicie sesión en la cuenta y desbloquéela en esta página, luego vuelva a "
+"intentarlo."
 
 #: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
@@ -7130,7 +7130,7 @@ msgstr "Frase de contraseña"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "Desbloquear"
 
@@ -9047,7 +9047,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Configurar integración con Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "Contraseña maestra"
 
@@ -9109,12 +9109,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Falló el inicio de sesión con la clave API"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "Contraseña inválida"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "Desbloqueo fallido"
 
@@ -11948,43 +11948,59 @@ msgid "All Entries"
 msgstr "Todas las entradas"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "Personal"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "Sin entradas de inicio de sesión"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "Buscar en la bóveda"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "Esta bóveda no tiene entradas de inicio de sesión."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "Escriba parte de un nombre, usuario o dirección para encontrar la entrada."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "Buscando en la bóveda…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "No hay entradas coincidentes"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "Ninguna entrada de inicio de sesión de esta bóveda coincide con la búsqueda."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "Hay más entradas: escriba más para acotar la búsqueda."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "La bóveda está bloqueada"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "Introduzca la contraseña maestra para listar sus entradas."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Esta cuenta no ha iniciado sesión. Iníciela primero desde Backends de "
 "credenciales."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "Elegir una entrada de la bóveda"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "Buscar por nombre, usuario o host"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "Mostrar entradas de"
 
@@ -17669,6 +17685,12 @@ msgstr "Gestor de conexiones"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;conexión;terminal;remoto;kubernetes;k8s;serie;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "Sin entradas de inicio de sesión"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "Esta bóveda no tiene entradas de inicio de sesión."
 
 #~ msgid "Vault Entry"
 #~ msgstr "Entrada de la bóveda"

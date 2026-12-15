@@ -3345,16 +3345,18 @@ fn refresh_in_background(secret_settings: &rustconn_core::config::SecretSettings
     }
 }
 
-/// Every login entry of the vault `secret_settings` describe, for the
-/// connection dialog to choose from. Blocking: call from a worker thread.
+/// The login entries of the vault `secret_settings` describe that match
+/// `search`, for the connection dialog to choose from. Blocking: call from a
+/// worker thread.
 ///
 /// # Errors
 /// A message for the user when the vault cannot be unlocked or read.
 pub fn list_vault_entries(
     secret_settings: &rustconn_core::config::SecretSettings,
+    search: &str,
 ) -> Result<Vec<rustconn_core::secret::VaultEntrySummary>, String> {
     with_bitwarden(secret_settings, async |backend| {
-        backend.list_login_entries().await
+        backend.list_login_entries(search).await
     })
 }
 
