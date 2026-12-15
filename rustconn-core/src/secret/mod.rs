@@ -59,11 +59,12 @@ pub use bitwarden::{
 /// Per-account forms of the Bitwarden functions above, for a backend profile
 /// with its own `bw` data directory (`None` is the default account).
 pub use bitwarden::{
-    clear_session_key_in, configure_server_in, delete_master_password_from_keyring_in,
+    clear_session_key_in, configure_server_in, delete_api_credentials_from_keyring_in,
+    delete_master_password_from_keyring_in, get_api_credentials_from_keyring_in,
     get_master_password_from_keyring_in, get_session_key_in, has_session_key_in,
     instance_keyring_key, lock_vault_in, login_with_api_key_in, logout_in, set_session_key_in,
-    store_master_password_in_keyring_in, sync_on_next_unlock_in, unlock_vault_blocking_in,
-    unlock_vault_in,
+    store_api_credentials_in_keyring_in, store_master_password_in_keyring_in,
+    sync_on_next_unlock_in, unlock_vault_blocking_in, unlock_vault_in,
 };
 pub use cancellation::CancellationToken;
 pub use detection::{
@@ -82,6 +83,13 @@ pub use kdbx_keyring::{
     delete_kdbx_password_from_keyring, get_kdbx_password_from_keyring,
     store_kdbx_password_in_keyring,
 };
+/// Keyring entries of a backend profile: the same helpers with the profile's
+/// keyring scope (`SecretSettings::keyring_scope`; `None` is the default
+/// backend).
+pub use kdbx_keyring::{
+    delete_kdbx_password_from_keyring_scoped, get_kdbx_password_from_keyring_scoped,
+    store_kdbx_password_in_keyring_scoped,
+};
 #[cfg(all(feature = "system-keyring", not(target_os = "macos")))]
 pub use libsecret::LibSecretBackend;
 #[cfg(all(feature = "system-keyring", target_os = "macos"))]
@@ -94,11 +102,22 @@ pub use onepassword::{
     get_onepassword_status, get_onepassword_version, get_token_from_keyring,
     signout as onepassword_signout, store_token_in_keyring,
 };
+pub use onepassword::{
+    delete_token_from_keyring_scoped, get_token_from_keyring_scoped, store_token_in_keyring_scoped,
+};
 pub use pass::PassBackend;
 pub use passbolt::{
     PassboltBackend, PassboltStatus, PassboltVersion, delete_passphrase_from_keyring,
     get_passbolt_status, get_passbolt_version, get_passphrase_from_keyring,
     store_passphrase_in_keyring,
+};
+pub use passbolt::{
+    delete_passphrase_from_keyring_scoped, get_passphrase_from_keyring_scoped,
+    store_passphrase_in_keyring_scoped,
+};
+pub use portable_encrypted_file::{
+    delete_portable_passphrase_from_keyring_scoped, get_portable_passphrase_from_keyring_scoped,
+    store_portable_passphrase_in_keyring_scoped,
 };
 pub use vault_identity::{VaultIdentity, merge_vault_identity, sanitize_domain, split_down_level};
 // `MIN_REASONABLE_LENGTH` is deliberately *not* re-exported here. Flattened to
