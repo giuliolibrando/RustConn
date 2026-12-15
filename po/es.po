@@ -17387,6 +17387,18 @@ msgstr "Gestor de conexiones"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;conexión;terminal;remoto;kubernetes;k8s;serie;sftp;"
 
+#: rustconn/src/dialogs/icon_picker.rs:196 rustconn/src/dialogs/icon_picker.rs:199
+msgid "Choose Icon"
+msgstr "Elegir icono"
+
+#: rustconn/src/dialogs/icon_picker.rs:288
+msgid "Icons"
+msgstr "Iconos"
+
+#: rustconn/src/dialogs/icon_picker.rs:289
+msgid "Emoji"
+msgstr "Emoji"
+
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Conexión fallida. Host inaccesible."
 

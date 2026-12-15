@@ -16712,6 +16712,18 @@ msgstr "连接管理器"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
+#: rustconn/src/dialogs/icon_picker.rs:196 rustconn/src/dialogs/icon_picker.rs:199
+msgid "Choose Icon"
+msgstr "选择图标"
+
+#: rustconn/src/dialogs/icon_picker.rs:288
+msgid "Icons"
+msgstr "图标"
+
+#: rustconn/src/dialogs/icon_picker.rs:289
+msgid "Emoji"
+msgstr "表情符号"
+
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "连接失败。主机不可达。"
 

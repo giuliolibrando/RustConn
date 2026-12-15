@@ -17243,6 +17243,18 @@ msgstr "Қосылым менеджері"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
+#: rustconn/src/dialogs/icon_picker.rs:196 rustconn/src/dialogs/icon_picker.rs:199
+msgid "Choose Icon"
+msgstr "Белгішені таңдау"
+
+#: rustconn/src/dialogs/icon_picker.rs:288
+msgid "Icons"
+msgstr "Белгішелер"
+
+#: rustconn/src/dialogs/icon_picker.rs:289
+msgid "Emoji"
+msgstr "Эмодзи"
+
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Қосылу сәтсіз. Хост қолжетімсіз."
 

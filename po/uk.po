@@ -17262,6 +17262,18 @@ msgstr "Менеджер підключень"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;з'єднок;термінал;віддалений;kubernetes;k8s;послідовний;sftp;"
 
+#: rustconn/src/dialogs/icon_picker.rs:196 rustconn/src/dialogs/icon_picker.rs:199
+msgid "Choose Icon"
+msgstr "Вибрати піктограму"
+
+#: rustconn/src/dialogs/icon_picker.rs:288
+msgid "Icons"
+msgstr "Піктограми"
+
+#: rustconn/src/dialogs/icon_picker.rs:289
+msgid "Emoji"
+msgstr "Емодзі"
+
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "З'єднок не вдався. Гост недоступний."
 

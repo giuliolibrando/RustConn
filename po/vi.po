@@ -17178,6 +17178,18 @@ msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
 
+#: rustconn/src/dialogs/icon_picker.rs:196 rustconn/src/dialogs/icon_picker.rs:199
+msgid "Choose Icon"
+msgstr "Chọn biểu tượng"
+
+#: rustconn/src/dialogs/icon_picker.rs:288
+msgid "Icons"
+msgstr "Biểu tượng"
+
+#: rustconn/src/dialogs/icon_picker.rs:289
+msgid "Emoji"
+msgstr "Emoji"
+
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Kết nối thất bại. Không thể truy cập máy chủ."
 
