@@ -1,6 +1,6 @@
 # RustConn User Guide
 
-**Version 0.27.10** | GTK4/libadwaita Connection Manager for Linux and macOS
+**Version 0.27.11** | GTK4/libadwaita Connection Manager for Linux and macOS
 
 RustConn is a modern connection manager designed for Linux with Wayland-first approach, and it also runs on macOS. It supports SSH, RDP, VNC, SPICE, MOSH, SFTP, Telnet, WinRM, Serial, Kubernetes, Web protocols and Zero Trust integrations through a native GTK4/libadwaita interface.
 
@@ -780,6 +780,8 @@ Temporary connection without saving:
 
 ### Connection Actions
 
+The right-click menu shows each item's shortcut at the right. The sidebar keys below work while the sidebar has focus, so Delete or Ctrl+E typed in a terminal goes to the remote program.
+
 | Action | Method |
 |--------|--------|
 | Connect | Double-click, Enter, or right-click → Connect (a double-click focuses an already-running session; Shift/Ctrl+double-click, or Settings → Interface → Connections → "Open a new session on every double-click", starts another one) |
@@ -790,7 +792,7 @@ Temporary connection without saving:
 | Duplicate as a numbered range | Right-click → Duplicate as Range… — `host[02-10]` creates `host02` … `host10`, and `host[2-10]` creates `host2` … `host10`. *Host Pattern* fills in by itself when the host contains the connection's name; otherwise enter one such as `10.0.0.[2-10]`. Up to 256 at a time; names that already exist are skipped |
 | Copy/Paste | Ctrl+C / Ctrl+V (sidebar focus) or Menu → Copy/Paste Connection |
 | Delete | Delete key or right-click → Delete (moves to Trash) |
-| Move to Group | Drag-drop or right-click → Move to Group |
+| Move to Group | Drag-drop, Ctrl+M or right-click → Move to Group |
 | Open New Session | Right-click → Open New Session (a second session of a connection that already runs) |
 | Disconnect | Right-click a connected row → Disconnect |
 | Set Up Key Authentication | Right-click an SSH row → Set Up Key Authentication… |
@@ -1383,7 +1385,7 @@ This uses the RDP clipboard channel (`CF_HDROP` / `FILEDESCRIPTORW` format) and 
 
 The setting is shown for both client modes, not only External, because an embedded session hands over to the external client whenever the built-in IronRDP client cannot serve the server — a legacy security layer, RemoteApp, remote audio playback, or a failed connection. In that case this is the only setting that decides how large the window opens.
 
-One such server is GNOME Remote Desktop's **Remote Login** mode (GNOME 46+): it is known to rely on a redirect to a second, per-session server with one-time credentials, which the embedded IronRDP client does not yet support, so the connection stalls for about a minute before handing over to the external FreeRDP client. To skip the wait, set **Client mode** to **External** for that connection.
+GNOME Remote Desktop's **Remote Login** mode (GNOME 46+) works in the embedded client. The server accepts the connection on port 3389 and then redirects it twice, first to the login screen and, once you have logged in, to your own session, each time with one-time credentials presented through RDSTLS. The embedded client follows both redirections in the same tab; each shows as a brief reconnect. The one-time password is only sent to a server that presents the certificate the redirecting server reported, even when certificate checking is off.
 
 Before 0.20.9 there was no such setting. A separate window was sized from a fixed resolution that the editor collected in a hidden row and defaulted to 1920×1080, so on a 4K display the client opened at roughly a quarter of the screen. **A connection that genuinely needs a fixed resolution has to select *Custom resolution* once** — a stored 1920×1080 cannot be told apart from that old default, so it is not assumed.
 
