@@ -70,31 +70,31 @@ pub fn init() -> std::io::Result<()> {
     Ok(())
 }
 
-/// Sets `LANG` from macOS's language preferences when the environment names
-/// no locale at all.
+/// Sets `LANG` from macOS's language preferences when it names no real
+/// locale.
 ///
-/// A terminal exports `LANG`; LaunchServices — the Dock, Finder, Spotlight,
-/// `open` — exports none of `LC_ALL`, `LC_MESSAGES` or `LANG`. The gettext
-/// RustConn links on macOS is GNU libintl built into the binary, and outside
-/// glibc libintl takes the message locale from those variables, not from
-/// `setlocale`: with all three unset it settles on `C`. In the `C` locale
-/// gettext returns every string untranslated *and ignores `LANGUAGE`*, so an
-/// app started from the Dock was English whatever the system language — and
-/// whatever language was picked in Settings, since that choice is applied
-/// through `LANGUAGE`.
+/// On macOS the gettext RustConn links is GNU gettext 1.0, and there it takes
+/// the message language from `LANG` alone: measured with the system
+/// `setlocale`, as RustConn calls it, `LANG=en_US.UTF-8` gives English whatever
+/// `LANGUAGE`, `LC_MESSAGES` or `LC_ALL` say, and `LANG=C.UTF-8` gives the
+/// untranslated strings. With no `LANG` at all it reads the system's language
+/// preferences itself.
 ///
-/// The first entry of the system's Preferred Languages list becomes `LANG`;
-/// with no usable entry, `en_US.UTF-8`, which still lifts the `C` locale so a
-/// language chosen in Settings applies. An environment that already names a
-/// locale is left alone, so a terminal start behaves as before.
+/// A terminal exports a `LANG` such as `it_IT.UTF-8`. LaunchServices — the
+/// Dock, Finder, Spotlight, `open` — was seen to export `LANG=C.UTF-8` on
+/// macOS 27, so an app started from the Dock was English whatever the system
+/// language. When `LANG` is unset, empty or a `C` locale, it is replaced by the
+/// first entry of the system's Preferred Languages (`it-IT` → `it_IT.UTF-8`),
+/// or `en_US.UTF-8` if there is none. A `LANG` that names a real locale is left
+/// alone, so a terminal start behaves as before.
 ///
 /// Runs first in [`init`], on the startup thread, before `setlocale`; the write
 /// goes through `rustconn-env-sys` like the `LANGUAGE` and `GSK_RENDERER`
-/// writes that follow it.
+/// writes that follow it. A language picked in Settings is applied the same
+/// way, through `LANG`, in [`apply_configured_language`].
 #[cfg(target_os = "macos")]
 fn adopt_macos_language() {
-    let is_set = |name| std::env::var_os(name).is_some_and(|value| !value.is_empty());
-    if is_set("LC_ALL") || is_set("LC_MESSAGES") || is_set("LANG") {
+    if std::env::var("LANG").is_ok_and(|lang| !lang.is_empty() && !is_c_locale(&lang)) {
         return;
     }
     let preferred = objc2_foundation::NSLocale::preferredLanguages()
@@ -105,6 +105,13 @@ fn adopt_macos_language() {
         .and_then(posix_locale_from_language_tag)
         .unwrap_or_else(|| "en_US.UTF-8".to_string());
     rustconn_env_sys::set_startup_var("LANG", &locale);
+}
+
+/// Whether `name` is the `C`/`POSIX` locale, in which gettext translates
+/// nothing: `C`, `POSIX`, or `C` with a codeset or modifier (`C.UTF-8`).
+#[cfg(any(target_os = "macos", test))]
+fn is_c_locale(name: &str) -> bool {
+    name == "POSIX" || name == "C" || name.starts_with("C.") || name.starts_with("C@")
 }
 
 /// A POSIX locale name (`it_IT.UTF-8`) for a BCP 47 language tag as macOS
@@ -226,6 +233,18 @@ fn apply_configured_language() {
     // to the process-global environment block, and this one has a guard to spend.
     if std::env::var("LANGUAGE").ok().as_deref() != Some(lang.as_str()) {
         rustconn_env_sys::set_startup_var("LANGUAGE", &lang);
+    }
+
+    // On macOS `LANGUAGE` is not enough: gettext 1.0 there ignores it whenever
+    // `LANG` names a locale, so the language has to be `LANG` itself (see
+    // `adopt_macos_language`). macOS has every locale installed, so the
+    // Flatpak concern below does not arise.
+    #[cfg(target_os = "macos")]
+    {
+        let locale = lang_to_locale(&lang);
+        if std::env::var("LANG").ok().as_deref() != Some(locale.as_str()) {
+            rustconn_env_sys::set_startup_var("LANG", &locale);
+        }
     }
 
     // The variable alone is not enough, and this is the other half of #158:
@@ -696,6 +715,17 @@ mod macos_language_tests {
         assert_eq!(posix("it").as_deref(), Some("it_IT.UTF-8"));
         assert_eq!(posix("uk").as_deref(), Some("uk_UA.UTF-8"));
         assert_eq!(posix("es-419").as_deref(), Some("es_ES.UTF-8"));
+    }
+
+    #[test]
+    fn c_locales_are_recognised() {
+        use super::is_c_locale;
+        for name in ["C", "POSIX", "C.UTF-8", "C.utf8", "C@euro"] {
+            assert!(is_c_locale(name), "{name}");
+        }
+        for name in ["it_IT.UTF-8", "ca_ES.UTF-8", "Ca", "en"] {
+            assert!(!is_c_locale(name), "{name}");
+        }
     }
 
     #[test]
