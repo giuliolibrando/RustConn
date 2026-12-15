@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **Several credential backends at once** — besides the default backend set in Settings → Secrets, named **profiles** can be added under **Other Backends** on the same page: a second Bitwarden account (home and work, a Vaultwarden or EU server), a KeePass database next to the system keyring, and so on. Each profile has the full Secrets page as its options. A connection, or a group for everything beneath it, picks one under **Password Backend**; without a choice it uses the default. Saving, reading, renaming, moving and deleting a password follow that choice, and changing it moves the saved passwords, reporting any that could not be moved. Each Bitwarden profile keeps its own `bw` data directory (mode 0700), session and sync, and never uses `bw serve`; removing a profile signs its account out and deletes that directory. The choice stays on the computer: Cloud Sync and native export files leave it out. `rustconn-cli` refuses to read, write or delete a password kept in a profile rather than touch the default store. (`rustconn-core/src/config/settings.rs`, `rustconn-core/src/secret/`, `rustconn/src/dialogs/backend_profiles.rs`, `rustconn/src/vault_ops.rs`, `rustconn-cli/src/commands/secret.rs`)
+
 ## [0.27.11] - 2026-12-15
 
 ### Added
