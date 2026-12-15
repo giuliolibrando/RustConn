@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Polish\n"
@@ -544,8 +544,6 @@ msgid "Personal vault"
 msgstr "Sejf osobisty"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "Odczytywanie sejfu…"
 
@@ -559,7 +557,8 @@ msgstr "Nie można odczytać sejfu"
 
 #: rustconn/src/dialogs/backend_profiles.rs:707
 msgid "Sign the account in and unlock it on this page, then try again."
-msgstr "Zaloguj konto i odblokuj je na tej stronie, a następnie spróbuj ponownie."
+msgstr ""
+"Zaloguj konto i odblokuj je na tej stronie, a następnie spróbuj ponownie."
 
 #: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
@@ -7117,7 +7116,7 @@ msgstr "Hasło-fraza"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "Odblokuj"
 
@@ -9018,7 +9017,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Skonfiguruj integrację z Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "Hasło główne"
 
@@ -9080,12 +9079,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Logowanie kluczem API nie powiodło się"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "Nieprawidłowe hasło"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "Odblokowanie nieudane"
 
@@ -11899,42 +11898,58 @@ msgid "All Entries"
 msgstr "Wszystkie wpisy"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "Osobisty"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "Brak wpisów logowania"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "Przeszukaj sejf"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "Ten sejf nie zawiera wpisów logowania."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "Wpisz część nazwy, nazwy użytkownika lub adresu, aby znaleźć wpis."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "Przeszukiwanie sejfu…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "Brak pasujących wpisów"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "Żaden wpis logowania w tym sejfie nie pasuje do wyszukiwania."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "Pasuje więcej wpisów: wpisz więcej, aby zawęzić wyszukiwanie."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "Sejf jest zablokowany"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "Wprowadź hasło główne, aby wyświetlić wpisy."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "To konto nie jest zalogowane. Najpierw zaloguj je w Backendach poświadczeń."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "Wybierz wpis sejfu"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "Szukaj po nazwie, użytkowniku lub hoście"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "Pokaż wpisy z"
 
@@ -17618,6 +17633,12 @@ msgstr "Menedżer połączeń"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;połączenie;terminal;zdalny;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "Brak wpisów logowania"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "Ten sejf nie zawiera wpisów logowania."
 
 #~ msgid "Vault Entry"
 #~ msgstr "Wpis sejfu"

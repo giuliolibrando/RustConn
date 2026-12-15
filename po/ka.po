@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -548,8 +548,6 @@ msgid "Personal vault"
 msgstr "პირადი საცავი"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "საცავის კითხვა…"
 
@@ -7145,7 +7143,7 @@ msgstr "პაროლის ფრაზა"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "განბლოკვა"
 
@@ -9038,7 +9036,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden-ის CLI-ის ინტეგრაციის მორგება"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "მთავარი პაროლი"
 
@@ -9102,12 +9100,12 @@ msgid "Sign-in with the API key failed"
 msgstr "API გასაღებით შესვლა ვერ მოხერხდა"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "არასწორი პაროლი"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "განბლოკვა ჩავარდა"
 
@@ -11923,43 +11921,59 @@ msgid "All Entries"
 msgstr "ყველა ჩანაწერი"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "პირადი"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "შესვლის ჩანაწერები არ არის"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "საცავში ძიება"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "ამ საცავში შესვლის ჩანაწერები არ არის."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "ჩანაწერის საპოვნელად აკრიფეთ სახელის, მომხმარებლის სახელის ან მისამართის ნაწილი."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "საცავში ძიება…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "შესაბამისი ჩანაწერები არ არის"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "ამ საცავის არცერთი შესვლის ჩანაწერი არ ემთხვევა ძიებას."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "მეტი ჩანაწერი ემთხვევა: ძიების დასავიწროებლად მეტი აკრიფეთ."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "საცავი ჩაკეტილია"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "შეიყვანეთ მთავარი პაროლი ჩანაწერების საჩვენებლად."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "ამ ანგარიშში შესვლა არ არის შესრულებული. ჯერ შედით ავტორიზაციის მონაცემების "
 "ბექენდებიდან."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "აირჩიეთ საცავის ჩანაწერი"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "ძებნა სახელით, მომხმარებლით ან ჰოსტით"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "ჩანაწერების ჩვენება"
 
@@ -17609,6 +17623,12 @@ msgstr "კავშირების მმართველი"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "შესვლის ჩანაწერები არ არის"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "ამ საცავში შესვლის ჩანაწერები არ არის."
 
 #~ msgid "Vault Entry"
 #~ msgstr "საცავის ჩანაწერი"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:35+0100\n"
+"POT-Creation-Date: 2026-12-15 17:01+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: French\n"
@@ -550,8 +550,6 @@ msgid "Personal vault"
 msgstr "Coffre personnel"
 
 #: rustconn/src/dialogs/backend_profiles.rs:647
-#: rustconn/src/dialogs/vault_entry.rs:246
-#: rustconn/src/dialogs/vault_entry.rs:437
 msgid "Reading the vault…"
 msgstr "Lecture du coffre…"
 
@@ -565,7 +563,8 @@ msgstr "Impossible de lire le coffre"
 
 #: rustconn/src/dialogs/backend_profiles.rs:707
 msgid "Sign the account in and unlock it on this page, then try again."
-msgstr "Connectez le compte et déverrouillez-le sur cette page, puis réessayez."
+msgstr ""
+"Connectez le compte et déverrouillez-le sur cette page, puis réessayez."
 
 #: rustconn/src/dialogs/backend_profiles.rs:729
 msgid "Could Not Save Settings"
@@ -7198,7 +7197,7 @@ msgstr "Phrase secrète"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:328
+#: rustconn/src/dialogs/vault_entry.rs:367
 msgid "Unlock"
 msgstr "Déverrouiller"
 
@@ -9108,7 +9107,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Configurer l'intégration CLI Bitwarden"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:320
+#: rustconn/src/dialogs/vault_entry.rs:359
 msgid "Master Password"
 msgstr "Mot de passe principal"
 
@@ -9172,12 +9171,12 @@ msgid "Sign-in with the API key failed"
 msgstr "La connexion avec la clé API a échoué"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:380
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid "Invalid password"
 msgstr "Mot de passe invalide"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:384
+#: rustconn/src/dialogs/vault_entry.rs:424
 msgid "Unlock failed"
 msgstr "Échec du déverrouillage"
 
@@ -12020,43 +12019,59 @@ msgid "All Entries"
 msgstr "Toutes les entrées"
 
 #: rustconn/src/dialogs/vault_entry.rs:179
-#: rustconn/src/dialogs/vault_entry.rs:283
+#: rustconn/src/dialogs/vault_entry.rs:314
 msgid "Personal"
 msgstr "Personnel"
 
-#: rustconn/src/dialogs/vault_entry.rs:259
-msgid "No Login Entries"
-msgstr "Aucune entrée de connexion"
+#: rustconn/src/dialogs/vault_entry.rs:246
+msgid "Search the Vault"
+msgstr "Rechercher dans le coffre"
 
-#: rustconn/src/dialogs/vault_entry.rs:261
-msgid "This vault holds no login entries."
-msgstr "Ce coffre ne contient aucune entrée de connexion."
+#: rustconn/src/dialogs/vault_entry.rs:248
+msgid "Type part of a name, user name or address to find the entry."
+msgstr "Tapez une partie d’un nom, d’un nom d’utilisateur ou d’une adresse pour trouver l’entrée."
 
-#: rustconn/src/dialogs/vault_entry.rs:314
+#: rustconn/src/dialogs/vault_entry.rs:270
+msgid "Searching the vault…"
+msgstr "Recherche dans le coffre…"
+
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "No Matching Entries"
+msgstr "Aucune entrée correspondante"
+
+#: rustconn/src/dialogs/vault_entry.rs:289
+msgid "No login entry of this vault matches the search."
+msgstr "Aucune entrée de connexion de ce coffre ne correspond à la recherche."
+
+#: rustconn/src/dialogs/vault_entry.rs:332
+msgid "More entries match: type more to narrow the search."
+msgstr "D’autres entrées correspondent : tapez davantage pour affiner la recherche."
+
+#: rustconn/src/dialogs/vault_entry.rs:353
 msgid "The Vault Is Locked"
 msgstr "Le coffre est verrouillé"
 
-#: rustconn/src/dialogs/vault_entry.rs:316
+#: rustconn/src/dialogs/vault_entry.rs:355
 msgid "Enter the master password to list its entries."
 msgstr "Saisissez le mot de passe maître pour lister ses entrées."
 
-#: rustconn/src/dialogs/vault_entry.rs:382
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr ""
 "Ce compte n’est pas connecté. Connectez-le d’abord depuis Backends "
 "d’identifiants."
 
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:450
 msgid "Choose a Vault Entry"
 msgstr "Choisir une entrée du coffre"
 
-#: rustconn/src/dialogs/vault_entry.rs:416
+#: rustconn/src/dialogs/vault_entry.rs:456
 msgid "Search by name, user or host"
 msgstr "Rechercher par nom, utilisateur ou hôte"
 
-#: rustconn/src/dialogs/vault_entry.rs:451
-#: rustconn/src/dialogs/vault_entry.rs:454
+#: rustconn/src/dialogs/vault_entry.rs:487
+#: rustconn/src/dialogs/vault_entry.rs:490
 msgid "Show entries of"
 msgstr "Afficher les entrées de"
 
@@ -17777,6 +17792,12 @@ msgstr "Gestionnaire de connexions"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connexion;terminal;distant;kubernetes;k8s;série;sftp;"
+
+#~ msgid "No Login Entries"
+#~ msgstr "Aucune entrée de connexion"
+
+#~ msgid "This vault holds no login entries."
+#~ msgstr "Ce coffre ne contient aucune entrée de connexion."
 
 #~ msgid "Vault Entry"
 #~ msgstr "Entrée du coffre"

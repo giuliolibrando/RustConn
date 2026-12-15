@@ -5,7 +5,7 @@
 //! login entry of the vault instead — one they keep for that server anyway —
 //! which RustConn then only reads (see `Connection::vault_entry`).
 
-use std::cell::RefCell;
+use std::cell::{Cell, RefCell};
 use std::rc::Rc;
 
 use adw::prelude::*;
@@ -209,20 +209,6 @@ fn origins(entries: &[VaultEntrySummary]) -> Vec<Origin> {
         .collect()
 }
 
-/// Whether `entry` matches what is typed in the search field.
-fn matches(entry: &VaultEntrySummary, query: &str) -> bool {
-    let query = query.trim().to_lowercase();
-    query.is_empty()
-        || [
-            Some(entry.name.as_str()),
-            entry.username.as_deref(),
-            entry.host.as_deref(),
-        ]
-        .into_iter()
-        .flatten()
-        .any(|field| field.to_lowercase().contains(&query))
-}
-
 /// The chooser's widgets and state, for loading (again, after an unlock).
 #[derive(Clone)]
 struct ChooserUi {
@@ -236,31 +222,76 @@ struct ChooserUi {
     search: gtk4::SearchEntry,
     entries: Rc<RefCell<Vec<VaultEntrySummary>>>,
     secret_settings: Rc<SecretSettings>,
+    /// Bumped by every search: an answer to an older one is dropped.
+    generation: Rc<Cell<u64>>,
 }
 
-/// Reads the entries on a worker thread and shows them. A vault that cannot
-/// be read is usually locked: the master password field is offered right
-/// here, so the user does not have to leave the dialog to unlock it.
-fn load_entries(ui: ChooserUi) {
-    ui.status.set_icon_name(Some("dialog-password-symbolic"));
-    ui.status.set_title(&i18n("Reading the vault…"));
+/// Fewest characters a search is run for: one letter matches most of a large
+/// vault, which is what searching is meant to avoid.
+const MIN_SEARCH_CHARS: usize = 2;
+
+/// Most rows shown for one search; past it the user narrows the search.
+const MAX_ROWS: usize = 200;
+
+/// The term to search the vault for, or `None` while too little is typed.
+fn search_term(text: &str) -> Option<&str> {
+    let term = text.trim();
+    (term.chars().count() >= MIN_SEARCH_CHARS).then_some(term)
+}
+
+/// Shows the invitation to type, the state before any search.
+fn show_search_hint(ui: &ChooserUi) {
+    ui.generation.set(ui.generation.get() + 1);
+    ui.status.set_icon_name(Some("system-search-symbolic"));
+    ui.status.set_title(&i18n("Search the Vault"));
+    ui.status.set_description(Some(&i18n(
+        "Type part of a name, user name or address to find the entry.",
+    )));
+    ui.status.set_child(None::<&gtk4::Widget>);
+    ui.stack.set_visible_child_name("status");
+}
+
+/// Runs the search the field holds, or shows the hint while it is too short.
+fn search_or_hint(ui: &ChooserUi) {
+    let text = ui.search.text();
+    match search_term(&text) {
+        Some(term) => search_entries(ui.clone(), term.to_owned()),
+        None => show_search_hint(ui),
+    }
+}
+
+/// Searches the vault for `term` on a worker thread and shows what it finds.
+/// A vault that cannot be read is usually locked: the master password field
+/// is offered right here, so the user does not have to leave the dialog.
+fn search_entries(ui: ChooserUi, term: String) {
+    let generation = ui.generation.get() + 1;
+    ui.generation.set(generation);
+    ui.status.set_icon_name(Some("system-search-symbolic"));
+    ui.status.set_title(&i18n("Searching the vault…"));
     ui.status.set_description(None);
     ui.status.set_child(Some(&crate::spinner::sized(32, 32)));
     ui.stack.set_visible_child_name("status");
     let settings = (*ui.secret_settings).clone();
     gtk4::glib::spawn_future_local(async move {
-        let result =
-            gtk4::gio::spawn_blocking(move || crate::vault_ops::list_vault_entries(&settings))
-                .await
-                .unwrap_or_else(|_| Err("the vault reader stopped unexpectedly".to_owned()));
+        let result = gtk4::gio::spawn_blocking(move || {
+            crate::vault_ops::list_vault_entries(&settings, &term)
+        })
+        .await
+        .unwrap_or_else(|_| Err("the vault reader stopped unexpectedly".to_owned()));
+        if ui.generation.get() != generation {
+            return; // the user typed on: a newer search owns the dialog
+        }
         match result {
             Ok(found) if found.is_empty() => {
                 ui.status.set_child(None::<&gtk4::Widget>);
-                ui.status.set_title(&i18n("No Login Entries"));
-                ui.status
-                    .set_description(Some(&i18n("This vault holds no login entries.")));
+                ui.status.set_title(&i18n("No Matching Entries"));
+                ui.status.set_description(Some(&i18n(
+                    "No login entry of this vault matches the search.",
+                )));
             }
-            Ok(found) => {
+            Ok(mut found) => {
+                let more = found.len() > MAX_ROWS;
+                found.truncate(MAX_ROWS);
                 while let Some(row) = ui.list.first_child() {
                     ui.list.remove(&row);
                 }
@@ -296,9 +327,17 @@ fn load_entries(ui: ChooserUi) {
                     .set_model(Some(&gtk4::StringList::new(&labels)));
                 ui.origin_filter.set_selected(0);
                 ui.origin_filter.set_visible(shared);
+                if more {
+                    let note = adw::ActionRow::builder()
+                        .title(i18n("More entries match: type more to narrow the search."))
+                        .css_classes(["dim-label"])
+                        .activatable(false)
+                        .build();
+                    ui.list.append(&note);
+                }
                 *ui.entries.borrow_mut() = found;
+                ui.list.invalidate_filter();
                 ui.stack.set_visible_child_name("list");
-                ui.search.grab_focus();
             }
             Err(e) => {
                 tracing::warn!(error = %e, "Could not list the vault's entries");
@@ -372,7 +411,8 @@ fn offer_unlock(ui: &ChooserUi) {
                 match result {
                     Ok(session) => {
                         rustconn_core::secret::set_session_key_in(dir.as_deref(), session);
-                        load_entries(ui);
+                        search_or_hint(&ui);
+                        ui.search.grab_focus();
                     }
                     Err(reason) => {
                         tracing::warn!(error = %reason, "Could not unlock the vault from the entry chooser");
@@ -432,11 +472,7 @@ pub fn present_chooser(
         .vexpand(true)
         .child(&adw::Clamp::builder().maximum_size(600).child(&list).build())
         .build();
-    let status = adw::StatusPage::builder()
-        .icon_name("dialog-password-symbolic")
-        .title(i18n("Reading the vault…"))
-        .child(&crate::spinner::sized(32, 32))
-        .build();
+    let status = adw::StatusPage::new();
     let stack = gtk4::Stack::new();
     stack.add_named(&status, Some("status"));
     stack.add_named(&scrolled, Some("list"));
@@ -458,7 +494,6 @@ pub fn present_chooser(
     let entries: Rc<RefCell<Vec<VaultEntrySummary>>> = Rc::default();
     {
         let entries = entries.clone();
-        let search = search.clone();
         let origins = origins.clone();
         let origin_filter = origin_filter.clone();
         list.set_filter_func(move |row| {
@@ -471,13 +506,11 @@ pub fn present_chooser(
             entries
                 .borrow()
                 .get(index)
-                .is_none_or(|entry| matches(entry, &search.text()) && origin.admits(entry))
+                .is_none_or(|entry| origin.admits(entry))
         });
     }
-    {
-        let list = list.clone();
-        search.connect_search_changed(move |_| list.invalidate_filter());
-    }
+    // The vault is searched once the user pauses typing, not on every key.
+    search.set_search_delay(400);
     {
         let list = list.clone();
         origin_filter.connect_selected_notify(move |_| list.invalidate_filter());
@@ -495,23 +528,27 @@ pub fn present_chooser(
         });
     }
 
-    load_entries(ChooserUi {
+    let ui = ChooserUi {
         list,
         origin_filter,
         origins,
         stack,
         status,
-        search,
+        search: search.clone(),
         entries,
         secret_settings: Rc::new(secret_settings),
-    });
+        generation: Rc::default(),
+    };
+    show_search_hint(&ui);
+    search.connect_search_changed(move |_| search_or_hint(&ui));
 
     dialog.present(Some(parent));
+    search.grab_focus();
 }
 
 #[cfg(test)]
 mod tests {
-    use super::{Origin, entry_subtitle, matches, origins};
+    use super::{Origin, entry_subtitle, origins, search_term};
     use rustconn_core::secret::VaultEntrySummary;
 
     fn entry(name: &str, user: Option<&str>, host: Option<&str>) -> VaultEntrySummary {
@@ -525,13 +562,10 @@ mod tests {
     }
 
     #[test]
-    fn search_looks_at_name_user_and_host_ignoring_case() {
-        let e = entry("Web Server", Some("root"), Some("web.example.org"));
-        assert!(matches(&e, ""));
-        assert!(matches(&e, "web s"));
-        assert!(matches(&e, "ROOT"));
-        assert!(matches(&e, "example"));
-        assert!(!matches(&e, "db"));
+    fn a_search_needs_a_few_characters() {
+        assert_eq!(search_term(""), None);
+        assert_eq!(search_term("  a "), None);
+        assert_eq!(search_term(" web "), Some("web"));
     }
 
     #[test]
