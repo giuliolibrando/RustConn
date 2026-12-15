@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:17+0100\n"
+"POT-Creation-Date: 2026-12-15 16:24+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Uzbek\n"
@@ -1430,7 +1430,7 @@ msgstr "mas. /yol/skriptga.sh yoki vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:446
 #: rustconn/src/dialogs/connection/automation_tab.rs:566
-#: rustconn/src/dialogs/connection/general_tab.rs:400
+#: rustconn/src/dialogs/connection/general_tab.rs:417
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2047
@@ -1789,7 +1789,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:601
 #: rustconn/src/dialogs/connection/dialog/populate.rs:493
-#: rustconn/src/dialogs/connection/general_tab.rs:453
+#: rustconn/src/dialogs/connection/general_tab.rs:462
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Ildiz)"
@@ -1888,7 +1888,7 @@ msgid "Testing…"
 msgstr "Tekshirilmoqda…"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1492
-#: rustconn/src/dialogs/connection/general_tab.rs:396
+#: rustconn/src/dialogs/connection/general_tab.rs:413
 msgid "Test"
 msgstr "Tekshirish"
 
@@ -2012,73 +2012,73 @@ msgstr "Xost"
 msgid "hostname or IP"
 msgstr "xost nomi yoki IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:359
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:696
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
 msgid "Cannot Load Password"
 msgstr "Parolni yuklash imkonsiz"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:360
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:783
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
 msgid "Enter a connection name or host first."
 msgstr "Avval ulanish nomini yoki xostni kiriting."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:667
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:675
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
 msgid "Password Not Found"
 msgstr "Parol topilmadi"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:668
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:676
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
 msgid "No password found in vault for this connection."
 msgstr "Bu ulanish uchun omborda parol topilmadi."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:585
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:683
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
 msgid "Failed to Load Password"
 msgstr "Parolni yuklash muvaffaqiyatsiz"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:586
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:684
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
 msgid "Could not load password from vault."
 msgstr "Ombordan parolni yuklash imkonsiz."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:597
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:947
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
 msgid "Vault Not Configured"
 msgstr "Ombor sozlanmagan"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:598
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:948
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Sozlamalar → Maxfiyliklar bo'limida maxfiy backendni sozlang."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:697
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
 msgid "Password loading is only available for Vault source."
 msgstr "Parolni yuklash faqat Ombor manbasi uchun mavjud."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
 msgid "Test Not Available"
 msgstr "Test mavjud emas"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "Hisob maʻlumotlarini tekshirish faqat Parol manbai Ombor ga oʻrnatilganda "
 "mavjud."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:782
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
 msgid "Cannot Test"
 msgstr "Tekshirib boʻlmaydi"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:911
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:978
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
 msgid "Credential Test Passed"
 msgstr "Hisob maʻlumotlarini tekshirish muvaffaqiyatli"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:913
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:980
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2086,15 +2086,15 @@ msgstr ""
 "Parol ombordan topildi.\n"
 "Qidiruv kaliti: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:921
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:932
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:987
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:998
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
 msgid "Credential Test Failed"
 msgstr "Hisob maʻlumotlarini tekshirish muvaffaqiyatsiz"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:923
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2102,7 +2102,7 @@ msgstr ""
 "Ombordan parol topilmadi.\n"
 "Qidiruv kaliti: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:934
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2110,7 +2110,7 @@ msgstr ""
 "Ombor xatosi. KeePass konfiguratsiyasini tekshiring.\n"
 "Qidiruv kaliti: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:989
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2118,7 +2118,7 @@ msgstr ""
 "Yozuv topildi, lekin parol yoʻq.\n"
 "Qidiruv kaliti: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1000
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2126,7 +2126,7 @@ msgstr ""
 "Ombordan yozuv topilmadi.\n"
 "Qidiruv kaliti: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1011
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2699,7 +2699,7 @@ msgid "Vault"
 msgstr "Ombor"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:304
-#: rustconn/src/dialogs/connection/general_tab.rs:375
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 #: rustconn/src/window/connection_dialogs.rs:508
 #: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:332
 msgid "Variable"
@@ -2729,49 +2729,49 @@ msgstr "Skript"
 msgid "Password Source"
 msgstr "Parol manbasi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:324
+#: rustconn/src/dialogs/connection/general_tab.rs:335
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:550
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
 msgstr "Qiymat"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:331
-#: rustconn/src/dialogs/connection/general_tab.rs:335
+#: rustconn/src/dialogs/connection/general_tab.rs:342
+#: rustconn/src/dialogs/connection/general_tab.rs:346
 msgid "Load credentials from vault"
 msgstr "Hisob maʼlumotlarini xazinadan yuklash"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:339
-#: rustconn/src/dialogs/connection/general_tab.rs:343
+#: rustconn/src/dialogs/connection/general_tab.rs:350
+#: rustconn/src/dialogs/connection/general_tab.rs:354
 msgid "Test credential resolution"
 msgstr "Hisob maʻlumotlarini hal qilishni tekshirish"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:365
-#: rustconn/src/dialogs/connection/general_tab.rs:370
+#: rustconn/src/dialogs/connection/general_tab.rs:382
+#: rustconn/src/dialogs/connection/general_tab.rs:387
 #: rustconn/src/window/edit_group.rs:323 rustconn/src/window/edit_group.rs:328
 msgid "Manage global variables"
 msgstr "Global oʻzgaruvchilarni boshqarish"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:376
+#: rustconn/src/dialogs/connection/general_tab.rs:393
 #: rustconn/src/window/edit_group.rs:333
 msgid "Create secret variables in Tools → Variables"
 msgstr "Asboblar → Oʻzgaruvchilar boʻlimida maxfiy oʻzgaruvchilar yarating"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:391
+#: rustconn/src/dialogs/connection/general_tab.rs:408
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "masalan, vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:397
+#: rustconn/src/dialogs/connection/general_tab.rs:414
 msgid "Test the script command"
 msgstr "Skript buyrug’ini sinash"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:417
+#: rustconn/src/dialogs/connection/general_tab.rs:434
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:606
 msgid "KeePass Database"
 msgstr "KeePass ma'lumotlar bazasi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:419
+#: rustconn/src/dialogs/connection/general_tab.rs:436
 #: rustconn/src/window/edit_group.rs:602
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
@@ -2779,28 +2779,28 @@ msgstr ""
 "Ota guruhning maʼlumotlar bazasidan yoki global bazadan foydalanish uchun "
 "boʻsh qoldiring."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:438
+#: rustconn/src/dialogs/connection/general_tab.rs:447
 msgid "Organization"
 msgstr "Tashkilot"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:442
+#: rustconn/src/dialogs/connection/general_tab.rs:451
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "tag1, tag2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:449
+#: rustconn/src/dialogs/connection/general_tab.rs:458
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:633
 msgid "Tags"
 msgstr "Teglar"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:461
+#: rustconn/src/dialogs/connection/general_tab.rs:470
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Guruh"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:482
+#: rustconn/src/dialogs/connection/general_tab.rs:491
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:740
@@ -2808,15 +2808,15 @@ msgstr "Guruh"
 msgid "Description"
 msgstr "Tavsif"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:582
+#: rustconn/src/dialogs/connection/general_tab.rs:591
 msgid "Well-Known"
 msgstr "Taniqli"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:584
+#: rustconn/src/dialogs/connection/general_tab.rs:593
 msgid "Registered"
 msgstr "Ro'yxatdan o'tgan"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:586
+#: rustconn/src/dialogs/connection/general_tab.rs:595
 #: rustconn/src/window/edit_group.rs:1704
 msgid "Dynamic"
 msgstr "Dinamik"
@@ -4154,7 +4154,7 @@ msgstr "Har satrda bitta muntazam ifoda; bo'sh bo'lsa — ichki namunalar"
 #: rustconn/src/dialogs/connection/ssh.rs:385
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:107
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
-#: rustconn/src/dialogs/template.rs:691
+#: rustconn/src/dialogs/template.rs:691 rustconn/src/dialogs/vault_entry.rs:44
 #: rustconn/src/window/connection_dialogs.rs:520
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:924
@@ -7116,7 +7116,7 @@ msgstr "Parol iborasi"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:255
 msgid "Unlock"
 msgstr "Qulfdan chiqarish"
 
@@ -9008,7 +9008,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden CLI integratsiyasini sozlash"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:202
+#: rustconn/src/dialogs/vault_entry.rs:247
 msgid "Master Password"
 msgstr "Asosiy parol"
 
@@ -9072,12 +9072,12 @@ msgid "Sign-in with the API key failed"
 msgstr "API kaliti bilan kirib bo‘lmadi"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:262
+#: rustconn/src/dialogs/vault_entry.rs:307
 msgid "Invalid password"
 msgstr "Noto'g'ri parol"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:266
+#: rustconn/src/dialogs/vault_entry.rs:311
 msgid "Unlock failed"
 msgstr "Ochish muvaffaqiyatsiz"
 
@@ -11876,54 +11876,57 @@ msgstr ""
 msgid "Fetched from vault at connect time"
 msgstr "Ulanish vaqtida ombordan olinadi"
 
-#: rustconn/src/dialogs/vault_entry.rs:37
-msgid "Vault Entry"
-msgstr "Ombor yozuvi"
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "RustConn saqlaydi"
 
-#: rustconn/src/dialogs/vault_entry.rs:41
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Ombordagi mavjud yozuv"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Yozuv"
+
+#: rustconn/src/dialogs/vault_entry.rs:56
 msgid "Choose…"
 msgstr "Tanlash…"
 
-#: rustconn/src/dialogs/vault_entry.rs:46
-#: rustconn/src/dialogs/vault_entry.rs:51
-msgid "Use RustConn's own entry"
-msgstr "RustConn’ning o‘z yozuvidan foydalanish"
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Hali tanlanmagan"
 
-#: rustconn/src/dialogs/vault_entry.rs:97
-msgid "RustConn's own entry, saved with the connection"
-msgstr "RustConn’ning o‘z yozuvi, ulanish bilan saqlanadi"
-
-#: rustconn/src/dialogs/vault_entry.rs:152
-#: rustconn/src/dialogs/vault_entry.rs:319
+#: rustconn/src/dialogs/vault_entry.rs:197
+#: rustconn/src/dialogs/vault_entry.rs:364
 msgid "Reading the vault…"
 msgstr "Ombor o‘qilmoqda…"
 
-#: rustconn/src/dialogs/vault_entry.rs:165
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "No Login Entries"
 msgstr "Kirish yozuvlari yo‘q"
 
-#: rustconn/src/dialogs/vault_entry.rs:167
+#: rustconn/src/dialogs/vault_entry.rs:212
 msgid "This vault holds no login entries."
 msgstr "Bu omborda kirish yozuvlari yo‘q."
 
-#: rustconn/src/dialogs/vault_entry.rs:196
+#: rustconn/src/dialogs/vault_entry.rs:241
 msgid "The Vault Is Locked"
 msgstr "Ombor qulflangan"
 
-#: rustconn/src/dialogs/vault_entry.rs:198
+#: rustconn/src/dialogs/vault_entry.rs:243
 msgid "Enter the master password to list its entries."
 msgstr "Yozuvlarni ko‘rsatish uchun asosiy parolni kiriting."
 
-#: rustconn/src/dialogs/vault_entry.rs:264
+#: rustconn/src/dialogs/vault_entry.rs:309
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
 msgstr "Bu hisobga kirilmagan. Avval Hisob ma’lumotlari backendlaridan kiring."
 
-#: rustconn/src/dialogs/vault_entry.rs:292
+#: rustconn/src/dialogs/vault_entry.rs:337
 msgid "Choose a Vault Entry"
 msgstr "Ombor yozuvini tanlash"
 
-#: rustconn/src/dialogs/vault_entry.rs:298
+#: rustconn/src/dialogs/vault_entry.rs:343
 msgid "Search by name, user or host"
 msgstr "Nomi, foydalanuvchi yoki xost bo‘yicha qidirish"
 
@@ -17584,6 +17587,15 @@ msgstr "Ulanishlar menejeri"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ulanish;terminal;masofaviy;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Vault Entry"
+#~ msgstr "Ombor yozuvi"
+
+#~ msgid "Use RustConn's own entry"
+#~ msgstr "RustConn’ning o‘z yozuvidan foydalanish"
+
+#~ msgid "RustConn's own entry, saved with the connection"
+#~ msgstr "RustConn’ning o‘z yozuvi, ulanish bilan saqlanadi"
 
 #~ msgid "Could Not Read the Vault"
 #~ msgstr "Omborni o‘qib bo‘lmadi"

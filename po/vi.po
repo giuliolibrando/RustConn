@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 16:17+0100\n"
+"POT-Creation-Date: 2026-12-15 16:24+0100\n"
 "PO-Revision-Date: 2026-11-04 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -1419,7 +1419,7 @@ msgstr "ví dụ: /path/to/script.sh hoặc vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:446
 #: rustconn/src/dialogs/connection/automation_tab.rs:566
-#: rustconn/src/dialogs/connection/general_tab.rs:400
+#: rustconn/src/dialogs/connection/general_tab.rs:417
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2047
@@ -1772,7 +1772,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:601
 #: rustconn/src/dialogs/connection/dialog/populate.rs:493
-#: rustconn/src/dialogs/connection/general_tab.rs:453
+#: rustconn/src/dialogs/connection/general_tab.rs:462
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Gốc)"
@@ -1871,7 +1871,7 @@ msgid "Testing…"
 msgstr "Đang kiểm tra…"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1492
-#: rustconn/src/dialogs/connection/general_tab.rs:396
+#: rustconn/src/dialogs/connection/general_tab.rs:413
 msgid "Test"
 msgstr "Kiểm tra"
 
@@ -1995,73 +1995,73 @@ msgstr "Máy chủ"
 msgid "hostname or IP"
 msgstr "tên máy chủ hoặc IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:359
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:696
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
 msgid "Cannot Load Password"
 msgstr "Không thể tải mật khẩu"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:360
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:783
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
 msgid "Enter a connection name or host first."
 msgstr "Hãy nhập tên kết nối hoặc máy chủ trước."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:667
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:675
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
 msgid "Password Not Found"
 msgstr "Không tìm thấy mật khẩu"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:668
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:676
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
 msgid "No password found in vault for this connection."
 msgstr "Không tìm thấy mật khẩu trong kho bí mật cho kết nối này."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:585
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:683
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
 msgid "Failed to Load Password"
 msgstr "Tải mật khẩu thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:586
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:684
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
 msgid "Could not load password from vault."
 msgstr "Không thể tải mật khẩu từ kho bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:597
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:947
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
 msgid "Vault Not Configured"
 msgstr "Chưa cấu hình kho bí mật"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:598
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:948
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Hãy cấu hình trình lưu trữ bí mật trong Cài đặt → Bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:697
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
 msgid "Password loading is only available for Vault source."
 msgstr "Chỉ có thể tải mật khẩu khi nguồn là Kho bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
 msgid "Test Not Available"
 msgstr "Không có tính năng kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "Chỉ có thể kiểm tra thông tin đăng nhập khi Nguồn mật khẩu được đặt là Kho "
 "bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:782
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
 msgid "Cannot Test"
 msgstr "Không thể kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:911
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:978
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
 msgid "Credential Test Passed"
 msgstr "Kiểm tra thông tin đăng nhập thành công"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:913
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:980
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2069,15 +2069,15 @@ msgstr ""
 "Đã tìm thấy mật khẩu trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:921
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:932
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:987
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:998
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
 msgid "Credential Test Failed"
 msgstr "Kiểm tra thông tin đăng nhập thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:923
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2085,7 +2085,7 @@ msgstr ""
 "Không tìm thấy mật khẩu trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:934
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2093,7 +2093,7 @@ msgstr ""
 "Lỗi kho bí mật. Hãy kiểm tra cấu hình KeePass.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:989
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2101,7 +2101,7 @@ msgstr ""
 "Đã tìm thấy mục nhưng không có mật khẩu.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1000
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2109,7 +2109,7 @@ msgstr ""
 "Không tìm thấy mục nào trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1011
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2681,7 +2681,7 @@ msgid "Vault"
 msgstr "Kho bí mật"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:304
-#: rustconn/src/dialogs/connection/general_tab.rs:375
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 #: rustconn/src/window/connection_dialogs.rs:508
 #: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:332
 msgid "Variable"
@@ -2711,77 +2711,77 @@ msgstr "Tập lệnh"
 msgid "Password Source"
 msgstr "Nguồn mật khẩu"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:324
+#: rustconn/src/dialogs/connection/general_tab.rs:335
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:550
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
 msgstr "Giá trị"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:331
-#: rustconn/src/dialogs/connection/general_tab.rs:335
+#: rustconn/src/dialogs/connection/general_tab.rs:342
+#: rustconn/src/dialogs/connection/general_tab.rs:346
 msgid "Load credentials from vault"
 msgstr "Tải thông tin đăng nhập từ kho bí mật"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:339
-#: rustconn/src/dialogs/connection/general_tab.rs:343
+#: rustconn/src/dialogs/connection/general_tab.rs:350
+#: rustconn/src/dialogs/connection/general_tab.rs:354
 msgid "Test credential resolution"
 msgstr "Kiểm tra việc lấy thông tin đăng nhập"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:365
-#: rustconn/src/dialogs/connection/general_tab.rs:370
+#: rustconn/src/dialogs/connection/general_tab.rs:382
+#: rustconn/src/dialogs/connection/general_tab.rs:387
 #: rustconn/src/window/edit_group.rs:323 rustconn/src/window/edit_group.rs:328
 msgid "Manage global variables"
 msgstr "Quản lý biến toàn cục"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:376
+#: rustconn/src/dialogs/connection/general_tab.rs:393
 #: rustconn/src/window/edit_group.rs:333
 msgid "Create secret variables in Tools → Variables"
 msgstr "Tạo biến bí mật trong Công cụ → Biến"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:391
+#: rustconn/src/dialogs/connection/general_tab.rs:408
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "ví dụ: vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:397
+#: rustconn/src/dialogs/connection/general_tab.rs:414
 msgid "Test the script command"
 msgstr "Kiểm tra lệnh của tập lệnh"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:417
+#: rustconn/src/dialogs/connection/general_tab.rs:434
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:606
 msgid "KeePass Database"
 msgstr "Cơ sở dữ liệu KeePass"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:419
+#: rustconn/src/dialogs/connection/general_tab.rs:436
 #: rustconn/src/window/edit_group.rs:602
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
 msgstr ""
 "Để trống để dùng cơ sở dữ liệu của nhóm cha hoặc cơ sở dữ liệu toàn cục."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:438
+#: rustconn/src/dialogs/connection/general_tab.rs:447
 msgid "Organization"
 msgstr "Tổ chức"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:442
+#: rustconn/src/dialogs/connection/general_tab.rs:451
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "nhãn1, nhãn2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:449
+#: rustconn/src/dialogs/connection/general_tab.rs:458
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:633
 msgid "Tags"
 msgstr "Nhãn"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:461
+#: rustconn/src/dialogs/connection/general_tab.rs:470
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Nhóm"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:482
+#: rustconn/src/dialogs/connection/general_tab.rs:491
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:740
@@ -2789,15 +2789,15 @@ msgstr "Nhóm"
 msgid "Description"
 msgstr "Mô tả"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:582
+#: rustconn/src/dialogs/connection/general_tab.rs:591
 msgid "Well-Known"
 msgstr "Thông dụng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:584
+#: rustconn/src/dialogs/connection/general_tab.rs:593
 msgid "Registered"
 msgstr "Đã đăng ký"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:586
+#: rustconn/src/dialogs/connection/general_tab.rs:595
 #: rustconn/src/window/edit_group.rs:1704
 msgid "Dynamic"
 msgstr "Động"
@@ -4118,7 +4118,7 @@ msgstr "Mỗi dòng một regex; để trống nghĩa là dùng các mẫu dựn
 #: rustconn/src/dialogs/connection/ssh.rs:385
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:107
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:338
-#: rustconn/src/dialogs/template.rs:691
+#: rustconn/src/dialogs/template.rs:691 rustconn/src/dialogs/vault_entry.rs:44
 #: rustconn/src/window/connection_dialogs.rs:520
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:924
@@ -7059,7 +7059,7 @@ msgstr "Cụm mật khẩu"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1278
-#: rustconn/src/dialogs/vault_entry.rs:210
+#: rustconn/src/dialogs/vault_entry.rs:255
 msgid "Unlock"
 msgstr "Mở khóa"
 
@@ -8938,7 +8938,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Cấu hình tích hợp Bitwarden CLI"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1207
-#: rustconn/src/dialogs/vault_entry.rs:202
+#: rustconn/src/dialogs/vault_entry.rs:247
 msgid "Master Password"
 msgstr "Mật khẩu chính"
 
@@ -9002,12 +9002,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Đăng nhập bằng khóa API thất bại"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1430
-#: rustconn/src/dialogs/vault_entry.rs:262
+#: rustconn/src/dialogs/vault_entry.rs:307
 msgid "Invalid password"
 msgstr "Mật khẩu không hợp lệ"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1434
-#: rustconn/src/dialogs/vault_entry.rs:266
+#: rustconn/src/dialogs/vault_entry.rs:311
 msgid "Unlock failed"
 msgstr "Mở khóa thất bại"
 
@@ -11785,54 +11785,59 @@ msgstr "Tải bí mật thất bại. Hãy kiểm tra trình lưu trữ bí mậ
 msgid "Fetched from vault at connect time"
 msgstr "Được lấy từ kho bí mật khi kết nối"
 
-#: rustconn/src/dialogs/vault_entry.rs:37
-msgid "Vault Entry"
-msgstr "Mục trong kho"
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Do RustConn lưu"
 
-#: rustconn/src/dialogs/vault_entry.rs:41
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Mục có sẵn trong kho"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Mục"
+
+#: rustconn/src/dialogs/vault_entry.rs:56
 msgid "Choose…"
 msgstr "Chọn…"
 
-#: rustconn/src/dialogs/vault_entry.rs:46
-#: rustconn/src/dialogs/vault_entry.rs:51
-msgid "Use RustConn's own entry"
-msgstr "Dùng mục riêng của RustConn"
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Chưa chọn"
 
-#: rustconn/src/dialogs/vault_entry.rs:97
-msgid "RustConn's own entry, saved with the connection"
-msgstr "Mục riêng của RustConn, lưu cùng kết nối"
-
-#: rustconn/src/dialogs/vault_entry.rs:152
-#: rustconn/src/dialogs/vault_entry.rs:319
+#: rustconn/src/dialogs/vault_entry.rs:197
+#: rustconn/src/dialogs/vault_entry.rs:364
 msgid "Reading the vault…"
 msgstr "Đang đọc kho…"
 
-#: rustconn/src/dialogs/vault_entry.rs:165
+#: rustconn/src/dialogs/vault_entry.rs:210
 msgid "No Login Entries"
 msgstr "Không có mục đăng nhập"
 
-#: rustconn/src/dialogs/vault_entry.rs:167
+#: rustconn/src/dialogs/vault_entry.rs:212
 msgid "This vault holds no login entries."
 msgstr "Kho này không có mục đăng nhập nào."
 
-#: rustconn/src/dialogs/vault_entry.rs:196
+#: rustconn/src/dialogs/vault_entry.rs:241
 msgid "The Vault Is Locked"
 msgstr "Kho đang bị khóa"
 
-#: rustconn/src/dialogs/vault_entry.rs:198
+#: rustconn/src/dialogs/vault_entry.rs:243
 msgid "Enter the master password to list its entries."
 msgstr "Nhập mật khẩu chính để liệt kê các mục."
 
-#: rustconn/src/dialogs/vault_entry.rs:264
+#: rustconn/src/dialogs/vault_entry.rs:309
 msgid ""
 "This account is not signed in. Sign it in from Credential Backends first."
-msgstr "Tài khoản này chưa đăng nhập. Hãy đăng nhập trước trong Backend thông tin đăng nhập."
+msgstr ""
+"Tài khoản này chưa đăng nhập. Hãy đăng nhập trước trong Backend thông tin "
+"đăng nhập."
 
-#: rustconn/src/dialogs/vault_entry.rs:292
+#: rustconn/src/dialogs/vault_entry.rs:337
 msgid "Choose a Vault Entry"
 msgstr "Chọn một mục trong kho"
 
-#: rustconn/src/dialogs/vault_entry.rs:298
+#: rustconn/src/dialogs/vault_entry.rs:343
 msgid "Search by name, user or host"
 msgstr "Tìm theo tên, người dùng hoặc máy chủ"
 
@@ -17433,6 +17438,15 @@ msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubern
 msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
+
+#~ msgid "Vault Entry"
+#~ msgstr "Mục trong kho"
+
+#~ msgid "Use RustConn's own entry"
+#~ msgstr "Dùng mục riêng của RustConn"
+
+#~ msgid "RustConn's own entry, saved with the connection"
+#~ msgstr "Mục riêng của RustConn, lưu cùng kết nối"
 
 #~ msgid "Could Not Read the Vault"
 #~ msgstr "Không thể đọc kho"
