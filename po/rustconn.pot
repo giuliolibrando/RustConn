@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.27.10\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:10+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -368,7 +368,7 @@ msgid "Open Settings"
 msgstr ""
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:712
@@ -461,15 +461,19 @@ msgstr ""
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
 msgstr ""
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr ""
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -486,20 +490,20 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -507,15 +511,15 @@ msgid ""
 "service is running and unlocked, then save the settings again."
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr ""
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr ""
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:10+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Uzbek\n"
@@ -392,7 +392,7 @@ msgid "Open Settings"
 msgstr "Sozlamalarni ochish"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:712
@@ -415,7 +415,9 @@ msgstr "Backendlar"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Har bir ulanish yoki guruh parollarini ulardan istalganidan olishi mumkin. Hech birini tanlamaganlar standart backenddan foydalanadi."
+msgstr ""
+"Har bir ulanish yoki guruh parollarini ulardan istalganidan olishi mumkin. "
+"Hech birini tanlamaganlar standart backenddan foydalanadi."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -439,13 +441,17 @@ msgstr "Backendni olib tashlash"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Uning sozlamalari va RustConn uchun tizim kalitlar to‘plamida saqlaydigan parollari o‘chiriladi. Backendning o‘zida saqlangan parollarga tegilmaydi."
+msgstr ""
+"Uning sozlamalari va RustConn uchun tizim kalitlar to‘plamida saqlaydigan "
+"parollari o‘chiriladi. Backendning o‘zida saqlangan parollarga tegilmaydi."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "Undan {} ta ulanish yoki guruh foydalanadi; ular o‘rniga standart backenddan foydalanadi. Backendning o‘zida saqlangan parollarga tegilmaydi."
+msgstr ""
+"Undan {} ta ulanish yoki guruh foydalanadi; ular o‘rniga standart backenddan "
+"foydalanadi. Backendning o‘zida saqlangan parollarga tegilmaydi."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -485,15 +491,19 @@ msgstr "Bitwarden serveri (ixtiyoriy)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "O‘z serveringiz yoki YI serveri uchun, masalan https://vault.bitwarden.eu. API kaliti bilan kirishdan oldin qo‘llaniladi."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "bitwarden.com uchun bo‘sh qoldiring. Vaultwarden, o‘z serveringiz yoki YI serveri uchun uning manzilini kiriting, masalan https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Kirish buyrug‘i"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Ushbu hisobga kirish uchun terminalda bir marta ishga tushiring"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -510,20 +520,20 @@ msgstr "Kirish buyrug‘i"
 msgid "Copy"
 msgstr "Nusxalash"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Backend uchun nom kiriting"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Sozlamalarni saqlab bo‘lmadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Hisob ma’lumotlari kalitlar to‘plamiga saqlanmadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -535,15 +545,15 @@ msgstr ""
 "yo‘qoladi. Kalitlar to‘plami xizmati ishlayotganini va qulfi ochilganini "
 "tekshirib, sozlamalarni qayta saqlang."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Parol backendi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Parol qayerdan o‘qiladi va qayerga saqlanadi"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Meros ({})"
 
@@ -15240,7 +15250,9 @@ msgstr "KeePass ma'lumotlar bazasi sozlanmagan"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Bu guruhdagi backend tanlamagan ulanishlar shundan foydalanadi. Uni o‘zgartirish ularning saqlangan parollarini ko‘chiradi."
+msgstr ""
+"Bu guruhdagi backend tanlamagan ulanishlar shundan foydalanadi. Uni "
+"o‘zgartirish ularning saqlangan parollarini ko‘chiradi."
 
 #: rustconn/src/window/edit_group.rs:673
 msgid "SSH Settings"
@@ -17489,6 +17501,13 @@ msgstr "Ulanishlar menejeri"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ulanish;terminal;masofaviy;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "O‘z serveringiz yoki YI serveri uchun, masalan https://"
+#~ "vault.bitwarden.eu. API kaliti bilan kirishdan oldin qo‘llaniladi."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Ulanish muvaffaqiyatsiz. Xost mavjud emas."

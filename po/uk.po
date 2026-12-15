@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:10+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: Mykola Zubkov <zubkov139@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -397,7 +397,7 @@ msgid "Open Settings"
 msgstr "Відкрий устави"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:712
@@ -420,7 +420,9 @@ msgstr "Бекенди"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Кожне з’єднання чи група може брати паролі з будь-якого з них. Ті, що не обирають жодного, використовують типовий бекенд."
+msgstr ""
+"Кожне з’єднання чи група може брати паролі з будь-якого з них. Ті, що не "
+"обирають жодного, використовують типовий бекенд."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -444,13 +446,17 @@ msgstr "Вилучити бекенд"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Буде вилучено його налаштування та паролі, які він зберігає для RustConn у системному сховищі ключів. Паролі, збережені в самому бекенді, не змінюються."
+msgstr ""
+"Буде вилучено його налаштування та паролі, які він зберігає для RustConn у "
+"системному сховищі ключів. Паролі, збережені в самому бекенді, не змінюються."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "Його використовують {} з’єднань чи груп; натомість вони використовуватимуть типовий бекенд. Паролі, збережені в самому бекенді, не змінюються."
+msgstr ""
+"Його використовують {} з’єднань чи груп; натомість вони використовуватимуть "
+"типовий бекенд. Паролі, збережені в самому бекенді, не змінюються."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -490,15 +496,19 @@ msgstr "Сервер Bitwarden (необов’язково)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Для власного сервера або сервера в ЄС, напр. https://vault.bitwarden.eu. Застосовується перед входом за ключем API."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Залиште порожнім для bitwarden.com. Для Vaultwarden, власного сервера або сервера в ЄС введіть його адресу, напр. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Команда входу"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Виконайте один раз у терміналі, щоб увійти в цей обліковий запис"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -515,20 +525,20 @@ msgstr "Команда входу"
 msgid "Copy"
 msgstr "Копіюй"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Введіть назву бекенду"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Не вдалося зберегти налаштування"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Облікових даних не збережено у в'язці ключів"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -539,15 +549,15 @@ msgstr ""
 "на цей сеанс і зникнуть після перезапуску. Перевір, чи запущено і "
 "розблоковано службу в'язки ключів, і збережи устави знову."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Бекенд паролів"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Звідки пароль читається і куди зберігається"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Успадкований ({})"
 
@@ -15165,7 +15175,9 @@ msgstr "Базу відомостей KeePass не налаштовано"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "З’єднання цієї групи, які не обирають бекенд, використовують цей. Його зміна переносить їхні збережені паролі."
+msgstr ""
+"З’єднання цієї групи, які не обирають бекенд, використовують цей. Його зміна "
+"переносить їхні збережені паролі."
 
 #: rustconn/src/window/edit_group.rs:673
 msgid "SSH Settings"
@@ -17423,6 +17435,13 @@ msgstr "Менеджер підключень"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;з'єднок;термінал;віддалений;kubernetes;k8s;послідовний;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Для власного сервера або сервера в ЄС, напр. https://vault.bitwarden.eu. "
+#~ "Застосовується перед входом за ключем API."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "З'єднок не вдався. Гост недоступний."

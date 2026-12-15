@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 14:10+0100\n"
+"POT-Creation-Date: 2026-12-15 15:37+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: German\n"
@@ -393,7 +393,7 @@ msgid "Open Settings"
 msgstr "Einstellungen öffnen"
 
 #: rustconn/src/dialogs/backend_profiles.rs:35
-#: rustconn/src/dialogs/backend_profiles.rs:410
+#: rustconn/src/dialogs/backend_profiles.rs:435
 #: rustconn/src/dialogs/connection/ssh.rs:405
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:139
 #: rustconn/src/dialogs/template.rs:712
@@ -416,7 +416,9 @@ msgstr "Backends"
 msgid ""
 "Each connection or group can take its passwords from any of these. Those "
 "that do not choose one use the default backend."
-msgstr "Jede Verbindung oder Gruppe kann ihre Passwörter aus einem dieser Backends beziehen. Wer keines wählt, verwendet das Standard-Backend."
+msgstr ""
+"Jede Verbindung oder Gruppe kann ihre Passwörter aus einem dieser Backends "
+"beziehen. Wer keines wählt, verwendet das Standard-Backend."
 
 #: rustconn/src/dialogs/backend_profiles.rs:104
 msgid "Default · {}"
@@ -440,13 +442,19 @@ msgstr "Backend entfernen"
 msgid ""
 "Its settings and the passwords it keeps in the system keyring for RustConn "
 "are removed. Passwords stored in the backend itself are not touched."
-msgstr "Seine Einstellungen und die Passwörter, die es für RustConn im Systemschlüsselbund aufbewahrt, werden entfernt. Im Backend selbst gespeicherte Passwörter bleiben unberührt."
+msgstr ""
+"Seine Einstellungen und die Passwörter, die es für RustConn im "
+"Systemschlüsselbund aufbewahrt, werden entfernt. Im Backend selbst "
+"gespeicherte Passwörter bleiben unberührt."
 
 #: rustconn/src/dialogs/backend_profiles.rs:220
 msgid ""
 "{} connections or groups use it; they will use the default backend instead. "
 "Passwords stored in the backend itself are not touched."
-msgstr "{} Verbindungen oder Gruppen verwenden es; sie verwenden stattdessen das Standard-Backend. Im Backend selbst gespeicherte Passwörter bleiben unberührt."
+msgstr ""
+"{} Verbindungen oder Gruppen verwenden es; sie verwenden stattdessen das "
+"Standard-Backend. Im Backend selbst gespeicherte Passwörter bleiben "
+"unberührt."
 
 #: rustconn/src/dialogs/backend_profiles.rs:229
 msgid "Remove “{}”?"
@@ -486,15 +494,19 @@ msgstr "Bitwarden-Server (optional)"
 
 #: rustconn/src/dialogs/backend_profiles.rs:311
 msgid ""
-"For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
-"before an API key login."
-msgstr "Für einen selbst gehosteten oder EU-Server, z. B. https://vault.bitwarden.eu. Wird vor einer Anmeldung per API-Schlüssel angewendet."
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr "Für bitwarden.com leer lassen. Für Vaultwarden, einen selbst gehosteten oder EU-Server dessen Adresse eingeben, z. B. https://vault.bitwarden.eu."
 
 #: rustconn/src/dialogs/backend_profiles.rs:316
 msgid "Sign In Command"
 msgstr "Anmeldebefehl"
 
-#: rustconn/src/dialogs/backend_profiles.rs:327
+#: rustconn/src/dialogs/backend_profiles.rs:317
+msgid "Run once in a terminal to sign this account in"
+msgstr "Einmal in einem Terminal ausführen, um dieses Konto anzumelden"
+
+#: rustconn/src/dialogs/backend_profiles.rs:331
 #: rustconn/src/dialogs/credential_transfer.rs:142
 #: rustconn/src/dialogs/credential_transfer.rs:458
 #: rustconn/src/dialogs/install_client.rs:283
@@ -511,20 +523,20 @@ msgstr "Anmeldebefehl"
 msgid "Copy"
 msgstr "Kopieren"
 
-#: rustconn/src/dialogs/backend_profiles.rs:398
+#: rustconn/src/dialogs/backend_profiles.rs:423
 msgid "Enter a name for the backend"
 msgstr "Geben Sie einen Namen für das Backend ein"
 
-#: rustconn/src/dialogs/backend_profiles.rs:459
+#: rustconn/src/dialogs/backend_profiles.rs:538
 msgid "Could Not Save Settings"
 msgstr "Einstellungen konnten nicht gespeichert werden"
 
-#: rustconn/src/dialogs/backend_profiles.rs:476
+#: rustconn/src/dialogs/backend_profiles.rs:555
 #: rustconn/src/window/settings_glue.rs:308
 msgid "Credentials Not Saved to Keyring"
 msgstr "Anmeldedaten nicht im Schlüsselbund gespeichert"
 
-#: rustconn/src/dialogs/backend_profiles.rs:478
+#: rustconn/src/dialogs/backend_profiles.rs:557
 #: rustconn/src/window/settings_glue.rs:310
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -536,15 +548,15 @@ msgstr ""
 "ob der Schlüsselbund-Dienst läuft und entsperrt ist, und speichern Sie die "
 "Einstellungen erneut."
 
-#: rustconn/src/dialogs/backend_profiles.rs:506
+#: rustconn/src/dialogs/backend_profiles.rs:585
 msgid "Password Backend"
 msgstr "Passwort-Backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:507
+#: rustconn/src/dialogs/backend_profiles.rs:586
 msgid "Where the password is read from and saved to"
 msgstr "Wo das Passwort gelesen und gespeichert wird"
 
-#: rustconn/src/dialogs/backend_profiles.rs:519
+#: rustconn/src/dialogs/backend_profiles.rs:598
 msgid "Inherited ({})"
 msgstr "Geerbt ({})"
 
@@ -15356,7 +15368,9 @@ msgstr "KeePass-Datenbank nicht konfiguriert"
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
-msgstr "Verbindungen in dieser Gruppe, die kein Backend wählen, verwenden dieses. Eine Änderung verschiebt ihre gespeicherten Passwörter."
+msgstr ""
+"Verbindungen in dieser Gruppe, die kein Backend wählen, verwenden dieses. "
+"Eine Änderung verschiebt ihre gespeicherten Passwörter."
 
 #: rustconn/src/window/edit_group.rs:673
 msgid "SSH Settings"
@@ -17648,6 +17662,13 @@ msgstr "Verbindungsmanager"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;verbindung;terminal;remote;kubernetes;k8s;seriell;sftp;"
+
+#~ msgid ""
+#~ "For a self-hosted or EU server, e.g. https://vault.bitwarden.eu. Applied "
+#~ "before an API key login."
+#~ msgstr ""
+#~ "Für einen selbst gehosteten oder EU-Server, z. B. https://"
+#~ "vault.bitwarden.eu. Wird vor einer Anmeldung per API-Schlüssel angewendet."
 
 #~ msgid "Connection failed. Host unreachable."
 #~ msgstr "Verbindung fehlgeschlagen. Host nicht erreichbar."
