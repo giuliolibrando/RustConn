@@ -7,20 +7,16 @@
 //! port meant a connection silently saved with another port.
 //!
 //! [`install`] adds one capture-phase scroll controller to every window of the
-//! application. It sees each scroll before any widget inside the window does,
-//! and when the pointer is over a spin button it removes that button's own
-//! scroll controller, once. The event then goes on as if the field were not
-//! there and scrolls the page. Typing and the arrow keys still change the
-//! value. One hook for all windows, so a field added later behaves the same
-//! without its own call.
+//! application. It sees each scroll before any widget inside the window. When
+//! the pointer is over a spin button, focused or not, it scrolls the page
+//! that holds the button itself and stops the event there, so the button
+//! never receives it. Typing and the arrow keys still change the value. One
+//! hook for all windows, so a field added later behaves the same without a
+//! call of its own.
 
 use gtk4::glib;
 use gtk4::prelude::*;
 use libadwaita as adw;
-
-/// CSS class marking a spin button whose scroll controller is gone, so the
-/// controller list is not looked through again on every scroll.
-const RELEASED: &str = "rustconn-wheel-scrolls-page";
 
 /// Hooks every window `app` has now or opens later.
 pub fn install(app: &adw::Application) {
@@ -33,11 +29,19 @@ pub fn install(app: &adw::Application) {
 fn attach(window: &gtk4::Window) {
     let controller = gtk4::EventControllerScroll::new(gtk4::EventControllerScrollFlags::BOTH_AXES);
     controller.set_propagation_phase(gtk4::PropagationPhase::Capture);
-    controller.connect_scroll(|controller, _, _| {
-        if let Some(spin) = spin_button_under_pointer(controller) {
-            release(&spin);
+    controller.connect_scroll(|controller, dx, dy| {
+        let Some(spin) = spin_button_under_pointer(controller) else {
+            return glib::Propagation::Proceed;
+        };
+        if let Some(page) = spin
+            .ancestor(gtk4::ScrolledWindow::static_type())
+            .and_downcast::<gtk4::ScrolledWindow>()
+        {
+            let wheel = controller.unit() == gtk4::gdk::ScrollUnit::Wheel;
+            scroll_by(&page.hadjustment(), dx, wheel);
+            scroll_by(&page.vadjustment(), dy, wheel);
         }
-        glib::Propagation::Proceed
+        glib::Propagation::Stop
     });
     window.add_controller(controller);
 }
@@ -56,18 +60,33 @@ fn spin_button_under_pointer(controller: &gtk4::EventControllerScroll) -> Option
         .ok()
 }
 
-/// Takes the scroll controllers off `spin`, so the wheel passes it by.
-fn release(spin: &gtk4::SpinButton) {
-    if spin.has_css_class(RELEASED) {
+/// Moves `adjustment` by `delta`: pixels for a touchpad, or wheel clicks
+/// turned into pixels the way `GtkScrolledWindow` does.
+fn scroll_by(adjustment: &gtk4::Adjustment, delta: f64, wheel: bool) {
+    if delta == 0.0 {
         return;
     }
-    let controllers = spin.observe_controllers();
-    let scrolls: Vec<gtk4::EventControllerScroll> = (0..controllers.n_items())
-        .filter_map(|i| controllers.item(i))
-        .filter_map(|item| item.downcast().ok())
-        .collect();
-    for scroll in &scrolls {
-        spin.remove_controller(scroll);
+    adjustment.set_value(adjustment.value() + pixels(delta, adjustment.page_size(), wheel));
+}
+
+/// One wheel click scrolls `page_size^(2/3)` pixels, as in GTK's own
+/// scrolled window; a touchpad reports pixels already.
+fn pixels(delta: f64, page_size: f64, wheel: bool) -> f64 {
+    if wheel {
+        delta * page_size.powf(2.0 / 3.0)
+    } else {
+        delta
     }
-    spin.add_css_class(RELEASED);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::pixels;
+
+    #[test]
+    fn a_wheel_click_scrolls_like_a_scrolled_window() {
+        assert!((pixels(1.0, 1000.0, true) - 100.0).abs() < 1e-9);
+        assert!((pixels(-2.0, 1000.0, true) + 200.0).abs() < 1e-9);
+        assert!((pixels(7.5, 1000.0, false) - 7.5).abs() < 1e-9);
+    }
 }
