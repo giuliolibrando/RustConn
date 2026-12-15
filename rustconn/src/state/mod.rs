@@ -517,6 +517,10 @@ impl AppState {
             }
         }
 
+        // Backend profiles: restore their encrypted secrets too. Their keyring
+        // secrets are read with the default backend's, below.
+        settings.secrets.decrypt_profile_secrets();
+
         // What the keyring still has to supply. Read after the window is shown;
         // until then the gate is closed and credential lookups wait for it.
         let keyring_jobs = KeyringJobs::for_settings(&settings.secrets);
@@ -2374,6 +2378,10 @@ impl AppState {
             settings.secrets.portable_passphrase =
                 self.settings.secrets.portable_passphrase.clone();
         }
+        // The same for each backend profile.
+        settings
+            .secrets
+            .restore_runtime_secrets(&self.settings.secrets);
 
         // Runtime-only secret restoration happens *before* the rebuild below,
         // not after. `rebuild_from_settings` hands the portable passphrase to the

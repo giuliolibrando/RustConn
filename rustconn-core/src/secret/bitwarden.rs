@@ -2626,10 +2626,14 @@ const KEY_BW_CLIENT_SECRET: &str = "bitwarden-client-secret";
 /// `base:<directory name>` (the profile id) for any other.
 #[must_use]
 pub fn instance_keyring_key(base: &str, dir: Option<&std::path::Path>) -> String {
-    match dir.and_then(std::path::Path::file_name) {
-        Some(name) => format!("{base}:{}", name.to_string_lossy()),
-        None => base.to_owned(),
-    }
+    super::keyring::scoped_key(base, instance_scope(dir).as_deref())
+}
+
+/// The keyring scope of the account in `dir`: its directory's name, which is
+/// the backend profile's id (see `SecretBackendProfile::new`).
+fn instance_scope(dir: Option<&std::path::Path>) -> Option<String> {
+    dir.and_then(std::path::Path::file_name)
+        .map(|name| name.to_string_lossy().into_owned())
 }
 
 /// Stores Bitwarden master password in system keyring (libsecret)
@@ -2702,14 +2706,27 @@ pub async fn store_api_credentials_in_keyring(
     client_id: &SecretString,
     client_secret: &SecretString,
 ) -> SecretResult<()> {
+    store_api_credentials_in_keyring_in(None, client_id, client_secret).await
+}
+
+/// [`store_api_credentials_in_keyring`] for the backend whose keyring entries carry `dir`
+/// (a backend profile); `None` is the default backend.
+///
+/// # Errors
+/// As [`store_api_credentials_in_keyring`].
+pub async fn store_api_credentials_in_keyring_in(
+    dir: Option<&std::path::Path>,
+    client_id: &SecretString,
+    client_secret: &SecretString,
+) -> SecretResult<()> {
     super::keyring::store(
-        KEY_BW_CLIENT_ID,
+        &instance_keyring_key(KEY_BW_CLIENT_ID, dir),
         client_id.expose_secret(),
         "Bitwarden API Client ID",
     )
     .await?;
     super::keyring::store(
-        KEY_BW_CLIENT_SECRET,
+        &instance_keyring_key(KEY_BW_CLIENT_SECRET, dir),
         client_secret.expose_secret(),
         "Bitwarden API Client Secret",
     )
@@ -2726,12 +2743,23 @@ pub async fn store_api_credentials_in_keyring(
 /// Returns `SecretError` if retrieval fails
 pub async fn get_api_credentials_from_keyring() -> SecretResult<Option<(SecretString, SecretString)>>
 {
+    get_api_credentials_from_keyring_in(None).await
+}
+
+/// [`get_api_credentials_from_keyring`] for the backend whose keyring entries carry `dir`
+/// (a backend profile); `None` is the default backend.
+///
+/// # Errors
+/// As [`get_api_credentials_from_keyring`].
+pub async fn get_api_credentials_from_keyring_in(
+    dir: Option<&std::path::Path>,
+) -> SecretResult<Option<(SecretString, SecretString)>> {
     // Wrapped on the line it is read, so the plain `String` does not stay alive
     // across the second fallible lookup — where a failure would drop it un-wiped.
-    let client_id = super::keyring::lookup(KEY_BW_CLIENT_ID)
+    let client_id = super::keyring::lookup(&instance_keyring_key(KEY_BW_CLIENT_ID, dir))
         .await?
         .map(SecretString::from);
-    let client_secret = super::keyring::lookup(KEY_BW_CLIENT_SECRET)
+    let client_secret = super::keyring::lookup(&instance_keyring_key(KEY_BW_CLIENT_SECRET, dir))
         .await?
         .map(SecretString::from);
 
@@ -2746,8 +2774,19 @@ pub async fn get_api_credentials_from_keyring() -> SecretResult<Option<(SecretSt
 /// # Errors
 /// Returns `SecretError` if deletion fails
 pub async fn delete_api_credentials_from_keyring() -> SecretResult<()> {
-    let _ = super::keyring::clear(KEY_BW_CLIENT_ID).await;
-    let _ = super::keyring::clear(KEY_BW_CLIENT_SECRET).await;
+    delete_api_credentials_from_keyring_in(None).await
+}
+
+/// [`delete_api_credentials_from_keyring`] for the backend whose keyring entries carry `dir`
+/// (a backend profile); `None` is the default backend.
+///
+/// # Errors
+/// As [`delete_api_credentials_from_keyring`].
+pub async fn delete_api_credentials_from_keyring_in(
+    dir: Option<&std::path::Path>,
+) -> SecretResult<()> {
+    let _ = super::keyring::clear(&instance_keyring_key(KEY_BW_CLIENT_ID, dir)).await;
+    let _ = super::keyring::clear(&instance_keyring_key(KEY_BW_CLIENT_SECRET, dir)).await;
     Ok(())
 }
 

@@ -473,6 +473,11 @@ pub struct SecretSettings {
     /// `bw` already has.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub bitwarden_server_url: Option<String>,
+    /// Suffix for this backend's system-keyring entries (its master password,
+    /// token or passphrase): `None` for the default backend, the profile id
+    /// for a profile, so two profiles of one type never share an entry.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub keyring_scope: Option<String>,
     /// Enable fallback to libsecret if `KeePassXC` unavailable
     #[serde(default = "default_true")]
     pub enable_fallback: bool,
@@ -675,6 +680,7 @@ impl std::fmt::Debug for SecretSettings {
             .field("backend_profiles", &self.backend_profiles)
             .field("bitwarden_data_dir", &self.bitwarden_data_dir)
             .field("bitwarden_server_url", &self.bitwarden_server_url)
+            .field("keyring_scope", &self.keyring_scope)
             .field("enable_fallback", &self.enable_fallback)
             .field("kdbx_path", &self.kdbx_path)
             .field("kdbx_enabled", &self.kdbx_enabled)
@@ -772,6 +778,7 @@ impl Default for SecretSettings {
             backend_profiles: Vec::new(),
             bitwarden_data_dir: None,
             bitwarden_server_url: None,
+            keyring_scope: None,
             enable_fallback: true,
             kdbx_path: None,
             kdbx_enabled: false,
@@ -826,6 +833,7 @@ impl PartialEq for SecretSettings {
             && self.backend_profiles == other.backend_profiles
             && self.bitwarden_data_dir == other.bitwarden_data_dir
             && self.bitwarden_server_url == other.bitwarden_server_url
+            && self.keyring_scope == other.keyring_scope
             && self.enable_fallback == other.enable_fallback
             && self.kdbx_path == other.kdbx_path
             && self.kdbx_enabled == other.kdbx_enabled
@@ -970,23 +978,105 @@ impl SecretBackendProfile {
     /// A new profile of type `backend`, named `name`.
     ///
     /// Copies nothing from the default backend's configuration: a profile is
-    /// a separate account. A Bitwarden profile gets its own `bw` data
-    /// directory under `data_root`, so it can sign in independently.
+    /// a separate account. Every profile gets its own keyring scope and its
+    /// own `bw` data directory under `data_root` (used only while its type is
+    /// Bitwarden), so it signs in and remembers its secrets independently.
     #[must_use]
     pub fn new(name: String, backend: SecretBackendType, data_root: &std::path::Path) -> Self {
         let id = Uuid::new_v4();
-        let mut settings = SecretSettings {
+        let settings = SecretSettings {
             preferred_backend: backend,
+            bitwarden_data_dir: Some(data_root.join("bitwarden").join(id.to_string())),
+            keyring_scope: Some(id.to_string()),
             ..SecretSettings::default()
         };
-        if backend == SecretBackendType::Bitwarden {
-            settings.bitwarden_data_dir = Some(data_root.join("bitwarden").join(id.to_string()));
-        }
         Self { id, name, settings }
     }
 }
 
 impl SecretSettings {
+    /// Restores every profile's runtime secrets from their encrypted copies.
+    ///
+    /// The default backend's are restored lazily, for its type only; a
+    /// profile's are few and decrypting is local and instant, so all of them
+    /// are restored at once. Secrets kept in the system keyring are read
+    /// separately (they may block).
+    pub fn decrypt_profile_secrets(&mut self) {
+        for profile in &mut self.backend_profiles {
+            let s = &mut profile.settings;
+            if s.kdbx_password.is_none() && s.kdbx_password_encrypted.is_some() {
+                s.decrypt_password();
+            }
+            if s.bitwarden_password.is_none() && s.bitwarden_password_encrypted.is_some() {
+                s.decrypt_bitwarden_password();
+            }
+            if s.bitwarden_client_id_encrypted.is_some()
+                || s.bitwarden_client_secret_encrypted.is_some()
+            {
+                s.decrypt_bitwarden_api_credentials();
+            }
+            if s.onepassword_service_account_token.is_none()
+                && s.onepassword_service_account_token_encrypted.is_some()
+            {
+                s.decrypt_onepassword_token();
+            }
+            if s.passbolt_passphrase.is_none() && s.passbolt_passphrase_encrypted.is_some() {
+                s.decrypt_passbolt_passphrase();
+            }
+            if s.portable_passphrase.is_none() && s.portable_passphrase_encrypted.is_some() {
+                s.decrypt_portable_passphrase();
+            }
+        }
+    }
+
+    /// Fills each runtime-only secret still empty here from `previous`, for
+    /// the default backend and for every profile `previous` also has.
+    ///
+    /// For settings that were just collected from a dialog, which leaves
+    /// password entries blank: without this, saving would forget the secrets
+    /// loaded at startup until the next start (issue #259).
+    pub fn restore_runtime_secrets(&mut self, previous: &Self) {
+        fn fill(slot: &mut Option<SecretString>, from: Option<&SecretString>) {
+            if slot.is_none() {
+                *slot = from.cloned();
+            }
+        }
+        fn one(to: &mut SecretSettings, from: &SecretSettings) {
+            fill(&mut to.kdbx_password, from.kdbx_password.as_ref());
+            fill(&mut to.bitwarden_password, from.bitwarden_password.as_ref());
+            fill(
+                &mut to.bitwarden_client_id,
+                from.bitwarden_client_id.as_ref(),
+            );
+            fill(
+                &mut to.bitwarden_client_secret,
+                from.bitwarden_client_secret.as_ref(),
+            );
+            fill(
+                &mut to.onepassword_service_account_token,
+                from.onepassword_service_account_token.as_ref(),
+            );
+            fill(
+                &mut to.passbolt_passphrase,
+                from.passbolt_passphrase.as_ref(),
+            );
+            fill(
+                &mut to.portable_passphrase,
+                from.portable_passphrase.as_ref(),
+            );
+        }
+        one(self, previous);
+        for profile in &mut self.backend_profiles {
+            if let Some(old) = previous
+                .backend_profiles
+                .iter()
+                .find(|p| p.id == profile.id)
+            {
+                one(&mut profile.settings, &old.settings);
+            }
+        }
+    }
+
     /// The settings vault operations use for the backend `profile` names.
     ///
     /// `None`, and an id with no profile (a choice made on another computer,
@@ -2095,6 +2185,14 @@ impl SecretSettings {
         let mut failed = Vec::new();
         if !self.apply_portable_persistence(portable) {
             failed.push("Portable encrypted file");
+        }
+        // Each profile follows the same rule with its own choices.
+        for profile in &mut self.backend_profiles {
+            for backend in profile.settings.apply_storage_persistence() {
+                if !failed.contains(&backend) {
+                    failed.push(backend);
+                }
+            }
         }
         failed
     }

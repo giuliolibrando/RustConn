@@ -433,6 +433,7 @@ fn arb_secret_settings() -> impl Strategy<Value = SecretSettings> {
     )
         .prop_map(
             |(preferred_backend, enable_fallback, kdbx_path, kdbx_enabled)| SecretSettings {
+                keyring_scope: None,
                 bitwarden_server_url: None,
                 bitwarden_data_dir: None,
                 default_profile_name: None,
@@ -544,6 +545,7 @@ fn arb_full_settings() -> impl Strategy<Value = AppSettings> {
                         log_output: false,
                     },
                     secrets: SecretSettings {
+                        keyring_scope: None,
                         bitwarden_server_url: None,
                         bitwarden_data_dir: None,
                         default_profile_name: None,
