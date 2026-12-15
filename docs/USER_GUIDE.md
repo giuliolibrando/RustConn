@@ -5045,6 +5045,22 @@ Instead of storing passwords directly per-connection, you can use **Global Varia
 
 ## Security
 
+### Several Credential Backends
+
+You can use more than one password store at the same time — for example the system keyring for most connections and Bitwarden for a few, or two Bitwarden accounts (home and work) side by side.
+
+- **Main menu → Credential Backends…** lists the **default** backend (the one set in Settings → Secrets) and any **profiles** you add. Each one has a name you choose; rename the default there too.
+- **Add Backend** (+) creates a profile and opens its editor: the name at the top, then the same options as the Secrets page — backend type, account, storage of its master password or token.
+- **For one connection:** with **Password Source** set to **Vault**, pick the profile under **Password Backend**. **Inherited** uses the group's choice, else the default.
+- **For a group:** **Edit Group → Identity → Password Backend** applies to every connection beneath it that does not choose its own, and to the group's own password.
+
+Things to know:
+- **Bitwarden profiles** each keep their own `bw` data directory, session and sync, so two accounts stay signed in at once. Sign in to a profile once with the command its editor shows (`BITWARDENCLI_APPDATA_DIR="…" bw login`), or enable the API key in it. Set **Bitwarden Server** for a self-hosted or EU account.
+- Secrets a profile keeps in the system keyring (master password, token, passphrase) are stored under their own entries; removing the profile removes them. Passwords stored in the backend itself are never deleted.
+- Saving, loading, testing, renaming, moving and deleting a password follow the connection's profile. Changing a connection's or a group's profile moves its saved passwords to the new backend.
+- The choice of profile stays on this computer: it is not written to Cloud Sync files, and a connection that names a profile missing here (for example after a sync, or after removing the profile) uses the default backend.
+- The backend transfer in Settings → Secrets and the command-line `rustconn-cli secret` commands use the default backend.
+
 ### Choosing a Secret Backend
 
 | Backend | Best For | Security Level |

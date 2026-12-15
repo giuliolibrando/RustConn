@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **Several credential backends at once, with names** - **Credential Backends…** in the main menu lists the default backend and any number of named profiles, each a full configuration of the Secrets page: its own backend type, account, options and saved secrets. A connection picks one under **Password Backend** in its dialog (Vault source), and a group picks one in **Edit Group → Identity** for every connection beneath it that does not choose its own; with no choice the default backend is used. Two Bitwarden accounts (say home and work) can be signed in side by side: each Bitwarden profile has its own `bw` data directory (`BITWARDENCLI_APPDATA_DIR`), session and sync state, an optional server URL, and the dialog shows the `bw login` command for it. Secrets a profile keeps in the system keyring are stored under their own entries, so profiles of one type never share a master password or token, and removing a profile removes its keyring entries. Reading, saving, renaming, moving and deleting a password all follow the connection's profile; changing a connection's or a group's profile moves the saved passwords to the new backend. The choice is device-local and is not written to Cloud Sync files; a connection naming a profile that does not exist on this computer uses the default backend. (`rustconn-core/src/config/settings.rs`, `rustconn-core/src/secret/bitwarden.rs`, `rustconn-core/src/secret/resolver.rs`, `rustconn/src/dialogs/backend_profiles.rs`, `rustconn/src/vault_ops.rs`, `rustconn/src/state/mod.rs`, `rustconn/src/state/startup_secrets.rs`, `rustconn/src/dialogs/settings/secrets_tab/`, `rustconn/src/dialogs/connection/`, `rustconn/src/window/edit_group.rs`, `docs/USER_GUIDE.md`)
+
 ## [0.27.10] - 2026-12-15
 
 ### Added
