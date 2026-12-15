@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 15:46+0100\n"
+"POT-Creation-Date: 2026-12-15 16:08+0100\n"
 "PO-Revision-Date: 2026-11-04 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -113,8 +113,8 @@ msgstr "Hủy"
 msgid "OK"
 msgstr "OK"
 
-#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:840
-#: rustconn/src/dialogs/connection/dialog/save.rs:853
+#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:843
+#: rustconn/src/dialogs/connection/dialog/save.rs:856
 msgid "Validation Error"
 msgstr "Dữ liệu không hợp lệ"
 
@@ -469,7 +469,7 @@ msgstr "Gỡ bỏ"
 #: rustconn/src/dialogs/backend_profiles.rs:306
 #: rustconn/src/dialogs/cluster.rs:107
 #: rustconn/src/dialogs/connection/advanced_tab.rs:918
-#: rustconn/src/dialogs/connection/general_tab.rs:110
+#: rustconn/src/dialogs/connection/general_tab.rs:113
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
 #: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2121
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
@@ -1047,7 +1047,7 @@ msgid "Send TCP/UDP packets to open firewall before connecting"
 msgstr "Gửi gói TCP/UDP để mở tường lửa trước khi kết nối"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:521
-#: rustconn/src/dialogs/connection/builders.rs:499
+#: rustconn/src/dialogs/connection/builders.rs:501
 msgid "Invalid format. Use: 7000 8000/tcp 9000/udp"
 msgstr "Định dạng không hợp lệ. Hãy dùng: 7000 8000/tcp 9000/udp"
 
@@ -1419,7 +1419,7 @@ msgstr "ví dụ: /path/to/script.sh hoặc vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:446
 #: rustconn/src/dialogs/connection/automation_tab.rs:566
-#: rustconn/src/dialogs/connection/general_tab.rs:397
+#: rustconn/src/dialogs/connection/general_tab.rs:400
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2047
@@ -1520,31 +1520,31 @@ msgstr "Xóa tập lệnh khỏi thư viện"
 msgid "Remove from this list"
 msgstr "Gỡ bỏ khỏi danh sách này"
 
-#: rustconn/src/dialogs/connection/builders.rs:362
+#: rustconn/src/dialogs/connection/builders.rs:364
 msgid "Connection name is required"
 msgstr "Cần nhập tên kết nối"
 
-#: rustconn/src/dialogs/connection/builders.rs:384
+#: rustconn/src/dialogs/connection/builders.rs:386
 msgid "Host is required"
 msgstr "Cần nhập máy chủ"
 
-#: rustconn/src/dialogs/connection/builders.rs:389
+#: rustconn/src/dialogs/connection/builders.rs:391
 msgid "Host cannot contain spaces"
 msgstr "Máy chủ không được chứa dấu cách"
 
-#: rustconn/src/dialogs/connection/builders.rs:399
+#: rustconn/src/dialogs/connection/builders.rs:401
 msgid "Port must be greater than 0"
 msgstr "Cổng phải lớn hơn 0"
 
-#: rustconn/src/dialogs/connection/builders.rs:407
+#: rustconn/src/dialogs/connection/builders.rs:409
 msgid "Device path is required for serial connections"
 msgstr "Cần đường dẫn thiết bị cho kết nối serial"
 
-#: rustconn/src/dialogs/connection/builders.rs:426
+#: rustconn/src/dialogs/connection/builders.rs:428
 msgid "SSH key path is required for public key authentication"
 msgstr "Cần đường dẫn khóa SSH để xác thực bằng khóa công khai"
 
-#: rustconn/src/dialogs/connection/builders.rs:438
+#: rustconn/src/dialogs/connection/builders.rs:440
 msgid ""
 "Password source is 'None' but auth method is Password. Set source to Prompt "
 "or Vault."
@@ -1552,11 +1552,11 @@ msgstr ""
 "Nguồn mật khẩu là “Không có” nhưng phương thức xác thực là Mật khẩu. Hãy đặt "
 "nguồn thành Hỏi hoặc Kho bí mật."
 
-#: rustconn/src/dialogs/connection/builders.rs:448
+#: rustconn/src/dialogs/connection/builders.rs:450
 msgid "Pod name is required when Busybox mode is disabled"
 msgstr "Cần tên pod khi chế độ Busybox bị tắt"
 
-#: rustconn/src/dialogs/connection/builders.rs:460
+#: rustconn/src/dialogs/connection/builders.rs:462
 msgid ""
 "The KDC address is not valid. Enter a host name, host:port, or a tcp://, "
 "udp://, http:// or https:// address."
@@ -1564,7 +1564,7 @@ msgstr ""
 "Địa chỉ KDC không hợp lệ. Hãy nhập tên máy chủ, host:port hoặc một địa chỉ "
 "tcp://, udp://, http:// hay https://."
 
-#: rustconn/src/dialogs/connection/builders.rs:469
+#: rustconn/src/dialogs/connection/builders.rs:471
 msgid ""
 "The monitor numbers are not valid. Enter whole numbers separated by commas, "
 "for example 0,1."
@@ -1572,80 +1572,80 @@ msgstr ""
 "Số màn hình không hợp lệ. Nhập các số nguyên cách nhau bằng dấu phẩy, ví dụ "
 "0,1."
 
-#: rustconn/src/dialogs/connection/builders.rs:478
+#: rustconn/src/dialogs/connection/builders.rs:480
 msgid "MAC address is required when WOL is enabled"
 msgstr "Cần địa chỉ MAC khi bật WOL"
 
-#: rustconn/src/dialogs/connection/builders.rs:483
+#: rustconn/src/dialogs/connection/builders.rs:485
 msgid "Invalid MAC address format. Use AA:BB:CC:DD:EE:FF or AA-BB-CC-DD-EE-FF"
 msgstr ""
 "Định dạng địa chỉ MAC không hợp lệ. Hãy dùng AA:BB:CC:DD:EE:FF hoặc AA-BB-CC-"
 "DD-EE-FF"
 
-#: rustconn/src/dialogs/connection/builders.rs:509
+#: rustconn/src/dialogs/connection/builders.rs:511
 msgid "Both the Rijndael key and the HMAC key are required for fwknop SPA"
 msgstr "fwknop SPA yêu cầu cả khóa Rijndael và khóa HMAC"
 
-#: rustconn/src/dialogs/connection/builders.rs:520
+#: rustconn/src/dialogs/connection/builders.rs:522
 msgid "Enter the SOCKS5 proxy as host:port, with any login in its own fields"
 msgstr ""
 "Nhập proxy SOCKS5 dưới dạng máy chủ:cổng, thông tin đăng nhập nhập ở các "
 "trường riêng"
 
-#: rustconn/src/dialogs/connection/builders.rs:525
+#: rustconn/src/dialogs/connection/builders.rs:527
 msgid "Choose either an SSH tunnel or a SOCKS proxy, not both"
 msgstr "Chọn đường hầm SSH hoặc proxy SOCKS, không chọn cả hai"
 
-#: rustconn/src/dialogs/connection/builders.rs:533
+#: rustconn/src/dialogs/connection/builders.rs:535
 msgid "A SOCKS5 login needs a proxy, a username and a password variable"
 msgstr "Đăng nhập SOCKS5 cần proxy, tên người dùng và biến mật khẩu"
 
-#: rustconn/src/dialogs/connection/builders.rs:541
+#: rustconn/src/dialogs/connection/builders.rs:543
 msgid "Browser command is required when Custom mode is selected"
 msgstr "Cần lệnh trình duyệt khi chọn chế độ Tùy chỉnh"
 
-#: rustconn/src/dialogs/connection/builders.rs:562
+#: rustconn/src/dialogs/connection/builders.rs:564
 msgid "AWS SSM target instance ID is required"
 msgstr "Cần ID máy ảo đích của AWS SSM"
 
-#: rustconn/src/dialogs/connection/builders.rs:567
+#: rustconn/src/dialogs/connection/builders.rs:569
 msgid "GCP instance name and zone are required"
 msgstr "Cần tên máy ảo GCP và khu vực"
 
-#: rustconn/src/dialogs/connection/builders.rs:576
+#: rustconn/src/dialogs/connection/builders.rs:578
 msgid ""
 "Azure Bastion resource ID, resource group, and bastion name are required"
 msgstr "Cần ID tài nguyên Azure Bastion, nhóm tài nguyên và tên bastion"
 
-#: rustconn/src/dialogs/connection/builders.rs:582
+#: rustconn/src/dialogs/connection/builders.rs:584
 msgid "Azure VM name and resource group are required"
 msgstr "Cần tên máy ảo Azure và nhóm tài nguyên"
 
-#: rustconn/src/dialogs/connection/builders.rs:591
+#: rustconn/src/dialogs/connection/builders.rs:593
 msgid "OCI bastion OCID, target OCID, and target private IP are required"
 msgstr "Cần OCID của bastion OCI, OCID đích và IP riêng của đích"
 
-#: rustconn/src/dialogs/connection/builders.rs:597
+#: rustconn/src/dialogs/connection/builders.rs:599
 msgid "Cloudflare Access hostname is required"
 msgstr "Cần tên máy chủ Cloudflare Access"
 
-#: rustconn/src/dialogs/connection/builders.rs:602
+#: rustconn/src/dialogs/connection/builders.rs:604
 msgid "Teleport host is required"
 msgstr "Cần máy chủ Teleport"
 
-#: rustconn/src/dialogs/connection/builders.rs:607
+#: rustconn/src/dialogs/connection/builders.rs:609
 msgid "Tailscale host is required"
 msgstr "Cần máy chủ Tailscale"
 
-#: rustconn/src/dialogs/connection/builders.rs:612
+#: rustconn/src/dialogs/connection/builders.rs:614
 msgid "Boundary target is required"
 msgstr "Cần đích Boundary"
 
-#: rustconn/src/dialogs/connection/builders.rs:617
+#: rustconn/src/dialogs/connection/builders.rs:619
 msgid "Hoop.dev connection name is required"
 msgstr "Cần tên kết nối Hoop.dev"
 
-#: rustconn/src/dialogs/connection/builders.rs:623
+#: rustconn/src/dialogs/connection/builders.rs:625
 msgid "Command template is required for the Generic provider"
 msgstr "Cần mẫu lệnh cho nhà cung cấp “Lệnh chung”"
 
@@ -1704,27 +1704,27 @@ msgstr "Được quản lý bởi đồng bộ đám mây"
 msgid "Edit Connection (Synced)"
 msgstr "Sửa kết nối (đã đồng bộ)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:90
+#: rustconn/src/dialogs/connection/dialog/build.rs:91
 #: rustconn/src/dialogs/template.rs:223
 msgid "Basic"
 msgstr "Cơ bản"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:424
+#: rustconn/src/dialogs/connection/dialog/build.rs:425
 msgid "Data"
 msgstr "Dữ liệu"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:434
+#: rustconn/src/dialogs/connection/dialog/build.rs:435
 #: rustconn/src/dialogs/settings/logging_tab.rs:27
 msgid "Logging"
 msgstr "Ghi nhật ký"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:444
+#: rustconn/src/dialogs/connection/dialog/build.rs:445
 #: rustconn/src/i18n_markers.rs:34 rustconn/src/window/edit_group.rs:1216
 #: rustconn/src/window/edit_group.rs:1713
 msgid "Automation"
 msgstr "Tự động hóa"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:488
+#: rustconn/src/dialogs/connection/dialog/build.rs:489
 #: rustconn/src/dialogs/connection/kubernetes.rs:141
 #: rustconn/src/dialogs/connection/rdp.rs:1007
 #: rustconn/src/dialogs/connection/vnc.rs:390
@@ -1734,19 +1734,19 @@ msgstr "Tự động hóa"
 msgid "Advanced"
 msgstr "Nâng cao"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:504
+#: rustconn/src/dialogs/connection/dialog/build.rs:505
 msgid "No host set"
 msgstr "Chưa đặt máy chủ"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:505
+#: rustconn/src/dialogs/connection/dialog/build.rs:506
 msgid "Enter the host address first, then detect its MAC."
 msgstr "Hãy nhập địa chỉ máy chủ trước, rồi phát hiện địa chỉ MAC của nó."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:523
+#: rustconn/src/dialogs/connection/dialog/build.rs:524
 msgid "MAC address may be temporary"
 msgstr "Địa chỉ MAC có thể là tạm thời"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:525
+#: rustconn/src/dialogs/connection/dialog/build.rs:526
 msgid ""
 "This looks like a randomized (private) address, which changes periodically. "
 "Wake-on-LAN will stop working once it rotates — turn off the private address "
@@ -1756,11 +1756,11 @@ msgstr ""
 "kỳ. Wake-on-LAN sẽ ngừng hoạt động khi địa chỉ thay đổi — hãy tắt địa chỉ "
 "riêng tư cho mạng này trên thiết bị đích, hoặc đọc lại địa chỉ sau."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:533
+#: rustconn/src/dialogs/connection/dialog/build.rs:534
 msgid "MAC address not found"
 msgstr "Không tìm thấy địa chỉ MAC"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:535
+#: rustconn/src/dialogs/connection/dialog/build.rs:536
 msgid ""
 "The host is not in this computer's ARP cache. It must be powered on and on "
 "the same local network. For a host beyond a router, read its MAC over an SSH "
@@ -1770,18 +1770,18 @@ msgstr ""
 "ở cùng mạng cục bộ. Với máy chủ nằm sau router, hãy đọc địa chỉ MAC qua một "
 "phiên SSH."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:600
-#: rustconn/src/dialogs/connection/dialog/populate.rs:490
-#: rustconn/src/dialogs/connection/general_tab.rs:446
+#: rustconn/src/dialogs/connection/dialog/build.rs:601
+#: rustconn/src/dialogs/connection/dialog/populate.rs:493
+#: rustconn/src/dialogs/connection/general_tab.rs:453
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Gốc)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:602
-#: rustconn/src/dialogs/connection/dialog/build.rs:604
-#: rustconn/src/dialogs/connection/dialog/build.rs:608
-#: rustconn/src/dialogs/connection/dialog/build.rs:613
-#: rustconn/src/dialogs/connection/dialog/build.rs:615
+#: rustconn/src/dialogs/connection/dialog/build.rs:603
+#: rustconn/src/dialogs/connection/dialog/build.rs:605
+#: rustconn/src/dialogs/connection/dialog/build.rs:609
+#: rustconn/src/dialogs/connection/dialog/build.rs:614
+#: rustconn/src/dialogs/connection/dialog/build.rs:616
 #: rustconn/src/dialogs/connection/rdp.rs:834
 #: rustconn/src/dialogs/connection/spice.rs:337
 #: rustconn/src/dialogs/connection/ssh.rs:668
@@ -1796,50 +1796,50 @@ msgstr "(Gốc)"
 msgid "(None)"
 msgstr "(Không có)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:915
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1231
+#: rustconn/src/dialogs/connection/dialog/build.rs:918
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1234
 #: rustconn/src/dialogs/connection/ssh.rs:689
 #: rustconn/src/dialogs/template.rs:759
 msgid "Jump host for tunneling (-J)"
 msgstr "Máy chủ trung gian để tạo đường hầm (-J)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1263
+#: rustconn/src/dialogs/connection/dialog/build.rs:1266
 msgid "Username Loaded"
 msgstr "Đã tải tên người dùng"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1264
+#: rustconn/src/dialogs/connection/dialog/build.rs:1267
 msgid "Username loaded from group"
 msgstr "Đã tải tên người dùng từ nhóm"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1270
+#: rustconn/src/dialogs/connection/dialog/build.rs:1273
 msgid "No Username"
 msgstr "Không có tên người dùng"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1271
+#: rustconn/src/dialogs/connection/dialog/build.rs:1274
 msgid "Group has no username defined"
 msgstr "Nhóm chưa đặt tên người dùng"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1297
+#: rustconn/src/dialogs/connection/dialog/build.rs:1300
 msgid "Domain Loaded"
 msgstr "Đã tải miền"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1298
+#: rustconn/src/dialogs/connection/dialog/build.rs:1301
 msgid "Domain loaded from group"
 msgstr "Đã tải miền từ nhóm"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1304
+#: rustconn/src/dialogs/connection/dialog/build.rs:1307
 msgid "No Domain"
 msgstr "Không có miền"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1305
+#: rustconn/src/dialogs/connection/dialog/build.rs:1308
 msgid "Group has no domain defined"
 msgstr "Nhóm chưa đặt miền"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1333
+#: rustconn/src/dialogs/connection/dialog/build.rs:1336
 msgid "Zero Trust Connection Test"
 msgstr "Kiểm tra kết nối Zero Trust"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1334
+#: rustconn/src/dialogs/connection/dialog/build.rs:1337
 msgid ""
 "Zero Trust connections require provider-specific authentication.\n"
 "\n"
@@ -1855,40 +1855,40 @@ msgstr ""
 "2. Dùng nút Kết nối để bắt đầu kết nối\n"
 "3. CLI của nhà cung cấp sẽ xử lý việc xác thực"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1342
-#: rustconn/src/dialogs/connection/dialog/build.rs:1517
-#: rustconn/src/dialogs/connection/dialog/build.rs:1522
+#: rustconn/src/dialogs/connection/dialog/build.rs:1345
+#: rustconn/src/dialogs/connection/dialog/build.rs:1520
+#: rustconn/src/dialogs/connection/dialog/build.rs:1525
 msgid "Connection Test Failed"
 msgstr "Kiểm tra kết nối thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1343
+#: rustconn/src/dialogs/connection/dialog/build.rs:1346
 msgid "Fill in the required fields (name and host)"
 msgstr "Hãy điền các trường bắt buộc (tên và máy chủ)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1385
-#: rustconn/src/dialogs/connection/dialog/build.rs:1568
+#: rustconn/src/dialogs/connection/dialog/build.rs:1388
+#: rustconn/src/dialogs/connection/dialog/build.rs:1571
 msgid "Testing…"
 msgstr "Đang kiểm tra…"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1489
-#: rustconn/src/dialogs/connection/general_tab.rs:393
+#: rustconn/src/dialogs/connection/dialog/build.rs:1492
+#: rustconn/src/dialogs/connection/general_tab.rs:396
 msgid "Test"
 msgstr "Kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1496
+#: rustconn/src/dialogs/connection/dialog/build.rs:1499
 msgid "Connection Test Successful"
 msgstr "Kiểm tra kết nối thành công"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1498
+#: rustconn/src/dialogs/connection/dialog/build.rs:1501
 msgid "Connection successful. Latency: {} ms"
 msgstr "Kết nối thành công. Độ trễ: {} ms"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1507
+#: rustconn/src/dialogs/connection/dialog/build.rs:1510
 #: rustconn/src/dialogs/export.rs:770
 msgid "Skipped"
 msgstr "Đã bỏ qua"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1515
+#: rustconn/src/dialogs/connection/dialog/build.rs:1518
 msgid ""
 "The test failed without a specific error. Check the host address and port, "
 "then try again."
@@ -1896,52 +1896,52 @@ msgstr ""
 "Kiểm tra thất bại mà không có lỗi cụ thể. Hãy kiểm tra địa chỉ và cổng của "
 "máy chủ, rồi thử lại."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1523
+#: rustconn/src/dialogs/connection/dialog/build.rs:1526
 msgid "Test timed out"
 msgstr "Hết thời gian chờ kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1541
-#: rustconn/src/dialogs/connection/dialog/build.rs:1551
-#: rustconn/src/dialogs/connection/dialog/build.rs:1560
-#: rustconn/src/dialogs/connection/dialog/build.rs:1621
-#: rustconn/src/dialogs/connection/dialog/build.rs:1626
+#: rustconn/src/dialogs/connection/dialog/build.rs:1544
+#: rustconn/src/dialogs/connection/dialog/build.rs:1554
+#: rustconn/src/dialogs/connection/dialog/build.rs:1563
+#: rustconn/src/dialogs/connection/dialog/build.rs:1624
+#: rustconn/src/dialogs/connection/dialog/build.rs:1629
 msgid "Script Test Failed"
 msgstr "Kiểm tra tập lệnh thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1542
+#: rustconn/src/dialogs/connection/dialog/build.rs:1545
 msgid "Script command is empty"
 msgstr "Lệnh của tập lệnh đang trống"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1552
+#: rustconn/src/dialogs/connection/dialog/build.rs:1555
 msgid "Script command is empty after parsing"
 msgstr "Lệnh của tập lệnh trống sau khi phân tích"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1561
+#: rustconn/src/dialogs/connection/dialog/build.rs:1564
 msgid "Failed to parse command"
 msgstr "Không thể phân tích lệnh"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1591
+#: rustconn/src/dialogs/connection/dialog/build.rs:1594
 msgid "Test Script"
 msgstr "Kiểm tra tập lệnh"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1598
+#: rustconn/src/dialogs/connection/dialog/build.rs:1601
 msgid "(empty output)"
 msgstr "(đầu ra trống)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1604
+#: rustconn/src/dialogs/connection/dialog/build.rs:1607
 msgid "Script Test Successful"
 msgstr "Kiểm tra tập lệnh thành công"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1605
+#: rustconn/src/dialogs/connection/dialog/build.rs:1608
 #: rustconn/src/dialogs/export.rs:322
 msgid "Output"
 msgstr "Đầu ra"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1612
+#: rustconn/src/dialogs/connection/dialog/build.rs:1615
 msgid "Command failed"
 msgstr "Lệnh thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1627
+#: rustconn/src/dialogs/connection/dialog/build.rs:1630
 msgid "Script timed out after 30 seconds"
 msgstr "Tập lệnh hết thời gian chờ sau 30 giây"
 
@@ -1957,7 +1957,7 @@ msgid "Test Connection"
 msgstr "Kiểm tra kết nối"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:280
-#: rustconn/src/dialogs/connection/general_tab.rs:152
+#: rustconn/src/dialogs/connection/general_tab.rs:155
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:72
 #: rustconn/src/dialogs/export.rs:401 rustconn/src/dialogs/template.rs:234
 #: rustconn/src/dialogs/template.rs:592 rustconn/src/split_view/bridge.rs:2070
@@ -1977,7 +1977,7 @@ msgid "https://example.com"
 msgstr "https://example.com"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:456
-#: rustconn/src/dialogs/connection/general_tab.rs:171
+#: rustconn/src/dialogs/connection/general_tab.rs:174
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:75
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:111
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:785
@@ -1990,78 +1990,78 @@ msgid "Host"
 msgstr "Máy chủ"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:459
-#: rustconn/src/dialogs/connection/general_tab.rs:164
+#: rustconn/src/dialogs/connection/general_tab.rs:167
 #: rustconn/src/dialogs/template.rs:1930
 msgid "hostname or IP"
 msgstr "tên máy chủ hoặc IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:255
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:592
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:359
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:696
 msgid "Cannot Load Password"
 msgstr "Không thể tải mật khẩu"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:256
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:679
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:360
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:783
 msgid "Enter a connection name or host first."
 msgstr "Hãy nhập tên kết nối hoặc máy chủ trước."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:471
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:563
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:571
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:667
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:675
 msgid "Password Not Found"
 msgstr "Không tìm thấy mật khẩu"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:472
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:564
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:572
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:668
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:676
 msgid "No password found in vault for this connection."
 msgstr "Không tìm thấy mật khẩu trong kho bí mật cho kết nối này."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:481
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:579
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:585
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:683
 msgid "Failed to Load Password"
 msgstr "Tải mật khẩu thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:482
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:586
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:684
 msgid "Could not load password from vault."
 msgstr "Không thể tải mật khẩu từ kho bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:493
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:843
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:597
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:947
 msgid "Vault Not Configured"
 msgstr "Chưa cấu hình kho bí mật"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:494
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:844
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:598
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:948
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Hãy cấu hình trình lưu trữ bí mật trong Cài đặt → Bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:593
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:697
 msgid "Password loading is only available for Vault source."
 msgstr "Chỉ có thể tải mật khẩu khi nguồn là Kho bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:659
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
 msgid "Test Not Available"
 msgstr "Không có tính năng kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:660
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "Chỉ có thể kiểm tra thông tin đăng nhập khi Nguồn mật khẩu được đặt là Kho "
 "bí mật."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:678
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:782
 msgid "Cannot Test"
 msgstr "Không thể kiểm tra"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:807
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:874
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:911
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:978
 msgid "Credential Test Passed"
 msgstr "Kiểm tra thông tin đăng nhập thành công"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:876
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:913
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:980
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2069,15 +2069,15 @@ msgstr ""
 "Đã tìm thấy mật khẩu trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:817
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:828
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:883
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:894
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:905
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:921
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:932
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:987
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:998
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
 msgid "Credential Test Failed"
 msgstr "Kiểm tra thông tin đăng nhập thất bại"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:819
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:923
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2085,7 +2085,7 @@ msgstr ""
 "Không tìm thấy mật khẩu trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:830
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:934
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2093,7 +2093,7 @@ msgstr ""
 "Lỗi kho bí mật. Hãy kiểm tra cấu hình KeePass.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:885
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:989
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2101,7 +2101,7 @@ msgstr ""
 "Đã tìm thấy mục nhưng không có mật khẩu.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:896
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1000
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2109,7 +2109,7 @@ msgstr ""
 "Không tìm thấy mục nào trong kho bí mật.\n"
 "Khóa tra cứu: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:907
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1011
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2126,68 +2126,68 @@ msgstr "Chọn khóa SSH"
 msgid "Edit Connection"
 msgstr "Sửa kết nối"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:238
+#: rustconn/src/dialogs/connection/dialog/populate.rs:241
 #: rustconn/src/dialogs/connection/winrm.rs:58
 msgid "Tunnel WinRM through an SSH connection"
 msgstr "Tạo đường hầm WinRM qua kết nối SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:394
+#: rustconn/src/dialogs/connection/dialog/populate.rs:397
 msgid "Rijndael Key (in vault)"
 msgstr "Khóa Rijndael (trong kho bí mật)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:400
+#: rustconn/src/dialogs/connection/dialog/populate.rs:403
 msgid "HMAC Key (in vault)"
 msgstr "Khóa HMAC (trong kho bí mật)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1080
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1083
 #: rustconn/src/dialogs/connection/ssh.rs:682
 #: rustconn/src/window/edit_group.rs:902
 msgid "Connect via another SSH connection"
 msgstr "Kết nối qua một kết nối SSH khác"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1192
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1263
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1195
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1266
 msgid "Inherited: {}"
 msgstr "Kế thừa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1196
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1200
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1199
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1203
 msgid "Inherited from parent group"
 msgstr "Kế thừa từ nhóm cha"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1205
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1208
 #: rustconn/src/dialogs/connection/ssh.rs:418
 msgid "Default tries ~/.ssh/id_rsa, id_ed25519, id_ecdsa automatically"
 msgstr "Mặc định tự động thử ~/.ssh/id_rsa, id_ed25519, id_ecdsa"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1271
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1288
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1274
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1291
 msgid "Direct — an inherited jump host is ignored"
 msgstr "Trực tiếp — bỏ qua máy chủ trung gian được kế thừa"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1517
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1520
 #: rustconn/src/dialogs/connection/rdp.rs:848
 msgid "Tunnel RDP through an SSH connection"
 msgstr "Tạo đường hầm RDP qua một kết nối SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1587
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1590
 #: rustconn/src/dialogs/connection/vnc.rs:427
 msgid "Tunnel VNC through an SSH connection"
 msgstr "Tạo đường hầm VNC qua một kết nối SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1653
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1656
 #: rustconn/src/dialogs/connection/spice.rs:352
 msgid "Tunnel SPICE through an SSH connection"
 msgstr "Tạo đường hầm SPICE qua một kết nối SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1911
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
 msgid ""
 "Set to this connection itself, which is ignored — pick another jump host"
 msgstr ""
 "Được đặt là chính kết nối này nên sẽ bị bỏ qua — hãy chọn máy chủ trung gian "
 "khác"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1917
 msgid ""
 "Saved jump host no longer exists and is skipped when connecting — pick "
 "another"
@@ -2500,43 +2500,43 @@ msgstr "Mô tả (không bắt buộc)"
 msgid "(Inherited from global - override value below)"
 msgstr "(Kế thừa từ cài đặt chung - ghi đè giá trị bên dưới)"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:921
+#: rustconn/src/dialogs/connection/dialog/save.rs:924
 msgid "Discard Changes?"
 msgstr "Bỏ các thay đổi?"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:922
+#: rustconn/src/dialogs/connection/dialog/save.rs:925
 msgid "Your changes to this connection will be lost."
 msgstr "Các thay đổi đối với kết nối này sẽ bị mất."
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:924
+#: rustconn/src/dialogs/connection/dialog/save.rs:927
 msgid "Keep Editing"
 msgstr "Tiếp tục chỉnh sửa"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:925
+#: rustconn/src/dialogs/connection/dialog/save.rs:928
 #: rustconn/src/window/network_tools/remote_edit.rs:250
 msgid "Discard"
 msgstr "Bỏ"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:100
+#: rustconn/src/dialogs/connection/general_tab.rs:103
 #: rustconn/src/window/edit_group.rs:1669
 msgid "Identity"
 msgstr "Danh tính"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:104
+#: rustconn/src/dialogs/connection/general_tab.rs:107
 msgid "Connection name"
 msgstr "Tên kết nối"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:116
+#: rustconn/src/dialogs/connection/general_tab.rs:119
 msgid "Emoji or icon name"
 msgstr "Emoji hoặc tên biểu tượng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:122
+#: rustconn/src/dialogs/connection/general_tab.rs:125
 #: rustconn/src/window/connection_dialogs.rs:431
 #: rustconn/src/window/edit_group.rs:123
 msgid "Enter an emoji (e.g. 🇺🇦) or GTK icon name (e.g. starred-symbolic)"
 msgstr "Nhập emoji (ví dụ 🇺🇦) hoặc tên biểu tượng GTK (ví dụ starred-symbolic)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:125
+#: rustconn/src/dialogs/connection/general_tab.rs:128
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:151
 #: rustconn/src/dialogs/smart_folder.rs:124
 #: rustconn/src/dialogs/template.rs:579
@@ -2545,17 +2545,17 @@ msgstr "Nhập emoji (ví dụ 🇺🇦) hoặc tên biểu tượng GTK (ví d�
 msgid "Icon"
 msgstr "Biểu tượng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:126
+#: rustconn/src/dialogs/connection/general_tab.rs:129
 msgid "Optional"
 msgstr "Không bắt buộc"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:138
+#: rustconn/src/dialogs/connection/general_tab.rs:141
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:222
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:650
 msgid "Zero Trust"
 msgstr "Zero Trust"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:160
+#: rustconn/src/dialogs/connection/general_tab.rs:163
 #: rustconn/src/dialogs/connection/rdp.rs:831
 #: rustconn/src/dialogs/connection/spice.rs:300
 #: rustconn/src/dialogs/connection/ssh.rs:659
@@ -2570,11 +2570,11 @@ msgstr "Zero Trust"
 msgid "Connection"
 msgstr "Kết nối"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:183
+#: rustconn/src/dialogs/connection/general_tab.rs:186
 msgid "SSH, Well-Known"
 msgstr "SSH, Thông dụng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:190
+#: rustconn/src/dialogs/connection/general_tab.rs:193
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:78
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:116
 #: rustconn/src/dialogs/export.rs:395 rustconn/src/dialogs/template.rs:618
@@ -2585,34 +2585,34 @@ msgstr "SSH, Thông dụng"
 msgid "Port"
 msgstr "Cổng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:200
+#: rustconn/src/dialogs/connection/general_tab.rs:203
 msgid "Inherit from group or global"
 msgstr "Kế thừa từ nhóm hoặc cài đặt chung"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:201
+#: rustconn/src/dialogs/connection/general_tab.rs:204
 msgid "Direct"
 msgstr "Trực tiếp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:204
+#: rustconn/src/dialogs/connection/general_tab.rs:207
 msgid "Network Mode"
 msgstr "Chế độ mạng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:206
+#: rustconn/src/dialogs/connection/general_tab.rs:209
 msgid "Direct ignores a jump host inherited from a group or globally"
 msgstr ""
 "Trực tiếp sẽ bỏ qua máy chủ trung gian được kế thừa từ nhóm hoặc cài đặt "
 "chung"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:215
+#: rustconn/src/dialogs/connection/general_tab.rs:218
 #: rustconn/src/window/edit_group.rs:1016
 msgid "Offer as Jump Host"
 msgstr "Đề xuất làm máy chủ trung gian"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:217
+#: rustconn/src/dialogs/connection/general_tab.rs:220
 msgid "List this connection when choosing a jump host for other connections"
 msgstr "Hiện kết nối này khi chọn máy chủ trung gian cho các kết nối khác"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:238
+#: rustconn/src/dialogs/connection/general_tab.rs:241
 #: rustconn/src/dialogs/connection/ssh.rs:380
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
@@ -2622,8 +2622,8 @@ msgstr "Hiện kết nối này khi chọn máy chủ trung gian cho các kết 
 msgid "Authentication"
 msgstr "Xác thực"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:245
-#: rustconn/src/dialogs/connection/general_tab.rs:266
+#: rustconn/src/dialogs/connection/general_tab.rs:248
+#: rustconn/src/dialogs/connection/general_tab.rs:269
 #: rustconn/src/dialogs/connection/web.rs:150
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:124
 #: rustconn/src/dialogs/export.rs:407 rustconn/src/dialogs/template.rs:625
@@ -2635,28 +2635,28 @@ msgstr "Xác thực"
 msgid "Username"
 msgstr "Tên người dùng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:247
+#: rustconn/src/dialogs/connection/general_tab.rs:250
 msgid "(default: {})"
 msgstr "(mặc định: {})"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:259
-#: rustconn/src/dialogs/connection/general_tab.rs:282
+#: rustconn/src/dialogs/connection/general_tab.rs:262
+#: rustconn/src/dialogs/connection/general_tab.rs:285
 msgid "Load from selected group"
 msgstr "Tải từ nhóm đã chọn"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:264
+#: rustconn/src/dialogs/connection/general_tab.rs:267
 msgid "Load username from selected group"
 msgstr "Tải tên người dùng từ nhóm đã chọn"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:273
+#: rustconn/src/dialogs/connection/general_tab.rs:276
 msgid "Optional (e.g., WORKGROUP)"
 msgstr "Không bắt buộc (ví dụ: WORKGROUP)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:287
+#: rustconn/src/dialogs/connection/general_tab.rs:290
 msgid "Load domain from selected group"
 msgstr "Tải miền từ nhóm đã chọn"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:290
+#: rustconn/src/dialogs/connection/general_tab.rs:293
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:132
 #: rustconn/src/dialogs/template.rs:629
 #: rustconn/src/window/connection_dialogs.rs:733
@@ -2664,36 +2664,36 @@ msgstr "Tải miền từ nhóm đã chọn"
 msgid "Domain"
 msgstr "Miền"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:291
+#: rustconn/src/dialogs/connection/general_tab.rs:294
 msgid "Windows authentication"
 msgstr "Xác thực Windows"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:299
+#: rustconn/src/dialogs/connection/general_tab.rs:302
 #: rustconn/src/window/connection_dialogs.rs:506
 #: rustconn/src/window/edit_group.rs:258
 msgid "Prompt"
 msgstr "Hỏi"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:300
+#: rustconn/src/dialogs/connection/general_tab.rs:303
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259
 msgid "Vault"
 msgstr "Kho bí mật"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:301
-#: rustconn/src/dialogs/connection/general_tab.rs:372
+#: rustconn/src/dialogs/connection/general_tab.rs:304
+#: rustconn/src/dialogs/connection/general_tab.rs:375
 #: rustconn/src/window/connection_dialogs.rs:508
 #: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:332
 msgid "Variable"
 msgstr "Biến"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:302
+#: rustconn/src/dialogs/connection/general_tab.rs:305
 #: rustconn/src/window/connection_dialogs.rs:509
 #: rustconn/src/window/edit_group.rs:261 rustconn/src/window/edit_group.rs:1014
 msgid "Inherit"
 msgstr "Kế thừa"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:303
+#: rustconn/src/dialogs/connection/general_tab.rs:306
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:439
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:276
 #: rustconn/src/window/connection_dialogs.rs:510
@@ -2701,87 +2701,87 @@ msgstr "Kế thừa"
 msgid "None"
 msgstr "Không có"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:304
+#: rustconn/src/dialogs/connection/general_tab.rs:307
 #: rustconn/src/dialogs/script.rs:240 rustconn/src/window/edit_group.rs:1144
 #: rustconn/src/window/remote_script.rs:644
 msgid "Script"
 msgstr "Tập lệnh"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:314
+#: rustconn/src/dialogs/connection/general_tab.rs:317
 msgid "Password Source"
 msgstr "Nguồn mật khẩu"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:321
+#: rustconn/src/dialogs/connection/general_tab.rs:324
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:550
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
 msgstr "Giá trị"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:328
-#: rustconn/src/dialogs/connection/general_tab.rs:332
+#: rustconn/src/dialogs/connection/general_tab.rs:331
+#: rustconn/src/dialogs/connection/general_tab.rs:335
 msgid "Load credentials from vault"
 msgstr "Tải thông tin đăng nhập từ kho bí mật"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:336
-#: rustconn/src/dialogs/connection/general_tab.rs:340
+#: rustconn/src/dialogs/connection/general_tab.rs:339
+#: rustconn/src/dialogs/connection/general_tab.rs:343
 msgid "Test credential resolution"
 msgstr "Kiểm tra việc lấy thông tin đăng nhập"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:362
-#: rustconn/src/dialogs/connection/general_tab.rs:367
+#: rustconn/src/dialogs/connection/general_tab.rs:365
+#: rustconn/src/dialogs/connection/general_tab.rs:370
 #: rustconn/src/window/edit_group.rs:323 rustconn/src/window/edit_group.rs:328
 msgid "Manage global variables"
 msgstr "Quản lý biến toàn cục"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:373
+#: rustconn/src/dialogs/connection/general_tab.rs:376
 #: rustconn/src/window/edit_group.rs:333
 msgid "Create secret variables in Tools → Variables"
 msgstr "Tạo biến bí mật trong Công cụ → Biến"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:388
+#: rustconn/src/dialogs/connection/general_tab.rs:391
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "ví dụ: vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:394
+#: rustconn/src/dialogs/connection/general_tab.rs:397
 msgid "Test the script command"
 msgstr "Kiểm tra lệnh của tập lệnh"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:414
+#: rustconn/src/dialogs/connection/general_tab.rs:417
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2439
 #: rustconn/src/window/edit_group.rs:606
 msgid "KeePass Database"
 msgstr "Cơ sở dữ liệu KeePass"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:416
+#: rustconn/src/dialogs/connection/general_tab.rs:419
 #: rustconn/src/window/edit_group.rs:602
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
 msgstr ""
 "Để trống để dùng cơ sở dữ liệu của nhóm cha hoặc cơ sở dữ liệu toàn cục."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:431
+#: rustconn/src/dialogs/connection/general_tab.rs:438
 msgid "Organization"
 msgstr "Tổ chức"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:435
+#: rustconn/src/dialogs/connection/general_tab.rs:442
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "nhãn1, nhãn2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:442
+#: rustconn/src/dialogs/connection/general_tab.rs:449
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:633
 msgid "Tags"
 msgstr "Nhãn"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:454
+#: rustconn/src/dialogs/connection/general_tab.rs:461
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Nhóm"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:475
+#: rustconn/src/dialogs/connection/general_tab.rs:482
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:740
@@ -2789,15 +2789,15 @@ msgstr "Nhóm"
 msgid "Description"
 msgstr "Mô tả"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:574
+#: rustconn/src/dialogs/connection/general_tab.rs:582
 msgid "Well-Known"
 msgstr "Thông dụng"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:576
+#: rustconn/src/dialogs/connection/general_tab.rs:584
 msgid "Registered"
 msgstr "Đã đăng ký"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:578
+#: rustconn/src/dialogs/connection/general_tab.rs:586
 #: rustconn/src/window/edit_group.rs:1704
 msgid "Dynamic"
 msgstr "Động"
@@ -11781,6 +11781,51 @@ msgstr "Tải bí mật thất bại. Hãy kiểm tra trình lưu trữ bí mậ
 msgid "Fetched from vault at connect time"
 msgstr "Được lấy từ kho bí mật khi kết nối"
 
+#: rustconn/src/dialogs/vault_entry.rs:37
+msgid "Vault Entry"
+msgstr "Mục trong kho"
+
+#: rustconn/src/dialogs/vault_entry.rs:41
+msgid "Choose…"
+msgstr "Chọn…"
+
+#: rustconn/src/dialogs/vault_entry.rs:46
+#: rustconn/src/dialogs/vault_entry.rs:51
+msgid "Use RustConn's own entry"
+msgstr "Dùng mục riêng của RustConn"
+
+#: rustconn/src/dialogs/vault_entry.rs:97
+msgid "RustConn's own entry, saved with the connection"
+msgstr "Mục riêng của RustConn, lưu cùng kết nối"
+
+#: rustconn/src/dialogs/vault_entry.rs:144
+msgid "Choose a Vault Entry"
+msgstr "Chọn một mục trong kho"
+
+#: rustconn/src/dialogs/vault_entry.rs:150
+msgid "Search by name, user or host"
+msgstr "Tìm theo tên, người dùng hoặc máy chủ"
+
+#: rustconn/src/dialogs/vault_entry.rs:171
+msgid "Reading the vault…"
+msgstr "Đang đọc kho…"
+
+#: rustconn/src/dialogs/vault_entry.rs:227
+msgid "No Login Entries"
+msgstr "Không có mục đăng nhập"
+
+#: rustconn/src/dialogs/vault_entry.rs:228
+msgid "This vault holds no login entries."
+msgstr "Kho này không có mục đăng nhập nào."
+
+#: rustconn/src/dialogs/vault_entry.rs:247
+msgid "Could Not Read the Vault"
+msgstr "Không thể đọc kho"
+
+#: rustconn/src/dialogs/vault_entry.rs:249
+msgid "Unlock the vault in Credential Backends, then try again."
+msgstr "Mở khóa kho trong Backend thông tin đăng nhập rồi thử lại."
+
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
 msgstr "Máy chủ trung gian dự phòng"
@@ -14322,7 +14367,7 @@ msgstr ""
 msgid "Save to This Computer"
 msgstr "Lưu vào máy tính này"
 
-#: rustconn/src/vault_ops.rs:2736
+#: rustconn/src/vault_ops.rs:2742
 msgid ""
 "SPA keys moved to the secret store. connections.toml.pre-spa-vault.bak still "
 "holds them. It is deleted after the first successful SPA connection"
@@ -14331,17 +14376,17 @@ msgstr ""
 "vault.bak vẫn còn chứa chúng. Tệp này bị xóa sau lần kết nối SPA thành công "
 "đầu tiên"
 
-#: rustconn/src/vault_ops.rs:2744
+#: rustconn/src/vault_ops.rs:2750
 msgid ""
 "SPA keys could not be moved to the vault and stay in the connection file"
 msgstr ""
 "Không thể chuyển khóa SPA vào kho bí mật; chúng vẫn nằm trong tệp kết nối"
 
-#: rustconn/src/vault_ops.rs:2799
+#: rustconn/src/vault_ops.rs:2805
 msgid "Unused SPA keys could not be removed from the vault"
 msgstr "Không thể xóa các khóa SPA không dùng khỏi kho bí mật"
 
-#: rustconn/src/vault_ops.rs:2864
+#: rustconn/src/vault_ops.rs:2870
 msgid ""
 "SPA keys were not copied to the new connection; open it and enter them again"
 msgstr ""

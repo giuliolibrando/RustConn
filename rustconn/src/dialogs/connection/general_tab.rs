@@ -80,6 +80,9 @@ pub(super) struct BasicTabWidgets {
     pub kdbx_override_entry: adw::EntryRow,
     /// Which credential backend the Vault password lives in.
     pub secret_backend_picker: crate::dialogs::backend_profiles::BackendPicker,
+    /// An entry of the vault to read the password from instead of
+    /// RustConn's own.
+    pub vault_entry_row: crate::dialogs::vault_entry::VaultEntryRow,
 }
 
 /// Creates the basic/general tab with all core connection fields.
@@ -423,6 +426,10 @@ pub(super) fn create_basic_tab() -> BasicTabWidgets {
     // settings (`ConnectionDialog::new`).
     let secret_backend_picker = crate::dialogs::backend_profiles::BackendPicker::new();
     auth_group.add(&secret_backend_picker.row);
+    // Shown by `connect_password_load_button_with_groups`, which knows the
+    // backend: only a vault that lists its entries offers one.
+    let vault_entry_row = crate::dialogs::vault_entry::VaultEntryRow::new();
+    auth_group.add(&vault_entry_row.row);
 
     vbox.append(&auth_group);
 
@@ -539,6 +546,7 @@ pub(super) fn create_basic_tab() -> BasicTabWidgets {
         script_row,
         kdbx_override_entry,
         secret_backend_picker,
+        vault_entry_row,
     }
 }
 

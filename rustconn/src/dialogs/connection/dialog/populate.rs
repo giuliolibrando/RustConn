@@ -184,6 +184,9 @@ impl ConnectionDialog {
 
         // Credential backend profile
         self.secret_backend_picker.select(conn.secret_backend);
+        // After the profile: choosing one clears the entry, which belongs to
+        // the account the profile was before.
+        self.vault_entry_row.set(conn.vault_entry.clone());
 
         // Network mode — connection-level, so it is set for every protocol
         // rather than inside the SSH branch below (issue #301).
