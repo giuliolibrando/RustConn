@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **macOS: the interface follows the system language when started from the Dock or Finder** — LaunchServices starts an app with no `LANG`, and the GNU gettext built into RustConn takes the message locale from the environment alone, so it settled on the `C` locale: every string stayed English, and so did a language picked in Settings, which is applied through `LANGUAGE` and ignored in the `C` locale. Only a start from a terminal, which exports `LANG`, was translated. When the environment names no locale, RustConn now sets `LANG` from the first entry of macOS's Preferred Languages (`it-IT` → `it_IT.UTF-8`) before gettext starts. (`rustconn/src/i18n.rs`)
+
 ## [0.27.10] - 2026-12-15
 
 ### Added

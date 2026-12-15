@@ -30,6 +30,11 @@ pub const GETTEXT_DOMAIN: &str = "rustconn";
 /// it, because this runs before the tracing subscriber exists and a `warn!`
 /// from here would be lost.
 pub fn init() -> std::io::Result<()> {
+    // Before anything reads the locale: gives a Dock or Finder start the
+    // language a terminal start gets from `LANG`.
+    #[cfg(target_os = "macos")]
+    adopt_macos_language();
+
     // Set locale from environment.
     //
     // Routed through `rustconn-locale-sys` because `setlocale` is `unsafe` and
@@ -63,6 +68,86 @@ pub fn init() -> std::io::Result<()> {
     gettextrs::bind_textdomain_codeset(GETTEXT_DOMAIN, "UTF-8")?;
     gettextrs::textdomain(GETTEXT_DOMAIN)?;
     Ok(())
+}
+
+/// Sets `LANG` from macOS's language preferences when the environment names
+/// no locale at all.
+///
+/// A terminal exports `LANG`; LaunchServices — the Dock, Finder, Spotlight,
+/// `open` — exports none of `LC_ALL`, `LC_MESSAGES` or `LANG`. The gettext
+/// RustConn links on macOS is GNU libintl built into the binary, and outside
+/// glibc libintl takes the message locale from those variables, not from
+/// `setlocale`: with all three unset it settles on `C`. In the `C` locale
+/// gettext returns every string untranslated *and ignores `LANGUAGE`*, so an
+/// app started from the Dock was English whatever the system language — and
+/// whatever language was picked in Settings, since that choice is applied
+/// through `LANGUAGE`.
+///
+/// The first entry of the system's Preferred Languages list becomes `LANG`;
+/// with no usable entry, `en_US.UTF-8`, which still lifts the `C` locale so a
+/// language chosen in Settings applies. An environment that already names a
+/// locale is left alone, so a terminal start behaves as before.
+///
+/// Runs first in [`init`], on the startup thread, before `setlocale`; the write
+/// goes through `rustconn-env-sys` like the `LANGUAGE` and `GSK_RENDERER`
+/// writes that follow it.
+#[cfg(target_os = "macos")]
+fn adopt_macos_language() {
+    let is_set = |name| std::env::var_os(name).is_some_and(|value| !value.is_empty());
+    if is_set("LC_ALL") || is_set("LC_MESSAGES") || is_set("LANG") {
+        return;
+    }
+    let preferred = objc2_foundation::NSLocale::preferredLanguages()
+        .firstObject()
+        .map(|tag| tag.to_string());
+    let locale = preferred
+        .as_deref()
+        .and_then(posix_locale_from_language_tag)
+        .unwrap_or_else(|| "en_US.UTF-8".to_string());
+    rustconn_env_sys::set_startup_var("LANG", &locale);
+}
+
+/// A POSIX locale name (`it_IT.UTF-8`) for a BCP 47 language tag as macOS
+/// lists it (`it-IT`, `zh-Hans-CN`, `en`, `es-419`).
+///
+/// The script subtag is dropped — POSIX locale names have none — except that it
+/// picks the region for a bare Chinese tag (`zh-Hant` → `zh_TW`). A tag without
+/// a two-letter region (`en`, `es-419`) gets the language's usual region from
+/// [`lang_to_locale`]. `None` for something that is not a language tag.
+#[cfg(any(target_os = "macos", test))]
+fn posix_locale_from_language_tag(tag: &str) -> Option<String> {
+    let mut subtags = tag.split(['-', '_']);
+    let language = subtags.next()?.to_ascii_lowercase();
+    if !(2..=3).contains(&language.len()) || !language.chars().all(|c| c.is_ascii_alphabetic()) {
+        return None;
+    }
+    let mut script = None;
+    let mut region = None;
+    for subtag in subtags {
+        let alphabetic = subtag.chars().all(|c| c.is_ascii_alphabetic());
+        match subtag.len() {
+            4 if alphabetic => script = Some(subtag.to_ascii_lowercase()),
+            2 if alphabetic => {
+                region = Some(subtag.to_ascii_uppercase());
+                break;
+            }
+            _ => break,
+        }
+    }
+    if region.is_none() && language == "zh" {
+        region = Some(
+            if script.as_deref() == Some("hant") {
+                "TW"
+            } else {
+                "CN"
+            }
+            .to_string(),
+        );
+    }
+    Some(match region {
+        Some(region) => format!("{language}_{region}.UTF-8"),
+        None => lang_to_locale(&language),
+    })
 }
 
 /// Reads the saved language from `config.toml` and applies it at startup.
@@ -586,6 +671,40 @@ fn apply_language_setlocale(lang: &str) {
 // Changing the language from the Settings dialog still only persists the value
 // to `config.toml`; it takes effect on the next start. That was already true —
 // the old runtime call could not retranslate already-rendered GTK labels.
+
+#[cfg(test)]
+mod macos_language_tests {
+    use super::posix_locale_from_language_tag as posix;
+
+    #[test]
+    fn region_tags_map_directly() {
+        assert_eq!(posix("it-IT").as_deref(), Some("it_IT.UTF-8"));
+        assert_eq!(posix("pt-BR").as_deref(), Some("pt_BR.UTF-8"));
+        assert_eq!(posix("en_GB").as_deref(), Some("en_GB.UTF-8"));
+    }
+
+    #[test]
+    fn scripts_are_dropped_and_pick_the_chinese_region() {
+        assert_eq!(posix("zh-Hans-CN").as_deref(), Some("zh_CN.UTF-8"));
+        assert_eq!(posix("zh-Hant").as_deref(), Some("zh_TW.UTF-8"));
+        assert_eq!(posix("zh-Hans").as_deref(), Some("zh_CN.UTF-8"));
+        assert_eq!(posix("sr-Latn-RS").as_deref(), Some("sr_RS.UTF-8"));
+    }
+
+    #[test]
+    fn tags_without_a_region_get_the_usual_one() {
+        assert_eq!(posix("it").as_deref(), Some("it_IT.UTF-8"));
+        assert_eq!(posix("uk").as_deref(), Some("uk_UA.UTF-8"));
+        assert_eq!(posix("es-419").as_deref(), Some("es_ES.UTF-8"));
+    }
+
+    #[test]
+    fn non_tags_are_refused() {
+        assert_eq!(posix(""), None);
+        assert_eq!(posix("x"), None);
+        assert_eq!(posix("1234"), None);
+    }
+}
 
 #[cfg(test)]
 mod language_list_tests {
