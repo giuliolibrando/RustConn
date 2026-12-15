@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:29+0100\n"
+"POT-Creation-Date: 2026-12-15 22:38+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Portuguese\n"
@@ -113,8 +113,8 @@ msgstr "Cancelar"
 msgid "OK"
 msgstr "OK"
 
-#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:840
-#: rustconn/src/dialogs/connection/dialog/save.rs:853
+#: rustconn/src/alert.rs:74 rustconn/src/dialogs/connection/dialog/save.rs:843
+#: rustconn/src/dialogs/connection/dialog/save.rs:856
 msgid "Validation Error"
 msgstr "Erro de validação"
 
@@ -470,7 +470,7 @@ msgstr "Remover"
 #: rustconn/src/dialogs/backend_profiles.rs:347
 #: rustconn/src/dialogs/cluster.rs:107
 #: rustconn/src/dialogs/connection/advanced_tab.rs:918
-#: rustconn/src/dialogs/connection/general_tab.rs:110
+#: rustconn/src/dialogs/connection/general_tab.rs:113
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
 #: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2133
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
@@ -520,20 +520,20 @@ msgstr "Execute uma vez num terminal para iniciar sessão nesta conta"
 msgid "Copy"
 msgstr "Copiar"
 
-#: rustconn/src/dialogs/backend_profiles.rs:470
+#: rustconn/src/dialogs/backend_profiles.rs:475
 msgid "Enter a name for the backend"
 msgstr "Introduza um nome para o backend"
 
-#: rustconn/src/dialogs/backend_profiles.rs:582
+#: rustconn/src/dialogs/backend_profiles.rs:587
 msgid "Could Not Save Settings"
 msgstr "Não foi possível guardar as definições"
 
-#: rustconn/src/dialogs/backend_profiles.rs:599
+#: rustconn/src/dialogs/backend_profiles.rs:604
 #: rustconn/src/window/settings_glue.rs:309
 msgid "Credentials Not Saved to Keyring"
 msgstr "Credenciais não guardadas no chaveiro"
 
-#: rustconn/src/dialogs/backend_profiles.rs:601
+#: rustconn/src/dialogs/backend_profiles.rs:606
 #: rustconn/src/window/settings_glue.rs:311
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
@@ -544,15 +544,15 @@ msgstr ""
 "apenas para esta sessão e desaparecem após reiniciar. Verifique se o serviço "
 "de chaveiro está a correr e desbloqueado e volte a guardar as definições."
 
-#: rustconn/src/dialogs/backend_profiles.rs:630
+#: rustconn/src/dialogs/backend_profiles.rs:635
 msgid "Password Backend"
 msgstr "Backend de palavras-passe"
 
-#: rustconn/src/dialogs/backend_profiles.rs:631
+#: rustconn/src/dialogs/backend_profiles.rs:636
 msgid "Where the password is read from and saved to"
 msgstr "Onde a palavra-passe é lida e guardada"
 
-#: rustconn/src/dialogs/backend_profiles.rs:643
+#: rustconn/src/dialogs/backend_profiles.rs:648
 msgid "Inherited ({})"
 msgstr "Herdado ({})"
 
@@ -1054,7 +1054,7 @@ msgid "Send TCP/UDP packets to open firewall before connecting"
 msgstr "Enviar pacotes TCP/UDP para abrir o firewall antes de conectar"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:521
-#: rustconn/src/dialogs/connection/builders.rs:499
+#: rustconn/src/dialogs/connection/builders.rs:501
 msgid "Invalid format. Use: 7000 8000/tcp 9000/udp"
 msgstr "Formato inválido. Use: 7000 8000/tcp 9000/udp"
 
@@ -1424,7 +1424,7 @@ msgstr "ex. /caminho/para/script.sh ou vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:446
 #: rustconn/src/dialogs/connection/automation_tab.rs:566
-#: rustconn/src/dialogs/connection/general_tab.rs:396
+#: rustconn/src/dialogs/connection/general_tab.rs:416
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:248
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2046
@@ -1526,32 +1526,32 @@ msgstr "Eliminar script da biblioteca"
 msgid "Remove from this list"
 msgstr "Remover desta lista"
 
-#: rustconn/src/dialogs/connection/builders.rs:362
+#: rustconn/src/dialogs/connection/builders.rs:364
 msgid "Connection name is required"
 msgstr "O nome da ligação é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:384
+#: rustconn/src/dialogs/connection/builders.rs:386
 msgid "Host is required"
 msgstr "O anfitrião é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:389
+#: rustconn/src/dialogs/connection/builders.rs:391
 msgid "Host cannot contain spaces"
 msgstr "O anfitrião não pode conter espaços"
 
-#: rustconn/src/dialogs/connection/builders.rs:399
+#: rustconn/src/dialogs/connection/builders.rs:401
 msgid "Port must be greater than 0"
 msgstr "A porta deve ser superior a 0"
 
-#: rustconn/src/dialogs/connection/builders.rs:407
+#: rustconn/src/dialogs/connection/builders.rs:409
 msgid "Device path is required for serial connections"
 msgstr "É necessário o caminho do dispositivo para ligações série"
 
-#: rustconn/src/dialogs/connection/builders.rs:426
+#: rustconn/src/dialogs/connection/builders.rs:428
 msgid "SSH key path is required for public key authentication"
 msgstr ""
 "O caminho da chave SSH é obrigatório para autenticação por chave pública"
 
-#: rustconn/src/dialogs/connection/builders.rs:438
+#: rustconn/src/dialogs/connection/builders.rs:440
 msgid ""
 "Password source is 'None' but auth method is Password. Set source to Prompt "
 "or Vault."
@@ -1559,11 +1559,11 @@ msgstr ""
 "A origem da palavra-passe é 'Nenhuma' mas o método de autenticação é Palavra-"
 "passe. Defina a origem como Pedido ou Cofre."
 
-#: rustconn/src/dialogs/connection/builders.rs:448
+#: rustconn/src/dialogs/connection/builders.rs:450
 msgid "Pod name is required when Busybox mode is disabled"
 msgstr "O nome do pod é obrigatório quando o modo Busybox está desativado"
 
-#: rustconn/src/dialogs/connection/builders.rs:460
+#: rustconn/src/dialogs/connection/builders.rs:462
 msgid ""
 "The KDC address is not valid. Enter a host name, host:port, or a tcp://, "
 "udp://, http:// or https:// address."
@@ -1571,7 +1571,7 @@ msgstr ""
 "O endereço do KDC não é válido. Introduza um nome de anfitrião, host:port ou "
 "um endereço tcp://, udp://, http:// ou https://."
 
-#: rustconn/src/dialogs/connection/builders.rs:469
+#: rustconn/src/dialogs/connection/builders.rs:471
 msgid ""
 "The monitor numbers are not valid. Enter whole numbers separated by commas, "
 "for example 0,1."
@@ -1579,86 +1579,86 @@ msgstr ""
 "Os números dos monitores não são válidos. Introduza números inteiros "
 "separados por vírgulas, por exemplo 0,1."
 
-#: rustconn/src/dialogs/connection/builders.rs:478
+#: rustconn/src/dialogs/connection/builders.rs:480
 msgid "MAC address is required when WOL is enabled"
 msgstr "O endereço MAC é obrigatório quando o WOL está ativado"
 
-#: rustconn/src/dialogs/connection/builders.rs:483
+#: rustconn/src/dialogs/connection/builders.rs:485
 msgid "Invalid MAC address format. Use AA:BB:CC:DD:EE:FF or AA-BB-CC-DD-EE-FF"
 msgstr ""
 "Formato de endereço MAC inválido. Use AA:BB:CC:DD:EE:FF ou AA-BB-CC-DD-EE-FF"
 
-#: rustconn/src/dialogs/connection/builders.rs:509
+#: rustconn/src/dialogs/connection/builders.rs:511
 msgid "Both the Rijndael key and the HMAC key are required for fwknop SPA"
 msgstr "O fwknop SPA requer a chave Rijndael e a chave HMAC"
 
-#: rustconn/src/dialogs/connection/builders.rs:520
+#: rustconn/src/dialogs/connection/builders.rs:522
 msgid "Enter the SOCKS5 proxy as host:port, with any login in its own fields"
 msgstr ""
 "Introduza o proxy SOCKS5 como anfitrião:porta e as credenciais nos "
 "respetivos campos"
 
-#: rustconn/src/dialogs/connection/builders.rs:525
+#: rustconn/src/dialogs/connection/builders.rs:527
 msgid "Choose either an SSH tunnel or a SOCKS proxy, not both"
 msgstr "Escolha um túnel SSH ou um proxy SOCKS, não ambos"
 
-#: rustconn/src/dialogs/connection/builders.rs:533
+#: rustconn/src/dialogs/connection/builders.rs:535
 msgid "A SOCKS5 login needs a proxy, a username and a password variable"
 msgstr ""
 "Um início de sessão SOCKS5 precisa de um proxy, de um nome de utilizador e "
 "de uma variável de palavra-passe"
 
-#: rustconn/src/dialogs/connection/builders.rs:541
+#: rustconn/src/dialogs/connection/builders.rs:543
 msgid "Browser command is required when Custom mode is selected"
 msgstr ""
 "O comando do navegador é obrigatório quando o modo Personalizado está "
 "selecionado"
 
-#: rustconn/src/dialogs/connection/builders.rs:562
+#: rustconn/src/dialogs/connection/builders.rs:564
 msgid "AWS SSM target instance ID is required"
 msgstr "O ID da instância alvo do AWS SSM é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:567
+#: rustconn/src/dialogs/connection/builders.rs:569
 msgid "GCP instance name and zone are required"
 msgstr "O nome da instância GCP e a zona são obrigatórios"
 
-#: rustconn/src/dialogs/connection/builders.rs:576
+#: rustconn/src/dialogs/connection/builders.rs:578
 msgid ""
 "Azure Bastion resource ID, resource group, and bastion name are required"
 msgstr ""
 "O ID do recurso Azure Bastion, o grupo de recursos e o nome do bastião são "
 "obrigatórios"
 
-#: rustconn/src/dialogs/connection/builders.rs:582
+#: rustconn/src/dialogs/connection/builders.rs:584
 msgid "Azure VM name and resource group are required"
 msgstr "O nome da VM Azure e o grupo de recursos são obrigatórios"
 
-#: rustconn/src/dialogs/connection/builders.rs:591
+#: rustconn/src/dialogs/connection/builders.rs:593
 msgid "OCI bastion OCID, target OCID, and target private IP are required"
 msgstr ""
 "O OCID do bastião OCI, o OCID do alvo e o IP privado do alvo são obrigatórios"
 
-#: rustconn/src/dialogs/connection/builders.rs:597
+#: rustconn/src/dialogs/connection/builders.rs:599
 msgid "Cloudflare Access hostname is required"
 msgstr "O nome de host do Cloudflare Access é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:602
+#: rustconn/src/dialogs/connection/builders.rs:604
 msgid "Teleport host is required"
 msgstr "O host Teleport é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:607
+#: rustconn/src/dialogs/connection/builders.rs:609
 msgid "Tailscale host is required"
 msgstr "O host Tailscale é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:612
+#: rustconn/src/dialogs/connection/builders.rs:614
 msgid "Boundary target is required"
 msgstr "O alvo Boundary é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:617
+#: rustconn/src/dialogs/connection/builders.rs:619
 msgid "Hoop.dev connection name is required"
 msgstr "O nome da conexão Hoop.dev é obrigatório"
 
-#: rustconn/src/dialogs/connection/builders.rs:623
+#: rustconn/src/dialogs/connection/builders.rs:625
 msgid "Command template is required for the Generic provider"
 msgstr "O modelo de comando é obrigatório para o provedor genérico"
 
@@ -1717,27 +1717,27 @@ msgstr "Gerido pela sincronização na nuvem"
 msgid "Edit Connection (Synced)"
 msgstr "Editar ligação (sincronizada)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:90
+#: rustconn/src/dialogs/connection/dialog/build.rs:91
 #: rustconn/src/dialogs/template.rs:223
 msgid "Basic"
 msgstr "Básico"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:424
+#: rustconn/src/dialogs/connection/dialog/build.rs:425
 msgid "Data"
 msgstr "Dados"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:434
+#: rustconn/src/dialogs/connection/dialog/build.rs:435
 #: rustconn/src/dialogs/settings/logging_tab.rs:27
 msgid "Logging"
 msgstr "Registo"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:444
+#: rustconn/src/dialogs/connection/dialog/build.rs:445
 #: rustconn/src/i18n_markers.rs:34 rustconn/src/window/edit_group.rs:1215
 #: rustconn/src/window/edit_group.rs:1712
 msgid "Automation"
 msgstr "Automatização"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:488
+#: rustconn/src/dialogs/connection/dialog/build.rs:489
 #: rustconn/src/dialogs/connection/kubernetes.rs:141
 #: rustconn/src/dialogs/connection/rdp.rs:1007
 #: rustconn/src/dialogs/connection/vnc.rs:390
@@ -1747,19 +1747,19 @@ msgstr "Automatização"
 msgid "Advanced"
 msgstr "Avançado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:504
+#: rustconn/src/dialogs/connection/dialog/build.rs:505
 msgid "No host set"
 msgstr "Nenhum anfitrião definido"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:505
+#: rustconn/src/dialogs/connection/dialog/build.rs:506
 msgid "Enter the host address first, then detect its MAC."
 msgstr "Introduza primeiro o endereço do anfitrião e depois detete o seu MAC."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:523
+#: rustconn/src/dialogs/connection/dialog/build.rs:524
 msgid "MAC address may be temporary"
 msgstr "O endereço MAC pode ser temporário"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:525
+#: rustconn/src/dialogs/connection/dialog/build.rs:526
 msgid ""
 "This looks like a randomized (private) address, which changes periodically. "
 "Wake-on-LAN will stop working once it rotates — turn off the private address "
@@ -1769,11 +1769,11 @@ msgstr ""
 "on-LAN deixará de funcionar quando mudar — desative o endereço privado para "
 "esta rede no dispositivo de destino, ou leia-o novamente mais tarde."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:533
+#: rustconn/src/dialogs/connection/dialog/build.rs:534
 msgid "MAC address not found"
 msgstr "Endereço MAC não encontrado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:535
+#: rustconn/src/dialogs/connection/dialog/build.rs:536
 msgid ""
 "The host is not in this computer's ARP cache. It must be powered on and on "
 "the same local network. For a host beyond a router, read its MAC over an SSH "
@@ -1783,18 +1783,18 @@ msgstr ""
 "mesma rede local. Para um anfitrião além de um router, leia o seu MAC "
 "através de uma sessão SSH."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:600
-#: rustconn/src/dialogs/connection/dialog/populate.rs:490
-#: rustconn/src/dialogs/connection/general_tab.rs:445
+#: rustconn/src/dialogs/connection/dialog/build.rs:601
+#: rustconn/src/dialogs/connection/dialog/populate.rs:493
+#: rustconn/src/dialogs/connection/general_tab.rs:461
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Raiz)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:602
-#: rustconn/src/dialogs/connection/dialog/build.rs:604
-#: rustconn/src/dialogs/connection/dialog/build.rs:608
-#: rustconn/src/dialogs/connection/dialog/build.rs:613
-#: rustconn/src/dialogs/connection/dialog/build.rs:615
+#: rustconn/src/dialogs/connection/dialog/build.rs:603
+#: rustconn/src/dialogs/connection/dialog/build.rs:605
+#: rustconn/src/dialogs/connection/dialog/build.rs:609
+#: rustconn/src/dialogs/connection/dialog/build.rs:614
+#: rustconn/src/dialogs/connection/dialog/build.rs:616
 #: rustconn/src/dialogs/connection/rdp.rs:834
 #: rustconn/src/dialogs/connection/spice.rs:337
 #: rustconn/src/dialogs/connection/ssh.rs:668
@@ -1809,50 +1809,50 @@ msgstr "(Raiz)"
 msgid "(None)"
 msgstr "(Nenhum)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:915
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1231
+#: rustconn/src/dialogs/connection/dialog/build.rs:918
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1234
 #: rustconn/src/dialogs/connection/ssh.rs:689
 #: rustconn/src/dialogs/template.rs:758
 msgid "Jump host for tunneling (-J)"
 msgstr "Host de salto para tunelamento (-J)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1263
+#: rustconn/src/dialogs/connection/dialog/build.rs:1266
 msgid "Username Loaded"
 msgstr "Nome de utilizador carregado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1264
+#: rustconn/src/dialogs/connection/dialog/build.rs:1267
 msgid "Username loaded from group"
 msgstr "Nome de utilizador carregado do grupo"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1270
+#: rustconn/src/dialogs/connection/dialog/build.rs:1273
 msgid "No Username"
 msgstr "Sem nome de utilizador"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1271
+#: rustconn/src/dialogs/connection/dialog/build.rs:1274
 msgid "Group has no username defined"
 msgstr "O grupo não tem nome de utilizador definido"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1297
+#: rustconn/src/dialogs/connection/dialog/build.rs:1300
 msgid "Domain Loaded"
 msgstr "Domínio carregado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1298
+#: rustconn/src/dialogs/connection/dialog/build.rs:1301
 msgid "Domain loaded from group"
 msgstr "Domínio carregado do grupo"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1304
+#: rustconn/src/dialogs/connection/dialog/build.rs:1307
 msgid "No Domain"
 msgstr "Sem domínio"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1305
+#: rustconn/src/dialogs/connection/dialog/build.rs:1308
 msgid "Group has no domain defined"
 msgstr "O grupo não tem domínio definido"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1333
+#: rustconn/src/dialogs/connection/dialog/build.rs:1336
 msgid "Zero Trust Connection Test"
 msgstr "Teste de ligação Zero Trust"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1334
+#: rustconn/src/dialogs/connection/dialog/build.rs:1337
 msgid ""
 "Zero Trust connections require provider-specific authentication.\n"
 "\n"
@@ -1868,40 +1868,40 @@ msgstr ""
 "2. Use o botão Ligar\n"
 "3. O CLI do fornecedor tratará da autenticação"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1342
-#: rustconn/src/dialogs/connection/dialog/build.rs:1517
-#: rustconn/src/dialogs/connection/dialog/build.rs:1522
+#: rustconn/src/dialogs/connection/dialog/build.rs:1345
+#: rustconn/src/dialogs/connection/dialog/build.rs:1520
+#: rustconn/src/dialogs/connection/dialog/build.rs:1525
 msgid "Connection Test Failed"
 msgstr "Teste de ligação falhou"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1343
+#: rustconn/src/dialogs/connection/dialog/build.rs:1346
 msgid "Fill in the required fields (name and host)"
 msgstr "Preencha os campos obrigatórios (nome e anfitrião)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1385
-#: rustconn/src/dialogs/connection/dialog/build.rs:1568
+#: rustconn/src/dialogs/connection/dialog/build.rs:1388
+#: rustconn/src/dialogs/connection/dialog/build.rs:1571
 msgid "Testing…"
 msgstr "A testar…"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1489
-#: rustconn/src/dialogs/connection/general_tab.rs:392
+#: rustconn/src/dialogs/connection/dialog/build.rs:1492
+#: rustconn/src/dialogs/connection/general_tab.rs:412
 msgid "Test"
 msgstr "Teste"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1496
+#: rustconn/src/dialogs/connection/dialog/build.rs:1499
 msgid "Connection Test Successful"
 msgstr "Teste de ligação bem-sucedido"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1498
+#: rustconn/src/dialogs/connection/dialog/build.rs:1501
 msgid "Connection successful. Latency: {} ms"
 msgstr "Ligação bem-sucedida. Latência: {} ms"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1507
+#: rustconn/src/dialogs/connection/dialog/build.rs:1510
 #: rustconn/src/dialogs/export.rs:770
 msgid "Skipped"
 msgstr "Ignorado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1515
+#: rustconn/src/dialogs/connection/dialog/build.rs:1518
 msgid ""
 "The test failed without a specific error. Check the host address and port, "
 "then try again."
@@ -1909,52 +1909,52 @@ msgstr ""
 "O teste falhou sem um erro específico. Verifique o endereço do anfitrião e a "
 "porta e tente novamente."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1523
+#: rustconn/src/dialogs/connection/dialog/build.rs:1526
 msgid "Test timed out"
 msgstr "Tempo limite do teste"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1541
-#: rustconn/src/dialogs/connection/dialog/build.rs:1551
-#: rustconn/src/dialogs/connection/dialog/build.rs:1560
-#: rustconn/src/dialogs/connection/dialog/build.rs:1621
-#: rustconn/src/dialogs/connection/dialog/build.rs:1626
+#: rustconn/src/dialogs/connection/dialog/build.rs:1544
+#: rustconn/src/dialogs/connection/dialog/build.rs:1554
+#: rustconn/src/dialogs/connection/dialog/build.rs:1563
+#: rustconn/src/dialogs/connection/dialog/build.rs:1624
+#: rustconn/src/dialogs/connection/dialog/build.rs:1629
 msgid "Script Test Failed"
 msgstr "Teste do script falhado"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1542
+#: rustconn/src/dialogs/connection/dialog/build.rs:1545
 msgid "Script command is empty"
 msgstr "O comando do script está vazio"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1552
+#: rustconn/src/dialogs/connection/dialog/build.rs:1555
 msgid "Script command is empty after parsing"
 msgstr "O comando do script está vazio após análise"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1561
+#: rustconn/src/dialogs/connection/dialog/build.rs:1564
 msgid "Failed to parse command"
 msgstr "Falha ao analisar comando"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1591
+#: rustconn/src/dialogs/connection/dialog/build.rs:1594
 msgid "Test Script"
 msgstr "Testar script"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1598
+#: rustconn/src/dialogs/connection/dialog/build.rs:1601
 msgid "(empty output)"
 msgstr "(saída vazia)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1604
+#: rustconn/src/dialogs/connection/dialog/build.rs:1607
 msgid "Script Test Successful"
 msgstr "Teste do script bem-sucedido"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1605
+#: rustconn/src/dialogs/connection/dialog/build.rs:1608
 #: rustconn/src/dialogs/export.rs:322
 msgid "Output"
 msgstr "Saída"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1612
+#: rustconn/src/dialogs/connection/dialog/build.rs:1615
 msgid "Command failed"
 msgstr "Comando falhou"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1627
+#: rustconn/src/dialogs/connection/dialog/build.rs:1630
 msgid "Script timed out after 30 seconds"
 msgstr "O script excedeu o tempo limite de 30 segundos"
 
@@ -1970,7 +1970,7 @@ msgid "Test Connection"
 msgstr "Testar conexão"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:267
-#: rustconn/src/dialogs/connection/general_tab.rs:151
+#: rustconn/src/dialogs/connection/general_tab.rs:154
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:72
 #: rustconn/src/dialogs/export.rs:401 rustconn/src/dialogs/template.rs:234
 #: rustconn/src/dialogs/template.rs:591 rustconn/src/split_view/bridge.rs:2070
@@ -1990,7 +1990,7 @@ msgid "https://example.com"
 msgstr "https://example.com"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:443
-#: rustconn/src/dialogs/connection/general_tab.rs:170
+#: rustconn/src/dialogs/connection/general_tab.rs:173
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:75
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:111
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:785
@@ -2003,79 +2003,79 @@ msgid "Host"
 msgstr "Anfitrião"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:446
-#: rustconn/src/dialogs/connection/general_tab.rs:163
+#: rustconn/src/dialogs/connection/general_tab.rs:166
 #: rustconn/src/dialogs/template.rs:1929
 msgid "hostname or IP"
 msgstr "nome do anfitrião ou IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:255
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:592
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
 msgid "Cannot Load Password"
 msgstr "Não é possível carregar a palavra-passe"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:256
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:679
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
 msgid "Enter a connection name or host first."
 msgstr "Introduza primeiro um nome de ligação ou anfitrião."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:471
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:563
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:571
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
 msgid "Password Not Found"
 msgstr "Palavra-passe não encontrada"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:472
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:564
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:572
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
 msgid "No password found in vault for this connection."
 msgstr "Nenhuma palavra-passe encontrada no cofre para esta ligação."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:481
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:579
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
 msgid "Failed to Load Password"
 msgstr "Falha ao carregar a palavra-passe"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:482
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
 msgid "Could not load password from vault."
 msgstr "Não foi possível carregar a palavra-passe do cofre."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:493
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:843
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
 msgid "Vault Not Configured"
 msgstr "Cofre não configurado"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:494
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:844
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "Configure um backend de segredos em Definições → Segredos."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:593
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
 msgid "Password loading is only available for Vault source."
 msgstr ""
 "O carregamento de palavra-passe está disponível apenas para a fonte Cofre."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:659
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
 msgid "Test Not Available"
 msgstr "Teste não disponível"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:660
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "O teste de credenciais só está disponível quando a origem da palavra-passe "
 "está definida como Vault."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:678
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
 msgid "Cannot Test"
 msgstr "Impossível testar"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:807
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:874
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
 msgid "Credential Test Passed"
 msgstr "Teste de credenciais aprovado"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:876
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2083,15 +2083,15 @@ msgstr ""
 "Palavra-passe encontrada no vault.\n"
 "Chave de pesquisa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:817
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:828
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:883
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:894
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:905
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
 msgid "Credential Test Failed"
 msgstr "Teste de credenciais falhado"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:819
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2099,7 +2099,7 @@ msgstr ""
 "Nenhuma palavra-passe encontrada no vault.\n"
 "Chave de pesquisa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:830
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2107,7 +2107,7 @@ msgstr ""
 "Erro do vault. Verifique a configuração do KeePass.\n"
 "Chave de pesquisa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:885
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2115,7 +2115,7 @@ msgstr ""
 "Entrada encontrada mas não contém palavra-passe.\n"
 "Chave de pesquisa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:896
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2123,7 +2123,7 @@ msgstr ""
 "Nenhuma entrada encontrada no vault.\n"
 "Chave de pesquisa: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:907
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2140,69 +2140,69 @@ msgstr "Selecionar chave SSH"
 msgid "Edit Connection"
 msgstr "Editar ligação"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:238
+#: rustconn/src/dialogs/connection/dialog/populate.rs:241
 #: rustconn/src/dialogs/connection/winrm.rs:58
 msgid "Tunnel WinRM through an SSH connection"
 msgstr "Encapsular o WinRM através de uma ligação SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:394
+#: rustconn/src/dialogs/connection/dialog/populate.rs:397
 msgid "Rijndael Key (in vault)"
 msgstr "Chave Rijndael (no cofre)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:400
+#: rustconn/src/dialogs/connection/dialog/populate.rs:403
 msgid "HMAC Key (in vault)"
 msgstr "Chave HMAC (no cofre)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1080
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1083
 #: rustconn/src/dialogs/connection/ssh.rs:682
 #: rustconn/src/window/edit_group.rs:901
 msgid "Connect via another SSH connection"
 msgstr "Ligação através de outra ligação SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1192
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1263
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1195
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1266
 msgid "Inherited: {}"
 msgstr "Herdado: {}"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1196
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1200
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1199
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1203
 msgid "Inherited from parent group"
 msgstr "Herdado do grupo pai"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1205
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1208
 #: rustconn/src/dialogs/connection/ssh.rs:418
 msgid "Default tries ~/.ssh/id_rsa, id_ed25519, id_ecdsa automatically"
 msgstr ""
 "Por predefinição tenta ~/.ssh/id_rsa, id_ed25519, id_ecdsa automaticamente"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1271
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1288
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1274
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1291
 msgid "Direct — an inherited jump host is ignored"
 msgstr "Direto — um anfitrião de salto herdado é ignorado"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1517
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1520
 #: rustconn/src/dialogs/connection/rdp.rs:848
 msgid "Tunnel RDP through an SSH connection"
 msgstr "Encaminhar RDP através de uma ligação SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1587
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1590
 #: rustconn/src/dialogs/connection/vnc.rs:427
 msgid "Tunnel VNC through an SSH connection"
 msgstr "Encaminhar VNC através de uma ligação SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1653
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1656
 #: rustconn/src/dialogs/connection/spice.rs:352
 msgid "Tunnel SPICE through an SSH connection"
 msgstr "Encaminhar SPICE através de uma ligação SSH"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1911
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
 msgid ""
 "Set to this connection itself, which is ignored — pick another jump host"
 msgstr ""
 "Definido para esta própria ligação, o que é ignorado — escolha outro "
 "anfitrião de salto"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1917
 msgid ""
 "Saved jump host no longer exists and is skipped when connecting — pick "
 "another"
@@ -2517,43 +2517,43 @@ msgstr "Descrição opcional"
 msgid "(Inherited from global - override value below)"
 msgstr "(Herdado do global — substituir valor abaixo)"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:921
+#: rustconn/src/dialogs/connection/dialog/save.rs:924
 msgid "Discard Changes?"
 msgstr "Descartar as alterações?"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:922
+#: rustconn/src/dialogs/connection/dialog/save.rs:925
 msgid "Your changes to this connection will be lost."
 msgstr "As alterações a esta ligação serão perdidas."
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:924
+#: rustconn/src/dialogs/connection/dialog/save.rs:927
 msgid "Keep Editing"
 msgstr "Continuar a editar"
 
-#: rustconn/src/dialogs/connection/dialog/save.rs:925
+#: rustconn/src/dialogs/connection/dialog/save.rs:928
 #: rustconn/src/window/network_tools/remote_edit.rs:250
 msgid "Discard"
 msgstr "Descartar"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:100
+#: rustconn/src/dialogs/connection/general_tab.rs:103
 #: rustconn/src/window/edit_group.rs:1668
 msgid "Identity"
 msgstr "Identidade"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:104
+#: rustconn/src/dialogs/connection/general_tab.rs:107
 msgid "Connection name"
 msgstr "Nome da ligação"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:116
+#: rustconn/src/dialogs/connection/general_tab.rs:119
 msgid "Emoji or icon name"
 msgstr "Emoji ou nome do ícone"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:122
+#: rustconn/src/dialogs/connection/general_tab.rs:125
 #: rustconn/src/window/connection_dialogs.rs:431
 #: rustconn/src/window/edit_group.rs:123
 msgid "Enter an emoji (e.g. 🇺🇦) or GTK icon name (e.g. starred-symbolic)"
 msgstr "Insira um emoji (ex. 🇺🇦) ou nome de ícone GTK (ex. starred-symbolic)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:125
+#: rustconn/src/dialogs/connection/general_tab.rs:128
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:151
 #: rustconn/src/dialogs/smart_folder.rs:124
 #: rustconn/src/dialogs/template.rs:579
@@ -2562,17 +2562,17 @@ msgstr "Insira um emoji (ex. 🇺🇦) ou nome de ícone GTK (ex. starred-symbol
 msgid "Icon"
 msgstr "Ícone"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:126
+#: rustconn/src/dialogs/connection/general_tab.rs:129
 msgid "Optional"
 msgstr "Opcional"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:137
+#: rustconn/src/dialogs/connection/general_tab.rs:140
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:222
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:650
 msgid "Zero Trust"
 msgstr "Zero Trust"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:159
+#: rustconn/src/dialogs/connection/general_tab.rs:162
 #: rustconn/src/dialogs/connection/rdp.rs:831
 #: rustconn/src/dialogs/connection/spice.rs:300
 #: rustconn/src/dialogs/connection/ssh.rs:659
@@ -2587,11 +2587,11 @@ msgstr "Zero Trust"
 msgid "Connection"
 msgstr "Ligação"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:182
+#: rustconn/src/dialogs/connection/general_tab.rs:185
 msgid "SSH, Well-Known"
 msgstr "SSH, portas conhecidas"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:189
+#: rustconn/src/dialogs/connection/general_tab.rs:192
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:78
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:116
 #: rustconn/src/dialogs/export.rs:395 rustconn/src/dialogs/template.rs:617
@@ -2602,33 +2602,33 @@ msgstr "SSH, portas conhecidas"
 msgid "Port"
 msgstr "Porta"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:199
+#: rustconn/src/dialogs/connection/general_tab.rs:202
 msgid "Inherit from group or global"
 msgstr "Herdar do grupo ou global"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:200
+#: rustconn/src/dialogs/connection/general_tab.rs:203
 msgid "Direct"
 msgstr "Direto"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:203
+#: rustconn/src/dialogs/connection/general_tab.rs:206
 msgid "Network Mode"
 msgstr "Modo de rede"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:205
+#: rustconn/src/dialogs/connection/general_tab.rs:208
 msgid "Direct ignores a jump host inherited from a group or globally"
 msgstr "Direto ignora um anfitrião de salto herdado de um grupo ou global"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:214
+#: rustconn/src/dialogs/connection/general_tab.rs:217
 #: rustconn/src/window/edit_group.rs:1015
 msgid "Offer as Jump Host"
 msgstr "Oferecer como anfitrião de salto"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:216
+#: rustconn/src/dialogs/connection/general_tab.rs:219
 msgid "List this connection when choosing a jump host for other connections"
 msgstr ""
 "Mostrar esta ligação ao escolher um anfitrião de salto para outras ligações"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:237
+#: rustconn/src/dialogs/connection/general_tab.rs:240
 #: rustconn/src/dialogs/connection/ssh.rs:380
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
@@ -2638,8 +2638,8 @@ msgstr ""
 msgid "Authentication"
 msgstr "Autenticação"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:244
-#: rustconn/src/dialogs/connection/general_tab.rs:265
+#: rustconn/src/dialogs/connection/general_tab.rs:247
+#: rustconn/src/dialogs/connection/general_tab.rs:268
 #: rustconn/src/dialogs/connection/web.rs:150
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:124
 #: rustconn/src/dialogs/export.rs:407 rustconn/src/dialogs/template.rs:624
@@ -2651,28 +2651,28 @@ msgstr "Autenticação"
 msgid "Username"
 msgstr "Nome de utilizador"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:246
+#: rustconn/src/dialogs/connection/general_tab.rs:249
 msgid "(default: {})"
 msgstr "(predefinido: {})"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:258
-#: rustconn/src/dialogs/connection/general_tab.rs:281
+#: rustconn/src/dialogs/connection/general_tab.rs:261
+#: rustconn/src/dialogs/connection/general_tab.rs:284
 msgid "Load from selected group"
 msgstr "Carregar do grupo selecionado"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:263
+#: rustconn/src/dialogs/connection/general_tab.rs:266
 msgid "Load username from selected group"
 msgstr "Carregar nome de utilizador do grupo selecionado"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:272
+#: rustconn/src/dialogs/connection/general_tab.rs:275
 msgid "Optional (e.g., WORKGROUP)"
 msgstr "Opcional (ex. WORKGROUP)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:286
+#: rustconn/src/dialogs/connection/general_tab.rs:289
 msgid "Load domain from selected group"
 msgstr "Carregar domínio do grupo selecionado"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:289
+#: rustconn/src/dialogs/connection/general_tab.rs:292
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:132
 #: rustconn/src/dialogs/template.rs:628
 #: rustconn/src/window/connection_dialogs.rs:732
@@ -2680,36 +2680,36 @@ msgstr "Carregar domínio do grupo selecionado"
 msgid "Domain"
 msgstr "Domínio"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:290
+#: rustconn/src/dialogs/connection/general_tab.rs:293
 msgid "Windows authentication"
 msgstr "Autenticação Windows"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:298
+#: rustconn/src/dialogs/connection/general_tab.rs:301
 #: rustconn/src/window/connection_dialogs.rs:505
 #: rustconn/src/window/edit_group.rs:257
 msgid "Prompt"
 msgstr "Solicitar"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:299
+#: rustconn/src/dialogs/connection/general_tab.rs:302
 #: rustconn/src/window/connection_dialogs.rs:506
 #: rustconn/src/window/edit_group.rs:258
 msgid "Vault"
 msgstr "Cofre"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:300
-#: rustconn/src/dialogs/connection/general_tab.rs:371
+#: rustconn/src/dialogs/connection/general_tab.rs:303
+#: rustconn/src/dialogs/connection/general_tab.rs:391
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259 rustconn/src/window/edit_group.rs:331
 msgid "Variable"
 msgstr "Variável"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:301
+#: rustconn/src/dialogs/connection/general_tab.rs:304
 #: rustconn/src/window/connection_dialogs.rs:508
 #: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:1013
 msgid "Inherit"
 msgstr "Herdar"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:302
+#: rustconn/src/dialogs/connection/general_tab.rs:305
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:439
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:276
 #: rustconn/src/window/connection_dialogs.rs:509
@@ -2717,86 +2717,86 @@ msgstr "Herdar"
 msgid "None"
 msgstr "Nenhum"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:303
+#: rustconn/src/dialogs/connection/general_tab.rs:306
 #: rustconn/src/dialogs/script.rs:240 rustconn/src/window/edit_group.rs:1143
 #: rustconn/src/window/remote_script.rs:644
 msgid "Script"
 msgstr "Script"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:313
+#: rustconn/src/dialogs/connection/general_tab.rs:316
 msgid "Password Source"
 msgstr "Origem da palavra-passe"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:320
+#: rustconn/src/dialogs/connection/general_tab.rs:334
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:549
 #: rustconn/src/window/edit_group.rs:308
 msgid "Value"
 msgstr "Valor"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:327
-#: rustconn/src/dialogs/connection/general_tab.rs:331
+#: rustconn/src/dialogs/connection/general_tab.rs:341
+#: rustconn/src/dialogs/connection/general_tab.rs:345
 msgid "Load credentials from vault"
 msgstr "Carregar credenciais do cofre"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:335
-#: rustconn/src/dialogs/connection/general_tab.rs:339
+#: rustconn/src/dialogs/connection/general_tab.rs:349
+#: rustconn/src/dialogs/connection/general_tab.rs:353
 msgid "Test credential resolution"
 msgstr "Testar resolução de credenciais"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:361
-#: rustconn/src/dialogs/connection/general_tab.rs:366
+#: rustconn/src/dialogs/connection/general_tab.rs:381
+#: rustconn/src/dialogs/connection/general_tab.rs:386
 #: rustconn/src/window/edit_group.rs:322 rustconn/src/window/edit_group.rs:327
 msgid "Manage global variables"
 msgstr "Gerir variáveis globais"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:372
+#: rustconn/src/dialogs/connection/general_tab.rs:392
 #: rustconn/src/window/edit_group.rs:332
 msgid "Create secret variables in Tools → Variables"
 msgstr "Crie variáveis secretas em Ferramentas → Variáveis"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:387
+#: rustconn/src/dialogs/connection/general_tab.rs:407
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "ex. vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:393
+#: rustconn/src/dialogs/connection/general_tab.rs:413
 msgid "Test the script command"
 msgstr "Testar o comando do script"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:413
+#: rustconn/src/dialogs/connection/general_tab.rs:433
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2451
 #: rustconn/src/window/edit_group.rs:605
 msgid "KeePass Database"
 msgstr "Base de Dados KeePass"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:415
+#: rustconn/src/dialogs/connection/general_tab.rs:435
 #: rustconn/src/window/edit_group.rs:601
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
 msgstr "Deixar vazio para usar a base de dados do grupo superior ou a global."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:430
+#: rustconn/src/dialogs/connection/general_tab.rs:446
 msgid "Organization"
 msgstr "Organização"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:434
+#: rustconn/src/dialogs/connection/general_tab.rs:450
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "tag1, tag2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:441
+#: rustconn/src/dialogs/connection/general_tab.rs:457
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:632
 msgid "Tags"
 msgstr "Etiquetas"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:453
+#: rustconn/src/dialogs/connection/general_tab.rs:469
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "Grupo"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:474
+#: rustconn/src/dialogs/connection/general_tab.rs:490
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:739
@@ -2804,15 +2804,15 @@ msgstr "Grupo"
 msgid "Description"
 msgstr "Descrição"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:573
+#: rustconn/src/dialogs/connection/general_tab.rs:590
 msgid "Well-Known"
 msgstr "Bem conhecidas"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:575
+#: rustconn/src/dialogs/connection/general_tab.rs:592
 msgid "Registered"
 msgstr "Registadas"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:577
+#: rustconn/src/dialogs/connection/general_tab.rs:594
 #: rustconn/src/window/edit_group.rs:1703
 msgid "Dynamic"
 msgstr "Dinâmicas"
@@ -4148,7 +4148,7 @@ msgstr "Uma expressão regular por linha; vazio significa os padrões integrados
 #: rustconn/src/dialogs/connection/ssh.rs:385
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:107
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:337
-#: rustconn/src/dialogs/template.rs:690
+#: rustconn/src/dialogs/template.rs:690 rustconn/src/dialogs/vault_entry.rs:44
 #: rustconn/src/window/connection_dialogs.rs:519
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:925
@@ -7084,6 +7084,7 @@ msgstr "Frase-passe"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1288
+#: rustconn/src/dialogs/vault_entry.rs:255
 msgid "Unlock"
 msgstr "Desbloquear"
 
@@ -8999,6 +9000,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Configurar integração CLI do Bitwarden"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1217
+#: rustconn/src/dialogs/vault_entry.rs:247
 msgid "Master Password"
 msgstr "Palavra-passe Principal"
 
@@ -9060,10 +9062,12 @@ msgid "Sign-in with the API key failed"
 msgstr "Falha no início de sessão com a chave de API"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1442
+#: rustconn/src/dialogs/vault_entry.rs:307
 msgid "Invalid password"
 msgstr "Palavra-passe inválida"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1446
+#: rustconn/src/dialogs/vault_entry.rs:311
 msgid "Unlock failed"
 msgstr "Desbloqueio falhou"
 
@@ -11876,6 +11880,62 @@ msgstr ""
 msgid "Fetched from vault at connect time"
 msgstr "Obtida do cofre no momento da ligação"
 
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Guardada pelo RustConn"
+
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Entrada existente do cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Entrada"
+
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Escolher…"
+
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Nenhuma escolhida"
+
+#: rustconn/src/dialogs/vault_entry.rs:197
+#: rustconn/src/dialogs/vault_entry.rs:364
+msgid "Reading the vault…"
+msgstr "A ler o cofre…"
+
+#: rustconn/src/dialogs/vault_entry.rs:210
+msgid "No Login Entries"
+msgstr "Sem entradas de início de sessão"
+
+#: rustconn/src/dialogs/vault_entry.rs:212
+msgid "This vault holds no login entries."
+msgstr "Este cofre não tem entradas de início de sessão."
+
+#: rustconn/src/dialogs/vault_entry.rs:241
+msgid "The Vault Is Locked"
+msgstr "O cofre está bloqueado"
+
+#: rustconn/src/dialogs/vault_entry.rs:243
+msgid "Enter the master password to list its entries."
+msgstr "Introduza a palavra-passe mestra para listar as entradas."
+
+#: rustconn/src/dialogs/vault_entry.rs:309
+msgid ""
+"This account is not signed in. Sign it in from Settings → Secrets first."
+msgstr ""
+"Esta conta não tem sessão iniciada. Inicie-a primeiro em Configurações → "
+"Segredos."
+
+#: rustconn/src/dialogs/vault_entry.rs:337
+msgid "Choose a Vault Entry"
+msgstr "Escolher uma entrada do cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:343
+msgid "Search by name, user or host"
+msgstr "Pesquisar por nome, utilizador ou anfitrião"
+
 #: rustconn/src/dialogs/widgets.rs:278
 msgid "Fallback Jump Hosts"
 msgstr "Hosts de salto alternativos"
@@ -14447,7 +14507,7 @@ msgstr ""
 msgid "Save to This Computer"
 msgstr "Guardar neste computador"
 
-#: rustconn/src/vault_ops.rs:1329
+#: rustconn/src/vault_ops.rs:1351
 msgid ""
 "The password of {} could not be moved to the group's new backend. It is "
 "still in the previous backend; save it again in the connection's dialog."
@@ -14461,11 +14521,11 @@ msgstr[1] ""
 "Não foi possível mover as palavras-passe de {} para o novo backend do grupo. "
 "Continuam no backend anterior; guarde-as novamente na janela de cada ligação."
 
-#: rustconn/src/vault_ops.rs:1334
+#: rustconn/src/vault_ops.rs:1356
 msgid "Passwords Not Moved"
 msgstr "Palavras-passe não movidas"
 
-#: rustconn/src/vault_ops.rs:2767
+#: rustconn/src/vault_ops.rs:2790
 msgid ""
 "SPA keys moved to the secret store. connections.toml.pre-spa-vault.bak still "
 "holds them. It is deleted after the first successful SPA connection"
@@ -14474,18 +14534,18 @@ msgstr ""
 "spa-vault.bak ainda as contém. É eliminado após a primeira ligação SPA bem-"
 "sucedida"
 
-#: rustconn/src/vault_ops.rs:2775
+#: rustconn/src/vault_ops.rs:2798
 msgid ""
 "SPA keys could not be moved to the vault and stay in the connection file"
 msgstr ""
 "Não foi possível mover as chaves SPA para o cofre; permanecem no ficheiro da "
 "ligação"
 
-#: rustconn/src/vault_ops.rs:2830
+#: rustconn/src/vault_ops.rs:2853
 msgid "Unused SPA keys could not be removed from the vault"
 msgstr "Não foi possível remover do cofre as chaves SPA não utilizadas"
 
-#: rustconn/src/vault_ops.rs:2895
+#: rustconn/src/vault_ops.rs:2918
 msgid ""
 "SPA keys were not copied to the new connection; open it and enter them again"
 msgstr ""
