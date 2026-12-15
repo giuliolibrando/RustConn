@@ -447,6 +447,27 @@ pub struct SecretSettings {
     /// Preferred secret backend
     #[serde(default = "default_secret_backend")]
     pub preferred_backend: SecretBackendType,
+    /// Name the user gave the default backend, shown wherever a backend is
+    /// chosen. `None` shows the backend's own name.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub default_profile_name: Option<String>,
+    /// Named backends configured besides this default one.
+    ///
+    /// Each profile carries a complete [`SecretSettings`] of its own, so two
+    /// profiles may use the same backend type with different accounts (a home
+    /// and a work Bitwarden). A connection or group picks one by id in its
+    /// `secret_backend`; see [`Self::for_profile`]. Only the top-level settings
+    /// hold profiles: a profile's own list is always empty.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub backend_profiles: Vec<SecretBackendProfile>,
+    /// Bitwarden CLI data directory for this backend (`BITWARDENCLI_APPDATA_DIR`).
+    ///
+    /// `bw` keeps its server, login and vault cache in one directory, so it can
+    /// be signed in to one account per directory. `None` is `bw`'s own default
+    /// directory (the default backend); each additional Bitwarden profile gets
+    /// its own, which is what lets two accounts be used side by side.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bitwarden_data_dir: Option<PathBuf>,
     /// Enable fallback to libsecret if `KeePassXC` unavailable
     #[serde(default = "default_true")]
     pub enable_fallback: bool,
@@ -645,6 +666,9 @@ impl std::fmt::Debug for SecretSettings {
 
         f.debug_struct("SecretSettings")
             .field("preferred_backend", &self.preferred_backend)
+            .field("default_profile_name", &self.default_profile_name)
+            .field("backend_profiles", &self.backend_profiles)
+            .field("bitwarden_data_dir", &self.bitwarden_data_dir)
             .field("enable_fallback", &self.enable_fallback)
             .field("kdbx_path", &self.kdbx_path)
             .field("kdbx_enabled", &self.kdbx_enabled)
@@ -738,6 +762,9 @@ impl Default for SecretSettings {
     fn default() -> Self {
         Self {
             preferred_backend: default_secret_backend(),
+            default_profile_name: None,
+            backend_profiles: Vec::new(),
+            bitwarden_data_dir: None,
             enable_fallback: true,
             kdbx_path: None,
             kdbx_enabled: false,
@@ -788,6 +815,9 @@ impl Default for SecretSettings {
 impl PartialEq for SecretSettings {
     fn eq(&self, other: &Self) -> bool {
         self.preferred_backend == other.preferred_backend
+            && self.default_profile_name == other.default_profile_name
+            && self.backend_profiles == other.backend_profiles
+            && self.bitwarden_data_dir == other.bitwarden_data_dir
             && self.enable_fallback == other.enable_fallback
             && self.kdbx_path == other.kdbx_path
             && self.kdbx_enabled == other.kdbx_enabled
@@ -917,7 +947,109 @@ pub enum SecretBackendType {
     ProtonPass,
 }
 
+/// A named secret backend configured besides the default one.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct SecretBackendProfile {
+    /// What connections and groups refer to it by.
+    pub id: Uuid,
+    /// Name the user gave it ("Bitwarden – Work").
+    pub name: String,
+    /// The backend and its configuration. `preferred_backend` is the type.
+    pub settings: SecretSettings,
+}
+
+impl SecretBackendProfile {
+    /// A new profile of type `backend`, named `name`.
+    ///
+    /// Copies nothing from the default backend's configuration: a profile is
+    /// a separate account. A Bitwarden profile gets its own `bw` data
+    /// directory under `data_root`, so it can sign in independently.
+    #[must_use]
+    pub fn new(name: String, backend: SecretBackendType, data_root: &std::path::Path) -> Self {
+        let id = Uuid::new_v4();
+        let mut settings = SecretSettings {
+            preferred_backend: backend,
+            ..SecretSettings::default()
+        };
+        if backend == SecretBackendType::Bitwarden {
+            settings.bitwarden_data_dir = Some(data_root.join("bitwarden").join(id.to_string()));
+        }
+        Self { id, name, settings }
+    }
+}
+
+impl SecretSettings {
+    /// The settings vault operations use for the backend `profile` names.
+    ///
+    /// `None`, and an id with no profile (a choice made on another computer,
+    /// or a profile since removed), give these default settings, so such a
+    /// connection falls back to the default backend rather than failing.
+    #[must_use]
+    pub fn for_profile(&self, profile: Option<Uuid>) -> &Self {
+        profile
+            .and_then(|id| self.backend_profiles.iter().find(|p| p.id == id))
+            .map_or(self, |p| &p.settings)
+    }
+
+    /// Mutable form of [`Self::for_profile`], for restoring a profile's
+    /// runtime secrets.
+    pub fn for_profile_mut(&mut self, profile: Option<Uuid>) -> &mut Self {
+        match profile.and_then(|id| self.backend_profiles.iter().position(|p| p.id == id)) {
+            Some(index) => &mut self.backend_profiles[index].settings,
+            None => self,
+        }
+    }
+
+    /// The name shown for the backend `profile` names: the profile's own
+    /// name, or for the default backend its given name, else the backend's.
+    #[must_use]
+    pub fn profile_name(&self, profile: Option<Uuid>) -> String {
+        match profile.and_then(|id| self.backend_profiles.iter().find(|p| p.id == id)) {
+            Some(p) => p.name.clone(),
+            None => self
+                .default_profile_name
+                .clone()
+                .filter(|name| !name.trim().is_empty())
+                .unwrap_or_else(|| self.preferred_backend.display_name().to_owned()),
+        }
+    }
+
+    /// Every configured backend: the default (`None`) first, then each
+    /// profile, with its settings.
+    pub fn all_profiles(&self) -> impl Iterator<Item = (Option<Uuid>, &Self)> {
+        std::iter::once((None, self)).chain(
+            self.backend_profiles
+                .iter()
+                .map(|p| (Some(p.id), &p.settings)),
+        )
+    }
+
+    /// Whether any configured backend (the default or a profile) is `backend`.
+    #[must_use]
+    pub fn uses_backend(&self, backend: SecretBackendType) -> bool {
+        self.all_profiles()
+            .any(|(_, s)| s.preferred_backend.store() == backend.store())
+    }
+}
+
 impl SecretBackendType {
+    /// The store this backend reads and writes, for telling backends apart.
+    ///
+    /// Two pairs of variants are one store reached two ways: `KdbxFile` is the
+    /// same database as `KeePassXc` (one selector row), and `MacOsKeychain` is
+    /// what `LibSecret` uses on macOS. Comparing by this keeps "Keychain as the
+    /// default, `MacOsKeychain` as a connection's choice" from counting as two
+    /// backends.
+    #[must_use]
+    pub const fn store(self) -> Self {
+        match self {
+            Self::KdbxFile => Self::KeePassXc,
+            #[cfg(target_os = "macos")]
+            Self::LibSecret => Self::MacOsKeychain,
+            other => other,
+        }
+    }
+
     /// Returns the untranslated name to show a user for this backend.
     ///
     /// Wrap the result in `i18n()` at the call site. The product names are not

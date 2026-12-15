@@ -76,6 +76,49 @@ pub fn resolve_group_kdbx_path_override(
     None
 }
 
+/// The backend profile a connection's Vault credential lives in, if it or a
+/// group above it chose one: the connection's own `secret_backend`, else the
+/// nearest ancestor group's. `None` means the default from Settings → Secrets.
+///
+/// Pass the result to [`SecretSettings::for_profile`] to get the settings the
+/// vault code should use for this connection.
+#[must_use]
+pub fn resolve_secret_backend(
+    connection: &Connection,
+    groups: &[ConnectionGroup],
+) -> Option<uuid::Uuid> {
+    connection
+        .secret_backend
+        .or_else(|| resolve_group_secret_backend(connection.group_id, groups))
+}
+
+/// The secret backend of a group: its own `secret_backend`, else the nearest
+/// ancestor's, else `None` (the default). Where a group's own Vault credential
+/// lives, and what an `Inherit` connection under it reads from.
+#[must_use]
+pub fn resolve_group_secret_backend(
+    group_id: Option<uuid::Uuid>,
+    groups: &[ConnectionGroup],
+) -> Option<uuid::Uuid> {
+    let mut current_group_id = group_id;
+    let mut visited = std::collections::HashSet::new();
+    while let Some(group_id) = current_group_id {
+        if !visited.insert(group_id) {
+            warn!(
+                group_id = %group_id,
+                "cycle detected in group hierarchy while resolving secret_backend"
+            );
+            break;
+        }
+        let group = groups.iter().find(|g| g.id == group_id)?;
+        if group.secret_backend.is_some() {
+            return group.secret_backend;
+        }
+        current_group_id = group.parent_id;
+    }
+    None
+}
+
 /// Resolves credentials for a connection based on configuration
 ///
 /// The resolver implements a fallback chain that tries multiple credential
@@ -1127,6 +1170,7 @@ mod tests {
 
     fn create_test_connection(name: &str, host: &str) -> Connection {
         Connection {
+            secret_backend: None,
             id: Uuid::new_v4(),
             name: name.to_string(),
             description: None,

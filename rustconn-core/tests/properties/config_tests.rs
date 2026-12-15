@@ -433,6 +433,9 @@ fn arb_secret_settings() -> impl Strategy<Value = SecretSettings> {
     )
         .prop_map(
             |(preferred_backend, enable_fallback, kdbx_path, kdbx_enabled)| SecretSettings {
+                bitwarden_data_dir: None,
+                default_profile_name: None,
+                backend_profiles: Vec::new(),
                 preferred_backend,
                 enable_fallback,
                 kdbx_path,
@@ -540,6 +543,9 @@ fn arb_full_settings() -> impl Strategy<Value = AppSettings> {
                         log_output: false,
                     },
                     secrets: SecretSettings {
+                        bitwarden_data_dir: None,
+                        default_profile_name: None,
+                        backend_profiles: Vec::new(),
                         preferred_backend,
                         enable_fallback,
                         kdbx_path: None,

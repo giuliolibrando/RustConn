@@ -4127,6 +4127,9 @@ pub fn collect_secret_settings(
     let kdbx_storage = storage_combo_value(&widgets.kdbx_storage_combo);
 
     let mut collected = SecretSettings {
+        bitwarden_data_dir: None,
+        default_profile_name: None,
+        backend_profiles: Vec::new(),
         preferred_backend,
         enable_fallback: widgets.enable_fallback.is_active(),
         kdbx_path,
