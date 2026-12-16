@@ -5,7 +5,7 @@
 
 use async_trait::async_trait;
 
-use crate::error::{SecretError, SecretResult};
+use crate::error::SecretResult;
 use crate::models::Credentials;
 
 /// Fine-grained availability state of a secret backend.
@@ -245,11 +245,11 @@ pub trait SecretBackend: Send + Sync {
     /// The login entries of the vault, sorted by title, without passwords.
     ///
     /// # Errors
-    /// [`SecretError::BackendUnavailable`] when the backend does not list
+    /// [`SecretError::BackendUnavailable`](crate::error::SecretError::BackendUnavailable) when the backend does not list
     /// entries ([`Self::lists_entries`]); otherwise when the vault is locked or
     /// cannot be read.
     async fn list_login_entries(&self) -> SecretResult<Vec<super::VaultEntrySummary>> {
-        Err(SecretError::BackendUnavailable(format!(
+        Err(crate::error::SecretError::BackendUnavailable(format!(
             "{} does not list its entries",
             self.display_name()
         )))
@@ -273,11 +273,11 @@ pub trait SecretBackend: Send + Sync {
     /// `None` when it no longer exists.
     ///
     /// # Errors
-    /// [`SecretError::BackendUnavailable`] when the backend does not list
+    /// [`SecretError::BackendUnavailable`](crate::error::SecretError::BackendUnavailable) when the backend does not list
     /// entries; otherwise when the vault is locked or cannot be read.
     async fn retrieve_entry(&self, id: &str) -> SecretResult<Option<Credentials>> {
         let _ = id;
-        Err(SecretError::BackendUnavailable(format!(
+        Err(crate::error::SecretError::BackendUnavailable(format!(
             "{} does not list its entries",
             self.display_name()
         )))
