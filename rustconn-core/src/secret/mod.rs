@@ -18,6 +18,7 @@ pub mod bitwarden_serve;
 mod cancellation;
 mod detection;
 mod encrypted_file;
+pub(crate) use encrypted_file::StoredCredentials;
 pub mod entries;
 pub mod hierarchy;
 mod kdbx;
