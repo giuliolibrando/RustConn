@@ -70,6 +70,7 @@ impl ConnectionDialog {
         let kdbx_override_entry = basic.kdbx_override_entry.clone();
         let secret_backend_picker = basic.secret_backend_picker.clone();
         let vault_entry_row = basic.vault_entry_row.clone();
+        let import_button = basic.import_button.clone();
         secret_backend_picker.fill(&state.borrow().settings().secrets);
         if secret_backend_picker.has_profiles() {
             // Like the KeePass row: shown with the password row, which the
@@ -903,6 +904,7 @@ impl ConnectionDialog {
             kdbx_override_entry,
             secret_backend_picker,
             vault_entry_row,
+            import_button,
             script_test_button,
             script_row,
             group_dropdown,

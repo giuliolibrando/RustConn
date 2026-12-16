@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 09:11+0100\n"
+"POT-Creation-Date: 2026-12-16 12:20+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -471,7 +471,7 @@ msgstr "წაშლა"
 #: rustconn/src/dialogs/backend_profiles.rs:347
 #: rustconn/src/dialogs/cluster.rs:107
 #: rustconn/src/dialogs/connection/advanced_tab.rs:920
-#: rustconn/src/dialogs/connection/general_tab.rs:113
+#: rustconn/src/dialogs/connection/general_tab.rs:127
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
 #: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2137
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
@@ -1434,7 +1434,7 @@ msgstr "მაგ:, /path/to/script.sh ან vpn-connect ${host}"
 
 #: rustconn/src/dialogs/connection/automation_tab.rs:446
 #: rustconn/src/dialogs/connection/automation_tab.rs:566
-#: rustconn/src/dialogs/connection/general_tab.rs:418
+#: rustconn/src/dialogs/connection/general_tab.rs:432
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:249
 #: rustconn/src/dialogs/settings/terminal_tab.rs:558
 #: rustconn/src/dialogs/snippet.rs:273 rustconn/src/dialogs/template.rs:2048
@@ -1726,27 +1726,27 @@ msgstr "იმართება ღრუბლოვანი სინქრ�
 msgid "Edit Connection (Synced)"
 msgstr "კავშირის ჩასწორება (სინქრონიზებულია)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:91
+#: rustconn/src/dialogs/connection/dialog/build.rs:92
 #: rustconn/src/dialogs/template.rs:223
 msgid "Basic"
 msgstr "საწყისი"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:425
+#: rustconn/src/dialogs/connection/dialog/build.rs:426
 msgid "Data"
 msgstr "მონაცემები"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:435
+#: rustconn/src/dialogs/connection/dialog/build.rs:436
 #: rustconn/src/dialogs/settings/logging_tab.rs:27
 msgid "Logging"
 msgstr "ჟურნალში ჩაწერა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:445
+#: rustconn/src/dialogs/connection/dialog/build.rs:446
 #: rustconn/src/i18n_markers.rs:34 rustconn/src/window/edit_group.rs:1216
 #: rustconn/src/window/edit_group.rs:1713
 msgid "Automation"
 msgstr "ავტომატიზაცია"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:489
+#: rustconn/src/dialogs/connection/dialog/build.rs:490
 #: rustconn/src/dialogs/connection/kubernetes.rs:141
 #: rustconn/src/dialogs/connection/rdp.rs:1008
 #: rustconn/src/dialogs/connection/vnc.rs:390
@@ -1756,19 +1756,19 @@ msgstr "ავტომატიზაცია"
 msgid "Advanced"
 msgstr "დამატებით"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:505
+#: rustconn/src/dialogs/connection/dialog/build.rs:506
 msgid "No host set"
 msgstr "ჰოსტი მითითებული არ არის"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:506
+#: rustconn/src/dialogs/connection/dialog/build.rs:507
 msgid "Enter the host address first, then detect its MAC."
 msgstr "ჯერ შეიყვანეთ ჰოსტის მისამართი, შემდეგ დაადგინეთ მისი MAC."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:524
+#: rustconn/src/dialogs/connection/dialog/build.rs:525
 msgid "MAC address may be temporary"
 msgstr "MAC-მისამართი შესაძლოა დროებითი იყოს"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:526
+#: rustconn/src/dialogs/connection/dialog/build.rs:527
 msgid ""
 "This looks like a randomized (private) address, which changes periodically. "
 "Wake-on-LAN will stop working once it rotates — turn off the private address "
@@ -1778,11 +1778,11 @@ msgstr ""
 "LAN შეწყვეტს მუშაობას მისი შეცვლის შემდეგ — გამორთეთ პირადი მისამართი ამ "
 "ქსელისთვის სამიზნე მოწყობილობაზე, ან წაიკითხეთ ის მოგვიანებით."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:534
+#: rustconn/src/dialogs/connection/dialog/build.rs:535
 msgid "MAC address not found"
 msgstr "MAC-მისამართი ვერ მოიძებნა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:536
+#: rustconn/src/dialogs/connection/dialog/build.rs:537
 msgid ""
 "The host is not in this computer's ARP cache. It must be powered on and on "
 "the same local network. For a host beyond a router, read its MAC over an SSH "
@@ -1792,18 +1792,18 @@ msgstr ""
 "ლოკალურ ქსელში. მარშრუტიზატორის მიღმა მყოფი ჰოსტისთვის წაიკითხეთ მისი MAC "
 "SSH-სესიის მეშვეობით."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:601
-#: rustconn/src/dialogs/connection/dialog/populate.rs:493
-#: rustconn/src/dialogs/connection/general_tab.rs:463
+#: rustconn/src/dialogs/connection/dialog/build.rs:602
+#: rustconn/src/dialogs/connection/dialog/populate.rs:495
+#: rustconn/src/dialogs/connection/general_tab.rs:477
 #: rustconn/src/dialogs/widgets.rs:491
 msgid "(Root)"
 msgstr "(Root)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:603
-#: rustconn/src/dialogs/connection/dialog/build.rs:605
-#: rustconn/src/dialogs/connection/dialog/build.rs:609
-#: rustconn/src/dialogs/connection/dialog/build.rs:614
-#: rustconn/src/dialogs/connection/dialog/build.rs:616
+#: rustconn/src/dialogs/connection/dialog/build.rs:604
+#: rustconn/src/dialogs/connection/dialog/build.rs:606
+#: rustconn/src/dialogs/connection/dialog/build.rs:610
+#: rustconn/src/dialogs/connection/dialog/build.rs:615
+#: rustconn/src/dialogs/connection/dialog/build.rs:617
 #: rustconn/src/dialogs/connection/rdp.rs:835
 #: rustconn/src/dialogs/connection/spice.rs:337
 #: rustconn/src/dialogs/connection/ssh.rs:668
@@ -1818,50 +1818,50 @@ msgstr "(Root)"
 msgid "(None)"
 msgstr "(არცერთი)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:918
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1234
+#: rustconn/src/dialogs/connection/dialog/build.rs:920
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1236
 #: rustconn/src/dialogs/connection/ssh.rs:689
 #: rustconn/src/dialogs/template.rs:760
 msgid "Jump host for tunneling (-J)"
 msgstr "შუალედური ჰოსტი გვირაბისთვის (-J)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1266
+#: rustconn/src/dialogs/connection/dialog/build.rs:1268
 msgid "Username Loaded"
 msgstr "მომხმარებლის სახელი ჩაიტვირთა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1267
+#: rustconn/src/dialogs/connection/dialog/build.rs:1269
 msgid "Username loaded from group"
 msgstr "მომხმარებლის სახელი ჩაიტვირთა ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1273
+#: rustconn/src/dialogs/connection/dialog/build.rs:1275
 msgid "No Username"
 msgstr "მომხმარებლის სახელის გარეშე"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1274
+#: rustconn/src/dialogs/connection/dialog/build.rs:1276
 msgid "Group has no username defined"
 msgstr "ჯგუფს მომხმარებლის სახელი აღწერილი არ აქვს"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1300
+#: rustconn/src/dialogs/connection/dialog/build.rs:1302
 msgid "Domain Loaded"
 msgstr "დომენი ჩაიტვირთა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1301
+#: rustconn/src/dialogs/connection/dialog/build.rs:1303
 msgid "Domain loaded from group"
 msgstr "დომენი ჩატვირთულია ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1307
+#: rustconn/src/dialogs/connection/dialog/build.rs:1309
 msgid "No Domain"
 msgstr "დომენის გარეშე"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1308
+#: rustconn/src/dialogs/connection/dialog/build.rs:1310
 msgid "Group has no domain defined"
 msgstr "ჯგუფს დომენი აღწერილი არ აქვს"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1336
+#: rustconn/src/dialogs/connection/dialog/build.rs:1338
 msgid "Zero Trust Connection Test"
 msgstr "ნულოვანი ნდობის კავშირის შემოწმება"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1337
+#: rustconn/src/dialogs/connection/dialog/build.rs:1339
 msgid ""
 "Zero Trust connections require provider-specific authentication.\n"
 "\n"
@@ -1877,40 +1877,40 @@ msgstr ""
 "2. გამოიყენეთ დაკავშირების ღილაკი კავშირის დასაწყებად\n"
 "3. მომწოდებლის CLI დაამუშავებს ავთენტიკაციას"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1345
-#: rustconn/src/dialogs/connection/dialog/build.rs:1520
-#: rustconn/src/dialogs/connection/dialog/build.rs:1525
+#: rustconn/src/dialogs/connection/dialog/build.rs:1347
+#: rustconn/src/dialogs/connection/dialog/build.rs:1522
+#: rustconn/src/dialogs/connection/dialog/build.rs:1527
 msgid "Connection Test Failed"
 msgstr "შეერთების შემოწმება ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1346
+#: rustconn/src/dialogs/connection/dialog/build.rs:1348
 msgid "Fill in the required fields (name and host)"
 msgstr "შეავსეთ საჭირო ველები (სახელი და ჰოსტი)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1388
-#: rustconn/src/dialogs/connection/dialog/build.rs:1571
+#: rustconn/src/dialogs/connection/dialog/build.rs:1390
+#: rustconn/src/dialogs/connection/dialog/build.rs:1573
 msgid "Testing…"
 msgstr "ტესტირება…"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1492
-#: rustconn/src/dialogs/connection/general_tab.rs:414
+#: rustconn/src/dialogs/connection/dialog/build.rs:1494
+#: rustconn/src/dialogs/connection/general_tab.rs:428
 msgid "Test"
 msgstr "შემოწმება"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1499
+#: rustconn/src/dialogs/connection/dialog/build.rs:1501
 msgid "Connection Test Successful"
 msgstr "კავშირის შემოწმება წარმატებულია"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1501
+#: rustconn/src/dialogs/connection/dialog/build.rs:1503
 msgid "Connection successful. Latency: {} ms"
 msgstr "კავშირი წარმატებულია. დაყოვნება: {} მწმ"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1510
+#: rustconn/src/dialogs/connection/dialog/build.rs:1512
 #: rustconn/src/dialogs/export.rs:770
 msgid "Skipped"
 msgstr "გამოტოვებულია"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1518
+#: rustconn/src/dialogs/connection/dialog/build.rs:1520
 msgid ""
 "The test failed without a specific error. Check the host address and port, "
 "then try again."
@@ -1918,52 +1918,52 @@ msgstr ""
 "შემოწმება ჩავარდა კონკრეტული შეცდომის გარეშე. შეამოწმეთ ჰოსტის მისამართი და "
 "პორტი და კიდევ სცადეთ."
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1526
+#: rustconn/src/dialogs/connection/dialog/build.rs:1528
 msgid "Test timed out"
 msgstr "შემოწმების ვადა ამოიწურა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1544
-#: rustconn/src/dialogs/connection/dialog/build.rs:1554
-#: rustconn/src/dialogs/connection/dialog/build.rs:1563
-#: rustconn/src/dialogs/connection/dialog/build.rs:1624
-#: rustconn/src/dialogs/connection/dialog/build.rs:1629
+#: rustconn/src/dialogs/connection/dialog/build.rs:1546
+#: rustconn/src/dialogs/connection/dialog/build.rs:1556
+#: rustconn/src/dialogs/connection/dialog/build.rs:1565
+#: rustconn/src/dialogs/connection/dialog/build.rs:1626
+#: rustconn/src/dialogs/connection/dialog/build.rs:1631
 msgid "Script Test Failed"
 msgstr "სკრიპტის ტესტი ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1545
+#: rustconn/src/dialogs/connection/dialog/build.rs:1547
 msgid "Script command is empty"
 msgstr "სკრიპტის ბრძანება ცარიელია"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1555
+#: rustconn/src/dialogs/connection/dialog/build.rs:1557
 msgid "Script command is empty after parsing"
 msgstr "სკრიპტის ბრძანება ცარიელია დამუშავების შემდეგ"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1564
+#: rustconn/src/dialogs/connection/dialog/build.rs:1566
 msgid "Failed to parse command"
 msgstr "ბრძანების დამუშავება ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1594
+#: rustconn/src/dialogs/connection/dialog/build.rs:1596
 msgid "Test Script"
 msgstr "სკრიპტის ტესტი"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1601
+#: rustconn/src/dialogs/connection/dialog/build.rs:1603
 msgid "(empty output)"
 msgstr "(გამოტანილი ცარიელია)"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1607
+#: rustconn/src/dialogs/connection/dialog/build.rs:1609
 msgid "Script Test Successful"
 msgstr "სკრიპტის შემოწმება წარმატებულია"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1608
+#: rustconn/src/dialogs/connection/dialog/build.rs:1610
 #: rustconn/src/dialogs/export.rs:322
 msgid "Output"
 msgstr "გამოტანა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1615
+#: rustconn/src/dialogs/connection/dialog/build.rs:1617
 msgid "Command failed"
 msgstr "ბრძანება ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/build.rs:1630
+#: rustconn/src/dialogs/connection/dialog/build.rs:1632
 msgid "Script timed out after 30 seconds"
 msgstr "სკრიპტის მოლოდინის დრო ამოიწურა 30 წამის შემდეგ"
 
@@ -1979,7 +1979,7 @@ msgid "Test Connection"
 msgstr "კავშირის შემოწმება"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:280
-#: rustconn/src/dialogs/connection/general_tab.rs:155
+#: rustconn/src/dialogs/connection/general_tab.rs:169
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:72
 #: rustconn/src/dialogs/export.rs:401 rustconn/src/dialogs/template.rs:234
 #: rustconn/src/dialogs/template.rs:592 rustconn/src/split_view/bridge.rs:2070
@@ -1999,7 +1999,7 @@ msgid "https://example.com"
 msgstr "https://example.com"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:456
-#: rustconn/src/dialogs/connection/general_tab.rs:174
+#: rustconn/src/dialogs/connection/general_tab.rs:188
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:75
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:111
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:786
@@ -2012,78 +2012,78 @@ msgid "Host"
 msgstr "ჰოსტი"
 
 #: rustconn/src/dialogs/connection/dialog/construction.rs:459
-#: rustconn/src/dialogs/connection/general_tab.rs:167
+#: rustconn/src/dialogs/connection/general_tab.rs:181
 #: rustconn/src/dialogs/template.rs:1931
 msgid "hostname or IP"
 msgstr "ჰოსტის სახელი ან IP"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:364
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:701
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:455
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:792
 msgid "Cannot Load Password"
 msgstr "პაროლის ჩატვირთვა შეუძლებელია"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:365
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:456
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:879
 msgid "Enter a connection name or host first."
 msgstr "ჯერ შეიყვანეთ კავშირის სახელი, ან ჰოსტი."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:580
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:680
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:671
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:763
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:771
 msgid "Password Not Found"
 msgstr "პაროლი აღმოჩენილი არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:581
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:673
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:672
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:764
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:772
 msgid "No password found in vault for this connection."
 msgstr "ამ კავშირისთვის საცავში პაროლი აღმოჩენილი არაა."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:590
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:688
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:681
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:779
 msgid "Failed to Load Password"
 msgstr "პაროლის ჩატვირთვა ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:591
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:689
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:682
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:780
 msgid "Could not load password from vault."
 msgstr "საცავიდან პაროლის ჩატვირთვა შეუძლებელია."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:602
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:952
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:693
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1043
 msgid "Vault Not Configured"
 msgstr "საცავი მორგებული არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:603
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:953
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:694
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1044
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "მოირგეთ საიდუმლო უკანაბოლო ფანჯრიდან მორგება → საიდუმლოები."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:702
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:793
 msgid "Password loading is only available for Vault source."
 msgstr "პაროლის ჩატვირთვა, მხოლოდ, საცავის წყაროსთვისაა ხელმისაწვდომი."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:768
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:859
 msgid "Test Not Available"
 msgstr "შემოწმება ხელმისაწვდომი არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:769
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:860
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "ავტორიზაციის დეტალების ტესტი, მხოლოდ, მაშინაა ხელმისაწვდომი, როცა პაროლების "
 "წყარო საცავია."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:787
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:878
 msgid "Cannot Test"
 msgstr "შემოწმება შეუძლებელია"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:916
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:983
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1007
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1074
 msgid "Credential Test Passed"
 msgstr "ავტორიზაციის დეტალების შემოწმება წარმატებულია"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:918
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:985
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1009
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1076
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -2091,15 +2091,15 @@ msgstr ""
 "პაროლი აღმოჩენილია საცავში.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:926
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:937
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:992
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1003
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1014
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1017
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1028
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1083
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1094
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1105
 msgid "Credential Test Failed"
 msgstr "ავტორიზაციის დეტალების შემოწმება ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:928
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1019
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -2107,7 +2107,7 @@ msgstr ""
 "საცავში პაროლი აღმოჩენილი არაა.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:939
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1030
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -2115,7 +2115,7 @@ msgstr ""
 "საცავის შეცდომა. შეამოწმეთ თქვენი KeePass-ის კონფიგურაცია.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:994
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1085
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -2123,7 +2123,7 @@ msgstr ""
 "ჩანაწერი ნაპოვნია, მაგრამ ის პაროლს არ შეიცავს.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1005
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1096
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -2131,7 +2131,7 @@ msgstr ""
 "საცავში ჩანაწერი აღმოჩენილი არაა\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:1016
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:1107
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2148,67 +2148,67 @@ msgstr "აირჩიეთ SSH გასაღები"
 msgid "Edit Connection"
 msgstr "შეერთების ჩასწორება"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:241
+#: rustconn/src/dialogs/connection/dialog/populate.rs:243
 #: rustconn/src/dialogs/connection/winrm.rs:58
 msgid "Tunnel WinRM through an SSH connection"
 msgstr "WinRM-ის გვირაბირება SSH კავშირით"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:397
+#: rustconn/src/dialogs/connection/dialog/populate.rs:399
 msgid "Rijndael Key (in vault)"
 msgstr "Rijndael-ის გასაღები (საცავში)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:403
+#: rustconn/src/dialogs/connection/dialog/populate.rs:405
 msgid "HMAC Key (in vault)"
 msgstr "HMAC-ის გასაღები (საცავში)"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1083
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1085
 #: rustconn/src/dialogs/connection/ssh.rs:682
 #: rustconn/src/window/edit_group.rs:902
 msgid "Connect via another SSH connection"
 msgstr "დაკავშირება სხვა SSH კავშირის გავლით"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1195
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1266
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1197
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1268
 msgid "Inherited: {}"
 msgstr "მემკვიდრეობით: {}"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1199
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1203
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1201
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1205
 msgid "Inherited from parent group"
 msgstr "მემკვიდრეობით მშობელი ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1208
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1210
 #: rustconn/src/dialogs/connection/ssh.rs:418
 msgid "Default tries ~/.ssh/id_rsa, id_ed25519, id_ecdsa automatically"
 msgstr "ნაგულისხმევად ეძებს ~/.ssh/id_rsa, id_ed25519, id_ecdsa ავტომატურად"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1274
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1291
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1276
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1293
 msgid "Direct — an inherited jump host is ignored"
 msgstr "პირდაპირი — მემკვიდრეობით მიღებული შუალედური ჰოსტი უგულებელყოფილია"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1520
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1522
 #: rustconn/src/dialogs/connection/rdp.rs:849
 msgid "Tunnel RDP through an SSH connection"
 msgstr "RDP-ის გატარება SSH კავშირში"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1590
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1592
 #: rustconn/src/dialogs/connection/vnc.rs:427
 msgid "Tunnel VNC through an SSH connection"
 msgstr "VNC-ის გატარება SSH კავშირში"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1656
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1658
 #: rustconn/src/dialogs/connection/spice.rs:352
 msgid "Tunnel SPICE through an SSH connection"
 msgstr "SPICE-ის გატარება SSH კავშირში"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1914
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1916
 msgid ""
 "Set to this connection itself, which is ignored — pick another jump host"
 msgstr ""
 "დაყენებულია თავად ამ კავშირზე, რაც იგნორირდება — აირჩიეთ სხვა გადასვლის ჰოსტი"
 
-#: rustconn/src/dialogs/connection/dialog/populate.rs:1917
+#: rustconn/src/dialogs/connection/dialog/populate.rs:1919
 msgid ""
 "Saved jump host no longer exists and is skipped when connecting — pick "
 "another"
@@ -2538,27 +2538,39 @@ msgstr "ჩასწორების გაგრძელება"
 msgid "Discard"
 msgstr "გაუქმება"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:103
+#: rustconn/src/dialogs/connection/general_tab.rs:107
 #: rustconn/src/window/edit_group.rs:1669
 msgid "Identity"
 msgstr "იდენტიფიკაცია"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:107
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+msgid "Import from Vault…"
+msgstr "სეიფიდან იმპორტი…"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:112
+msgid ""
+"Fill in the name, host, port, protocol and username from an entry of the "
+"password vault"
+msgstr ""
+"სახელის, ჰოსტის, პორტის, პროტოკოლისა და მომხმარებლის სახელის შევსება "
+"პაროლების სეიფის ჩანაწერიდან"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:121
 msgid "Connection name"
 msgstr "კავშირის სახელი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:119
+#: rustconn/src/dialogs/connection/general_tab.rs:133
 msgid "Emoji or icon name"
 msgstr "ემოჯი, ან ხატულას სახელი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:125
+#: rustconn/src/dialogs/connection/general_tab.rs:139
 #: rustconn/src/window/connection_dialogs.rs:431
 #: rustconn/src/window/edit_group.rs:123
 msgid "Enter an emoji (e.g. 🇺🇦) or GTK icon name (e.g. starred-symbolic)"
 msgstr ""
 "შეიყვანეთ ემოჯი (მაგ: 🇺🇦) ან GTK-ის ხატულას სახელი (მაგ: starred-symbolic)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:128
+#: rustconn/src/dialogs/connection/general_tab.rs:142
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:151
 #: rustconn/src/dialogs/smart_folder.rs:124
 #: rustconn/src/dialogs/template.rs:579
@@ -2567,17 +2579,17 @@ msgstr ""
 msgid "Icon"
 msgstr "ხატულა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:129
+#: rustconn/src/dialogs/connection/general_tab.rs:143
 msgid "Optional"
 msgstr "არასავალდებულო"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:141
+#: rustconn/src/dialogs/connection/general_tab.rs:155
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:223
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:651
 msgid "Zero Trust"
 msgstr "ნულოვანი ნდობა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:163
+#: rustconn/src/dialogs/connection/general_tab.rs:177
 #: rustconn/src/dialogs/connection/rdp.rs:832
 #: rustconn/src/dialogs/connection/spice.rs:300
 #: rustconn/src/dialogs/connection/ssh.rs:659
@@ -2592,11 +2604,11 @@ msgstr "ნულოვანი ნდობა"
 msgid "Connection"
 msgstr "კავშირი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:187
+#: rustconn/src/dialogs/connection/general_tab.rs:201
 msgid "SSH, Well-Known"
 msgstr "SSH, Well-Known"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:194
+#: rustconn/src/dialogs/connection/general_tab.rs:208
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:78
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:116
 #: rustconn/src/dialogs/export.rs:395 rustconn/src/dialogs/template.rs:619
@@ -2607,34 +2619,34 @@ msgstr "SSH, Well-Known"
 msgid "Port"
 msgstr "პორტი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:204
+#: rustconn/src/dialogs/connection/general_tab.rs:218
 msgid "Inherit from group or global"
 msgstr "მემკვიდრეობით ჯგუფიდან ან გლობალურად"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:205
+#: rustconn/src/dialogs/connection/general_tab.rs:219
 msgid "Direct"
 msgstr "პირდაპირი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:208
+#: rustconn/src/dialogs/connection/general_tab.rs:222
 msgid "Network Mode"
 msgstr "ქსელის რეჟიმი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:210
+#: rustconn/src/dialogs/connection/general_tab.rs:224
 msgid "Direct ignores a jump host inherited from a group or globally"
 msgstr ""
 "პირდაპირი უგულებელყოფს ჯგუფიდან ან გლობალურად მემკვიდრეობით მიღებულ შუალედურ "
 "ჰოსტს"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:219
+#: rustconn/src/dialogs/connection/general_tab.rs:233
 #: rustconn/src/window/edit_group.rs:1016
 msgid "Offer as Jump Host"
 msgstr "შეთავაზება შუალედურ ჰოსტად"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:221
+#: rustconn/src/dialogs/connection/general_tab.rs:235
 msgid "List this connection when choosing a jump host for other connections"
 msgstr "აჩვენე ეს კავშირი სხვა კავშირებისთვის შუალედური ჰოსტის არჩევისას"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:242
+#: rustconn/src/dialogs/connection/general_tab.rs:256
 #: rustconn/src/dialogs/connection/ssh.rs:380
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
@@ -2644,8 +2656,8 @@ msgstr "აჩვენე ეს კავშირი სხვა კავ�
 msgid "Authentication"
 msgstr "ავთენტიკაცია"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:249
-#: rustconn/src/dialogs/connection/general_tab.rs:270
+#: rustconn/src/dialogs/connection/general_tab.rs:263
+#: rustconn/src/dialogs/connection/general_tab.rs:284
 #: rustconn/src/dialogs/connection/web.rs:150
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:125
 #: rustconn/src/dialogs/export.rs:407 rustconn/src/dialogs/template.rs:626
@@ -2657,28 +2669,28 @@ msgstr "ავთენტიკაცია"
 msgid "Username"
 msgstr "მომხმარებლის სახელი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:251
+#: rustconn/src/dialogs/connection/general_tab.rs:265
 msgid "(default: {})"
 msgstr "(ნაგულისხმევი: {})"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:263
-#: rustconn/src/dialogs/connection/general_tab.rs:286
+#: rustconn/src/dialogs/connection/general_tab.rs:277
+#: rustconn/src/dialogs/connection/general_tab.rs:300
 msgid "Load from selected group"
 msgstr "ჩატვირთვა არჩეული ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:268
+#: rustconn/src/dialogs/connection/general_tab.rs:282
 msgid "Load username from selected group"
 msgstr "მომხმარებლის სახელის ჩატვირთვა არჩეული ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:277
+#: rustconn/src/dialogs/connection/general_tab.rs:291
 msgid "Optional (e.g., WORKGROUP)"
 msgstr "არასავალდებულო (მაგ: WORKGROUP)"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:291
+#: rustconn/src/dialogs/connection/general_tab.rs:305
 msgid "Load domain from selected group"
 msgstr "დომენის ჩატვირთვა არჩეული ჯგუფიდან"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:294
+#: rustconn/src/dialogs/connection/general_tab.rs:308
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:133
 #: rustconn/src/dialogs/template.rs:630
 #: rustconn/src/window/connection_dialogs.rs:733
@@ -2686,36 +2698,36 @@ msgstr "დომენის ჩატვირთვა არჩეული 
 msgid "Domain"
 msgstr "დომენი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:295
+#: rustconn/src/dialogs/connection/general_tab.rs:309
 msgid "Windows authentication"
 msgstr "Windows-ის ავთენტიკაცია"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:303
+#: rustconn/src/dialogs/connection/general_tab.rs:317
 #: rustconn/src/window/connection_dialogs.rs:506
 #: rustconn/src/window/edit_group.rs:258
 msgid "Prompt"
 msgstr "ბრძანების შეყვანის შეხსენება"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:304
+#: rustconn/src/dialogs/connection/general_tab.rs:318
 #: rustconn/src/window/connection_dialogs.rs:507
 #: rustconn/src/window/edit_group.rs:259
 msgid "Vault"
 msgstr "საცავი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:305
-#: rustconn/src/dialogs/connection/general_tab.rs:393
+#: rustconn/src/dialogs/connection/general_tab.rs:319
+#: rustconn/src/dialogs/connection/general_tab.rs:407
 #: rustconn/src/window/connection_dialogs.rs:508
 #: rustconn/src/window/edit_group.rs:260 rustconn/src/window/edit_group.rs:332
 msgid "Variable"
 msgstr "ცვლადი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:306
+#: rustconn/src/dialogs/connection/general_tab.rs:320
 #: rustconn/src/window/connection_dialogs.rs:509
 #: rustconn/src/window/edit_group.rs:261 rustconn/src/window/edit_group.rs:1014
 msgid "Inherit"
 msgstr "მემკვიდრეობით"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:307
+#: rustconn/src/dialogs/connection/general_tab.rs:321
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:439
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:276
 #: rustconn/src/window/connection_dialogs.rs:510
@@ -2723,87 +2735,87 @@ msgstr "მემკვიდრეობით"
 msgid "None"
 msgstr "არცერთი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:308
+#: rustconn/src/dialogs/connection/general_tab.rs:322
 #: rustconn/src/dialogs/script.rs:240 rustconn/src/window/edit_group.rs:1144
 #: rustconn/src/window/remote_script.rs:644
 msgid "Script"
 msgstr "სკრიპტი"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:318
+#: rustconn/src/dialogs/connection/general_tab.rs:332
 msgid "Password Source"
 msgstr "პაროლის წყარო"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:336
+#: rustconn/src/dialogs/connection/general_tab.rs:350
 #: rustconn/src/dialogs/variable_setup.rs:73
 #: rustconn/src/window/connection_dialogs.rs:550
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
 msgstr "მნიშვნელობა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:343
-#: rustconn/src/dialogs/connection/general_tab.rs:347
+#: rustconn/src/dialogs/connection/general_tab.rs:357
+#: rustconn/src/dialogs/connection/general_tab.rs:361
 msgid "Load credentials from vault"
 msgstr "ავტორიზაციის მონაცემების ჩატვირთვა საცავიდან"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:351
-#: rustconn/src/dialogs/connection/general_tab.rs:355
+#: rustconn/src/dialogs/connection/general_tab.rs:365
+#: rustconn/src/dialogs/connection/general_tab.rs:369
 msgid "Test credential resolution"
 msgstr "ავტორიზაციის დეტალების ამოხსნის შემოწმება"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:383
-#: rustconn/src/dialogs/connection/general_tab.rs:388
+#: rustconn/src/dialogs/connection/general_tab.rs:397
+#: rustconn/src/dialogs/connection/general_tab.rs:402
 #: rustconn/src/window/edit_group.rs:323 rustconn/src/window/edit_group.rs:328
 msgid "Manage global variables"
 msgstr "გლობალური ცვლადების მართვა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:394
+#: rustconn/src/dialogs/connection/general_tab.rs:408
 #: rustconn/src/window/edit_group.rs:333
 msgid "Create secret variables in Tools → Variables"
 msgstr "შექმენით საიდუმლო ცვლადები მენიუდან ხელსაწყოები → ცვლადები"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:409
+#: rustconn/src/dialogs/connection/general_tab.rs:423
 msgid "e.g. vault kv get -field=password secret/myapp"
 msgstr "მაგ: vault kv get -field=password secret/myapp"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:415
+#: rustconn/src/dialogs/connection/general_tab.rs:429
 msgid "Test the script command"
 msgstr "სკრიპტის ბრძანების შემოწმება"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:435
+#: rustconn/src/dialogs/connection/general_tab.rs:449
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2497
 #: rustconn/src/window/edit_group.rs:606
 msgid "KeePass Database"
 msgstr "KeePass-ის მონაცემთა ბაზა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:437
+#: rustconn/src/dialogs/connection/general_tab.rs:451
 #: rustconn/src/window/edit_group.rs:602
 msgid ""
 "Leave empty to use the database of the enclosing group, or the global one."
 msgstr ""
 "დატოვეთ ცარიელი, რომ გამოიყენოთ მშობელი ჯგუფის მონაცემთა ბაზა ან გლობალური."
 
-#: rustconn/src/dialogs/connection/general_tab.rs:448
+#: rustconn/src/dialogs/connection/general_tab.rs:462
 msgid "Organization"
 msgstr "ორგანიზაცია"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:452
+#: rustconn/src/dialogs/connection/general_tab.rs:466
 #: rustconn/src/dialogs/snippet.rs:216
 msgid "tag1, tag2, …"
 msgstr "ჭდე1, ჭდე2, …"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:459
+#: rustconn/src/dialogs/connection/general_tab.rs:473
 #: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:634
 msgid "Tags"
 msgstr "ჭდეები"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:471
+#: rustconn/src/dialogs/connection/general_tab.rs:485
 #: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "ჯგუფები"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:492
+#: rustconn/src/dialogs/connection/general_tab.rs:506
 #: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:740
@@ -2811,15 +2823,15 @@ msgstr "ჯგუფები"
 msgid "Description"
 msgstr "აღწერა"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:592
+#: rustconn/src/dialogs/connection/general_tab.rs:607
 msgid "Well-Known"
 msgstr "Well-Known"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:594
+#: rustconn/src/dialogs/connection/general_tab.rs:609
 msgid "Registered"
 msgstr "რეგისტრირებულია"
 
-#: rustconn/src/dialogs/connection/general_tab.rs:596
+#: rustconn/src/dialogs/connection/general_tab.rs:611
 #: rustconn/src/window/edit_group.rs:1704
 msgid "Dynamic"
 msgstr "დინამიკური"
@@ -5257,7 +5269,7 @@ msgid "Resource ID"
 msgstr "რესურსის ID"
 
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:1078
-#: rustconn/src/dialogs/icon_picker.rs:315
+#: rustconn/src/dialogs/icon_picker.rs:325
 msgid "More…"
 msgstr "მეტი…"
 
@@ -5958,7 +5970,7 @@ msgstr "გავასუფავო ისტორია?"
 msgid "All connection history entries will be permanently removed."
 msgstr "კავშირის ისტორიის ჩანაწერები სამუდამოდ წაიშლება."
 
-#: rustconn/src/dialogs/history.rs:200 rustconn/src/dialogs/icon_picker.rs:330
+#: rustconn/src/dialogs/history.rs:200 rustconn/src/dialogs/icon_picker.rs:340
 #: rustconn/src/embedded_web/navigation.rs:531
 #: rustconn/src/terminal/playback.rs:255 rustconn/src/window/edit_group.rs:735
 #: rustconn/src/window/edit_group.rs:1252
@@ -5989,12 +6001,12 @@ msgstr "ისტორიიდან წაშლა"
 msgid "Remove entry from history"
 msgstr "ჩანაწერის წაშლა ისტორიიდან"
 
-#: rustconn/src/dialogs/icon_picker.rs:196
-#: rustconn/src/dialogs/icon_picker.rs:199
+#: rustconn/src/dialogs/icon_picker.rs:197
+#: rustconn/src/dialogs/icon_picker.rs:200
 msgid "Choose Icon"
 msgstr "ხატულის არჩევა"
 
-#: rustconn/src/dialogs/icon_picker.rs:257 rustconn/src/dialogs/script.rs:195
+#: rustconn/src/dialogs/icon_picker.rs:258 rustconn/src/dialogs/script.rs:195
 #: rustconn/src/dialogs/script.rs:196 rustconn/src/dialogs/shortcuts.rs:201
 #: rustconn/src/sidebar_ui.rs:1540 rustconn/src/split_view/bridge.rs:2465
 #: rustconn/src/window/remote_script.rs:486
@@ -6004,11 +6016,11 @@ msgstr "ხატულის არჩევა"
 msgid "Search"
 msgstr "ძებნა"
 
-#: rustconn/src/dialogs/icon_picker.rs:288
+#: rustconn/src/dialogs/icon_picker.rs:289
 msgid "Icons"
 msgstr "ხატულები"
 
-#: rustconn/src/dialogs/icon_picker.rs:289
+#: rustconn/src/dialogs/icon_picker.rs:290
 msgid "Emoji"
 msgstr "ემოჯი"
 
@@ -7106,7 +7118,7 @@ msgstr "პაროლის ფრაზა"
 
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1297
-#: rustconn/src/dialogs/vault_entry.rs:354
+#: rustconn/src/dialogs/vault_entry.rs:366
 msgid "Unlock"
 msgstr "განბლოკვა"
 
@@ -8999,7 +9011,7 @@ msgid "Configure Bitwarden CLI integration"
 msgstr "Bitwarden-ის CLI-ის ინტეგრაციის მორგება"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1226
-#: rustconn/src/dialogs/vault_entry.rs:346
+#: rustconn/src/dialogs/vault_entry.rs:358
 msgid "Master Password"
 msgstr "მთავარი პაროლი"
 
@@ -9063,12 +9075,12 @@ msgid "Sign-in with the API key failed"
 msgstr "API გასაღებით შესვლა ვერ მოხერხდა"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1451
-#: rustconn/src/dialogs/vault_entry.rs:406
+#: rustconn/src/dialogs/vault_entry.rs:418
 msgid "Invalid password"
 msgstr "არასწორი პაროლი"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1455
-#: rustconn/src/dialogs/vault_entry.rs:410
+#: rustconn/src/dialogs/vault_entry.rs:422
 msgid "Unlock failed"
 msgstr "განბლოკვა ჩავარდა"
 
@@ -9626,7 +9638,7 @@ msgstr "ორგანიზაციის კოლექცია"
 #: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
 #: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
 #: rustconn/src/dialogs/vault_entry.rs:249
-#: rustconn/src/dialogs/vault_entry.rs:480
+#: rustconn/src/dialogs/vault_entry.rs:492
 msgid "Reading the vault…"
 msgstr "საცავის კითხვა…"
 
@@ -11450,7 +11462,7 @@ msgid "Found matches"
 msgstr "აღმოჩენილი დამთხვეები"
 
 #: rustconn/src/dialogs/terminal_search.rs:388
-#: rustconn/src/dialogs/vault_entry.rs:460
+#: rustconn/src/dialogs/vault_entry.rs:472
 msgid "No matches found"
 msgstr "დამთხვევების გარეშე"
 
@@ -11943,30 +11955,34 @@ msgstr "შესვლის ჩანაწერები არ არის
 msgid "This vault holds no login entries."
 msgstr "ამ საცავში შესვლის ჩანაწერები არ არის."
 
-#: rustconn/src/dialogs/vault_entry.rs:325
+#: rustconn/src/dialogs/vault_entry.rs:323
+msgid "Cannot Read the Vault"
+msgstr "სეიფის წაკითხვა შეუძლებელია"
+
+#: rustconn/src/dialogs/vault_entry.rs:337
 msgid "Enter the master password to list its entries."
 msgstr "შეიყვანეთ მთავარი პაროლი ჩანაწერების საჩვენებლად."
 
-#: rustconn/src/dialogs/vault_entry.rs:342
+#: rustconn/src/dialogs/vault_entry.rs:354
 msgid "The Vault Is Locked"
 msgstr "საცავი ჩაკეტილია"
 
-#: rustconn/src/dialogs/vault_entry.rs:408
+#: rustconn/src/dialogs/vault_entry.rs:420
 msgid ""
 "This account is not signed in. Sign it in from Settings → Secrets first."
 msgstr ""
 "ამ ანგარიშში შესვლა არ არის შესრულებული. ჯერ შედით მორგება → საიდუმლოები-დან."
 
-#: rustconn/src/dialogs/vault_entry.rs:436
+#: rustconn/src/dialogs/vault_entry.rs:448
 msgid "Choose a Vault Entry"
 msgstr "აირჩიეთ საცავის ჩანაწერი"
 
-#: rustconn/src/dialogs/vault_entry.rs:442
+#: rustconn/src/dialogs/vault_entry.rs:454
 msgid "Search by name, user or host"
 msgstr "ძებნა სახელით, მომხმარებლით ან ჰოსტით"
 
-#: rustconn/src/dialogs/vault_entry.rs:494
-#: rustconn/src/dialogs/vault_entry.rs:497
+#: rustconn/src/dialogs/vault_entry.rs:506
+#: rustconn/src/dialogs/vault_entry.rs:509
 msgid "Show entries of"
 msgstr "ჩანაწერების ჩვენება"
 
