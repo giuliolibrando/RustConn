@@ -16,6 +16,7 @@
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
+use std::sync::OnceLock;
 
 use secrecy::{ExposeSecret, SecretString};
 use serde::Deserialize;
@@ -37,6 +38,9 @@ pub struct AsbruImporter {
     custom_paths: Vec<PathBuf>,
     /// Whether to import passwords from YAML (disabled by default for security)
     import_passwords: bool,
+    /// The secrets Ásbrú for macOS keeps in the Keychain, keyed
+    /// `"<uuid>:pass"`; read the first time an entry needs them.
+    keychain_secrets: OnceLock<HashMap<String, SecretString>>,
 }
 
 /// Asbru-CM entry from YAML (flat format with UUID keys)
@@ -107,6 +111,7 @@ impl AsbruImporter {
         Self {
             custom_paths: Vec::new(),
             import_passwords: false,
+            keychain_secrets: OnceLock::new(),
         }
     }
 
@@ -116,6 +121,7 @@ impl AsbruImporter {
         Self {
             custom_paths: paths,
             import_passwords: false,
+            keychain_secrets: OnceLock::new(),
         }
     }
 
@@ -398,6 +404,30 @@ impl AsbruImporter {
         result
     }
 
+    /// The password `stored` for entry `key` stands for: decrypted, and
+    /// looked up in the Keychain when Ásbrú for macOS left `<<KEYCHAIN>>` in
+    /// the file. `None` when it does not decrypt.
+    fn reveal(&self, key: &str, stored: &str) -> Option<SecretString> {
+        let password = cipher::decrypt(stored)?;
+        if password.expose_secret() != keychain::MARKER {
+            return Some(password);
+        }
+        let secrets = self.keychain_secrets.get_or_init(keychain::read);
+        Some(
+            secrets
+                .get(&format!("{key}:pass"))
+                .cloned()
+                .unwrap_or(password),
+        )
+    }
+
+    /// Uses `secrets` as what the Keychain holds, instead of reading it.
+    #[cfg(test)]
+    fn with_keychain_secrets(self, secrets: HashMap<String, SecretString>) -> Self {
+        let _ = self.keychain_secrets.set(secrets);
+        self
+    }
+
     /// Converts an Asbru entry to a Connection
     #[expect(
         clippy::too_many_lines,
@@ -607,7 +637,7 @@ impl AsbruImporter {
                 .or(entry.password.as_ref())
                 .filter(|p| !p.expose_secret().is_empty())
         {
-            match cipher::decrypt(stored.expose_secret()) {
+            match self.reveal(key, stored.expose_secret()) {
                 // Ásbrú encrypts an empty password too: nothing to store.
                 Some(password) if password.expose_secret().is_empty() => {}
                 // Ásbrú's "ask for the password when connecting".
@@ -686,7 +716,7 @@ impl AsbruImporter {
                 .pass
                 .or(entry.password)
                 .filter(|p| !p.expose_secret().is_empty())
-                .and_then(|p| cipher::decrypt(p.expose_secret()))
+                .and_then(|p| self.reveal(entry_key, p.expose_secret()))
                 .filter(|p| {
                     !p.expose_secret().is_empty() && !cipher::is_placeholder(p.expose_secret())
                 });
@@ -700,7 +730,7 @@ impl AsbruImporter {
                 .pass
                 .or(entry.password)
                 .filter(|p| !p.expose_secret().is_empty())
-                .and_then(|p| cipher::decrypt(p.expose_secret()))
+                .and_then(|p| self.reveal(entry_key, p.expose_secret()))
                 .filter(|p| {
                     !p.expose_secret().is_empty() && !cipher::is_placeholder(p.expose_secret())
                 });
@@ -806,6 +836,94 @@ impl ImportSource for AsbruImporter {
         let content = read_import_file(path, "Asbru-CM")?;
 
         Ok(self.parse_config(&content, &path.display().to_string()))
+    }
+}
+
+/// The secrets Ásbrú for macOS moves out of its config file into the login
+/// Keychain: one generic password (service `Ásbrú Connection Manager`,
+/// account `secrets`) holding a YAML map from `"<uuid>:pass"` to the password,
+/// stored hex encoded behind `asbru-hex:`. The file keeps `<<KEYCHAIN>>`.
+mod keychain {
+    use std::collections::HashMap;
+
+    use secrecy::SecretString;
+    #[cfg(any(test, all(feature = "system-keyring", target_os = "macos")))]
+    use zeroize::Zeroizing;
+
+    /// What the config file holds in place of a password kept in the Keychain.
+    pub(super) const MARKER: &str = "<<KEYCHAIN>>";
+    #[cfg(all(feature = "system-keyring", target_os = "macos"))]
+    const SERVICE: &str = "Ásbrú Connection Manager";
+    #[cfg(all(feature = "system-keyring", target_os = "macos"))]
+    const ACCOUNT: &str = "secrets";
+    #[cfg(any(test, all(feature = "system-keyring", target_os = "macos")))]
+    const HEX_PREFIX: &str = "asbru-hex:";
+
+    /// The secrets in the Keychain item's data; empty when it cannot be read.
+    #[cfg(any(test, all(feature = "system-keyring", target_os = "macos")))]
+    pub(super) fn parse(item: &[u8]) -> HashMap<String, SecretString> {
+        let decoded;
+        let data = match item.trim_ascii().strip_prefix(HEX_PREFIX.as_bytes()) {
+            Some(hex) => match hex::decode(hex) {
+                Ok(bytes) => {
+                    decoded = Zeroizing::new(bytes);
+                    decoded.as_slice()
+                }
+                Err(_) => return HashMap::new(),
+            },
+            None => item,
+        };
+        let Ok(text) = std::str::from_utf8(data) else {
+            return HashMap::new();
+        };
+        // Strings, so a password such as `0123` or `true` keeps its text.
+        serde_yaml::from_str::<HashMap<String, Option<String>>>(text)
+            .map(|map| {
+                map.into_iter()
+                    .filter_map(|(key, value)| Some((key, SecretString::from(value?))))
+                    .collect()
+            })
+            .unwrap_or_default()
+    }
+
+    /// Reads the item; macOS asks the user to allow it the first time.
+    #[cfg(all(feature = "system-keyring", target_os = "macos"))]
+    pub(super) fn read() -> HashMap<String, SecretString> {
+        security_framework::passwords::get_generic_password(SERVICE, ACCOUNT)
+            .map(|item| parse(&Zeroizing::new(item)))
+            .unwrap_or_default()
+    }
+
+    /// No Keychain here: nothing to read.
+    #[cfg(not(all(feature = "system-keyring", target_os = "macos")))]
+    pub(super) fn read() -> HashMap<String, SecretString> {
+        HashMap::new()
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use secrecy::ExposeSecret;
+
+        use super::parse;
+
+        #[test]
+        fn reads_the_item_as_asbru_writes_it() {
+            let yaml = "---\n'a-1:pass': s3cret\na-2:pass: '0123'\na-3:pass: true\na-4:pass: ~\ndefaults:sudo password: x\n";
+            let item = format!("asbru-hex:{}", hex::encode(yaml));
+            let secrets = parse(item.as_bytes());
+            assert_eq!(secrets["a-1:pass"].expose_secret(), "s3cret");
+            assert_eq!(secrets["a-2:pass"].expose_secret(), "0123");
+            assert_eq!(secrets["a-3:pass"].expose_secret(), "true");
+            assert!(!secrets.contains_key("a-4:pass"));
+            assert_eq!(parse(yaml.as_bytes()).len(), secrets.len());
+        }
+
+        #[test]
+        fn an_unreadable_item_has_no_secrets() {
+            assert!(parse(b"asbru-hex:zz").is_empty());
+            assert!(parse(b"asbru-hex:ff").is_empty());
+            assert!(parse(b"[not, a, map]").is_empty());
+        }
     }
 }
 
@@ -1715,7 +1833,9 @@ s:
 
     #[test]
     fn a_placeholder_is_no_password() {
-        let importer = AsbruImporter::new().with_password_import(true);
+        let importer = AsbruImporter::new()
+            .with_password_import(true)
+            .with_keychain_secrets(HashMap::new());
         let entry = |name: &str, plain: &str| {
             format!(
                 "{name}:\n  _is_group: 0\n  name: \"{name}\"\n  ip: \"10.0.0.9\"\n  pass: \"{}\"\n  method: \"SSH\"\n",
@@ -1741,6 +1861,45 @@ s:
             }]
         );
         assert!(importer.extract_password("kc", &yaml).is_none());
+    }
+
+    #[test]
+    fn a_password_in_the_keychain_is_imported() {
+        let secrets = HashMap::from([("kc:pass".to_string(), SecretString::from("from-keychain"))]);
+        let importer = AsbruImporter::new()
+            .with_password_import(true)
+            .with_keychain_secrets(secrets);
+        let entry = |name: &str| {
+            format!(
+                "{name}:\n  _is_group: 0\n  name: \"{name}\"\n  ip: \"10.0.0.9\"\n  pass: \"{}\"\n  method: \"SSH\"\n",
+                super::cipher::tests::seal("<<KEYCHAIN>>")
+            )
+        };
+        let yaml = entry("kc") + &entry("gone");
+        let result = importer.parse_config(&yaml, "test");
+        let by_name = |n: &str| result.connections.iter().find(|c| c.name == n).expect(n);
+        let kc = by_name("kc");
+        assert_eq!(kc.password_source, PasswordSource::Vault);
+        let stored = result.credentials[&kc.id]
+            .password
+            .as_ref()
+            .expect("password");
+        assert_eq!(stored.expose_secret(), "from-keychain");
+        // Not in the Keychain: asked for, with a word why.
+        assert_eq!(by_name("gone").password_source, PasswordSource::Prompt);
+        assert_eq!(
+            result.warnings,
+            vec![ImportWarning::PasswordNotInConfig {
+                connection_name: "gone".to_string()
+            }]
+        );
+        assert_eq!(
+            importer
+                .extract_password("kc", &yaml)
+                .as_ref()
+                .map(ExposeSecret::expose_secret),
+            Some("from-keychain")
+        );
     }
 
     #[test]
