@@ -16628,16 +16628,14 @@ msgstr ""
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr ""
 
-#: rustconn/src/window/edit_actions.rs:2297
-msgid "No app is available to open SFTP. Install FileZilla or Cyberduck, or turn on \"SFTP via mc\" in Settings."
-msgstr ""
-
 #: rustconn/src/dialogs/export.rs
 msgid "Include passwords"
 msgstr ""
 
 #: rustconn/src/dialogs/export.rs
-msgid "Only for passwords stored on this computer. The whole file is encrypted with a passphrase you choose."
+msgid ""
+"Only for passwords stored on this computer. The whole file is encrypted with "
+"a passphrase you choose."
 msgstr ""
 
 #: rustconn/src/dialogs/export.rs
@@ -16645,7 +16643,9 @@ msgid "Export passphrase"
 msgstr ""
 
 #: rustconn/src/dialogs/export.rs
-msgid "Not available with {}: its passwords are reached from any computer signed in to it."
+msgid ""
+"Not available with {}: its passwords are reached from any computer signed in "
+"to it."
 msgstr ""
 
 #: rustconn/src/dialogs/export.rs
@@ -16669,7 +16669,9 @@ msgid "The passphrases do not match"
 msgstr ""
 
 #: rustconn/src/dialogs/import/sources.rs
-msgid "This file was exported with passwords and is encrypted. Import it on its own with RustConn Native."
+msgid ""
+"This file was exported with passwords and is encrypted. Import it on its own "
+"with RustConn Native."
 msgstr ""
 
 #: rustconn/src/dialogs/import/sources.rs
@@ -16677,7 +16679,9 @@ msgid "Encrypted Export"
 msgstr ""
 
 #: rustconn/src/dialogs/import/sources.rs
-msgid "This file was exported with passwords. Enter the passphrase it was exported with."
+msgid ""
+"This file was exported with passwords. Enter the passphrase it was exported "
+"with."
 msgstr ""
 
 #: rustconn/src/dialogs/import/sources.rs
