@@ -92,6 +92,7 @@ impl ConnectionDialog {
         *self.editing_id.borrow_mut() = Some(conn.id);
         // Filling in from a vault entry is for a new connection only.
         self.vault_import.borrow_mut().take();
+        self.dynamic_banner.set_revealed(conn.is_dynamic);
 
         // A gateway this connection already uses stays pickable even if it opted
         // out of the lists (issue #465); otherwise saving would store "(None)".
