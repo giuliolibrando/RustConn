@@ -16667,3 +16667,9 @@ msgstr ""
 #: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr ""
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""

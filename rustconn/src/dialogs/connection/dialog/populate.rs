@@ -92,6 +92,7 @@ impl ConnectionDialog {
         *self.editing_id.borrow_mut() = Some(conn.id);
         // Importing fills a new connection in; an existing one is edited.
         self.import_button.set_visible(false);
+        self.dynamic_banner.set_revealed(conn.is_dynamic);
 
         // A gateway this connection already uses stays pickable even if it opted
         // out of the lists (issue #465); otherwise saving would store "(None)".

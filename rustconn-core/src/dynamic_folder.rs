@@ -238,6 +238,60 @@ pub fn entry_to_connection(entry: &DynamicConnectionEntry, group_id: Uuid) -> Co
     conn
 }
 
+/// Keeps the credentials the user set on the connections a refresh replaces.
+///
+/// A refresh deletes the folder's connections and creates them again from the
+/// entries, under the same ids (see [`stable_connection_id`]). For each
+/// planned connection whose id is among `existing`, every credential its entry
+/// leaves unset is taken from the existing connection: the username (when the
+/// entry names none), the password source (unless the entry inherits the
+/// folder's credentials), the domain, the SSH key and authentication (when the
+/// entry leaves the key source at its default) and the connection's own
+/// variables (those the entry does not set). What the entry sets still wins.
+///
+/// The password itself is in the vault under a key made from the folder path,
+/// the name and the protocol, so it stays found as long as those do.
+pub fn keep_user_credentials(
+    plan: &mut DynamicRefreshPlan,
+    entries: &[DynamicConnectionEntry],
+    existing: &[Connection],
+) {
+    use crate::models::{ProtocolConfig, SshKeySource};
+
+    debug_assert_eq!(plan.connections.len(), entries.len());
+    for (planned, entry) in plan.connections.iter_mut().zip(entries) {
+        let Some(old) = existing.iter().find(|c| c.id == planned.id) else {
+            continue;
+        };
+        if entry.username.is_none() {
+            planned.username.clone_from(&old.username);
+        }
+        if !entry.inherit_credentials {
+            planned.password_source = old.password_source.clone();
+        }
+        if planned.domain.is_none() {
+            planned.domain.clone_from(&old.domain);
+        }
+        if let (ProtocolConfig::Ssh(new), ProtocolConfig::Ssh(old_ssh)) =
+            (&mut planned.protocol_config, &old.protocol_config)
+            && new.key_source == SshKeySource::Default
+        {
+            new.auth_method = old_ssh.auth_method.clone();
+            new.key_source = old_ssh.key_source.clone();
+            new.key_path.clone_from(&old_ssh.key_path);
+            new.agent_key_fingerprint
+                .clone_from(&old_ssh.agent_key_fingerprint);
+            new.identities_only = old_ssh.identities_only;
+        }
+        for (name, variable) in &old.local_variables {
+            planned
+                .local_variables
+                .entry(name.clone())
+                .or_insert_with(|| variable.clone());
+        }
+    }
+}
+
 /// Points each SSH connection whose entry names a `jump_host` at the connection
 /// of the entry with that name. `connections` is parallel to `entries`.
 fn resolve_jump_hosts(entries: &[DynamicConnectionEntry], connections: &mut [Connection]) {
@@ -1033,6 +1087,66 @@ mod tests {
         };
         assert_eq!(id(before), id(after));
         assert_ne!(id(before), id(plain), "a stable id is its own key");
+    }
+
+    #[test]
+    fn a_refresh_keeps_the_credentials_the_entry_leaves_unset() {
+        use crate::models::{PasswordSource, ProtocolConfig, SshKeySource};
+        use crate::variables::Variable;
+
+        let base = Uuid::new_v4();
+        let json = r#"[
+            {"name":"vm","host":"10.0.0.5","stable_id":"vm-1","username":"${vm_user}"},
+            {"name":"ct","host":"pve","username":"root","inherit_credentials":true},
+            {"name":"new","host":"h"}
+        ]"#;
+        let (entries, _) = parse_entries(json).unwrap();
+        let mut first = plan_dynamic_refresh(base, &entries);
+
+        // What the user set in the editor after the first refresh.
+        let vm = &mut first.connections[0];
+        vm.password_source = PasswordSource::Vault;
+        vm.local_variables
+            .insert("vm_user".into(), Variable::new("vm_user", "admin"));
+        if let ProtocolConfig::Ssh(ssh) = &mut vm.protocol_config {
+            ssh.key_source = SshKeySource::File {
+                path: "/keys/vm".into(),
+            };
+        }
+        let ct = &mut first.connections[1];
+        ct.password_source = PasswordSource::Prompt;
+        ct.username = Some("admin".into());
+
+        let mut second = plan_dynamic_refresh(base, &entries);
+        keep_user_credentials(&mut second, &entries, &first.connections);
+
+        let vm = &second.connections[0];
+        assert_eq!(
+            vm.username.as_deref(),
+            Some("${vm_user}"),
+            "the entry's username wins"
+        );
+        assert_eq!(vm.password_source, PasswordSource::Vault);
+        assert_eq!(vm.local_variables["vm_user"].value, "admin");
+        let ProtocolConfig::Ssh(ssh) = &vm.protocol_config else {
+            panic!("expected SSH");
+        };
+        assert!(matches!(ssh.key_source, SshKeySource::File { .. }));
+
+        let ct = &second.connections[1];
+        assert_eq!(ct.username.as_deref(), Some("root"), "set by the entry");
+        assert_eq!(
+            ct.password_source,
+            PasswordSource::Inherit,
+            "the entry inherits the folder's credentials"
+        );
+
+        let new = &second.connections[2];
+        assert_eq!(
+            new.password_source,
+            PasswordSource::default(),
+            "nothing to keep"
+        );
     }
 
     #[test]
