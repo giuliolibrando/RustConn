@@ -1865,18 +1865,6 @@ msgstr "Parolu yükləmək mümkün deyil"
 msgid "Enter a connection name or host first."
 msgstr "Əvvəlcə bağlantı adı və ya host daxil edin."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:413
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:504
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:512
-msgid "Password Not Found"
-msgstr "Parol tapılmadı"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:414
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:505
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:513
-msgid "No password found in vault for this connection."
-msgstr "Bu bağlantı üçün anbarda parol tapılmadı."
-
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:423
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:520
 msgid "Failed to Load Password"
@@ -1900,80 +1888,6 @@ msgstr "Tənzimləmələr → Sirlər bölməsində sirr backend-i konfiqurasiya
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:534
 msgid "Password loading is only available for Vault source."
 msgstr "Parolun yüklənməsi yalnız Anbar mənbəyi üçün mövcuddur."
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-msgid "Test Not Available"
-msgstr "Sınaq mövcud deyil"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-msgid "Credential test is only available when Password Source is set to Vault."
-msgstr "Etimadnamə sınağı yalnız Parol mənbəyi Anbar olduqda mövcuddur."
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:594
-msgid "Cannot Test"
-msgstr "Sınamaq mümkün deyil"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:734
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:800
-msgid "Credential Test Passed"
-msgstr "Etimadnamə sınağı keçdi"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:736
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:802
-msgid ""
-"Password found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-"Anbarda parol tapıldı.\n"
-"Axtarış açarı: {}"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:744
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:755
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:820
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:831
-msgid "Credential Test Failed"
-msgstr "Etimadnamə sınağı uğursuz oldu"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:746
-msgid ""
-"No password found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-"Anbarda parol tapılmadı.\n"
-"Axtarış açarı: {}"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:757
-msgid ""
-"Vault error. Check your KeePass configuration.\n"
-"Lookup key: {}"
-msgstr ""
-"Anbar xətası. KeePass konfiqurasiyanızı yoxlayın.\n"
-"Axtarış açarı: {}"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:811
-msgid ""
-"Entry found but contains no password.\n"
-"Lookup key: {}"
-msgstr ""
-"Giriş tapıldı, lakin parol ehtiva etmir.\n"
-"Axtarış açarı: {}"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:822
-msgid ""
-"No entry found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-"Anbarda giriş tapılmadı.\n"
-"Axtarış açarı: {}"
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:833
-msgid ""
-"Backend error. Check your vault configuration.\n"
-"Lookup key: {}"
-msgstr ""
-"Backend xətası. Anbar konfiqurasiyanızı yoxlayın.\n"
-"Axtarış açarı: {}"
 
 #: rustconn/src/dialogs/connection/dialog/populate.rs:45
 #: rustconn/src/window/edit_group.rs:792 rustconn/src/window/key_setup.rs:389
@@ -2572,16 +2486,6 @@ msgstr "Parol mənbəyi"
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
 msgstr "Dəyər"
-
-#: rustconn/src/dialogs/connection/general_tab.rs:326
-#: rustconn/src/dialogs/connection/general_tab.rs:330
-msgid "Load credentials from vault"
-msgstr "Etimadnamələri anbardan yüklə"
-
-#: rustconn/src/dialogs/connection/general_tab.rs:334
-#: rustconn/src/dialogs/connection/general_tab.rs:338
-msgid "Test credential resolution"
-msgstr "Etimadnamə həllini sına"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:360
 #: rustconn/src/dialogs/connection/general_tab.rs:365
@@ -18043,3 +17947,18 @@ msgid ""
 msgstr ""
 "Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək "
 "saxlanmış parollarını köçürür."
+
+msgid "Hide password"
+msgstr "Parolu gizlət"
+
+msgid "Show password"
+msgstr "Parolu göstər"
+
+msgid "Password — saved in {}"
+msgstr "Parol — {} daxilində saxlanılıb"
+
+msgid "Password — none saved in {}"
+msgstr "Parol — {} daxilində saxlanılmayıb"
+
+msgid "Vault entry: {}"
+msgstr "Anbar qeydi: {}"

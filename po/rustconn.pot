@@ -1790,18 +1790,6 @@ msgstr ""
 msgid "Enter a connection name or host first."
 msgstr ""
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:413
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:504
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:512
-msgid "Password Not Found"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:414
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:505
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:513
-msgid "No password found in vault for this connection."
-msgstr ""
-
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:423
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:520
 msgid "Failed to Load Password"
@@ -1824,68 +1812,6 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:534
 msgid "Password loading is only available for Vault source."
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
-msgid "Test Not Available"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
-msgid "Credential test is only available when Password Source is set to Vault."
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:594
-msgid "Cannot Test"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:734
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:800
-msgid "Credential Test Passed"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:736
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:802
-msgid ""
-"Password found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:744
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:755
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:820
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:831
-msgid "Credential Test Failed"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:746
-msgid ""
-"No password found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:757
-msgid ""
-"Vault error. Check your KeePass configuration.\n"
-"Lookup key: {}"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:811
-msgid ""
-"Entry found but contains no password.\n"
-"Lookup key: {}"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:822
-msgid ""
-"No entry found in vault.\n"
-"Lookup key: {}"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:833
-msgid ""
-"Backend error. Check your vault configuration.\n"
-"Lookup key: {}"
 msgstr ""
 
 #: rustconn/src/dialogs/connection/dialog/populate.rs:45
@@ -2466,16 +2392,6 @@ msgstr ""
 #: rustconn/src/window/connection_dialogs.rs:550
 #: rustconn/src/window/edit_group.rs:309
 msgid "Value"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/general_tab.rs:326
-#: rustconn/src/dialogs/connection/general_tab.rs:330
-msgid "Load credentials from vault"
-msgstr ""
-
-#: rustconn/src/dialogs/connection/general_tab.rs:334
-#: rustconn/src/dialogs/connection/general_tab.rs:338
-msgid "Test credential resolution"
 msgstr ""
 
 #: rustconn/src/dialogs/connection/general_tab.rs:360
@@ -16705,4 +16621,24 @@ msgstr ""
 msgid ""
 "Connections in this group that do not choose a backend use this one. "
 "Changing it moves their saved passwords."
+msgstr ""
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
+msgid "Vault entry: {}"
+msgstr ""
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr ""
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr ""
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr ""
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
 msgstr ""
