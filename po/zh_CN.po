@@ -14723,10 +14723,6 @@ msgstr "上次同步"
 msgid "Dynamic Folder"
 msgstr "动态文件夹"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "从脚本生成连接"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "通过 sh -c 执行的 Shell 命令"
@@ -16797,343 +16793,6 @@ msgstr "连接管理器"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "图像数据的算法"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "连接失败。主机不可达。"
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "重置缩放（100%）"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr "以按键方式发送文本（绕过粘贴限制）"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "在远程运行 PowerShell 脚本"
-
-#~ msgid "Run script on remote"
-#~ msgstr "在远程运行脚本"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "向远程会话发送 Ctrl+Alt+Del"
-
-#~ msgid "Save current search…"
-#~ msgstr "保存当前搜索…"
-
-#~ msgid "Start sharing"
-#~ msgstr "开始共享"
-
-#~ msgid "Copy link"
-#~ msgstr "复制链接"
-
-#~ msgid "Stop sharing"
-#~ msgstr "停止共享"
-
-#~ msgid "Share anyway"
-#~ msgstr "仍然共享"
-
-#~ msgid "Start server"
-#~ msgstr "启动服务器"
-
-#~ msgid "Copy address"
-#~ msgstr "复制地址"
-
-#~ msgid "Stop server"
-#~ msgstr "停止服务器"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "请选择一个或多个要移动的项目。"
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr "系统密钥环不可用 — 请安装 libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "安装 {} 软件包"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "可选：安装 virt-viewer 软件包"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "可选：安装 waypipe 软件包以进行 Wayland 转发"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "WinRM 必需：在宿主系统上安装 evil-winrm"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Snap 版本中不可用"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "WinRM 必需：gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr "无法将导入的凭据保存到密钥后端"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "无法将变量保存到保险库：{}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "启动会话时屏蔽键盘和鼠标输入。仅适用于内置 RDP 客户端；外部客户端"
-#~ "（xfreerdp）不受影响。工具栏上的“仅查看”开关可在会话中途将其关闭，开启期间"
-#~ "标签页会显示“仅查看”眼睛图标。"
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr "文件已恢复但无法重新加载设置。请重新启动。"
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "未选择任何 SSH 或 WinRM 连接"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr "身份验证失败：首次登录前必须更改密码。"
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "身份验证失败：账户已禁用。"
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "身份验证失败：账户已锁定。"
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "身份验证失败：密码已过期。"
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr "标签仅命名此标签页。留空可恢复默认名称。"
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Bitwarden 和 1Password 集成所需"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "覆盖此连接的全局监控设置"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "远程主机指标收集"
-
-#~ msgid "Show icon"
-#~ msgstr "显示图标"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "在终端中搜索"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "正在录制 — 打开终端菜单可停止"
-
-#~ msgid "Settings…"
-#~ msgstr "设置…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "键盘快捷键…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "调试日志…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "覆盖所有连接的自动检测 SSH_AUTH_SOCK"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "水平分割"
-
-#~ msgid "Split Vertical"
-#~ msgstr "垂直分割"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "将标签页移动到主窗口"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "切换向此窗口所有标签页的广播"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "搜索 (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "垂直/水平拆分"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "标签页概览 (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "关闭组 '{}' 中的 {} 个标签页？"
-
-#~ msgid "Monitor"
-#~ msgstr "监控"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "成功删除 {} 个项目。"
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "设置（Ctrl+,）"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "向下拆分 (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "向右拆分 (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "本地 Shell（Ctrl+Shift+T）"
-
-#~ msgid "Templates…"
-#~ msgstr "模板…"
-
-#~ msgid "Variables…"
-#~ msgstr "变量…"
-
-#~ msgid "Scripts…"
-#~ msgstr "脚本…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "密码生成器…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "网络扫描…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH 隧道…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "活动会话…"
-
-#~ msgid "Connection History…"
-#~ msgstr "连接历史…"
-
-#~ msgid "Statistics…"
-#~ msgstr "统计…"
-
-#~ msgid "Recordings…"
-#~ msgstr "录制…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "所有会话日志…"
-
-#~ msgid "Components…"
-#~ msgstr "组件…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "运行代码片段…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "编辑集群"
-
-#~ msgid "Test connection"
-#~ msgstr "测试连接"
-
-#~ msgid "Rename recording"
-#~ msgstr "重命名录像"
-
-#~ msgid "Export recording"
-#~ msgstr "导出录像"
-
-#~ msgid "Copy connection"
-#~ msgstr "复制连接"
-
-#~ msgid "Paste connection"
-#~ msgstr "粘贴连接"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "停止隧道"
-
-#~ msgid "Start tunnel"
-#~ msgstr "启动隧道"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "切换全屏"
-
-#~ msgid "Clear selection"
-#~ msgstr "清除选择"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "按字母顺序排序"
-
-#~ msgid "Quick connect"
-#~ msgstr "快速连接"
-
-#~ msgid "Command palette"
-#~ msgstr "命令面板"
-
-#~ msgid "Local shell"
-#~ msgstr "本地 shell"
-
-#~ msgid "Execute snippet"
-#~ msgstr "执行片段"
-
-#~ msgid "Edit snippet"
-#~ msgstr "编辑片段"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "切换分割视图广播"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "切换群组广播"
-
-#~ msgid "Close Connection"
-#~ msgstr "关闭连接"
-
-#~ msgid "Close session"
-#~ msgstr "关闭会话"
-
-#~ msgid "Close panel"
-#~ msgstr "关闭面板"
-
-#~ msgid "Close split view panel"
-#~ msgstr "关闭分屏面板"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "此集群将被永久删除。"
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "在系统托盘中显示图标"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr "重新打开 RustConn 上次关闭时处于打开状态的 {} 个连接。"
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} 个恢复的连接已不存在"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr "为每个数字创建一个副本。第一个数字中的前导零会保留数字的补零格式。"
-
-#~ msgid "Remove from Split"
-#~ msgstr "从拆分视图中移除"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "移除拆分 (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "此范围包含 {} 个地址；一次扫描最多 {} 个。"
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "扫描 {} 个地址后已停止 — 找到 {} 台主机。"
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr "{} 个地址中没有主机响应。防火墙丢弃所有被扫描端口的主机不会显示。"
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "已扫描 {} 个地址 — 找到 {} 台主机。"
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr "“{}”将与其保存的密码一起被移除。此操作无法撤销。"
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "分组“{}”将与其保存的密码一起被移除。其中的连接仍保留在回收站中。此操作无法"
-#~ "撤销。"
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "集群已成功保存。"
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "添加后端"
@@ -17367,41 +17026,138 @@ msgid ""
 "Changing it moves their saved passwords."
 msgstr "此组中未选择后端的连接将使用此后端。更改它会移动它们已保存的密码。"
 
-msgid "Hide password"
-msgstr "隐藏密码"
-
-msgid "Show password"
-msgstr "显示密码"
-
-msgid "Password — saved in {}"
-msgstr "密码 — 已保存在 {}"
-
-msgid "Password — none saved in {}"
-msgstr "密码 — {} 中未保存"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "保管库条目：{}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "密码 — 已保存在 {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "密码 — {} 中未保存"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "隐藏密码"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "显示密码"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "服务器设置"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "“Command finished”需要在每台服务器的 ~/.bashrc 或 ~/.zshrc 中加入这些行"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"“Command finished”需要在每台服务器的 ~/.bashrc 或 ~/.zshrc 中加入这些行"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "复制用于 ~/.bashrc 或 ~/.zshrc 的行"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "“Command finished”需要在服务器上添加几行"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "复制这些行"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "SFTP 客户端"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "安装 FileZilla 以在文件传输应用中打开 SFTP"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "终端字体"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr "由动态文件夹创建：刷新会保留此处设置的凭据，并替换其他所有更改"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Proxmox VE 主机"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"文件夹列出集群中的虚拟机和容器。容器通过 pct enter 打开；虚拟机通过主机以 "
+"SSH 连接，或使用其串行控制台。"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "文件夹名称"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "SSH 端口"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "SSH 用户"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct 和 qm 需要 root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"两者都留空则使用 SSH 代理和默认密钥。主机密钥必须已知：请先连接一次该主机。"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "SSH 密钥"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "创建文件夹"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "创建文件夹并列出客户机"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "从脚本或 Proxmox VE 主机生成连接"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "来源"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Proxmox 主机"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "集群的一个节点；文件夹的密钥或密码通过 SSH 登录"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "请输入 Proxmox 主机"

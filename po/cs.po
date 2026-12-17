@@ -15156,10 +15156,6 @@ msgstr "Poslední synchronizace"
 msgid "Dynamic Folder"
 msgstr "Dynamická složka"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Generovat připojení ze skriptu"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Příkaz shellu spuštěný přes sh -c"
@@ -17339,358 +17335,6 @@ msgstr "Správce připojení"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Algoritmus pro obrazová data"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Připojení selhalo. Hostitel nedostupný."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Obnovit přiblížení (100 %)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr "Odeslat text jako stisky kláves (obchází omezení vkládání)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Spustit skript PowerShell na vzdáleném počítači"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Spustit skript na vzdáleném počítači"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Odeslat Ctrl+Alt+Del do vzdálené relace"
-
-#~ msgid "Save current search…"
-#~ msgstr "Uložit aktuální hledání…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Spustit sdílení"
-
-#~ msgid "Copy link"
-#~ msgstr "Kopírovat odkaz"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Zastavit sdílení"
-
-#~ msgid "Share anyway"
-#~ msgstr "Přesto sdílet"
-
-#~ msgid "Start server"
-#~ msgstr "Spustit server"
-
-#~ msgid "Copy address"
-#~ msgstr "Kopírovat adresu"
-
-#~ msgid "Stop server"
-#~ msgstr "Zastavit server"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Vyberte jednu nebo více položek k přesunu."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Systémová klíčenka není dostupná — nainstalujte libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Nainstalujte balíček {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Volitelné: nainstalujte balíček virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Volitelné: nainstalujte balíček waypipe pro přesměrování Waylandu"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr ""
-#~ "Vyžadováno pro WinRM: nainstalujte evil-winrm do hostitelského systému"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Ve Snapu není k dispozici"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Vyžadováno pro WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "Importované přihlašovací údaje se nepodařilo uložit do úložiště tajemství"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Nepodařilo se uložit proměnnou do trezoru: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Zahájí relaci se zablokovaným vstupem z klávesnice a myši. Platí jen pro "
-#~ "vestavěného klienta RDP; externího klienta (xfreerdp) se netýká. Přepínač "
-#~ "„Pouze zobrazení“ na panelu nástrojů jej může během relace vypnout a "
-#~ "dokud je zapnutý, karta zobrazuje oko „Pouze zobrazení“."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Soubory obnoveny, ale nepodařilo se znovu načíst nastavení. Restartujte "
-#~ "prosím."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Není vybráno žádné připojení SSH ani WinRM"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr "Ověření selhalo: heslo je třeba změnit před prvním přihlášením."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Ověření selhalo: účet je zakázán."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Ověření selhalo: účet je uzamčen."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Ověření selhalo: platnost hesla vypršela."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Popisek označuje pouze tuto kartu. Ponechte jej prázdný pro obnovení "
-#~ "výchozího názvu."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Vyžadováno pro integraci Bitwarden a 1Password"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Přepsat globální nastavení monitoringu pro toto připojení"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Sběr metrik vzdáleného hostitele"
-
-#~ msgid "Show icon"
-#~ msgstr "Zobrazit ikonu"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Hledat v terminálu"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Nahrávání — zastavíte ho v nabídce terminálu"
-
-#~ msgid "Settings…"
-#~ msgstr "Nastavení…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Klávesové zkratky…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Ladicí protokol…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "Přepíše automaticky detekovaný SSH_AUTH_SOCK pro všechna připojení"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Rozdělit vodorovně"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Rozdělit svisle"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Přesunout kartu do hlavního okna"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Přepnout vysílání do všech karet v tomto okně"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Hledat (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Rozdělit svisle / vodorovně"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Přehled karet (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Zavřít {} karet ve skupině „{}“?"
-
-#~ msgid "Monitor"
-#~ msgstr "Monitorování"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Úspěšně smazáno {} položek."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Nastavení (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Rozdělit dolů (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Rozdělit doprava (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Místní shell (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Šablony…"
-
-#~ msgid "Variables…"
-#~ msgstr "Proměnné…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Skripty…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Generátor hesel…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Prohledání sítě…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH tunely…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Aktivní relace…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Historie připojení…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Statistiky…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Nahrávky…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Protokoly sezení…"
-
-#~ msgid "Components…"
-#~ msgstr "Komponenty…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Spustit útržek příkazů…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Upravit cluster"
-
-#~ msgid "Test connection"
-#~ msgstr "Testovat připojení"
-
-#~ msgid "Rename recording"
-#~ msgstr "Přejmenovat nahrávku"
-
-#~ msgid "Export recording"
-#~ msgstr "Exportovat nahrávku"
-
-#~ msgid "Copy connection"
-#~ msgstr "Kopírovat připojení"
-
-#~ msgid "Paste connection"
-#~ msgstr "Vložit připojení"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Zastavit tunel"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Spustit tunel"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Přepnout celou obrazovku"
-
-#~ msgid "Clear selection"
-#~ msgstr "Zrušit výběr"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Seřadit abecedně"
-
-#~ msgid "Quick connect"
-#~ msgstr "Rychlé připojení"
-
-#~ msgid "Command palette"
-#~ msgstr "Paleta příkazů"
-
-#~ msgid "Local shell"
-#~ msgstr "Místní shell"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Spustit fragment"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Upravit fragment"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Přepnout vysílání pro rozdělené zobrazení"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Přepnout skupinové vysílání"
-
-#~ msgid "Close Connection"
-#~ msgstr "Zavřít připojení"
-
-#~ msgid "Close session"
-#~ msgstr "Zavřít relaci"
-
-#~ msgid "Close panel"
-#~ msgstr "Zavřít panel"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Zavřít panel rozděleného zobrazení"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Tento cluster bude trvale odstraněn."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Zobrazit ikonu v oznamovací oblasti"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "Znovu otevřít {} připojení, která byla otevřená při posledním zavření "
-#~ "RustConn."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} obnovených připojení již neexistuje"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Vytvoří jednu kopii pro každé číslo. Úvodní nula v prvním čísle zachová "
-#~ "doplňování čísel nulami."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Odebrat z rozděleného zobrazení"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Odebrat rozdělení (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Tento rozsah zahrnuje {} adres; prohledání je omezeno na {}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Zastaveno po {} adresách — nalezeno hostitelů: {}."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Mezi {} adresami neodpověděl žádný hostitel. Hostitel, jehož firewall "
-#~ "zahazuje všechny prohledávané porty, zůstává neviditelný."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "Prohledáno adres: {} — nalezeno hostitelů: {}."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "„{}“ bude odstraněno spolu s uloženým heslem. Tuto akci nelze vrátit zpět."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Skupina „{}“ bude odstraněna spolu s uloženým heslem. Její připojení "
-#~ "zůstanou v koši. Tuto akci nelze vrátit zpět."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Cluster byl úspěšně uložen."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Přidat backend"
@@ -17945,41 +17589,144 @@ msgstr ""
 "Připojení v této skupině, která nevolí backend, používají tento. Jeho změna "
 "přesune jejich uložená hesla."
 
-msgid "Hide password"
-msgstr "Skrýt heslo"
-
-msgid "Show password"
-msgstr "Zobrazit heslo"
-
-msgid "Password — saved in {}"
-msgstr "Heslo — uloženo v {}"
-
-msgid "Password — none saved in {}"
-msgstr "Heslo — v {} není uloženo"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Položka trezoru: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Heslo — uloženo v {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Heslo — v {} není uloženo"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Skrýt heslo"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Zobrazit heslo"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Nastavení serveru"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "„Command finished“ vyžaduje tyto řádky v ~/.bashrc nebo ~/.zshrc na každém serveru"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"„Command finished“ vyžaduje tyto řádky v ~/.bashrc nebo ~/.zshrc na každém "
+"serveru"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Zkopírovat řádky pro ~/.bashrc nebo ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "„Command finished“ vyžaduje na serveru několik řádků"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Zkopírovat řádky"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "Klient SFTP"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
-msgstr "Nainstalujte FileZilla, aby se SFTP otevíralo v aplikaci pro přenos souborů"
+msgstr ""
+"Nainstalujte FileZilla, aby se SFTP otevíralo v aplikaci pro přenos souborů"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Písmo terminálu"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Vytvořeno dynamickou složkou: obnovení zachová zde nastavené přihlašovací "
+"údaje a nahradí všechny ostatní změny"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Hostitel Proxmox VE"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"Složka vypisuje virtuální stroje a kontejnery clusteru. Kontejnery se "
+"otevírají přes pct enter; virtuální stroje přes SSH skrze hostitele, nebo na "
+"sériové konzoli."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Název složky"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "Port SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "Uživatel SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct a qm vyžadují root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Ponechte obě pole prázdná pro použití SSH agenta a výchozích klíčů. Klíč "
+"hostitele musí být již známý: nejprve se k hostiteli jednou připojte."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "Klíč SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Vytvořit složku"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Vytvořit složku a zobrazit hosty"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Generovat připojení ze skriptu nebo hostitele Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Zdroj"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Hostitel Proxmox"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "Uzel clusteru; klíč nebo heslo složky se přihlásí přes SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Zadejte hostitele Proxmox"

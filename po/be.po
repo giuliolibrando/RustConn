@@ -15188,10 +15188,6 @@ msgstr "Апошняя сінхранізацыя"
 msgid "Dynamic Folder"
 msgstr "Дынамічная тэчка"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Генераваць злучэнні са скрыпта"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Каманда абалонкі, выконваецца праз sh -c"
@@ -17375,360 +17371,6 @@ msgstr "Менеджар злучэнняў"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Алгарытм для даных выяў"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Злучэнне не ўдалося. Хост недасяжны."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Скінуць масштаб (100%)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr ""
-#~ "Адправіць тэкст як націсканні клавіш (абыходзіць абмежаванні ўстаўкі)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Выканаць скрыпт PowerShell на аддаленым хосце"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Выканаць скрыпт на аддаленым хосце"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Адправіць Ctrl+Alt+Del у аддалены сеанс"
-
-#~ msgid "Save current search…"
-#~ msgstr "Захаваць бягучы пошук…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Пачаць абмен"
-
-#~ msgid "Copy link"
-#~ msgstr "Капіяваць спасылку"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Спыніць абмен"
-
-#~ msgid "Share anyway"
-#~ msgstr "Усё роўна падзяліцца"
-
-#~ msgid "Start server"
-#~ msgstr "Запусціць сервер"
-
-#~ msgid "Copy address"
-#~ msgstr "Капіяваць адрас"
-
-#~ msgid "Stop server"
-#~ msgstr "Спыніць сервер"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Калі ласка, абярыце адзін або некалькі элементаў для перамяшчэння."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Сістэмнае сховішча ключоў недаступнае — усталюйце libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Усталюйце пакет {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Неабавязкова: усталюйце пакет virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Неабавязкова: усталюйце пакет waypipe для перанакіравання Wayland"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "Патрэбны для WinRM: усталюйце evil-winrm у асноўнай сістэме"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Недаступна ў Snap"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Патрэбны для WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr "Не ўдалося захаваць імпартаваныя ўліковыя даныя ў бэкендзе сакрэтаў"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Не ўдалося захаваць зменную ў сховішча: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Пачаць сеанс з заблакаваным уводам з клавіятуры і мышы. Датычыць толькі "
-#~ "ўбудаванага RDP-кліента; вонкавы кліент (xfreerdp) не закранаецца. "
-#~ "Пераключальнік «Толькі прагляд» на панэлі інструментаў можа вярнуць увод "
-#~ "падчас сеанса, а пакуль рэжым уключаны, на ўкладцы бачны значок вока "
-#~ "«Толькі прагляд»."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Файлы адноўлены, але не ўдалося перазагрузіць налады. Перазапусціце "
-#~ "праграму."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Не выбрана ніводнага злучэння SSH або WinRM"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr ""
-#~ "Аўтэнтыфікацыя не ўдалася: пароль трэба змяніць перад першым уваходам."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Памылка аўтэнтыфікацыі: уліковы запіс адключаны."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Памылка аўтэнтыфікацыі: уліковы запіс заблакіраваны."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Памылка аўтэнтыфікацыі: тэрмін дзеяння пароля скончыўся."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Метка называе толькі гэту ўкладку. Пакіньце яе пустой, каб вярнуць "
-#~ "стандартную назву."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Патрабуецца для інтэграцыі з Bitwarden і 1Password"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Перавызначыць глабальныя налады маніторынгу для гэтага злучэння"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Збор метрык аддаленага хоста"
-
-#~ msgid "Show icon"
-#~ msgstr "Паказваць значок"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Пошук у тэрмінале"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Ідзе запіс — адкрыйце меню тэрмінала, каб спыніць"
-
-#~ msgid "Settings…"
-#~ msgstr "Налады…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Спалучэнні клавіш…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Журнал адладкі…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "Перавызначае аўтавызначаны SSH_AUTH_SOCK для ўсіх злучэнняў"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Падзяліць гарызантальна"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Падзяліць вертыкальна"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Перамясціць укладку ў галоўнае акно"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Пераключыць трансляцыю на ўсе ўкладкі гэтага акна"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Пошук (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Падзел вертыкальна / гарызантальна"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Агляд укладак (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Закрыць {} укладак у групе '{}'?"
-
-#~ msgid "Monitor"
-#~ msgstr "Маніторынг"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Паспяхова выдалена {} элемент(аў)."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Налады (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Падзяліць уніз (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Падзяліць управа (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Лакальны shell (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Шаблоны…"
-
-#~ msgid "Variables…"
-#~ msgstr "Зменныя…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Скрыпты…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Генератар пароляў…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Сканаванне сеткі…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH-тунелі…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Актыўныя сесіі…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Гісторыя злучэнняў…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Статыстыка…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Запісы…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Журналы сеансаў…"
-
-#~ msgid "Components…"
-#~ msgstr "Кампаненты…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Выканаць фрагмент…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Рэдагаваць кластар"
-
-#~ msgid "Test connection"
-#~ msgstr "Тэставаць злучэнне"
-
-#~ msgid "Rename recording"
-#~ msgstr "Перайменаваць запіс"
-
-#~ msgid "Export recording"
-#~ msgstr "Экспартаваць запіс"
-
-#~ msgid "Copy connection"
-#~ msgstr "Капіраваць падключэнне"
-
-#~ msgid "Paste connection"
-#~ msgstr "Уставіць падключэнне"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Спыніць тунель"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Запусціць тунель"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Пераключыць поўнаэкранны рэжым"
-
-#~ msgid "Clear selection"
-#~ msgstr "Ачысціць выбар"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Сартаваць па алфавіце"
-
-#~ msgid "Quick connect"
-#~ msgstr "Хуткае злучэнне"
-
-#~ msgid "Command palette"
-#~ msgstr "Палітра каманд"
-
-#~ msgid "Local shell"
-#~ msgstr "Лакальная абалонка"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Выканаць фрагмент"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Рэдагаваць фрагмент"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Пераключыць трансляцыю падзелу"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Пераключыць групавую трансляцыю"
-
-#~ msgid "Close Connection"
-#~ msgstr "Закрыць злучэнне"
-
-#~ msgid "Close session"
-#~ msgstr "Закрыць сеанс"
-
-#~ msgid "Close panel"
-#~ msgstr "Закрыць панэль"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Закрыць панэль падзеленага выгляду"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Гэты кластар будзе выдалены назаўсёды."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Паказваць значок у сістэмным лотку"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "Паўторна адкрыць {} злучэнняў, што былі адкрыты пры апошнім закрыцці "
-#~ "RustConn."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} адноўленых злучэнняў больш не існуе"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Стварае адну копію на кожны лік. Вядучы нуль у першым ліку захоўвае "
-#~ "аднолькавую шырыню лікаў."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Выдаліць з падзеленага выгляду"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Выдаліць падзел (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Гэты дыяпазон ахоплівае {} адрасоў; сканаванне абмежавана да {}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Спынена пасля {} адрасоў — знойдзена хостаў: {}."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Ніводзін хост не адказаў сярод {} адрасоў. Хост, сеткавы экран якога "
-#~ "адкідвае ўсе сканаваныя парты, застаецца нябачным."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "Прасканавана адрасоў: {} — знойдзена хостаў: {}."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "«{}» будзе выдалена разам з захаваным паролем. Гэта дзеянне нельга "
-#~ "адмяніць."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Група «{}» будзе выдалена разам з захаваным паролем. Яе злучэнні "
-#~ "застануцца ў сметніцы. Гэта дзеянне нельга адмяніць."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Кластар паспяхова захаваны."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Дадаць бэкенд"
@@ -17984,41 +17626,144 @@ msgstr ""
 "Злучэнні гэтай групы, якія не выбіраюць бэкенд, выкарыстоўваюць гэты. Яго "
 "змена пераносіць іх захаваныя паролі."
 
-msgid "Hide password"
-msgstr "Схаваць пароль"
-
-msgid "Show password"
-msgstr "Паказаць пароль"
-
-msgid "Password — saved in {}"
-msgstr "Пароль — захаваны ў {}"
-
-msgid "Password — none saved in {}"
-msgstr "Пароль — у {} не захаваны"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Запіс у сховішчы: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Пароль — захаваны ў {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Пароль — у {} не захаваны"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Схаваць пароль"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Паказаць пароль"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Наладка сервера"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "Для «Command finished» патрэбныя гэтыя радкі ў ~/.bashrc або ~/.zshrc на кожным серверы"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"Для «Command finished» патрэбныя гэтыя радкі ў ~/.bashrc або ~/.zshrc на "
+"кожным серверы"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Скапіяваць радкі для ~/.bashrc або ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "Для «Command finished» патрэбныя некалькі радкоў на серверы"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Скапіяваць радкі"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "Кліент SFTP"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Усталюйце FileZilla, каб адкрываць SFTP у праграме для перадачы файлаў"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Шрыфт тэрмінала"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Створана дынамічнай тэчкай: абнаўленне захоўвае ўліковыя даныя, зададзеныя "
+"тут, і замяняе любыя іншыя змены"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Хост Proxmox VE"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"Тэчка пералічвае віртуальныя машыны і кантэйнеры кластара. Кантэйнеры "
+"адкрываюцца праз pct enter; віртуальныя машыны — па SSH праз хост або ў "
+"паслядоўнай кансолі."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Назва папкі"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "Порт SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "Карыстальнік SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct і qm патрабуюць root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Пакіньце абодва палі пустымі, каб выкарыстоўваць агент SSH і прадвызначаныя "
+"ключы. Ключ хоста ўжо павінен быць вядомы: спачатку адзін раз падключыцеся "
+"да хоста."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "Ключ SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Стварыць папку"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Стварыць папку і паказаць гасцявыя сістэмы"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Ствараць злучэнні са скрыпту або хоста Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Крыніца"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Хост Proxmox"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "Вузел кластара; ключ або пароль папкі ўваходзіць праз SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Увядзіце хост Proxmox"

@@ -15219,10 +15219,6 @@ msgstr "Ostatnia synchronizacja"
 msgid "Dynamic Folder"
 msgstr "Folder dynamiczny"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Generuj połączenia ze skryptu"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Polecenie powłoki wykonywane przez sh -c"
@@ -17420,364 +17416,6 @@ msgstr "Menedżer połączeń"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;połączenie;terminal;zdalny;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Algorytm dla danych obrazu"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Połączenie nieudane. Host nieosiągalny."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Resetuj powiększenie (100%)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr ""
-#~ "Wyślij tekst jako naciśnięcia klawiszy (omija ograniczenia wklejania)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Uruchom skrypt PowerShell na zdalnym hoście"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Uruchom skrypt na zdalnym hoście"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Wyślij Ctrl+Alt+Del do sesji zdalnej"
-
-#~ msgid "Save current search…"
-#~ msgstr "Zapisz bieżące wyszukiwanie…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Rozpocznij udostępnianie"
-
-#~ msgid "Copy link"
-#~ msgstr "Kopiuj łącze"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Zatrzymaj udostępnianie"
-
-#~ msgid "Share anyway"
-#~ msgstr "Udostępnij mimo to"
-
-#~ msgid "Start server"
-#~ msgstr "Uruchom serwer"
-
-#~ msgid "Copy address"
-#~ msgstr "Kopiuj adres"
-
-#~ msgid "Stop server"
-#~ msgstr "Zatrzymaj serwer"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Zaznacz jeden lub więcej elementów do przeniesienia."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Systemowy pęk kluczy niedostępny — zainstaluj libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Zainstaluj pakiet {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Opcjonalnie: zainstaluj pakiet virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Opcjonalnie: zainstaluj pakiet waypipe do przekierowania Wayland"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "Wymagane dla WinRM: zainstaluj evil-winrm w systemie hosta"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Niedostępne w pakiecie Snap"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Wymagane dla WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "Nie udało się zapisać zaimportowanych danych uwierzytelniających w "
-#~ "backendzie sekretów"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Nie udało się zapisać zmiennej w sejfie: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Rozpoczyna sesję z zablokowanym wejściem z klawiatury i myszy. Dotyczy "
-#~ "tylko wbudowanego klienta RDP; zewnętrzny klient (xfreerdp) nie jest "
-#~ "objęty. Przełącznik „Tylko podgląd” na pasku narzędzi może to wyłączyć w "
-#~ "trakcie sesji, a karta pokazuje oko „Tylko podgląd”, dopóki tryb jest "
-#~ "włączony."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Pliki przywrócone, ale nie udało się ponownie załadować ustawień. Uruchom "
-#~ "ponownie."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Nie wybrano połączeń SSH ani WinRM"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr ""
-#~ "Uwierzytelnianie nie powiodło się: hasło musi zostać zmienione przed "
-#~ "pierwszym logowaniem."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Uwierzytelnianie nie powiodło się: konto jest wyłączone."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Uwierzytelnianie nie powiodło się: konto jest zablokowane."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Uwierzytelnianie nie powiodło się: hasło wygasło."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Etykieta nazywa tylko tę kartę. Pozostaw ją pustą, aby przywrócić nazwę "
-#~ "domyślną."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Wymagane do integracji z Bitwarden i 1Password"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Nadpisz globalne ustawienia monitorowania dla tego połączenia"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Zbieranie metryk zdalnego hosta"
-
-#~ msgid "Show icon"
-#~ msgstr "Pokaż ikonę"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Szukaj w terminalu"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Nagrywanie — otwórz menu terminala, aby zatrzymać"
-
-#~ msgid "Settings…"
-#~ msgstr "Ustawienia…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Skróty klawiszowe…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Dziennik debugowania…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr ""
-#~ "Nadpisuje automatycznie wykryty SSH_AUTH_SOCK dla wszystkich połączeń"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Podziel poziomo"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Podziel pionowo"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Przenieś kartę do okna głównego"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Przełącz rozgłaszanie do wszystkich kart w tym oknie"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Szukaj (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Podziel pionowo/poziomo"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Przegląd kart (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Zamknąć {} kart w grupie „{}”?"
-
-#~ msgid "Monitor"
-#~ msgstr "Monitorowanie"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Pomyślnie usunięto {} element(ów)."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Ustawienia (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Podziel w dół (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Podziel w prawo (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Lokalna powłoka (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Szablony…"
-
-#~ msgid "Variables…"
-#~ msgstr "Zmienne…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Skrypty…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Generator haseł…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Skanowanie sieci…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "Tunele SSH…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Aktywne sesje…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Historia połączeń…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Statystyki…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Nagrania…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Dzienniki sesji…"
-
-#~ msgid "Components…"
-#~ msgstr "Komponenty…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Uruchom fragment…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Edytuj klaster"
-
-#~ msgid "Test connection"
-#~ msgstr "Testuj połączenie"
-
-#~ msgid "Rename recording"
-#~ msgstr "Zmień nazwę nagrania"
-
-#~ msgid "Export recording"
-#~ msgstr "Eksportuj nagranie"
-
-#~ msgid "Copy connection"
-#~ msgstr "Kopiuj połączenie"
-
-#~ msgid "Paste connection"
-#~ msgstr "Wklej połączenie"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Zatrzymaj tunel"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Uruchom tunel"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Przełącz pełny ekran"
-
-#~ msgid "Clear selection"
-#~ msgstr "Wyczyść zaznaczenie"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Sortuj alfabetycznie"
-
-#~ msgid "Quick connect"
-#~ msgstr "Szybkie połączenie"
-
-#~ msgid "Command palette"
-#~ msgstr "Paleta poleceń"
-
-#~ msgid "Local shell"
-#~ msgstr "Lokalna powłoka"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Wykonaj fragment"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Edytuj fragment"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Przełącz rozgłaszanie podziału"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Przełącz rozgłaszanie grupowe"
-
-#~ msgid "Close Connection"
-#~ msgstr "Zamknij połączenie"
-
-#~ msgid "Close session"
-#~ msgstr "Zamknij sesję"
-
-#~ msgid "Close panel"
-#~ msgstr "Zamknij panel"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Zamknij panel widoku podzielonego"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Ten klaster zostanie trwale usunięty."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Wyświetlaj ikonę w zasobniku systemowym"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "Otwórz ponownie {} połączeń, które były otwarte przy ostatnim zamknięciu "
-#~ "RustConn."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} przywróconych połączeń już nie istnieje"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Tworzy jedną kopię na liczbę. Początkowe zero w pierwszej liczbie "
-#~ "zachowuje dopełnianie zerami."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Usuń z widoku podzielonego"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Usuń podział (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Ten zakres obejmuje {} adresów; skanowanie jest ograniczone do {}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Zatrzymano po {} adresach — znalezione hosty: {}."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Żaden host nie odpowiedział wśród {} adresów. Host, którego zapora "
-#~ "odrzuca wszystkie skanowane porty, pozostaje niewidoczny."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "Przeskanowane adresy: {} — znalezione hosty: {}."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "„{}” zostanie usunięte razem z zapisanym hasłem. Tej operacji nie można "
-#~ "cofnąć."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Grupa „{}” zostanie usunięta razem z zapisanym hasłem. Jej połączenia "
-#~ "pozostaną w koszu. Tej operacji nie można cofnąć."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Klaster został zapisany."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Dodaj backend"
@@ -18032,41 +17670,144 @@ msgstr ""
 "Połączenia w tej grupie, które nie wybierają backendu, używają tego. Zmiana "
 "przenosi ich zapisane hasła."
 
-msgid "Hide password"
-msgstr "Ukryj hasło"
-
-msgid "Show password"
-msgstr "Pokaż hasło"
-
-msgid "Password — saved in {}"
-msgstr "Hasło — zapisane w {}"
-
-msgid "Password — none saved in {}"
-msgstr "Hasło — brak zapisanego w {}"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Wpis w sejfie: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Hasło — zapisane w {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Hasło — brak zapisanego w {}"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Ukryj hasło"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Pokaż hasło"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Konfiguracja serwera"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "„Command finished” wymaga tych wierszy w ~/.bashrc lub ~/.zshrc na każdym serwerze"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"„Command finished” wymaga tych wierszy w ~/.bashrc lub ~/.zshrc na każdym "
+"serwerze"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Kopiuj wiersze do ~/.bashrc lub ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "„Command finished” wymaga kilku wierszy na serwerze"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Kopiuj wiersze"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "Klient SFTP"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
-msgstr "Zainstaluj FileZilla, aby otwierać SFTP w programie do przesyłania plików"
+msgstr ""
+"Zainstaluj FileZilla, aby otwierać SFTP w programie do przesyłania plików"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Czcionka terminala"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Utworzone przez folder dynamiczny: odświeżenie zachowuje ustawione tu dane "
+"logowania i zastępuje wszelkie inne zmiany"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Host Proxmox VE"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"Folder wyświetla maszyny wirtualne i kontenery klastra. Kontenery otwierają "
+"się przez pct enter; maszyny wirtualne przez SSH przez hosta lub na konsoli "
+"szeregowej."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Nazwa folderu"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "Port SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "Użytkownik SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct i qm wymagają roota"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Pozostaw oba puste, aby użyć agenta SSH i domyślnych kluczy. Klucz hosta "
+"musi być już znany: najpierw połącz się raz z hostem."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "Klucz SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Utwórz folder"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Utwórz folder i wyświetl gości"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Generuj połączenia ze skryptu lub hosta Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Źródło"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Host Proxmox"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "Węzeł klastra; klucz lub hasło folderu loguje przez SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Wprowadź host Proxmox"

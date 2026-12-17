@@ -15165,10 +15165,6 @@ msgstr "Son sinxronizasiya"
 msgid "Dynamic Folder"
 msgstr "Dinamik qovluq"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Skriptdən bağlantılar yarat"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "sh -c vasitəsilə icra olunan shell əmri"
@@ -17338,360 +17334,6 @@ msgstr "Bağlantı meneceri"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Şəkil datası üçün alqoritm"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Qoşulma alınmadı. Host əlçatan deyil."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Miqyası sıfırla (100%)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr ""
-#~ "Mətni düymə basmaları kimi göndər (yapışdırma məhdudiyyətlərini keçir)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Uzaqda PowerShell skripti işə sal"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Uzaqda skript işə sal"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Uzaq sessiyaya Ctrl+Alt+Del göndər"
-
-#~ msgid "Save current search…"
-#~ msgstr "Cari axtarışı saxla…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Paylaşmağa başla"
-
-#~ msgid "Copy link"
-#~ msgstr "Linki kopyala"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Paylaşmanı dayandır"
-
-#~ msgid "Share anyway"
-#~ msgstr "Yenə də paylaş"
-
-#~ msgid "Start server"
-#~ msgstr "Serveri işə sal"
-
-#~ msgid "Copy address"
-#~ msgstr "Ünvanı kopyala"
-
-#~ msgid "Stop server"
-#~ msgstr "Serveri dayandır"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Köçürmək üçün bir və ya daha çox element seçin."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr "Sistem keyring-i mövcud deyil — libsecret (secret-tool) quraşdırın"
-
-#~ msgid "Install the {} package"
-#~ msgstr "{} paketini quraşdırın"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "İstəyə bağlı: virt-viewer paketini quraşdırın"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr ""
-#~ "İstəyə bağlı: Wayland yönləndirməsi üçün waypipe paketini quraşdırın"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "WinRM üçün tələb olunur: evil-winrm-i host sistemində quraşdırın"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Snap paketində mövcud deyil"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "WinRM üçün tələb olunur: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "İdxal edilmiş kimlik məlumatları sirr backend-ində saxlanıla bilmədi"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Dəyişən anbara saxlana bilmədi: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Sessiyanı klaviatura və siçan daxiletməsi bloklanmış halda başladın. "
-#~ "Yalnız quraşdırılmış RDP müştərisinə aid olur; xarici müştəriyə "
-#~ "(xfreerdp) təsir etmir. Alətlər panelindəki «Yalnız baxış» düyməsi onu "
-#~ "sessiya zamanı geri qaytara bilər, aktiv olduqda isə nişanda «Yalnız "
-#~ "baxış» gözü görünür."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Fayllar bərpa edildi, lakin tənzimləmələr yenidən yüklənə bilmədi. Zəhmət "
-#~ "olmasa yenidən başladın."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Heç bir SSH və ya WinRM bağlantısı seçilməyib"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr ""
-#~ "Autentifikasiya alınmadı: ilk girişdən əvvəl parol dəyişdirilməlidir."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Autentifikasiya alınmadı: hesab deaktivdir."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Autentifikasiya alınmadı: hesab bloklanıb."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Autentifikasiya alınmadı: parolun müddəti bitib."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Bu etiket yalnız bu tabı adlandırır. Standart ada qayıtmaq üçün boş "
-#~ "buraxın."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Bitwarden və 1Password inteqrasiyası üçün tələb olunur"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Bu bağlantı üçün qlobal monitorinq tənzimləmələrini üstələ"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Uzaq host metriklərinin toplanması"
-
-#~ msgid "Show icon"
-#~ msgstr "İkonu göstər"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Terminalda axtar"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Yazılır — dayandırmaq üçün terminal menyusunu açın"
-
-#~ msgid "Settings…"
-#~ msgstr "Tənzimləmələr…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Klaviatura qısayolları…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Sazlama jurnalı…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr ""
-#~ "Bütün bağlantılar üçün avtomatik aşkarlanan SSH_AUTH_SOCK-u əvəz edir"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Üfüqi böl"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Şaquli böl"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Tabı əsas pəncərəyə köçür"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Bu pəncərədəki bütün tablara yayımı dəyiş"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Axtar (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Şaquli / üfüqi böl"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Tab icmalı (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Qrupdakı {} tab bağlansın: '{}'?"
-
-#~ msgid "Monitor"
-#~ msgstr "Monitor"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "{} element uğurla silindi."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Tənzimləmələr (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Aşağı böl (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Sağa böl (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Lokal shell (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Şablonlar…"
-
-#~ msgid "Variables…"
-#~ msgstr "Dəyişənlər…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Skriptlər…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Parol generatoru…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Şəbəkə skanı…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH tunelləri…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Aktiv sessiyalar…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Bağlantı tarixçəsi…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Statistika…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Yazılar…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Sessiya jurnalları…"
-
-#~ msgid "Components…"
-#~ msgstr "Komponentlər…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Fraqment işə sal…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Klasterni redaktə et"
-
-#~ msgid "Test connection"
-#~ msgstr "Bağlantını sına"
-
-#~ msgid "Rename recording"
-#~ msgstr "Yazının adını dəyiş"
-
-#~ msgid "Export recording"
-#~ msgstr "Yazını ixrac et"
-
-#~ msgid "Copy connection"
-#~ msgstr "Bağlantını köçür"
-
-#~ msgid "Paste connection"
-#~ msgstr "Bağlantını yapışdır"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Tuneli dayandır"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Tuneli başlat"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Tam ekranı aç/bağla"
-
-#~ msgid "Clear selection"
-#~ msgstr "Seçimi təmizlə"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Əlifba sırası ilə çeşidlə"
-
-#~ msgid "Quick connect"
-#~ msgstr "Sürətli qoşulma"
-
-#~ msgid "Command palette"
-#~ msgstr "Əmr palitrası"
-
-#~ msgid "Local shell"
-#~ msgstr "Lokal shell"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Fraqmenti icra et"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Fraqmenti redaktə et"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Bölünmüş yayımı dəyiş"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Qrup yayımını dəyiş"
-
-#~ msgid "Close Connection"
-#~ msgstr "Bağlantını bağla"
-
-#~ msgid "Close session"
-#~ msgstr "Sessiyanı bağla"
-
-#~ msgid "Close panel"
-#~ msgstr "Paneli bağla"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Bölünmüş görünüş panelini bağla"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Bu klaster həmişəlik silinəcək."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "İkonu sistem trayında göstər"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr "RustConn son dəfə bağlanarkən açıq olan {} bağlantını yenidən açın."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "Bərpa edilmiş {} bağlantı artıq mövcud deyil"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Hər ədəd üçün bir surət yaradır. Birinci ədəddəki başlanğıc sıfır "
-#~ "ədədlərin eyni enli qalmasını təmin edir."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Bölmədən çıxar"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Bölməni sil (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Bu aralıq {} ünvanı əhatə edir; skan {} ünvanla məhdudlaşır."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "{} ünvandan sonra dayandırıldı — {} host tapıldı."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "{} ünvan arasında heç bir host cavab vermədi. Təhlükəsizlik divarı skan "
-#~ "edilən bütün portları atan host görünməz qalır."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "{} ünvan skan edildi — {} host tapıldı."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "“{}” saxlanmış parolu ilə birlikdə silinəcək. Bunu geri qaytarmaq mümkün "
-#~ "deyil."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "“{}” qrupu saxlanmış parolu ilə birlikdə silinəcək. Onun bağlantıları "
-#~ "zibil qutusunda qalır. Bunu geri qaytarmaq mümkün deyil."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Klaster uğurla saxlanıldı."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Backend əlavə et"
@@ -17940,41 +17582,144 @@ msgstr ""
 "Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək "
 "saxlanmış parollarını köçürür."
 
-msgid "Hide password"
-msgstr "Parolu gizlət"
-
-msgid "Show password"
-msgstr "Parolu göstər"
-
-msgid "Password — saved in {}"
-msgstr "Parol — {} daxilində saxlanılıb"
-
-msgid "Password — none saved in {}"
-msgstr "Parol — {} daxilində saxlanılmayıb"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Anbar qeydi: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Parol — {} daxilində saxlanılıb"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Parol — {} daxilində saxlanılmayıb"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Parolu gizlət"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Parolu göstər"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Server quraşdırması"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "“Command finished” hər serverdə ~/.bashrc və ya ~/.zshrc faylında bu sətirləri tələb edir"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"“Command finished” hər serverdə ~/.bashrc və ya ~/.zshrc faylında bu "
+"sətirləri tələb edir"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Sətirləri ~/.bashrc və ya ~/.zshrc üçün kopyala"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "“Command finished” serverdə bir neçə sətir tələb edir"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Sətirləri kopyala"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "SFTP müştərisi"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "SFTP-ni fayl ötürmə tətbiqində açmaq üçün FileZilla quraşdırın"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Terminal şrifti"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Dinamik qovluq tərəfindən yaradılıb: yeniləmə burada təyin edilən "
+"etimadnamələri saxlayır və digər dəyişiklikləri əvəz edir"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Proxmox VE hostu"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"Qovluq klasterin virtual maşınlarını və konteynerlərini siyahılayır. "
+"Konteynerlər pct enter ilə açılır; virtual maşınlar host vasitəsilə SSH ilə "
+"və ya serial konsolda."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Qovluq adı"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "SSH portu"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "SSH istifadəçisi"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct və qm root tələb edir"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"SSH agentindən və standart açarlarınızdan istifadə etmək üçün hər ikisini "
+"boş buraxın. Hostun açarı artıq məlum olmalıdır: əvvəlcə hosta bir dəfə "
+"qoşulun."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "SSH açarı"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Qovluq yarat"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Qovluğu yarat və qonaqları göstər"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Skriptdən və ya Proxmox VE hostundan bağlantılar yarat"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Mənbə"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Proxmox hostu"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "Klasterin düyünü; qovluğun açarı və ya parolu SSH ilə daxil olur"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Proxmox hostunu daxil edin"

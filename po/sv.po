@@ -15181,10 +15181,6 @@ msgstr "Senast synkroniserad"
 msgid "Dynamic Folder"
 msgstr "Dynamisk mapp"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Generera anslutningar från ett skript"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Skalkommando kört via sh -c"
@@ -17358,362 +17354,6 @@ msgstr "Anslutningshanterare"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;anslutning;terminal;fjärr;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Algoritm för bilddata"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Anslutning misslyckades. Värd onåbar."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Återställ zoom (100 %)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr ""
-#~ "Skicka text som tangenttryckningar (kringgår inklistringsbegränsningar)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Kör PowerShell-skript på fjärrdator"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Kör skript på fjärrdator"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Skicka Ctrl+Alt+Del till fjärrsession"
-
-#~ msgid "Save current search…"
-#~ msgstr "Spara aktuell sökning…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Starta delning"
-
-#~ msgid "Copy link"
-#~ msgstr "Kopiera länk"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Sluta dela"
-
-#~ msgid "Share anyway"
-#~ msgstr "Dela ändå"
-
-#~ msgid "Start server"
-#~ msgstr "Starta server"
-
-#~ msgid "Copy address"
-#~ msgstr "Kopiera adress"
-
-#~ msgid "Stop server"
-#~ msgstr "Stoppa server"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Välj ett eller flera objekt att flytta."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Systemnyckelringen är inte tillgänglig — installera libsecret (secret-"
-#~ "tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Installera paketet {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Valfritt: installera paketet virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Valfritt: installera paketet waypipe för Wayland-vidarebefordran"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "Krävs för WinRM: installera evil-winrm på värdsystemet"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Inte tillgänglig i Snap-paketet"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Krävs för WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "Kunde inte spara importerade inloggningsuppgifter i hemlighetsbackend"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Kunde inte spara variabel i valv: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Startar sessionen med tangentbords- och musinmatning blockerad. Gäller "
-#~ "bara den inbyggda RDP-klienten; en extern klient (xfreerdp) påverkas "
-#~ "inte. Verktygsradens knapp ”Endast visning” kan slå av det under "
-#~ "sessionen, och fliken visar ögat ”Endast visning” medan det är på."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr "Filer återställda men kunde inte ladda om inställningar. Starta om."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Inga SSH- eller WinRM-anslutningar är valda"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr ""
-#~ "Autentisering misslyckades: lösenordet måste ändras före första "
-#~ "inloggningen."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Autentisering misslyckades: kontot är inaktiverat."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Autentisering misslyckades: kontot är låst."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Autentisering misslyckades: lösenordet har gått ut."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Etiketten namnger bara den här fliken. Lämna den tom för att återställa "
-#~ "standardnamnet."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Krävs för Bitwarden- och 1Password-integration"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Åsidosätt globala övervakningsinställningar för denna anslutning"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Insamling av fjärrvärdsmetrik"
-
-#~ msgid "Show icon"
-#~ msgstr "Visa ikon"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Sök i terminal"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Inspelning — öppna terminalmenyn för att stoppa"
-
-#~ msgid "Settings…"
-#~ msgstr "Inställningar…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Tangentbordsgenvägar…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Felsökningslogg…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr ""
-#~ "Åsidosätter automatiskt detekterad SSH_AUTH_SOCK för alla anslutningar"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Dela horisontellt"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Dela vertikalt"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Flytta fliken till huvudfönstret"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Växla sändning till alla flikar i det här fönstret"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Sök (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Dela vertikalt/horisontellt"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Fliköversikt (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Stäng {} flikar i gruppen '{}'?"
-
-#~ msgid "Monitor"
-#~ msgstr "Övervakning"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Tog bort {} objekt."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Inställningar (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Dela nedåt (Ctrl+Skift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Dela åt höger (Ctrl+Skift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Lokalt shell (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Mallar…"
-
-#~ msgid "Variables…"
-#~ msgstr "Variabler…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Skript…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Lösenordsgenerator…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Nätverksskanning…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH-tunnlar…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Aktiva sessioner…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Anslutningshistorik…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Statistik…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Inspelningar…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Sessionsloggar…"
-
-#~ msgid "Components…"
-#~ msgstr "komponenter…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Kör utdrag…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Redigera kluster"
-
-#~ msgid "Test connection"
-#~ msgstr "Testa anslutning"
-
-#~ msgid "Rename recording"
-#~ msgstr "Byt namn på inspelning"
-
-#~ msgid "Export recording"
-#~ msgstr "Exportera inspelning"
-
-#~ msgid "Copy connection"
-#~ msgstr "Kopiera anslutning"
-
-#~ msgid "Paste connection"
-#~ msgstr "Klistra in anslutning"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Stoppa tunnel"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Starta tunnel"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Växla helskärm"
-
-#~ msgid "Clear selection"
-#~ msgstr "Rensa val"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Sortera alfabetiskt"
-
-#~ msgid "Quick connect"
-#~ msgstr "Snabbanslutning"
-
-#~ msgid "Command palette"
-#~ msgstr "Kommandopalett"
-
-#~ msgid "Local shell"
-#~ msgstr "Lokalt skal"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Kör kodsnutt"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Redigera kodsnutt"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Växla delad sändning"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Växla gruppsändning"
-
-#~ msgid "Close Connection"
-#~ msgstr "Stäng anslutning"
-
-#~ msgid "Close session"
-#~ msgstr "Stäng session"
-
-#~ msgid "Close panel"
-#~ msgstr "Stäng panel"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Stäng delad vypanel"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Detta kluster kommer att tas bort permanent."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Visa ikon i systemfältet"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "Öppna de {} anslutningar som var öppna när RustConn senast stängdes."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} återställda anslutningar finns inte längre"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Skapar en kopia per nummer. En inledande nolla i det första numret "
-#~ "behåller nollutfyllnaden."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Ta bort från delad vy"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Ta bort delning (Ctrl+Skift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr ""
-#~ "Det här intervallet omfattar {} adresser; en skanning är begränsad till "
-#~ "{}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Stoppad efter {} adresser — {} värdar hittade."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Ingen värd svarade bland {} adresser. En värd vars brandvägg kastar alla "
-#~ "skannade portar förblir osynlig."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "{} adresser skannade — {} värdar hittade."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "”{}” tas bort tillsammans med det sparade lösenordet. Det går inte att "
-#~ "ångra."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Gruppen ”{}” tas bort tillsammans med det sparade lösenordet. Dess "
-#~ "anslutningar ligger kvar i papperskorgen. Det går inte att ångra."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Klustret har sparats."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Lägg till backend"
@@ -17963,41 +17603,143 @@ msgstr ""
 "Anslutningar i den här gruppen som inte väljer en backend använder denna. "
 "Att ändra den flyttar deras sparade lösenord."
 
-msgid "Hide password"
-msgstr "Dölj lösenord"
-
-msgid "Show password"
-msgstr "Visa lösenord"
-
-msgid "Password — saved in {}"
-msgstr "Lösenord — sparat i {}"
-
-msgid "Password — none saved in {}"
-msgstr "Lösenord — inget sparat i {}"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Valvpost: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Lösenord — sparat i {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Lösenord — inget sparat i {}"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Dölj lösenord"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Visa lösenord"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Serverinställning"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "”Command finished” kräver de här raderna i ~/.bashrc eller ~/.zshrc på varje server"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"”Command finished” kräver de här raderna i ~/.bashrc eller ~/.zshrc på varje "
+"server"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Kopiera raderna till ~/.bashrc eller ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "”Command finished” kräver några rader på servern"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Kopiera rader"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "SFTP-klient"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Installera FileZilla för att öppna SFTP i ett filöverföringsprogram"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Terminalteckensnitt"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Skapad av en dynamisk mapp: en uppdatering behåller inloggningsuppgifterna "
+"som anges här och ersätter alla andra ändringar"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Proxmox VE-värd"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"En mapp listar klustrets virtuella maskiner och containrar. Containrar "
+"öppnas med pct enter; virtuella maskiner över SSH via värden eller på sin "
+"seriella konsol."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Mappnamn"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "SSH-port"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "SSH-användare"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct och qm kräver root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Lämna båda tomma för att använda SSH-agenten och dina standardnycklar. "
+"Värdnyckeln måste redan vara känd: anslut till värden en gång först."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "SSH-nyckel"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Skapa mapp"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Skapa mappen och lista gästerna"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Generera anslutningar från ett skript eller en Proxmox VE-värd"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Källa"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Proxmox-värd"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "En nod i klustret; mappens nyckel eller lösenord loggar in via SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Ange Proxmox-värden"

@@ -15175,10 +15175,6 @@ msgstr "Sidst synkroniseret"
 msgid "Dynamic Folder"
 msgstr "Dynamisk mappe"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Generer forbindelser fra et script"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Shell-kommando udført via sh -c"
@@ -17347,357 +17343,6 @@ msgstr "Forbindelsesstyring"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Algoritme for billeddata"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Forbindelse mislykkedes. Vært utilgængelig."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Nulstil zoom (100 %)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr "Send tekst som tastetryk (omgår indsætningsbegrænsninger)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Kør PowerShell-script på fjernvært"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Kør script på fjernvært"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Send Ctrl+Alt+Del til fjernsession"
-
-#~ msgid "Save current search…"
-#~ msgstr "Gem den aktuelle søgning…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Start deling"
-
-#~ msgid "Copy link"
-#~ msgstr "Kopiér link"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Stop deling"
-
-#~ msgid "Share anyway"
-#~ msgstr "Del alligevel"
-
-#~ msgid "Start server"
-#~ msgstr "Start server"
-
-#~ msgid "Copy address"
-#~ msgstr "Kopiér adresse"
-
-#~ msgid "Stop server"
-#~ msgstr "Stop server"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Vælg venligst et eller flere elementer til flytning."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Systemnøgleringen er ikke tilgængelig — installér libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Installer pakken {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Valgfrit: installer pakken virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Valgfrit: installer pakken waypipe til Wayland-videresendelse"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "Kræves til WinRM: installer evil-winrm på værtssystemet"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Ikke tilgængelig i Snap-pakken"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Kræves til WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "Kunne ikke gemme importerede legitimationsoplysninger i "
-#~ "hemmelighedsbackenden"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Kunne ikke gemme variabel i boks: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Start sessionen med tastatur- og museinput blokeret. Gælder kun den "
-#~ "indbyggede RDP-klient; en ekstern klient (xfreerdp) påvirkes ikke. "
-#~ "Værktøjslinjens kontakt »Kun visning« kan slå det fra under sessionen, og "
-#~ "fanen viser øjet »Kun visning«, mens det er slået til."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Filer gendannet, men indstillinger kunne ikke genindlæses. Genstart "
-#~ "venligst."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Ingen SSH- eller WinRM-forbindelser er valgt"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr "Godkendelse mislykkedes: adgangskoden skal ændres før første login."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Godkendelse mislykkedes: kontoen er deaktiveret."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Godkendelse mislykkedes: kontoen er låst."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Godkendelse mislykkedes: adgangskoden er udløbet."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "Etiketten navner kun denne fane. Lad den være tom for at gendanne "
-#~ "standardnavnet."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Påkrævet for Bitwarden- og 1Password-integration"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Tilsidesæt globale overvågningsindstillinger for denne forbindelse"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Indsamling af fjernværtsmetrikker"
-
-#~ msgid "Show icon"
-#~ msgstr "Vis ikon"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Søg i terminal"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Optager — åbn terminalmenuen for at stoppe"
-
-#~ msgid "Settings…"
-#~ msgstr "Indstillinger…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Tastaturgenveje…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Fejlfindingslog…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "Tilsidesætter automatisk fundet SSH_AUTH_SOCK for alle forbindelser"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Opdel vandret"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Opdel lodret"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Flyt fane til hovedvindue"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Slå udsendelse til alle faneblade i dette vindue til/fra"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Søg (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Opdel lodret/vandret"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Faneoversigt (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Luk {} faner i gruppen '{}'?"
-
-#~ msgid "Monitor"
-#~ msgstr "Overvågning"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Slettet {} element(er) med succes."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Indstillinger (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Opdel nedad (Ctrl+Skift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Opdel til højre (Ctrl+Skift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Lokal shell (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Skabeloner…"
-
-#~ msgid "Variables…"
-#~ msgstr "Variabler…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Scripts…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Adgangskodegenerator…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Netværksscanning…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH-tunneler…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Aktive sessioner…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Forbindelseshistorik…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Statistik…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Optagelser…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Sessionslogge…"
-
-#~ msgid "Components…"
-#~ msgstr "komponenter…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Kør uddrag…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Redigér klynge"
-
-#~ msgid "Test connection"
-#~ msgstr "Test forbindelse"
-
-#~ msgid "Rename recording"
-#~ msgstr "Omdøb optagelse"
-
-#~ msgid "Export recording"
-#~ msgstr "Eksportér optagelse"
-
-#~ msgid "Copy connection"
-#~ msgstr "Kopiér forbindelse"
-
-#~ msgid "Paste connection"
-#~ msgstr "Indsæt forbindelse"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Stop tunnel"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Start tunnel"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Skift fuldskærm"
-
-#~ msgid "Clear selection"
-#~ msgstr "Ryd valg"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Sortér alfabetisk"
-
-#~ msgid "Quick connect"
-#~ msgstr "Hurtig forbindelse"
-
-#~ msgid "Command palette"
-#~ msgstr "Kommandopalette"
-
-#~ msgid "Local shell"
-#~ msgstr "Lokal shell"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Kør uddrag"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Redigér uddrag"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Skift opdelt udsendelse"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Slå gruppeudsendelse til/fra"
-
-#~ msgid "Close Connection"
-#~ msgstr "Luk forbindelse"
-
-#~ msgid "Close session"
-#~ msgstr "Luk session"
-
-#~ msgid "Close panel"
-#~ msgstr "Luk panel"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Luk opdelt visningspanel"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Denne klynge vil blive permanent fjernet."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Vis ikon i systembakken"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "Genåbn de {} forbindelser, der var åbne, da RustConn sidst blev lukket."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} gendannede forbindelser findes ikke længere"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Opretter én kopi pr. tal. Et foranstillet nul i det første tal bevarer "
-#~ "nulpolstringen."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Fjern fra delt visning"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Fjern opdeling (Ctrl+Skift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Dette interval dækker {} adresser; en scanning er begrænset til {}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Stoppet efter {} adresser — {} værter fundet."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Ingen vært svarede blandt {} adresser. En vært, hvis firewall kasserer "
-#~ "alle scannede porte, forbliver usynlig."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "{} adresser scannet — {} værter fundet."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "“{}” fjernes sammen med den gemte adgangskode. Det kan ikke fortrydes."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Gruppen “{}” fjernes sammen med den gemte adgangskode. Dens forbindelser "
-#~ "bliver i papirkurven. Det kan ikke fortrydes."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Klyngen er gemt."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Tilføj backend"
@@ -17947,41 +17592,144 @@ msgstr ""
 "Forbindelser i denne gruppe, der ikke vælger en backend, bruger denne. "
 "Ændres den, flyttes deres gemte adgangskoder."
 
-msgid "Hide password"
-msgstr "Skjul adgangskode"
-
-msgid "Show password"
-msgstr "Vis adgangskode"
-
-msgid "Password — saved in {}"
-msgstr "Adgangskode — gemt i {}"
-
-msgid "Password — none saved in {}"
-msgstr "Adgangskode — ingen gemt i {}"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Vault-post: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Adgangskode — gemt i {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Adgangskode — ingen gemt i {}"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Skjul adgangskode"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Vis adgangskode"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Serveropsætning"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "“Command finished” kræver disse linjer i ~/.bashrc eller ~/.zshrc på hver server"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"“Command finished” kræver disse linjer i ~/.bashrc eller ~/.zshrc på hver "
+"server"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Kopiér linjerne til ~/.bashrc eller ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "“Command finished” kræver et par linjer på serveren"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Kopiér linjer"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "SFTP-klient"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Installér FileZilla for at åbne SFTP i et filoverførselsprogram"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Terminalskrifttype"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Lavet af en dynamisk mappe: en opdatering beholder de loginoplysninger, der "
+"er angivet her, og erstatter alle andre ændringer"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Proxmox VE-vært"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"En mappe viser klyngens virtuelle maskiner og containere. Containere åbnes "
+"med pct enter; virtuelle maskiner over SSH gennem værten eller på deres "
+"serielle konsol."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Mappenavn"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "SSH-port"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "SSH-bruger"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct og qm kræver root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Lad begge være tomme for at bruge SSH-agenten og dine standardnøgler. "
+"Værtsnøglen skal allerede være kendt: opret først forbindelse til værten én "
+"gang."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "SSH-nøgle"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Opret mappe"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Opret mappen og vis gæsterne"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Generér forbindelser fra et script eller en Proxmox VE-vært"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Kilde"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Proxmox-vært"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "En node i klyngen; mappens nøgle eller adgangskode logger ind via SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Angiv Proxmox-værten"

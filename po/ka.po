@@ -15223,10 +15223,6 @@ msgstr "ბოლო სინქრონიზაცია"
 msgid "Dynamic Folder"
 msgstr "დინამიკური საქაღალდე"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "კავშირების გენერაცია სკრიპტიდან"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "გარსის ბრძანება, რომელიც სრულდება ბრძანებით sh -c"
@@ -17409,360 +17405,6 @@ msgstr "კავშირების მმართველი"
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "ალგორითმი სურათის მონაცემებისთვის"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "კავშირი ჩავარდა. ჰოსტი ხელმიუწვდომელია."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "გადიდების ჩამოყრა (100%)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr ""
-#~ "ტექსტის გაგზავნა ღილაკების დაჭერის სახით (გადალახავს ჩასმის შეზღუდვებს)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "PowerShell-ის სკრიპტის გაშვება დაშორებულ მანქანაზე"
-
-#~ msgid "Run script on remote"
-#~ msgstr "სკრიპტის გაშვება დაშორებულ მანქანაზე"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Ctrl+Alt+Del-ის გაგზავნა დაშორებულ სესიაზე"
-
-#~ msgid "Save current search…"
-#~ msgstr "მიმდინარე ძიების შენახვა…"
-
-#~ msgid "Start sharing"
-#~ msgstr "გაზიარების დაწყება"
-
-#~ msgid "Copy link"
-#~ msgstr "ბმულის კოპირება"
-
-#~ msgid "Stop sharing"
-#~ msgstr "გაზიარების შეჩერება"
-
-#~ msgid "Share anyway"
-#~ msgstr "მაინც გაზიარება"
-
-#~ msgid "Start server"
-#~ msgstr "სერვერის გაშვება"
-
-#~ msgid "Copy address"
-#~ msgstr "მისამართის კოპირება"
-
-#~ msgid "Stop server"
-#~ msgstr "სერვერის შეჩერება"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "აირჩიეთ ერთი, ან მეტი გადასატანი ელემენტი."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "სისტემური ბრელოკი ხელმისაწვდომი არაა — დააყენეთ libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "დააინსტალირეთ პაკეტი {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "არასავალდებულო: დააინსტალირეთ პაკეტი virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr ""
-#~ "არასავალდებულო: დააინსტალირეთ პაკეტი waypipe Wayland-ის "
-#~ "გადამისამართებისთვის"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "საჭიროა WinRM-ისთვის: დააინსტალირეთ evil-winrm მასპინძელ სისტემაზე"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Snap-ში ხელმისაწვდომი არაა"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "საჭიროა WinRM-ისთვის: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr ""
-#~ "იმპორტირებული ავტორიზაციის მონაცემების საიდუმლო უკანაბოლოში შენახვა ვერ "
-#~ "მოხერხდა"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "ცვლადის საცავში შენახვის შეცდომა: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "სესიას იწყებს დაბლოკილი კლავიატურისა და თაგვის შეყვანით. ეხება მხოლოდ "
-#~ "ჩაშენებულ RDP კლიენტს; გარე კლიენტზე (xfreerdp) გავლენას არ ახდენს. "
-#~ "ხელსაწყოთა პანელის გადამრთველი „მხოლოდ ნახვა“ სესიის დროს მის გამორთვას "
-#~ "შეძლებს, ხოლო ჩართულ მდგომარეობაში ჩანართზე ჩანს „მხოლოდ ნახვის“ თვალი."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "ფაილები აღდგენილია, მაგრამ პარამეტრების თავიდან ჩატვირთვა ჩავარდა. "
-#~ "გადატვირთეთ."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "SSH ან WinRM კავშირი არჩეული არ არის"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr "ავთენტიკაცია ჩავარდა: პაროლი პირველ შესვლამდე უნდა შეცვალოთ."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "ავთენტიკაცია ჩავარდა: ანგარიში გათიშულია."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "ავთენტიკაცია ჩავარდა: ანგარიში დაბლოკილია."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "ავთენტიკაცია ჩავარდა: პაროლის ვადა ამოიწურა."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr ""
-#~ "მინიშნება სახელდებს მხოლოდ ამ ჩანართს. დატოვეთ ცარიელი, რომ ნაგულისხმევა "
-#~ "დაბრუნდეს."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "აუცილებელია Bitwarden-ში და 1Password-ში ინტეგრაციისთვის"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "გლობალური მონიტორინგის პარამეტრების გადაფარვა ამ კავშირისთვის"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "დაშორებული ჰოსტის მეტრიკების შეგროვება"
-
-#~ msgid "Show icon"
-#~ msgstr "ხატულას ჩვენება"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "ტერმინალში ძებნა"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "მიმდინარეობს ჩაწერა — შესაჩერებლად გახსენით ტერმინალის მენიუ"
-
-#~ msgid "Settings…"
-#~ msgstr "მორგება…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "კლავიატურის მალსახმობები…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "გამართვის ჟურნალი…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "გადაფარავს ავტომატურად დადგენილ SSH_AUTH_SOCK-ს ყველა კავშირისთვის"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "ჰორიზონტალურად გაყოფა"
-
-#~ msgid "Split Vertical"
-#~ msgstr "ვერტიკალურად გაყოფა"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "ჩანართის მთავარ ფანჯარაში გადატანა"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "მაუწყებლობის გადართვა ამ ფანჯრის ყველა ჩანართზე"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "ძებნა (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "ჰორიზონტალური / ვერტიკალური გაყოფა"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "ჩანართის მიმოხილვა (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "დაიხუროს {} ჩანართი ჯგუფში '{}'?"
-
-#~ msgid "Monitor"
-#~ msgstr "მონიტორინგი"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "წარმატებით წაიშალა {} ელემენტი."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "მორგება (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "ქვემოთ გაყოფა (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "მარჯვნივ გაყოფა (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "ლოკალური გარსი (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "ნიმუშები…"
-
-#~ msgid "Variables…"
-#~ msgstr "ცვლადები…"
-
-#~ msgid "Scripts…"
-#~ msgstr "სკრიპტები…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "პაროლის გენერატორი…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "ქსელის სკანირება…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "SSH გვირაბები…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "აქტიური სესიები…"
-
-#~ msgid "Connection History…"
-#~ msgstr "შეერთებების ისტორია…"
-
-#~ msgid "Statistics…"
-#~ msgstr "სტატისტიკა…"
-
-#~ msgid "Recordings…"
-#~ msgstr "ჩანაწერების…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "სესიის ჟურნალი…"
-
-#~ msgid "Components…"
-#~ msgstr "კომპონენტები…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "ფრაგმენტის გაშვება…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "კლასტერის ჩასწორება"
-
-#~ msgid "Test connection"
-#~ msgstr "კავშირის შემოწმება"
-
-#~ msgid "Rename recording"
-#~ msgstr "ჩანაწერის სახელის გადარქმევა"
-
-#~ msgid "Export recording"
-#~ msgstr "ჩანაწერის გატანაა"
-
-#~ msgid "Copy connection"
-#~ msgstr "კავშირის კოპირება"
-
-#~ msgid "Paste connection"
-#~ msgstr "კავშირის ჩასმა"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "გვირაბის გაჩერება"
-
-#~ msgid "Start tunnel"
-#~ msgstr "გვირაბის გაშვება"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "მთელ ეკრანზე გატანის ჩართ/გამორთ"
-
-#~ msgid "Clear selection"
-#~ msgstr "მონიშნულის გასუფთავება"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "ანბანის მიხედვით დალაგება"
-
-#~ msgid "Quick connect"
-#~ msgstr "სწრაფი დაკავშირება"
-
-#~ msgid "Command palette"
-#~ msgstr "ბრძანებების პალიტრა"
-
-#~ msgid "Local shell"
-#~ msgstr "ლოკალური გარსი"
-
-#~ msgid "Execute snippet"
-#~ msgstr "ფრაგმენტის შესრულება"
-
-#~ msgid "Edit snippet"
-#~ msgstr "ფრაგმენტის ჩასწორება"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "გაყოფის გადაცემის გადართვა"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "ჯგუფური მაუწყებლობის გადართვა"
-
-#~ msgid "Close Connection"
-#~ msgstr "კავშირის დახურვა"
-
-#~ msgid "Close session"
-#~ msgstr "სესიის დახურვა"
-
-#~ msgid "Close panel"
-#~ msgstr "პანელის დახურვა"
-
-#~ msgid "Close split view panel"
-#~ msgstr "გაყოფილი ხედის პანელის დახურვა"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "ეს კლასტერი სამუდამოდ წაიშლება."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "ხატულას ჩართვა სისტემის კუთხეში"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr ""
-#~ "ხელახლა გახსენით {} კავშირები, რომლებიც გახსნილი იყო RustConn-ის ბოლოს "
-#~ "დახურვისას."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} აღდგენილი კავშირი აღარ არსებობს"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "თითო რიცხვზე ქმნის ერთ ასლს. პირველ რიცხვში საწყისი ნული ინარჩუნებს "
-#~ "რიცხვების ნულებით შევსებას."
-
-#~ msgid "Remove from Split"
-#~ msgstr "მოცილება გაყოფილიდან"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "გაყოფის წაშლა (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "ეს დიაპაზონი მოიცავს {} მისამართს; სკანირება შეზღუდულია {}-ით."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "შეჩერდა {} მისამართის შემდეგ — ნაპოვნია {} ჰოსტი."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "{} მისამართს შორის არცერთმა ჰოსტმა არ უპასუხა. ჰოსტი, რომლის ბრანდმაუერიც "
-#~ "ყველა სკანირებულ პორტს უგულებელყოფს, უხილავი რჩება."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "სკანირებულია {} მისამართი — ნაპოვნია {} ჰოსტი."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr "„{}“ წაიშლება შენახულ პაროლთან ერთად. ამის გაუქმება შეუძლებელია."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "ჯგუფი „{}“ წაიშლება შენახულ პაროლთან ერთად. მისი კავშირები ნაგვის ურნაში "
-#~ "დარჩება. ამის გაუქმება შეუძლებელია."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "კლასტერის შენახვა წარმატებულია."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "ბექენდის დამატება"
@@ -18013,41 +17655,144 @@ msgstr ""
 "ამ ჯგუფის კავშირები, რომლებიც ბექენდს არ ირჩევენ, ამას იყენებენ. მისი შეცვლა "
 "მათ შენახულ პაროლებს გადაიტანს."
 
-msgid "Hide password"
-msgstr "პაროლის დამალვა"
-
-msgid "Show password"
-msgstr "პაროლის ჩვენება"
-
-msgid "Password — saved in {}"
-msgstr "პაროლი — შენახულია: {}"
-
-msgid "Password — none saved in {}"
-msgstr "პაროლი — არ არის შენახული: {}"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "საცავის ჩანაწერი: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "პაროლი — შენახულია: {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "პაროლი — არ არის შენახული: {}"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "პაროლის დამალვა"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "პაროლის ჩვენება"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "სერვერის დაყენება"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "„Command finished“-ს სჭირდება ეს სტრიქონები ~/.bashrc-ში ან ~/.zshrc-ში ყველა სერვერზე"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"„Command finished“-ს სჭირდება ეს სტრიქონები ~/.bashrc-ში ან ~/.zshrc-ში "
+"ყველა სერვერზე"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "სტრიქონების კოპირება ~/.bashrc-ისთვის ან ~/.zshrc-ისთვის"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "„Command finished“-ს სერვერზე რამდენიმე სტრიქონი სჭირდება"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "სტრიქონების კოპირება"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "SFTP კლიენტი"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "დააყენეთ FileZilla, რომ SFTP ფაილების გადაცემის აპში გაიხსნას"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "ტერმინალის შრიფტი"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"შექმნილია დინამიკური საქაღალდის მიერ: განახლება ინახავს აქ მითითებულ "
+"ავტორიზაციის მონაცემებს და ჩაანაცვლებს ნებისმიერ სხვა ცვლილებას"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Proxmox VE ჰოსტი"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"საქაღალდე ჩამოთვლის კლასტერის ვირტუალურ მანქანებსა და კონტეინერებს. "
+"კონტეინერები იხსნება pct enter-ით; ვირტუალური მანქანები — SSH-ით ჰოსტის "
+"გავლით ან მათ სერიულ კონსოლზე."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "საქაღალდის სახელი"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "SSH პორტი"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "SSH მომხმარებელი"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct-სა და qm-ს root სჭირდება"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"დატოვეთ ორივე ცარიელი SSH აგენტისა და ნაგულისხმევი გასაღებების "
+"გამოსაყენებლად. ჰოსტის გასაღები უკვე ცნობილი უნდა იყოს: ჯერ ერთხელ "
+"დაუკავშირდით ჰოსტს."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "SSH გასაღები"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "საქაღალდის შექმნა"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "საქაღალდის შექმნა და სტუმრების ჩვენება"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "კავშირების შექმნა სკრიპტიდან ან Proxmox VE ჰოსტიდან"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "წყარო"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Proxmox ჰოსტი"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "კლასტერის კვანძი; საქაღალდის გასაღები ან პაროლი SSH-ით შედის"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "შეიყვანეთ Proxmox ჰოსტი"

@@ -15112,10 +15112,6 @@ msgstr "Đồng bộ lần cuối"
 msgid "Dynamic Folder"
 msgstr "Thư mục động"
 
-#: rustconn/src/window/edit_group.rs:1109
-msgid "Generate connections from a script"
-msgstr "Tạo kết nối từ một tập lệnh"
-
 #: rustconn/src/window/edit_group.rs:1124
 msgid "Shell command executed via sh -c"
 msgstr "Lệnh shell được thực thi qua sh -c"
@@ -17277,350 +17273,6 @@ msgstr ""
 "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;kết "
 "nối;terminal;remote;từ xa;kubernetes;k8s;serial;sftp;"
 
-#~ msgid "Algorithm for image data"
-#~ msgstr "Thuật toán cho dữ liệu hình ảnh"
-
-#~ msgid "Connection failed. Host unreachable."
-#~ msgstr "Kết nối thất bại. Không thể truy cập máy chủ."
-
-#~ msgid "Zoom Reset (100%)"
-#~ msgstr "Đặt lại thu phóng (100%)"
-
-#~ msgid "Send text as keystrokes (bypasses paste restrictions)"
-#~ msgstr "Gửi văn bản dưới dạng thao tác gõ phím (vượt qua hạn chế dán)"
-
-#~ msgid "Run PowerShell script on remote"
-#~ msgstr "Chạy tập lệnh PowerShell trên máy từ xa"
-
-#~ msgid "Run script on remote"
-#~ msgstr "Chạy tập lệnh trên máy từ xa"
-
-#~ msgid "Send Ctrl+Alt+Del to remote session"
-#~ msgstr "Gửi Ctrl+Alt+Del tới phiên từ xa"
-
-#~ msgid "Save current search…"
-#~ msgstr "Lưu tìm kiếm hiện tại…"
-
-#~ msgid "Start sharing"
-#~ msgstr "Bắt đầu chia sẻ"
-
-#~ msgid "Copy link"
-#~ msgstr "Sao chép liên kết"
-
-#~ msgid "Stop sharing"
-#~ msgstr "Dừng chia sẻ"
-
-#~ msgid "Share anyway"
-#~ msgstr "Vẫn chia sẻ"
-
-#~ msgid "Start server"
-#~ msgstr "Khởi động máy chủ"
-
-#~ msgid "Copy address"
-#~ msgstr "Sao chép địa chỉ"
-
-#~ msgid "Stop server"
-#~ msgstr "Dừng máy chủ"
-
-#~ msgid "Please select one or more items to move."
-#~ msgstr "Vui lòng chọn một hoặc nhiều mục để di chuyển."
-
-#~ msgid "System keyring unavailable — install libsecret (secret-tool)"
-#~ msgstr ""
-#~ "Chùm khóa hệ thống không khả dụng — hãy cài đặt libsecret (secret-tool)"
-
-#~ msgid "Install the {} package"
-#~ msgstr "Cài đặt gói {}"
-
-#~ msgid "Optional: Install virt-viewer package"
-#~ msgstr "Tùy chọn: cài đặt gói virt-viewer"
-
-#~ msgid "Optional: Install waypipe package for Wayland forwarding"
-#~ msgstr "Tùy chọn: cài đặt gói waypipe để chuyển tiếp Wayland"
-
-#~ msgid "Required for WinRM: install evil-winrm on the host"
-#~ msgstr "Cần cho WinRM: cài đặt evil-winrm trên hệ thống máy chủ"
-
-#~ msgid "Not available in the Snap"
-#~ msgstr "Không khả dụng trong bản Snap"
-
-#~ msgid "Required for WinRM: gem install --user-install evil-winrm"
-#~ msgstr "Cần cho WinRM: gem install --user-install evil-winrm"
-
-#~ msgid "Could not store imported credentials in the secret backend"
-#~ msgstr "Không thể lưu thông tin đăng nhập đã nhập vào trình lưu trữ bí mật"
-
-#~ msgid "Failed to save variable to vault: {}"
-#~ msgstr "Lưu biến vào kho bí mật thất bại: {}"
-
-#~ msgid ""
-#~ "Start the session with keyboard and mouse input gated. Applies to the "
-#~ "embedded RDP client only; an external client (xfreerdp) is not affected. "
-#~ "The toolbar's View Only toggle can switch it back mid-session, and the "
-#~ "tab carries the View Only eye while it is on."
-#~ msgstr ""
-#~ "Bắt đầu phiên với đầu vào bàn phím và chuột bị chặn. Chỉ áp dụng cho máy "
-#~ "khách RDP nhúng; máy khách bên ngoài (xfreerdp) không bị ảnh hưởng. Nút "
-#~ "chuyển «Chỉ xem» trên thanh công cụ có thể tắt chế độ này giữa phiên, và "
-#~ "tab hiển thị biểu tượng mắt «Chỉ xem» khi chế độ đang bật."
-
-#~ msgid "Restored files but failed to reload settings. Please restart."
-#~ msgstr ""
-#~ "Đã khôi phục tệp nhưng không thể tải lại cài đặt. Vui lòng khởi động lại."
-
-#~ msgid "No SSH or WinRM connections are selected"
-#~ msgstr "Chưa chọn kết nối SSH hoặc WinRM nào"
-
-#~ msgid "Authentication failed: password must be changed before first login."
-#~ msgstr "Xác thực thất bại: phải đổi mật khẩu trước lần đăng nhập đầu tiên."
-
-#~ msgid "Authentication failed: account is disabled."
-#~ msgstr "Xác thực thất bại: tài khoản đã bị vô hiệu hóa."
-
-#~ msgid "Authentication failed: account is locked out."
-#~ msgstr "Xác thực thất bại: tài khoản đang bị khóa."
-
-#~ msgid "Authentication failed: password has expired."
-#~ msgstr "Xác thực thất bại: mật khẩu đã hết hạn."
-
-#~ msgid ""
-#~ "The label names this tab only. Leave it empty to go back to the default "
-#~ "name."
-#~ msgstr "Nhãn này chỉ đặt tên cho thẻ này. Để trống để quay về tên mặc định."
-
-#~ msgid "Required for Bitwarden and 1Password integration"
-#~ msgstr "Cần cho việc tích hợp Bitwarden và 1Password"
-
-#~ msgid "Override global monitoring settings for this connection"
-#~ msgstr "Ghi đè cài đặt giám sát chung cho kết nối này"
-
-#~ msgid "Remote host metrics collection"
-#~ msgstr "Thu thập số liệu của máy chủ từ xa"
-
-#~ msgid "Show icon"
-#~ msgstr "Hiện biểu tượng"
-
-#~ msgid "Search in Terminal"
-#~ msgstr "Tìm trong terminal"
-
-#~ msgid "Recording — open the terminal menu to stop"
-#~ msgstr "Đang ghi — mở menu terminal để dừng"
-
-#~ msgid "Settings…"
-#~ msgstr "Cài đặt…"
-
-#~ msgid "Keyboard Shortcuts…"
-#~ msgstr "Phím tắt…"
-
-#~ msgid "Debug Logging…"
-#~ msgstr "Nhật ký gỡ lỗi…"
-
-#~ msgid "Overrides auto-detected SSH_AUTH_SOCK for all connections"
-#~ msgstr "Ghi đè SSH_AUTH_SOCK được tự động phát hiện cho mọi kết nối"
-
-#~ msgid "Split Horizontal"
-#~ msgstr "Chia ngang"
-
-#~ msgid "Split Vertical"
-#~ msgstr "Chia dọc"
-
-#~ msgid "Move Tab to Main Window"
-#~ msgstr "Chuyển thẻ về cửa sổ chính"
-
-#~ msgid "Toggle broadcast to all tabs in this window"
-#~ msgstr "Bật/tắt phát đồng loạt tới mọi thẻ trong cửa sổ này"
-
-#~ msgid "Search (Ctrl+F)"
-#~ msgstr "Tìm kiếm (Ctrl+F)"
-
-#~ msgid "Split vertical / horizontal"
-#~ msgstr "Chia dọc / ngang"
-
-#~ msgid "Tab Overview (Ctrl+Shift+O)"
-#~ msgstr "Tổng quan thẻ (Ctrl+Shift+O)"
-
-#~ msgid "Close {} tabs in group '{}'?"
-#~ msgstr "Đóng {} thẻ trong nhóm “{}”?"
-
-#~ msgid "Monitor"
-#~ msgstr "Theo dõi"
-
-#~ msgid "Successfully deleted {} item(s)."
-#~ msgstr "Đã xóa thành công {} mục."
-
-#~ msgid "Settings (Ctrl+,)"
-#~ msgstr "Cài đặt (Ctrl+,)"
-
-#~ msgid "Split Down (Ctrl+Shift+H)"
-#~ msgstr "Chia xuống dưới (Ctrl+Shift+H)"
-
-#~ msgid "Split Right (Ctrl+Shift+S)"
-#~ msgstr "Chia sang phải (Ctrl+Shift+S)"
-
-#~ msgid "Local Shell (Ctrl+Shift+T)"
-#~ msgstr "Shell cục bộ (Ctrl+Shift+T)"
-
-#~ msgid "Templates…"
-#~ msgstr "Mẫu…"
-
-#~ msgid "Variables…"
-#~ msgstr "Biến…"
-
-#~ msgid "Scripts…"
-#~ msgstr "Tập lệnh…"
-
-#~ msgid "Password Generator…"
-#~ msgstr "Trình tạo mật khẩu…"
-
-#~ msgid "Network Scan…"
-#~ msgstr "Quét mạng…"
-
-#~ msgid "SSH Tunnels…"
-#~ msgstr "Đường hầm SSH…"
-
-#~ msgid "Active Sessions…"
-#~ msgstr "Phiên đang hoạt động…"
-
-#~ msgid "Connection History…"
-#~ msgstr "Lịch sử kết nối…"
-
-#~ msgid "Statistics…"
-#~ msgstr "Thống kê…"
-
-#~ msgid "Recordings…"
-#~ msgstr "Bản ghi…"
-
-#~ msgid "Session Logs…"
-#~ msgstr "Nhật ký phiên…"
-
-#~ msgid "Components…"
-#~ msgstr "Thành phần…"
-
-#~ msgid "Run Snippet…"
-#~ msgstr "Chạy đoạn lệnh…"
-
-#~ msgid "Edit cluster"
-#~ msgstr "Sửa cụm"
-
-#~ msgid "Test connection"
-#~ msgstr "Kiểm tra kết nối"
-
-#~ msgid "Rename recording"
-#~ msgstr "Đổi tên bản ghi"
-
-#~ msgid "Export recording"
-#~ msgstr "Xuất bản ghi"
-
-#~ msgid "Copy connection"
-#~ msgstr "Sao chép kết nối"
-
-#~ msgid "Paste connection"
-#~ msgstr "Dán kết nối"
-
-#~ msgid "Stop tunnel"
-#~ msgstr "Dừng đường hầm"
-
-#~ msgid "Start tunnel"
-#~ msgstr "Khởi chạy đường hầm"
-
-#~ msgid "Toggle fullscreen"
-#~ msgstr "Bật/tắt toàn màn hình"
-
-#~ msgid "Clear selection"
-#~ msgstr "Bỏ chọn"
-
-#~ msgid "Sort alphabetically"
-#~ msgstr "Sắp xếp theo bảng chữ cái"
-
-#~ msgid "Quick connect"
-#~ msgstr "Kết nối nhanh"
-
-#~ msgid "Command palette"
-#~ msgstr "Bảng lệnh"
-
-#~ msgid "Local shell"
-#~ msgstr "Shell cục bộ"
-
-#~ msgid "Execute snippet"
-#~ msgstr "Thực thi đoạn lệnh"
-
-#~ msgid "Edit snippet"
-#~ msgstr "Sửa đoạn lệnh"
-
-#~ msgid "Toggle split broadcast"
-#~ msgstr "Bật/tắt phát đồng loạt trong chế độ chia"
-
-#~ msgid "Toggle group broadcast"
-#~ msgstr "Bật/tắt phát đồng loạt theo nhóm"
-
-#~ msgid "Close Connection"
-#~ msgstr "Đóng kết nối"
-
-#~ msgid "Close session"
-#~ msgstr "Đóng phiên"
-
-#~ msgid "Close panel"
-#~ msgstr "Đóng khung"
-
-#~ msgid "Close split view panel"
-#~ msgstr "Đóng khung chia màn hình"
-
-#~ msgid "This cluster will be permanently removed."
-#~ msgstr "Cụm này sẽ bị xóa vĩnh viễn."
-
-#~ msgid "Display icon in system tray"
-#~ msgstr "Hiển thị biểu tượng trong khay hệ thống"
-
-#~ msgid "Reopen the {} connections that were open when RustConn last closed."
-#~ msgstr "Mở lại {} kết nối đang mở khi RustConn đóng lần trước."
-
-#~ msgid "{} restored connections no longer exist"
-#~ msgstr "{} kết nối được khôi phục không còn tồn tại"
-
-#~ msgid ""
-#~ "Creates one copy per number. A leading zero in the first number keeps the "
-#~ "numbers padded."
-#~ msgstr ""
-#~ "Tạo một bản sao cho mỗi số. Số 0 ở đầu số thứ nhất giúp giữ phần đệm số 0."
-
-#~ msgid "Remove from Split"
-#~ msgstr "Gỡ bỏ khỏi chế độ chia"
-
-#~ msgid "Remove Split (Ctrl+Shift+J)"
-#~ msgstr "Bỏ chia (Ctrl+Shift+J)"
-
-#~ msgid "This range covers {} addresses; a scan is limited to {}."
-#~ msgstr "Dải này gồm {} địa chỉ; một lần quét giới hạn ở {}."
-
-#~ msgid "Stopped after {} addresses — {} hosts found."
-#~ msgstr "Đã dừng sau {} địa chỉ — tìm thấy {} máy."
-
-#~ msgid ""
-#~ "No host answered among {} addresses. A host whose firewall drops every "
-#~ "scanned port stays invisible."
-#~ msgstr ""
-#~ "Không máy nào trả lời trong {} địa chỉ. Máy có tường lửa bỏ qua mọi cổng "
-#~ "được quét sẽ không hiện ra."
-
-#~ msgid "{} addresses scanned — {} hosts found."
-#~ msgstr "Đã quét {} địa chỉ — tìm thấy {} máy."
-
-#~ msgid ""
-#~ "“{}” will be removed together with its saved password. This cannot be "
-#~ "undone."
-#~ msgstr ""
-#~ "“{}” sẽ bị xóa cùng với mật khẩu đã lưu. Không thể hoàn tác thao tác này."
-
-#~ msgid ""
-#~ "The group “{}” will be removed together with its saved password. Its "
-#~ "connections stay in the trash. This cannot be undone."
-#~ msgstr ""
-#~ "Nhóm “{}” sẽ bị xóa cùng với mật khẩu đã lưu. Các kết nối của nhóm vẫn ở "
-#~ "trong thùng rác. Không thể hoàn tác thao tác này."
-
-#~ msgid "Cluster has been saved successfully."
-#~ msgstr "Đã lưu cụm thành công."
-
 #: rustconn/src/dialogs/backend_profiles.rs:70
 msgid "Add Backend"
 msgstr "Thêm backend"
@@ -17863,41 +17515,142 @@ msgstr ""
 "Các kết nối trong nhóm này không chọn backend sẽ dùng backend này. Thay đổi "
 "nó sẽ chuyển các mật khẩu đã lưu của chúng."
 
-msgid "Hide password"
-msgstr "Ẩn mật khẩu"
-
-msgid "Show password"
-msgstr "Hiện mật khẩu"
-
-msgid "Password — saved in {}"
-msgstr "Mật khẩu — đã lưu trong {}"
-
-msgid "Password — none saved in {}"
-msgstr "Mật khẩu — chưa lưu trong {}"
-
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:881
 msgid "Vault entry: {}"
 msgstr "Mục trong kho bí mật: {}"
 
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:909
+msgid "Password — saved in {}"
+msgstr "Mật khẩu — đã lưu trong {}"
+
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:969
+msgid "Password — none saved in {}"
+msgstr "Mật khẩu — chưa lưu trong {}"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:644
+msgid "Hide password"
+msgstr "Ẩn mật khẩu"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:646
+msgid "Show password"
+msgstr "Hiện mật khẩu"
+
+#: rustconn/src/monitor_mode.rs:91
 msgid "Server Setup"
 msgstr "Thiết lập máy chủ"
 
-msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
-msgstr "“Command finished” cần các dòng này trong ~/.bashrc hoặc ~/.zshrc trên mỗi máy chủ"
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+"“Command finished” cần các dòng này trong ~/.bashrc hoặc ~/.zshrc trên mỗi "
+"máy chủ"
 
+#: rustconn/src/monitor_mode.rs:99
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
 msgstr "Sao chép các dòng cho ~/.bashrc hoặc ~/.zshrc"
 
+#: rustconn/src/terminal/tab_menu.rs:1044
 msgid "Command finished needs a few lines on the server"
 msgstr "“Command finished” cần vài dòng trên máy chủ"
 
+#: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr "Sao chép các dòng"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
 msgid "SFTP Client"
 msgstr "Ứng dụng khách SFTP"
 
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Cài đặt FileZilla để mở SFTP trong ứng dụng truyền tệp"
 
+#: rustconn/src/dialogs/settings/terminal_tab.rs:1107
 msgid "Terminal Font"
 msgstr "Phông chữ terminal"
+
+#: rustconn/src/dialogs/connection/dialog/construction.rs:262
+msgid ""
+"Made by a dynamic folder: a refresh keeps the credentials set here and "
+"replaces any other change"
+msgstr ""
+"Được tạo bởi thư mục động: lần làm mới giữ lại thông tin đăng nhập đặt tại "
+"đây và thay thế mọi thay đổi khác"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:51
+msgid "Proxmox VE Host"
+msgstr "Máy chủ Proxmox VE"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:53
+msgid ""
+"A folder lists the virtual machines and containers of the cluster. "
+"Containers open with pct enter; virtual machines over SSH through the host, "
+"or on their serial console."
+msgstr ""
+"Thư mục liệt kê các máy ảo và container của cụm. Container mở bằng pct "
+"enter; máy ảo qua SSH thông qua máy chủ, hoặc trên bảng điều khiển nối tiếp."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:57
+msgid "Folder Name"
+msgstr "Tên thư mục"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:62
+#: rustconn/src/window/edit_group.rs:1171
+msgid "SSH Port"
+msgstr "Cổng SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:66
+#: rustconn/src/window/edit_group.rs:1184
+msgid "SSH User"
+msgstr "Người dùng SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
+#: rustconn/src/window/edit_group.rs:1191
+msgid "pct and qm need root"
+msgstr "pct và qm cần quyền root"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
+msgid ""
+"Leave both empty to use the SSH agent and your default keys. The host key "
+"must already be known: connect to the host once first."
+msgstr ""
+"Để trống cả hai để dùng SSH agent và các khóa mặc định. Khóa máy chủ phải "
+"được biết trước: hãy kết nối tới máy chủ một lần trước."
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:81
+msgid "SSH Key"
+msgstr "Khóa SSH"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:121
+msgid "Create Folder"
+msgstr "Tạo thư mục"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:124
+msgid "Create the folder and list the guests"
+msgstr "Tạo thư mục và liệt kê các máy khách"
+
+#: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:132
+#: rustconn/src/window/edit_group.rs:1155
+msgid "Proxmox VE"
+msgstr "Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1138
+msgid "Generate connections from a script or a Proxmox VE host"
+msgstr "Tạo kết nối từ một script hoặc máy chủ Proxmox VE"
+
+#: rustconn/src/window/edit_group.rs:1152
+msgid "Source"
+msgstr "Nguồn"
+
+#: rustconn/src/window/edit_group.rs:1162
+msgid "Proxmox Host"
+msgstr "Máy chủ Proxmox"
+
+#: rustconn/src/window/edit_group.rs:1166
+msgid "A node of the cluster; the folder's key or password logs in over SSH"
+msgstr "Một nút của cụm; khóa hoặc mật khẩu của thư mục đăng nhập qua SSH"
+
+#: rustconn/src/window/edit_group.rs:2049
+msgid "Enter the Proxmox host"
+msgstr "Nhập máy chủ Proxmox"
