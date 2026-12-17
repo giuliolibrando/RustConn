@@ -38,6 +38,39 @@ pub struct DynamicFolderConfig {
     /// Error message from the last failed refresh (cleared on success)
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub last_error: Option<String>,
+
+    /// List the guests of a Proxmox VE host instead of running `script`.
+    ///
+    /// When set, a refresh runs the Proxmox discovery over SSH with the
+    /// folder's credentials and `script` is not used.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub proxmox: Option<ProxmoxSource>,
+}
+
+/// The Proxmox VE host a dynamic folder lists the guests of.
+///
+/// The key or password comes from the folder the configuration belongs to,
+/// so it is entered once and reaches both the discovery and every guest.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ProxmoxSource {
+    /// Host name or address of a node of the cluster
+    pub host: String,
+
+    /// SSH port of the host
+    #[serde(default = "ProxmoxSource::default_port")]
+    pub port: u16,
+
+    /// SSH user; `pct` and `qm` need `root`
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub username: Option<String>,
+}
+
+impl ProxmoxSource {
+    /// The SSH port used when none is set.
+    #[must_use]
+    pub const fn default_port() -> u16 {
+        22
+    }
 }
 
 impl DynamicFolderConfig {
@@ -51,6 +84,7 @@ impl DynamicFolderConfig {
             timeout_secs: Self::default_timeout_secs(),
             last_refreshed_at: None,
             last_error: None,
+            proxmox: None,
         }
     }
 

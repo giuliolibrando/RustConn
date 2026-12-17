@@ -3442,6 +3442,16 @@ Dynamic Folders generate connections automatically by executing a user-defined s
    - **Refresh Interval** — auto-refresh period (leave empty for manual only)
 5. Save
 
+**Proxmox VE folders:** instead of a script, a dynamic folder can list the virtual machines and containers of a Proxmox VE host. A refresh logs in to the host over SSH and runs `pvesh get /cluster/resources --type vm`, which lists the guests of every node of the cluster; each guest becomes a connection named after it, such as `web (101)`, and the host itself one named after the node. Templates are skipped, and on a cluster each node gets a sub-folder.
+
+- **Containers** open `pct enter <id>` on the host: a root shell, with no credentials of their own. A container on another node is reached through that node (`ssh -t <node> ...`), which cluster nodes allow as root.
+- **Virtual machines** log in with their own user and password: set the user in the connection's `vm_user` variable (**Edit → Data → Local Variables**) and the password on the connection (**Password Source**). How the VM is reached depends on what the host can see:
+  - **over SSH**, when the VM runs the QEMU guest agent and the host can open port 22 on one of the addresses it reports: the connection goes to that address with the host as its jump host, so it also gets SFTP and monitoring;
+  - **on its serial console** otherwise: `qm terminal <id>` on the host (through the VM's node on a cluster), and RustConn wakes the console and types the user and password at its prompts. The VM needs a serial port with a login on it (`qm set <id> --serial0 socket`, and a console on `ttyS0` in the guest); without one the console stays blank. Press **Ctrl+O** to leave it.
+- **Credentials of the host** are set once on the folder: its SSH key (or agent), its stored password and its jump host reach the refresh, the node's connection and the containers, which inherit them; the serial consoles use the folder's key. `pct` and `qm` need `root`.
+- **Host key:** the refresh only trusts a host key already in `known_hosts`. Connect to the host once over SSH and accept its key first.
+- **Set it up** from the CLI: `rustconn-cli dynamic-folder set "<group>" --proxmox-host <host> [--proxmox-port 22] [--proxmox-user root]`, then `rustconn-cli dynamic-folder refresh "<group>"` or **Refresh** on the folder in the sidebar.
+
 **Script Output Format:**
 
 The script must output a JSON array to stdout:
