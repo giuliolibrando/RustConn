@@ -17924,3 +17924,253 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ligação;terminal;remoto;kubern
 
 #~ msgid "Cluster has been saved successfully."
 #~ msgstr "O cluster foi salvo com sucesso."
+
+#: rustconn/src/dialogs/backend_profiles.rs:70
+msgid "Add Backend"
+msgstr "Adicionar backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:77
+msgid "Name of the Default Backend"
+msgstr "Nome do backend predefinido"
+
+#: rustconn/src/dialogs/backend_profiles.rs:144
+#: rustconn/src/dialogs/backend_profiles.rs:327
+msgid "New Backend"
+msgstr "Novo backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:171
+#: rustconn/src/dialogs/backend_profiles.rs:329
+msgid "Edit Backend"
+msgstr "Editar backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:191
+msgid "Remove Backend"
+msgstr "Remover backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:217
+msgid ""
+"Its settings and the passwords it keeps in the system keyring for RustConn "
+"are removed. Passwords stored in the backend itself are not touched."
+msgstr ""
+"As suas definições e as palavras-passe que guarda no porta-chaves do sistema "
+"para o RustConn são removidas. As palavras-passe guardadas no próprio "
+"backend não são alteradas."
+
+#: rustconn/src/dialogs/backend_profiles.rs:221
+msgid ""
+"{} connection or group uses it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgid_plural ""
+"{} connections or groups use it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgstr[0] ""
+"{} ligação ou grupo usa-o e passará a usar o backend predefinido. As "
+"palavras-passe guardadas no próprio backend não são alteradas."
+msgstr[1] ""
+"{} ligações ou grupos usam-no e passarão a usar o backend predefinido. As "
+"palavras-passe guardadas no próprio backend não são alteradas."
+
+#: rustconn/src/dialogs/backend_profiles.rs:230
+msgid ""
+"Its Bitwarden account is signed out on this computer and its local copy of "
+"the vault is deleted."
+msgstr ""
+"A sua conta Bitwarden é terminada neste computador e a cópia local do cofre "
+"é eliminada."
+
+#: rustconn/src/dialogs/backend_profiles.rs:239
+msgid "Remove “{}”?"
+msgstr "Remover “{}”?"
+
+#: rustconn/src/dialogs/backend_profiles.rs:350
+msgid "Bitwarden Server (optional)"
+msgstr "Servidor Bitwarden (opcional)"
+
+#: rustconn/src/dialogs/backend_profiles.rs:352
+msgid ""
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr ""
+"Deixe vazio para bitwarden.com. Para Vaultwarden, um servidor auto-alojado "
+"ou da UE, introduza o seu endereço, p. ex. https://vault.bitwarden.eu."
+
+#: rustconn/src/dialogs/backend_profiles.rs:357
+msgid "Sign In Command"
+msgstr "Comando de início de sessão"
+
+#: rustconn/src/dialogs/backend_profiles.rs:358
+msgid "Run once in a terminal to sign this account in"
+msgstr "Execute uma vez num terminal para iniciar sessão nesta conta"
+
+#: rustconn/src/dialogs/backend_profiles.rs:475
+msgid "Enter a name for the backend"
+msgstr "Introduza um nome para o backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:587
+msgid "Could Not Save Settings"
+msgstr "Não foi possível guardar as definições"
+
+#: rustconn/src/dialogs/backend_profiles.rs:635
+msgid "Password Backend"
+msgstr "Backend de palavras-passe"
+
+#: rustconn/src/dialogs/backend_profiles.rs:636
+msgid "Where the password is read from and saved to"
+msgstr "Onde a palavra-passe é lida e guardada"
+
+#: rustconn/src/dialogs/backend_profiles.rs:648
+msgid "Inherited ({})"
+msgstr "Herdado ({})"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+msgid "Import from Vault…"
+msgstr "Importar do cofre…"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:112
+msgid ""
+"Fill in the name, host, port, protocol and username from an entry of the "
+"password vault"
+msgstr ""
+"Preencher o nome, o anfitrião, a porta, o protocolo e o utilizador a partir "
+"de uma entrada do cofre de palavras-passe"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+msgid "Sign-in with the API key failed"
+msgstr "Falha no início de sessão com a chave de API"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "Guardar em"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "Cofre pessoal"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1526
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Escolher…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3388
+msgid "Other Backends"
+msgstr "Outros backends"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3390
+msgid ""
+"Each connection or group can take its passwords from one of these instead of "
+"the default backend above."
+msgstr ""
+"Cada ligação ou grupo pode obter as palavras-passe de um destes em vez do "
+"backend predefinido acima."
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "Coleção da organização"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:249
+#: rustconn/src/dialogs/vault_entry.rs:492
+msgid "Reading the vault…"
+msgstr "A ler o cofre…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "Só você vê as entradas"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "Introduza a palavra-passe mestra para listar as coleções."
+
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Guardada pelo RustConn"
+
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Entrada existente do cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Entrada"
+
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Nenhuma escolhida"
+
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Todas as entradas"
+
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "Personal"
+msgstr "Pessoal"
+
+#: rustconn/src/dialogs/vault_entry.rs:262
+msgid "No Login Entries"
+msgstr "Sem entradas de início de sessão"
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid "This vault holds no login entries."
+msgstr "Este cofre não tem entradas de início de sessão."
+
+#: rustconn/src/dialogs/vault_entry.rs:323
+msgid "Cannot Read the Vault"
+msgstr "Não é possível ler o cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:337
+msgid "Enter the master password to list its entries."
+msgstr "Introduza a palavra-passe mestra para listar as entradas."
+
+#: rustconn/src/dialogs/vault_entry.rs:354
+msgid "The Vault Is Locked"
+msgstr "O cofre está bloqueado"
+
+#: rustconn/src/dialogs/vault_entry.rs:420
+msgid ""
+"This account is not signed in. Sign it in from Settings → Secrets first."
+msgstr ""
+"Esta conta não tem sessão iniciada. Inicie-a primeiro em Configurações → "
+"Segredos."
+
+#: rustconn/src/dialogs/vault_entry.rs:448
+msgid "Choose a Vault Entry"
+msgstr "Escolher uma entrada do cofre"
+
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Search by name, user or host"
+msgstr "Pesquisar por nome, utilizador ou anfitrião"
+
+#: rustconn/src/dialogs/vault_entry.rs:506
+#: rustconn/src/dialogs/vault_entry.rs:509
+msgid "Show entries of"
+msgstr "Mostrar entradas de"
+
+#: rustconn/src/vault_ops.rs:1282
+msgid ""
+"The password of {} could not be moved to the group's new backend. It is "
+"still in the previous backend; save it again in the connection's dialog."
+msgid_plural ""
+"The passwords of {} could not be moved to the group's new backend. They are "
+"still in the previous backend; save them again in each connection's dialog."
+msgstr[0] ""
+"Não foi possível mover a palavra-passe de {} para o novo backend do grupo. "
+"Continua no backend anterior; guarde-a novamente na janela da ligação."
+msgstr[1] ""
+"Não foi possível mover as palavras-passe de {} para o novo backend do grupo. "
+"Continuam no backend anterior; guarde-as novamente na janela de cada ligação."
+
+#: rustconn/src/vault_ops.rs:1287
+msgid "Passwords Not Moved"
+msgstr "Palavras-passe não movidas"
+
+#: rustconn/src/window/edit_group.rs:637
+msgid ""
+"Connections in this group that do not choose a backend use this one. "
+"Changing it moves their saved passwords."
+msgstr ""
+"As ligações deste grupo que não escolhem um backend usam este. Alterá-lo "
+"move as respetivas palavras-passe guardadas."

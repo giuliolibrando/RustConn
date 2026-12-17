@@ -17795,3 +17795,251 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kuber
 
 #~ msgid "Cluster has been saved successfully."
 #~ msgstr "Klaster uğurla saxlanıldı."
+
+#: rustconn/src/dialogs/backend_profiles.rs:70
+msgid "Add Backend"
+msgstr "Backend əlavə et"
+
+#: rustconn/src/dialogs/backend_profiles.rs:77
+msgid "Name of the Default Backend"
+msgstr "Defolt backendin adı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:144
+#: rustconn/src/dialogs/backend_profiles.rs:327
+msgid "New Backend"
+msgstr "Yeni backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:171
+#: rustconn/src/dialogs/backend_profiles.rs:329
+msgid "Edit Backend"
+msgstr "Backendi redaktə et"
+
+#: rustconn/src/dialogs/backend_profiles.rs:191
+msgid "Remove Backend"
+msgstr "Backendi sil"
+
+#: rustconn/src/dialogs/backend_profiles.rs:217
+msgid ""
+"Its settings and the passwords it keeps in the system keyring for RustConn "
+"are removed. Passwords stored in the backend itself are not touched."
+msgstr ""
+"Onun ayarları və RustConn üçün sistem açar dəstəsində saxladığı parollar "
+"silinir. Backendin özündə saxlanmış parollara toxunulmur."
+
+#: rustconn/src/dialogs/backend_profiles.rs:221
+msgid ""
+"{} connection or group uses it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgid_plural ""
+"{} connections or groups use it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgstr[0] ""
+"Onu {} bağlantı və ya qrup istifadə edir; əvəzində defolt backendi istifadə "
+"edəcək. Backendin özündə saxlanmış parollara toxunulmur."
+msgstr[1] ""
+"Onu {} bağlantı və ya qrup istifadə edir; əvəzində defolt backendi istifadə "
+"edəcəklər. Backendin özündə saxlanmış parollara toxunulmur."
+
+#: rustconn/src/dialogs/backend_profiles.rs:230
+msgid ""
+"Its Bitwarden account is signed out on this computer and its local copy of "
+"the vault is deleted."
+msgstr ""
+"Onun Bitwarden hesabından bu kompüterdə çıxış edilir və anbarın yerli surəti "
+"silinir."
+
+#: rustconn/src/dialogs/backend_profiles.rs:239
+msgid "Remove “{}”?"
+msgstr "“{}” silinsin?"
+
+#: rustconn/src/dialogs/backend_profiles.rs:350
+msgid "Bitwarden Server (optional)"
+msgstr "Bitwarden serveri (istəyə bağlı)"
+
+#: rustconn/src/dialogs/backend_profiles.rs:352
+msgid ""
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr ""
+"bitwarden.com üçün boş buraxın. Vaultwarden, öz serveriniz və ya AB serveri "
+"üçün onun ünvanını daxil edin, məs. https://vault.bitwarden.eu."
+
+#: rustconn/src/dialogs/backend_profiles.rs:357
+msgid "Sign In Command"
+msgstr "Giriş əmri"
+
+#: rustconn/src/dialogs/backend_profiles.rs:358
+msgid "Run once in a terminal to sign this account in"
+msgstr "Bu hesaba daxil olmaq üçün terminalda bir dəfə işə salın"
+
+#: rustconn/src/dialogs/backend_profiles.rs:475
+msgid "Enter a name for the backend"
+msgstr "Backend üçün ad daxil edin"
+
+#: rustconn/src/dialogs/backend_profiles.rs:587
+msgid "Could Not Save Settings"
+msgstr "Ayarları saxlamaq mümkün olmadı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:635
+msgid "Password Backend"
+msgstr "Parol backendi"
+
+#: rustconn/src/dialogs/backend_profiles.rs:636
+msgid "Where the password is read from and saved to"
+msgstr "Parolun haradan oxunduğu və harada saxlandığı"
+
+#: rustconn/src/dialogs/backend_profiles.rs:648
+msgid "Inherited ({})"
+msgstr "İrsi ({})"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+msgid "Import from Vault…"
+msgstr "Anbardan idxal et…"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:112
+msgid ""
+"Fill in the name, host, port, protocol and username from an entry of the "
+"password vault"
+msgstr ""
+"Ad, host, port, protokol və istifadəçi adını parol anbarındakı qeyddən doldur"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+msgid "Sign-in with the API key failed"
+msgstr "API açarı ilə giriş uğursuz oldu"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "Saxla"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "Şəxsi anbar"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1526
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Seçin…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3388
+msgid "Other Backends"
+msgstr "Digər backendlər"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3390
+msgid ""
+"Each connection or group can take its passwords from one of these instead of "
+"the default backend above."
+msgstr ""
+"Hər bağlantı və ya qrup parollarını yuxarıdakı defolt backend əvəzinə "
+"bunlardan birindən götürə bilər."
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "Təşkilat kolleksiyası"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:249
+#: rustconn/src/dialogs/vault_entry.rs:492
+msgid "Reading the vault…"
+msgstr "Anbar oxunur…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "Qeydləri yalnız siz görürsünüz"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "Kolleksiyaları göstərmək üçün əsas parolu daxil edin."
+
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "RustConn tərəfindən saxlanılır"
+
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Mövcud anbar qeydi"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Qeyd"
+
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Hələ seçilməyib"
+
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Bütün qeydlər"
+
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "Personal"
+msgstr "Şəxsi"
+
+#: rustconn/src/dialogs/vault_entry.rs:262
+msgid "No Login Entries"
+msgstr "Giriş qeydi yoxdur"
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid "This vault holds no login entries."
+msgstr "Bu anbarda giriş qeydi yoxdur."
+
+#: rustconn/src/dialogs/vault_entry.rs:323
+msgid "Cannot Read the Vault"
+msgstr "Anbar oxuna bilmir"
+
+#: rustconn/src/dialogs/vault_entry.rs:337
+msgid "Enter the master password to list its entries."
+msgstr "Qeydləri göstərmək üçün əsas parolu daxil edin."
+
+#: rustconn/src/dialogs/vault_entry.rs:354
+msgid "The Vault Is Locked"
+msgstr "Anbar kilidlidir"
+
+#: rustconn/src/dialogs/vault_entry.rs:420
+msgid ""
+"This account is not signed in. Sign it in from Settings → Secrets first."
+msgstr ""
+"Bu hesaba giriş edilməyib. Əvvəlcə Tənzimləmələr → Sirlər bölməsindən daxil "
+"olun."
+
+#: rustconn/src/dialogs/vault_entry.rs:448
+msgid "Choose a Vault Entry"
+msgstr "Anbar qeydini seçin"
+
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Search by name, user or host"
+msgstr "Ad, istifadəçi və ya host üzrə axtarın"
+
+#: rustconn/src/dialogs/vault_entry.rs:506
+#: rustconn/src/dialogs/vault_entry.rs:509
+msgid "Show entries of"
+msgstr "Qeydləri göstər"
+
+#: rustconn/src/vault_ops.rs:1282
+msgid ""
+"The password of {} could not be moved to the group's new backend. It is "
+"still in the previous backend; save it again in the connection's dialog."
+msgid_plural ""
+"The passwords of {} could not be moved to the group's new backend. They are "
+"still in the previous backend; save them again in each connection's dialog."
+msgstr[0] ""
+"{} parolunu qrupun yeni backendinə köçürmək mümkün olmadı. O hələ də əvvəlki "
+"backenddədir; onu bağlantının pəncərəsində yenidən saxlayın."
+msgstr[1] ""
+"{} parollarını qrupun yeni backendinə köçürmək mümkün olmadı. Onlar hələ də "
+"əvvəlki backenddədir; onları hər bağlantının pəncərəsində yenidən saxlayın."
+
+#: rustconn/src/vault_ops.rs:1287
+msgid "Passwords Not Moved"
+msgstr "Parollar köçürülmədi"
+
+#: rustconn/src/window/edit_group.rs:637
+msgid ""
+"Connections in this group that do not choose a backend use this one. "
+"Changing it moves their saved passwords."
+msgstr ""
+"Bu qrupda backend seçməyən bağlantılar bunu istifadə edir. Onu dəyişmək "
+"saxlanmış parollarını köçürür."

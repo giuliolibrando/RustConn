@@ -17831,3 +17831,257 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;pripojenie;terminál;vzdialený;
 
 #~ msgid "Cluster has been saved successfully."
 #~ msgstr "Klaster bol úspešne uložený."
+
+#: rustconn/src/dialogs/backend_profiles.rs:70
+msgid "Add Backend"
+msgstr "Pridať backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:77
+msgid "Name of the Default Backend"
+msgstr "Názov predvoleného backendu"
+
+#: rustconn/src/dialogs/backend_profiles.rs:144
+#: rustconn/src/dialogs/backend_profiles.rs:327
+msgid "New Backend"
+msgstr "Nový backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:171
+#: rustconn/src/dialogs/backend_profiles.rs:329
+msgid "Edit Backend"
+msgstr "Upraviť backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:191
+msgid "Remove Backend"
+msgstr "Odstrániť backend"
+
+#: rustconn/src/dialogs/backend_profiles.rs:217
+msgid ""
+"Its settings and the passwords it keeps in the system keyring for RustConn "
+"are removed. Passwords stored in the backend itself are not touched."
+msgstr ""
+"Odstránia sa jeho nastavenia a heslá, ktoré pre RustConn uchováva v "
+"systémovej kľúčenke. Heslá uložené priamo v backende zostanú nedotknuté."
+
+#: rustconn/src/dialogs/backend_profiles.rs:221
+msgid ""
+"{} connection or group uses it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgid_plural ""
+"{} connections or groups use it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgstr[0] ""
+"Používa ho {} pripojenie alebo skupina; namiesto neho bude používať "
+"predvolený backend. Heslá uložené priamo v backende zostanú nedotknuté."
+msgstr[1] ""
+"Používajú ho {} pripojenia alebo skupiny; namiesto neho budú používať "
+"predvolený backend. Heslá uložené priamo v backende zostanú nedotknuté."
+msgstr[2] ""
+"Používa ho {} pripojení alebo skupín; namiesto neho budú používať predvolený "
+"backend. Heslá uložené priamo v backende zostanú nedotknuté."
+
+#: rustconn/src/dialogs/backend_profiles.rs:230
+msgid ""
+"Its Bitwarden account is signed out on this computer and its local copy of "
+"the vault is deleted."
+msgstr ""
+"Jeho účet Bitwarden sa na tomto počítači odhlási a jeho lokálna kópia "
+"trezoru sa vymaže."
+
+#: rustconn/src/dialogs/backend_profiles.rs:239
+msgid "Remove “{}”?"
+msgstr "Odstrániť „{}“?"
+
+#: rustconn/src/dialogs/backend_profiles.rs:350
+msgid "Bitwarden Server (optional)"
+msgstr "Server Bitwarden (voliteľné)"
+
+#: rustconn/src/dialogs/backend_profiles.rs:352
+msgid ""
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr ""
+"Pre bitwarden.com nechajte prázdne. Pre Vaultwarden, vlastný server alebo "
+"server v EÚ zadajte jeho adresu, napr. https://vault.bitwarden.eu."
+
+#: rustconn/src/dialogs/backend_profiles.rs:357
+msgid "Sign In Command"
+msgstr "Príkaz na prihlásenie"
+
+#: rustconn/src/dialogs/backend_profiles.rs:358
+msgid "Run once in a terminal to sign this account in"
+msgstr "Spustite raz v termináli na prihlásenie tohto účtu"
+
+#: rustconn/src/dialogs/backend_profiles.rs:475
+msgid "Enter a name for the backend"
+msgstr "Zadajte názov backendu"
+
+#: rustconn/src/dialogs/backend_profiles.rs:587
+msgid "Could Not Save Settings"
+msgstr "Nastavenia sa nepodarilo uložiť"
+
+#: rustconn/src/dialogs/backend_profiles.rs:635
+msgid "Password Backend"
+msgstr "Backend hesiel"
+
+#: rustconn/src/dialogs/backend_profiles.rs:636
+msgid "Where the password is read from and saved to"
+msgstr "Odkiaľ sa heslo číta a kam sa ukladá"
+
+#: rustconn/src/dialogs/backend_profiles.rs:648
+msgid "Inherited ({})"
+msgstr "Zdedené ({})"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+msgid "Import from Vault…"
+msgstr "Importovať z trezora…"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:112
+msgid ""
+"Fill in the name, host, port, protocol and username from an entry of the "
+"password vault"
+msgstr ""
+"Vyplniť názov, hostiteľa, port, protokol a používateľské meno z položky "
+"trezora hesiel"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+msgid "Sign-in with the API key failed"
+msgstr "Prihlásenie kľúčom API zlyhalo"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "Uložiť do"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "Osobný trezor"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1526
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Vybrať…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3388
+msgid "Other Backends"
+msgstr "Ďalšie backendy"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3390
+msgid ""
+"Each connection or group can take its passwords from one of these instead of "
+"the default backend above."
+msgstr ""
+"Každé pripojenie alebo skupina môže brať heslá z jedného z nich namiesto z "
+"predvoleného backendu vyššie."
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "Kolekcia organizácie"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:249
+#: rustconn/src/dialogs/vault_entry.rs:492
+msgid "Reading the vault…"
+msgstr "Čítanie trezora…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "Položky vidíte len vy"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "Zadajte hlavné heslo na zobrazenie kolekcií."
+
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Uložené aplikáciou RustConn"
+
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Existujúca položka trezora"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Položka"
+
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Zatiaľ nevybrané"
+
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Všetky položky"
+
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "Personal"
+msgstr "Osobné"
+
+#: rustconn/src/dialogs/vault_entry.rs:262
+msgid "No Login Entries"
+msgstr "Žiadne prihlasovacie položky"
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid "This vault holds no login entries."
+msgstr "Tento trezor neobsahuje žiadne prihlasovacie položky."
+
+#: rustconn/src/dialogs/vault_entry.rs:323
+msgid "Cannot Read the Vault"
+msgstr "Trezor sa nedá prečítať"
+
+#: rustconn/src/dialogs/vault_entry.rs:337
+msgid "Enter the master password to list its entries."
+msgstr "Zadajte hlavné heslo na zobrazenie položiek."
+
+#: rustconn/src/dialogs/vault_entry.rs:354
+msgid "The Vault Is Locked"
+msgstr "Trezor je zamknutý"
+
+#: rustconn/src/dialogs/vault_entry.rs:420
+msgid ""
+"This account is not signed in. Sign it in from Settings → Secrets first."
+msgstr ""
+"Tento účet nie je prihlásený. Najprv ho prihláste v Nastavenia → Tajné kľúče."
+
+#: rustconn/src/dialogs/vault_entry.rs:448
+msgid "Choose a Vault Entry"
+msgstr "Vybrať položku trezora"
+
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Search by name, user or host"
+msgstr "Hľadať podľa názvu, používateľa alebo hostiteľa"
+
+#: rustconn/src/dialogs/vault_entry.rs:506
+#: rustconn/src/dialogs/vault_entry.rs:509
+msgid "Show entries of"
+msgstr "Zobraziť položky z"
+
+#: rustconn/src/vault_ops.rs:1282
+msgid ""
+"The password of {} could not be moved to the group's new backend. It is "
+"still in the previous backend; save it again in the connection's dialog."
+msgid_plural ""
+"The passwords of {} could not be moved to the group's new backend. They are "
+"still in the previous backend; save them again in each connection's dialog."
+msgstr[0] ""
+"Heslo pre {} sa nepodarilo presunúť do nového backendu skupiny. Je stále v "
+"predchádzajúcom backende; uložte ho znova v dialógu pripojenia."
+msgstr[1] ""
+"Heslá pre {} sa nepodarilo presunúť do nového backendu skupiny. Sú stále v "
+"predchádzajúcom backende; uložte ich znova v dialógu každého pripojenia."
+msgstr[2] ""
+"Heslá pre {} sa nepodarilo presunúť do nového backendu skupiny. Sú stále v "
+"predchádzajúcom backende; uložte ich znova v dialógu každého pripojenia."
+
+#: rustconn/src/vault_ops.rs:1287
+msgid "Passwords Not Moved"
+msgstr "Heslá neboli presunuté"
+
+#: rustconn/src/window/edit_group.rs:637
+msgid ""
+"Connections in this group that do not choose a backend use this one. "
+"Changing it moves their saved passwords."
+msgstr ""
+"Pripojenia v tejto skupine, ktoré si nevyberú backend, používajú tento. Jeho "
+"zmena presunie ich uložené heslá."

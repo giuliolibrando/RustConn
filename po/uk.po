@@ -17821,3 +17821,257 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;з'єднок;термінал;�
 
 #~ msgid "Cluster has been saved successfully."
 #~ msgstr "Кластер успішно збережено."
+
+#: rustconn/src/dialogs/backend_profiles.rs:70
+msgid "Add Backend"
+msgstr "Додати бекенд"
+
+#: rustconn/src/dialogs/backend_profiles.rs:77
+msgid "Name of the Default Backend"
+msgstr "Назва типового бекенда"
+
+#: rustconn/src/dialogs/backend_profiles.rs:144
+#: rustconn/src/dialogs/backend_profiles.rs:327
+msgid "New Backend"
+msgstr "Новий бекенд"
+
+#: rustconn/src/dialogs/backend_profiles.rs:171
+#: rustconn/src/dialogs/backend_profiles.rs:329
+msgid "Edit Backend"
+msgstr "Змінити бекенд"
+
+#: rustconn/src/dialogs/backend_profiles.rs:191
+msgid "Remove Backend"
+msgstr "Вилучити бекенд"
+
+#: rustconn/src/dialogs/backend_profiles.rs:217
+msgid ""
+"Its settings and the passwords it keeps in the system keyring for RustConn "
+"are removed. Passwords stored in the backend itself are not touched."
+msgstr ""
+"Буде вилучено його налаштування та паролі, які він зберігає для RustConn у "
+"системному сховищі ключів. Паролі, збережені в самому бекенді, не змінюються."
+
+#: rustconn/src/dialogs/backend_profiles.rs:221
+msgid ""
+"{} connection or group uses it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgid_plural ""
+"{} connections or groups use it and will use the default backend instead. "
+"Passwords stored in the backend itself are not touched."
+msgstr[0] ""
+"Його використовує {} з’єднання чи група; натомість вони використовуватимуть "
+"типовий бекенд. Паролі, збережені в самому бекенді, не змінюються."
+msgstr[1] ""
+"Його використовують {} з’єднання чи групи; натомість вони "
+"використовуватимуть типовий бекенд. Паролі, збережені в самому бекенді, не "
+"змінюються."
+msgstr[2] ""
+"Його використовують {} з’єднань чи груп; натомість вони використовуватимуть "
+"типовий бекенд. Паролі, збережені в самому бекенді, не змінюються."
+
+#: rustconn/src/dialogs/backend_profiles.rs:230
+msgid ""
+"Its Bitwarden account is signed out on this computer and its local copy of "
+"the vault is deleted."
+msgstr ""
+"Його обліковий запис Bitwarden буде виведено з системи на цьому комп’ютері, "
+"а локальну копію сховища видалено."
+
+#: rustconn/src/dialogs/backend_profiles.rs:239
+msgid "Remove “{}”?"
+msgstr "Вилучити «{}»?"
+
+#: rustconn/src/dialogs/backend_profiles.rs:350
+msgid "Bitwarden Server (optional)"
+msgstr "Сервер Bitwarden (необов’язково)"
+
+#: rustconn/src/dialogs/backend_profiles.rs:352
+msgid ""
+"Leave empty for bitwarden.com. For Vaultwarden, a self-hosted or an EU "
+"server enter its address, e.g. https://vault.bitwarden.eu."
+msgstr ""
+"Залиште порожнім для bitwarden.com. Для Vaultwarden, власного сервера або "
+"сервера в ЄС введіть його адресу, напр. https://vault.bitwarden.eu."
+
+#: rustconn/src/dialogs/backend_profiles.rs:357
+msgid "Sign In Command"
+msgstr "Команда входу"
+
+#: rustconn/src/dialogs/backend_profiles.rs:358
+msgid "Run once in a terminal to sign this account in"
+msgstr "Виконайте один раз у терміналі, щоб увійти в цей обліковий запис"
+
+#: rustconn/src/dialogs/backend_profiles.rs:475
+msgid "Enter a name for the backend"
+msgstr "Введіть назву бекенду"
+
+#: rustconn/src/dialogs/backend_profiles.rs:587
+msgid "Could Not Save Settings"
+msgstr "Не вдалося зберегти налаштування"
+
+#: rustconn/src/dialogs/backend_profiles.rs:635
+msgid "Password Backend"
+msgstr "Бекенд паролів"
+
+#: rustconn/src/dialogs/backend_profiles.rs:636
+msgid "Where the password is read from and saved to"
+msgstr "Звідки пароль читається і куди зберігається"
+
+#: rustconn/src/dialogs/backend_profiles.rs:648
+msgid "Inherited ({})"
+msgstr "Успадкований ({})"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:110
+msgid "Import from Vault…"
+msgstr "Імпортувати зі сховища…"
+
+#: rustconn/src/dialogs/connection/general_tab.rs:112
+msgid ""
+"Fill in the name, host, port, protocol and username from an entry of the "
+"password vault"
+msgstr ""
+"Заповнити назву, хост, порт, протокол та ім’я користувача із запису сховища "
+"паролів"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1476
+msgid "Sign-in with the API key failed"
+msgstr "Не вдалося увійти за ключем API"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1522
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:85
+msgid "Save In"
+msgstr "Зберігати в"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1523
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:63
+msgid "Personal vault"
+msgstr "Особисте сховище"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1526
+#: rustconn/src/dialogs/vault_entry.rs:56
+msgid "Choose…"
+msgstr "Обрати…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3388
+msgid "Other Backends"
+msgstr "Інші бекенди"
+
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3390
+msgid ""
+"Each connection or group can take its passwords from one of these instead of "
+"the default backend above."
+msgstr ""
+"Кожне з’єднання чи група може брати паролі з одного з них замість типового "
+"бекенда вище."
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:39
+msgid "Organization collection"
+msgstr "Колекція організації"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:100
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:158
+#: rustconn/src/dialogs/vault_entry.rs:249
+#: rustconn/src/dialogs/vault_entry.rs:492
+msgid "Reading the vault…"
+msgstr "Читання сховища…"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:181
+msgid "Only you see the entries"
+msgstr "Записи бачите лише ви"
+
+#: rustconn/src/dialogs/settings/secrets_tab/save_in.rs:194
+msgid "Enter the master password to list its collections."
+msgstr "Введіть головний пароль, щоб показати колекції."
+
+#: rustconn/src/dialogs/vault_entry.rs:46
+msgid "Saved by RustConn"
+msgstr "Зберігає RustConn"
+
+#: rustconn/src/dialogs/vault_entry.rs:47
+msgid "Existing vault entry"
+msgstr "Наявний запис сховища"
+
+#: rustconn/src/dialogs/vault_entry.rs:52
+msgid "Entry"
+msgstr "Запис"
+
+#: rustconn/src/dialogs/vault_entry.rs:143
+msgid "None chosen yet"
+msgstr "Ще не обрано"
+
+#: rustconn/src/dialogs/vault_entry.rs:178
+msgid "All Entries"
+msgstr "Усі записи"
+
+#: rustconn/src/dialogs/vault_entry.rs:179
+#: rustconn/src/dialogs/vault_entry.rs:287
+msgid "Personal"
+msgstr "Особисте"
+
+#: rustconn/src/dialogs/vault_entry.rs:262
+msgid "No Login Entries"
+msgstr "Немає записів входу"
+
+#: rustconn/src/dialogs/vault_entry.rs:264
+msgid "This vault holds no login entries."
+msgstr "У цьому сховищі немає записів входу."
+
+#: rustconn/src/dialogs/vault_entry.rs:323
+msgid "Cannot Read the Vault"
+msgstr "Не вдається прочитати сховище"
+
+#: rustconn/src/dialogs/vault_entry.rs:337
+msgid "Enter the master password to list its entries."
+msgstr "Введіть головний пароль, щоб показати записи."
+
+#: rustconn/src/dialogs/vault_entry.rs:354
+msgid "The Vault Is Locked"
+msgstr "Сховище заблоковано"
+
+#: rustconn/src/dialogs/vault_entry.rs:420
+msgid ""
+"This account is not signed in. Sign it in from Settings → Secrets first."
+msgstr "Цей обліковий запис не ввійшов. Спершу увійдіть в Устави → Таємниці."
+
+#: rustconn/src/dialogs/vault_entry.rs:448
+msgid "Choose a Vault Entry"
+msgstr "Обрати запис сховища"
+
+#: rustconn/src/dialogs/vault_entry.rs:454
+msgid "Search by name, user or host"
+msgstr "Шукати за назвою, користувачем або вузлом"
+
+#: rustconn/src/dialogs/vault_entry.rs:506
+#: rustconn/src/dialogs/vault_entry.rs:509
+msgid "Show entries of"
+msgstr "Показати записи з"
+
+#: rustconn/src/vault_ops.rs:1282
+msgid ""
+"The password of {} could not be moved to the group's new backend. It is "
+"still in the previous backend; save it again in the connection's dialog."
+msgid_plural ""
+"The passwords of {} could not be moved to the group's new backend. They are "
+"still in the previous backend; save them again in each connection's dialog."
+msgstr[0] ""
+"Не вдалося перемістити пароль {} до нового бекенда групи. Він досі в "
+"попередньому бекенді; збережіть його знову в діалозі з’єднання."
+msgstr[1] ""
+"Не вдалося перемістити паролі {} до нового бекенда групи. Вони досі в "
+"попередньому бекенді; збережіть їх знову в діалозі кожного з’єднання."
+msgstr[2] ""
+"Не вдалося перемістити паролі {} до нового бекенда групи. Вони досі в "
+"попередньому бекенді; збережіть їх знову в діалозі кожного з’єднання."
+
+#: rustconn/src/vault_ops.rs:1287
+msgid "Passwords Not Moved"
+msgstr "Паролі не переміщено"
+
+#: rustconn/src/window/edit_group.rs:637
+msgid ""
+"Connections in this group that do not choose a backend use this one. "
+"Changing it moves their saved passwords."
+msgstr ""
+"З’єднання цієї групи, які не обирають бекенд, використовують цей. Його зміна "
+"переносить їхні збережені паролі."
