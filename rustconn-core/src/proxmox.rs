@@ -1,0 +1,741 @@
+//! Proxmox VE guest discovery over SSH.
+//!
+//! A Proxmox host already knows every virtual machine and container in its
+//! cluster: `pvesh get /cluster/resources --type vm` lists them as JSON. This
+//! module turns that listing into dynamic-folder entries, so a guest is one
+//! double-click away:
+//!
+//! - a container is an SSH session to the host that runs `pct enter`, a root
+//!   shell in the container that needs no credentials of its own;
+//! - a running virtual machine whose QEMU guest agent reports an address is an
+//!   SSH connection to that address, with the host as its jump host, so it logs
+//!   in with the VM's own user and password (set once on the connection);
+//! - a virtual machine with no known address falls back to `qm terminal`, its
+//!   serial console on the host;
+//! - the host itself is a connection too: a shell on the node, and the jump
+//!   host of the virtual machines.
+//!
+//! # Why SSH and not the Proxmox HTTP API
+//!
+//! The API would also give the listing, and a graphical console, but needs an
+//! HTTP client, API tokens or ticket logins with optional TOTP, and handling of
+//! the self-signed certificate every fresh install ships with. The SSH route
+//! reuses what RustConn already has for the host (key, agent, stored password,
+//! jump host, known_hosts) and adds no dependency. The second alternative,
+//! listing guests with `pct list` and `qm list` on each node, sees only the
+//! node it runs on; `pvesh` sees the whole cluster in one call.
+//!
+//! Nothing here runs a process: the caller executes [`DISCOVERY_COMMAND`] on
+//! the host and hands the output to [`parse_discovery_output`].
+
+use std::collections::HashMap;
+use std::net::IpAddr;
+
+use serde::Deserialize;
+use thiserror::Error;
+
+use crate::automation::{ELEVATED_RESPONSE_TEMPLATE, ExpectRule};
+use crate::models::{
+    AutomationConfig, DynamicConnectionEntry, ProtocolConfig, SshConfig, SshKeySource,
+};
+
+/// The command run on the Proxmox host to discover its guests.
+///
+/// The first line of the output is the host's own node name, so the console
+/// commands can tell a local guest from one on another cluster node; the next
+/// is the cluster resource list as JSON. Then, for each running VM whose QEMU
+/// guest agent answers within five seconds (all asked in parallel):
+///
+/// - `@@agent <vmid>` and, on the next line, the agent's
+///   `network-get-interfaces` JSON;
+/// - `@@ssh <vmid> <address>…` with the IPv4 addresses of that answer whose
+///   port 22 the host could open within two seconds, if any.
+///
+/// The running VMs are picked out of the listing with Perl's core `JSON::PP`,
+/// which every Proxmox host has (its tools are written in Perl). Without it the
+/// output has no agent lines, and every VM gets its serial console.
+pub const DISCOVERY_COMMAND: &str = concat!(
+    "hostname -s && r=$(pvesh get /cluster/resources --type vm --output-format json) || exit 1\n",
+    "printf '%s\\n' \"$r\"\n",
+    "d=$(mktemp -d) || exit 0\n",
+    "printf '%s' \"$r\" | perl -MJSON::PP -0777 -ne 'for (@{decode_json($_)}) { print \"$_->{node} $_->{vmid}\\n\" if ($_->{type} // \"\") eq \"qemu\" && ($_->{status} // \"\") eq \"running\" && !$_->{template} }' 2>/dev/null",
+    " | { while read -r n i; do {",
+    " timeout 5 pvesh get \"/nodes/$n/qemu/$i/agent/network-get-interfaces\" --output-format json > \"$d/$i\" 2>/dev/null;",
+    " for a in $(grep -o '\"ip-address\":\"[0-9.]*\"' \"$d/$i\" 2>/dev/null | cut -d'\"' -f4); do",
+    " timeout 2 bash -c \": </dev/tcp/$a/22\" 2>/dev/null && printf '%s ' \"$a\" >> \"$d/$i.ssh\";",
+    " done; } & done; wait; }\n",
+    "for f in \"$d\"/*; do case $f in *.ssh) continue ;; esac; [ -s \"$f\" ] || continue; i=${f##*/};",
+    " printf '@@agent %s\\n%s\\n' \"$i\" \"$(cat \"$f\")\";",
+    " [ -s \"$f.ssh\" ] && printf '@@ssh %s %s\\n' \"$i\" \"$(cat \"$f.ssh\")\"; done\n",
+    "rm -rf \"$d\"\n",
+);
+
+/// Starts a line with one VM's guest agent answer in the discovery output.
+const AGENT_MARKER: &str = "@@agent ";
+
+/// Starts a line with the addresses of a VM whose SSH port the host reached.
+const SSH_MARKER: &str = "@@ssh ";
+
+/// Errors from reading the discovery output.
+#[derive(Debug, Error, PartialEq, Eq)]
+pub enum ProxmoxError {
+    /// The output was empty: the command printed nothing at all.
+    #[error("The Proxmox host returned no output")]
+    EmptyOutput,
+
+    /// The first line, the node name, is not a valid host name.
+    #[error("The Proxmox host returned an invalid node name: {0}")]
+    InvalidNodeName(String),
+
+    /// The resource list was not the JSON `pvesh` prints.
+    #[error("Could not read the guest list from the Proxmox host: {0}")]
+    Parse(String),
+}
+
+/// Whether a guest is a QEMU virtual machine or an LXC container.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum GuestKind {
+    /// A QEMU/KVM virtual machine, reached over SSH or with `qm terminal`.
+    Vm,
+    /// An LXC container, reached with `pct enter`.
+    Container,
+}
+
+/// One virtual machine or container found on the cluster.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ProxmoxGuest {
+    /// The numeric guest id (`vmid`), unique across the cluster.
+    pub vmid: u32,
+    /// The guest's name, if it has one.
+    pub name: Option<String>,
+    /// The cluster node the guest runs on.
+    pub node: String,
+    /// VM or container.
+    pub kind: GuestKind,
+    /// The state Proxmox reported (`running`, `stopped`, …).
+    pub status: Option<String>,
+    /// The address a virtual machine is reached at over SSH: one its QEMU guest
+    /// agent reported and whose SSH port the host could open. `None` for a
+    /// container, and for a VM the host cannot reach that way.
+    pub address: Option<IpAddr>,
+}
+
+/// What [`parse_discovery_output`] found.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Discovery {
+    /// The node the discovery command ran on.
+    pub local_node: String,
+    /// The guests, ordered by `vmid`. Templates are left out.
+    pub guests: Vec<ProxmoxGuest>,
+    /// Resources that were skipped, one line each, for the user to read.
+    pub warnings: Vec<String>,
+}
+
+/// One object of the `pvesh get /cluster/resources` array.
+#[derive(Debug, Deserialize)]
+struct RawResource {
+    #[serde(rename = "type")]
+    kind: String,
+    vmid: Option<u32>,
+    name: Option<String>,
+    node: Option<String>,
+    status: Option<String>,
+    /// `1` for a template; absent or `0` otherwise.
+    #[serde(default)]
+    template: u8,
+}
+
+/// Reads the output of [`DISCOVERY_COMMAND`].
+///
+/// Templates cannot be started, so they are left out. A resource without a
+/// `vmid` or with a node name that is not a plain host name is skipped with a
+/// warning: the node name ends up in a shell command, and only a name made of
+/// letters, digits, dots and hyphens is let through.
+///
+/// # Errors
+///
+/// Returns an error when the output is empty, the first line is not a node
+/// name, or the rest is not the JSON array `pvesh` prints.
+pub fn parse_discovery_output(output: &str) -> Result<Discovery, ProxmoxError> {
+    let output = output.trim_start();
+    if output.is_empty() {
+        return Err(ProxmoxError::EmptyOutput);
+    }
+    let (first_line, rest) = output.split_once('\n').unwrap_or((output, ""));
+    let local_node = first_line.trim();
+    if !is_valid_node_name(local_node) {
+        return Err(ProxmoxError::InvalidNodeName(local_node.to_string()));
+    }
+    let (json, agents) = split_agent_sections(rest);
+
+    let raw: Vec<RawResource> =
+        serde_json::from_str(json.trim()).map_err(|e| ProxmoxError::Parse(e.to_string()))?;
+
+    let mut guests = Vec::with_capacity(raw.len());
+    let mut warnings = Vec::new();
+    for resource in raw {
+        let kind = match resource.kind.as_str() {
+            "qemu" => GuestKind::Vm,
+            "lxc" => GuestKind::Container,
+            _ => continue,
+        };
+        if resource.template != 0 {
+            continue;
+        }
+        let Some(vmid) = resource.vmid else {
+            warnings.push(format!("A {} without an id was skipped", resource.kind));
+            continue;
+        };
+        let node = resource.node.unwrap_or_default();
+        if !is_valid_node_name(&node) {
+            warnings.push(format!(
+                "Guest {vmid}: skipped — invalid node name '{node}'"
+            ));
+            continue;
+        }
+        guests.push(ProxmoxGuest {
+            vmid,
+            name: resource
+                .name
+                .map(|n| n.trim().to_string())
+                .filter(|n| !n.is_empty()),
+            node,
+            kind,
+            status: resource.status,
+            address: match kind {
+                GuestKind::Vm => agents.get(&vmid).copied(),
+                GuestKind::Container => None,
+            },
+        });
+    }
+    guests.sort_by_key(|g| g.vmid);
+
+    Ok(Discovery {
+        local_node: local_node.to_string(),
+        guests,
+        warnings,
+    })
+}
+
+/// Splits the text after the node name into the resource list and, by VM id,
+/// the address to reach each VM at over SSH: the first address its guest
+/// agent reports (see [`agent_addresses`]) whose SSH port the host reached.
+fn split_agent_sections(text: &str) -> (&str, HashMap<u32, IpAddr>) {
+    let start = if text.starts_with("@@") {
+        Some(0)
+    } else {
+        text.find("\n@@").map(|at| at + 1)
+    };
+    let Some(start) = start else {
+        return (text, HashMap::new());
+    };
+    let mut reported: HashMap<u32, Vec<IpAddr>> = HashMap::new();
+    let mut reachable: HashMap<u32, Vec<IpAddr>> = HashMap::new();
+    let mut lines = text[start..].lines().peekable();
+    while let Some(line) = lines.next() {
+        if let Some(vmid) = line.strip_prefix(AGENT_MARKER) {
+            let mut body = String::new();
+            while let Some(next) = lines.peek() {
+                if next.starts_with("@@") {
+                    break;
+                }
+                body.push_str(next);
+                body.push('\n');
+                lines.next();
+            }
+            if let Ok(vmid) = vmid.trim().parse::<u32>() {
+                reported.insert(vmid, agent_addresses(&body));
+            }
+        } else if let Some(rest) = line.strip_prefix(SSH_MARKER) {
+            let mut fields = rest.split_whitespace();
+            if let Some(Ok(vmid)) = fields.next().map(str::parse::<u32>) {
+                reachable.insert(
+                    vmid,
+                    fields.filter_map(|a| a.parse::<IpAddr>().ok()).collect(),
+                );
+            }
+        }
+    }
+    let addresses = reported
+        .into_iter()
+        .filter_map(|(vmid, candidates)| {
+            let open = reachable.get(&vmid)?;
+            candidates
+                .into_iter()
+                .find(|address| open.contains(address))
+                .map(|address| (vmid, address))
+        })
+        .collect();
+    (&text[..start], addresses)
+}
+
+/// The addresses a VM's guest agent reports in its `network-get-interfaces`
+/// answer that the host could reach: IPv4 only (the host only probes those),
+/// not loopback, link-local or unspecified, and not on the interfaces of
+/// containers and bridges inside the VM (`docker0`, `veth…`, `br-…`, …), in
+/// the order the agent lists them. Anything that is not the expected JSON
+/// gives none.
+fn agent_addresses(body: &str) -> Vec<IpAddr> {
+    const INNER: [&str; 6] = ["lo", "docker", "br-", "veth", "virbr", "cni"];
+    let Ok(value) = serde_json::from_str::<serde_json::Value>(body.trim()) else {
+        return Vec::new();
+    };
+    let Some(interfaces) = value.get("result").unwrap_or(&value).as_array() else {
+        return Vec::new();
+    };
+    let mut found = Vec::new();
+    for interface in interfaces {
+        let name = interface.get("name").and_then(|n| n.as_str()).unwrap_or("");
+        if INNER.iter().any(|prefix| name.starts_with(prefix)) {
+            continue;
+        }
+        let addresses = interface
+            .get("ip-addresses")
+            .and_then(|a| a.as_array())
+            .into_iter()
+            .flatten();
+        for address in addresses {
+            if let Some(IpAddr::V4(v4)) = address
+                .get("ip-address")
+                .and_then(|a| a.as_str())
+                .and_then(|a| a.parse::<IpAddr>().ok())
+                && !v4.is_loopback()
+                && !v4.is_link_local()
+                && !v4.is_unspecified()
+            {
+                found.push(IpAddr::V4(v4));
+            }
+        }
+    }
+    found
+}
+
+/// Whether `name` is a plain host name: letters, digits, dots and hyphens,
+/// not starting with a hyphen or a dot. This is what keeps a node name safe to
+/// put in a shell command.
+fn is_valid_node_name(name: &str) -> bool {
+    !name.is_empty()
+        && name.len() <= 253
+        && !name.starts_with(['-', '.'])
+        && name
+            .chars()
+            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '.')
+}
+
+/// The shell command that opens the guest's console on the Proxmox host.
+///
+/// A guest on another node is reached through that node: cluster nodes trust
+/// each other's root key, so `ssh -t <node>` needs no password. The command is
+/// `exec`ed so that leaving the console ends the session instead of leaving
+/// the user on the host's shell.
+#[must_use]
+pub fn console_command(guest: &ProxmoxGuest, local_node: &str) -> String {
+    let console = match guest.kind {
+        GuestKind::Container => format!("pct enter {}", guest.vmid),
+        GuestKind::Vm => format!("qm terminal {}", guest.vmid),
+    };
+    if guest.node == local_node {
+        format!("exec {console}")
+    } else {
+        format!("exec ssh -t {} {console}", guest.node)
+    }
+}
+
+/// The name a guest's connection shows in the sidebar, e.g. `web (101)`.
+#[must_use]
+pub fn display_name(guest: &ProxmoxGuest) -> String {
+    match &guest.name {
+        Some(name) => format!("{name} ({})", guest.vmid),
+        None => match guest.kind {
+            GuestKind::Container => format!("CT {}", guest.vmid),
+            GuestKind::Vm => format!("VM {}", guest.vmid),
+        },
+    }
+}
+
+/// Icon of a node's sub-folder: the theme's server.
+pub const NODE_ICON: &str = "network-server-symbolic";
+
+/// Icon of a guest's connection: the theme's package for a container, its
+/// computer for a virtual machine. Both are in Adwaita and the freedesktop
+/// naming spec, so every icon theme has them.
+#[must_use]
+pub const fn guest_icon(kind: GuestKind) -> &'static str {
+    match kind {
+        GuestKind::Container => "package-x-generic-symbolic",
+        GuestKind::Vm => "computer-symbolic",
+    }
+}
+
+/// The connection variable a virtual machine's console login sends as the
+/// user name. Its password is the connection's own password.
+pub const VM_USER_VARIABLE: &str = "vm_user";
+
+/// The rules that log in at a virtual machine's serial console.
+///
+/// They wake the console with Enter once `qm terminal` is up (a serial console prints nothing until then),
+/// answer `login:` with [`VM_USER_VARIABLE`] and the password prompt with the
+/// connection's password. A rule whose value is not set is skipped, which
+/// leaves that prompt to the user.
+#[must_use]
+pub fn serial_login_automation() -> AutomationConfig {
+    let mut wake = ExpectRule::new(r"press Ctrl\+O to exit", "\\n");
+    wake.priority = 30;
+    let mut user = ExpectRule::new(r"(?i)login: *$", format!("${{{VM_USER_VARIABLE}}}\\n"));
+    user.priority = 20;
+    let mut password = ExpectRule::new(r"(?i)password: *$", ELEVATED_RESPONSE_TEMPLATE);
+    password.priority = 10;
+    AutomationConfig {
+        expect_rules: vec![wake, user, password],
+        ..AutomationConfig::default()
+    }
+}
+
+/// Turns a discovery into dynamic-folder entries.
+///
+/// - The host itself: an SSH connection with the folder's credentials, a shell
+///   on the node and the jump host of the virtual machines below.
+/// - A container: an SSH connection to the host, with the folder's
+///   credentials, whose startup command is `pct enter`.
+/// - A virtual machine the host reaches over SSH ([`ProxmoxGuest::address`]):
+///   an SSH connection to that address through the host, which logs in with
+///   the user in [`VM_USER_VARIABLE`] and the connection's own password.
+/// - Any other virtual machine: an SSH connection to the host, with the
+///   folder's key, whose startup command is `qm terminal`, logged in at the
+///   serial console by [`serial_login_automation`] with the same user and
+///   password.
+///
+/// Every guest keeps its connection across refreshes through its VM id
+/// (`stable_id`), so the credentials set on it stay. When the guests run on
+/// more than one node, each node gets its own sub-folder.
+#[must_use]
+pub fn discovery_to_entries(
+    discovery: &Discovery,
+    host: &str,
+    port: u16,
+    username: Option<&str>,
+) -> Vec<DynamicConnectionEntry> {
+    let multi_node = discovery
+        .guests
+        .iter()
+        .any(|g| g.node != discovery.local_node);
+    let node_group = |node: &str| multi_node.then(|| node.to_string());
+    let node_icon = multi_node.then(|| NODE_ICON.to_string());
+    let vm_user = format!("${{{VM_USER_VARIABLE}}}");
+
+    let node = DynamicConnectionEntry {
+        name: discovery.local_node.clone(),
+        host: host.to_string(),
+        port: Some(port),
+        protocol: "ssh".to_string(),
+        username: username.map(str::to_string),
+        group: node_group(&discovery.local_node),
+        tags: vec!["proxmox".to_string(), "node".to_string()],
+        description: Some(format!(
+            "Proxmox VE node {}: the jump host of the virtual machines",
+            discovery.local_node
+        )),
+        protocol_config: Some(ProtocolConfig::Ssh(SshConfig {
+            key_source: SshKeySource::Inherit,
+            ..SshConfig::default()
+        })),
+        inherit_credentials: true,
+        icon: Some(NODE_ICON.to_string()),
+        group_icon: node_icon.clone(),
+        offer_as_jump_host: None,
+        stable_id: Some(format!("proxmox-node:{}", discovery.local_node)),
+        jump_host: None,
+        automation: None,
+    };
+
+    let guests = discovery.guests.iter().map(|guest| {
+        let mut description = match guest.kind {
+            GuestKind::Container => format!("Container {} on node {}", guest.vmid, guest.node),
+            GuestKind::Vm => format!("Virtual machine {} on node {}", guest.vmid, guest.node),
+        };
+        if let Some(status) = &guest.status {
+            description = format!("{description} ({status})");
+        }
+        let mut entry = DynamicConnectionEntry {
+            name: display_name(guest),
+            host: host.to_string(),
+            port: Some(port),
+            protocol: "ssh".to_string(),
+            username: username.map(str::to_string),
+            group: node_group(&guest.node),
+            tags: vec!["proxmox".to_string()],
+            description: None,
+            protocol_config: None,
+            inherit_credentials: false,
+            icon: Some(guest_icon(guest.kind).to_string()),
+            group_icon: node_icon.clone(),
+            // A guest is no gateway to anything else.
+            offer_as_jump_host: Some(false),
+            stable_id: Some(format!("proxmox:{}", guest.vmid)),
+            jump_host: None,
+            automation: None,
+        };
+        let console = |key_source| {
+            Some(ProtocolConfig::Ssh(SshConfig {
+                key_source,
+                startup_command: Some(console_command(guest, &discovery.local_node)),
+                ..SshConfig::default()
+            }))
+        };
+        match (guest.kind, guest.address) {
+            (GuestKind::Container, _) => {
+                entry.tags.push("container".to_string());
+                entry.protocol_config = console(SshKeySource::Inherit);
+                entry.inherit_credentials = true;
+            }
+            (GuestKind::Vm, Some(address)) => {
+                entry.tags.extend(["vm".to_string(), "ssh".to_string()]);
+                entry.host = address.to_string();
+                entry.port = Some(22);
+                entry.username = Some(vm_user.clone());
+                entry.jump_host = Some(discovery.local_node.clone());
+                description = format!(
+                    "{description}. SSH to {address} through {}; set the VM's user in the {VM_USER_VARIABLE} variable and its password on this connection",
+                    discovery.local_node
+                );
+            }
+            (GuestKind::Vm, None) => {
+                entry.tags.extend(["vm".to_string(), "serial".to_string()]);
+                // The folder's key logs in to the host; the connection's own
+                // password is the VM's, typed at the console's prompt.
+                entry.protocol_config = console(SshKeySource::Inherit);
+                entry.automation = Some(serial_login_automation());
+                description = format!(
+                    "{description}. Serial console (the VM needs a serial port; Ctrl+O leaves it): set the VM's user in the {VM_USER_VARIABLE} variable and its password on this connection"
+                );
+            }
+        }
+        entry.description = Some(description);
+        entry
+    });
+
+    std::iter::once(node).chain(guests).collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const SAMPLE: &str = r#"pve1
+[{"id":"lxc/101","type":"lxc","vmid":101,"name":"web","node":"pve1","status":"running","template":0},
+ {"id":"qemu/100","type":"qemu","vmid":100,"name":"db","node":"pve2","status":"stopped"},
+ {"id":"qemu/9000","type":"qemu","vmid":9000,"name":"tpl","node":"pve1","template":1},
+ {"id":"storage/pve1/local","type":"storage","node":"pve1"}]
+"#;
+
+    #[test]
+    fn parses_guests_and_skips_templates_and_storage() {
+        let d = parse_discovery_output(SAMPLE).unwrap();
+        assert_eq!(d.local_node, "pve1");
+        assert_eq!(d.guests.len(), 2);
+        assert_eq!(d.guests[0].vmid, 100);
+        assert_eq!(d.guests[0].kind, GuestKind::Vm);
+        assert_eq!(d.guests[0].node, "pve2");
+        assert_eq!(d.guests[1].vmid, 101);
+        assert_eq!(d.guests[1].kind, GuestKind::Container);
+        assert!(d.warnings.is_empty());
+    }
+
+    #[test]
+    fn empty_cluster_is_not_an_error() {
+        let d = parse_discovery_output("pve\n[]\n").unwrap();
+        assert!(d.guests.is_empty());
+    }
+
+    #[test]
+    fn rejects_empty_output_and_bad_json() {
+        assert_eq!(
+            parse_discovery_output("  \n"),
+            Err(ProxmoxError::EmptyOutput)
+        );
+        assert!(matches!(
+            parse_discovery_output("pve\nbash: pvesh: command not found"),
+            Err(ProxmoxError::Parse(_))
+        ));
+    }
+
+    #[test]
+    fn rejects_a_node_name_that_is_not_a_host_name() {
+        assert!(matches!(
+            parse_discovery_output("pve; rm -rf /\n[]"),
+            Err(ProxmoxError::InvalidNodeName(_))
+        ));
+    }
+
+    #[test]
+    fn skips_a_guest_whose_node_name_would_be_unsafe_in_a_shell() {
+        let out = r#"pve
+[{"type":"lxc","vmid":5,"node":"x;reboot"},{"type":"lxc","vmid":6,"node":"-oProxyCommand=x"}]"#;
+        let d = parse_discovery_output(out).unwrap();
+        assert!(d.guests.is_empty());
+        assert_eq!(d.warnings.len(), 2);
+    }
+
+    #[test]
+    fn console_commands_for_local_and_remote_guests() {
+        let d = parse_discovery_output(SAMPLE).unwrap();
+        let vm_remote = &d.guests[0];
+        let ct_local = &d.guests[1];
+        assert_eq!(console_command(ct_local, "pve1"), "exec pct enter 101");
+        assert_eq!(
+            console_command(vm_remote, "pve1"),
+            "exec ssh -t pve2 qm terminal 100"
+        );
+        assert_eq!(console_command(vm_remote, "pve2"), "exec qm terminal 100");
+    }
+
+    #[test]
+    fn display_names() {
+        let mut g = ProxmoxGuest {
+            vmid: 7,
+            name: Some("web".into()),
+            node: "pve".into(),
+            kind: GuestKind::Container,
+            status: None,
+            address: None,
+        };
+        assert_eq!(display_name(&g), "web (7)");
+        g.name = None;
+        assert_eq!(display_name(&g), "CT 7");
+        g.kind = GuestKind::Vm;
+        assert_eq!(display_name(&g), "VM 7");
+    }
+
+    /// A cluster where the host reaches VM 100 over SSH on its second
+    /// address, and VM 102's agent answers but the host reaches no address.
+    const WITH_AGENTS: &str = r#"pve1
+[{"type":"lxc","vmid":101,"name":"web","node":"pve1","status":"running"},
+ {"type":"qemu","vmid":100,"name":"db","node":"pve2","status":"running"},
+ {"type":"qemu","vmid":102,"name":"lab","node":"pve1","status":"running"},
+ {"type":"qemu","vmid":103,"name":"off","node":"pve1","status":"stopped"}]
+@@agent 100
+{"result":[{"name":"lo","ip-addresses":[{"ip-address":"127.0.0.1","ip-address-type":"ipv4"}]},{"name":"docker0","ip-addresses":[{"ip-address":"172.17.0.1","ip-address-type":"ipv4"}]},{"name":"eth0","ip-addresses":[{"ip-address":"fe80::1","ip-address-type":"ipv6"},{"ip-address":"10.9.0.4","ip-address-type":"ipv4"},{"ip-address":"10.0.0.5","ip-address-type":"ipv4"}]}]}
+@@ssh 100 127.0.0.1 172.17.0.1 10.0.0.5
+@@agent 102
+{"result":[{"name":"eth0","ip-addresses":[{"ip-address":"192.0.2.7","ip-address-type":"ipv4"}]}]}
+"#;
+
+    #[test]
+    fn a_vm_gets_the_first_reported_address_the_host_reached() {
+        let d = parse_discovery_output(WITH_AGENTS).unwrap();
+        let address = |vmid| d.guests.iter().find(|g| g.vmid == vmid).unwrap().address;
+        assert_eq!(address(100), Some("10.0.0.5".parse().unwrap()));
+        assert_eq!(address(102), None, "reported but not reached");
+        assert_eq!(address(103), None, "no agent answer");
+        assert_eq!(address(101), None, "a container has none");
+    }
+
+    #[test]
+    fn agent_answers_that_are_not_json_give_no_address() {
+        let out = "pve\n[{\"type\":\"qemu\",\"vmid\":1,\"node\":\"pve\"}]\n@@agent 1\nQEMU guest agent is not running\n@@ssh 1 10.0.0.1\n";
+        let d = parse_discovery_output(out).unwrap();
+        assert_eq!(d.guests[0].address, None);
+    }
+
+    #[test]
+    fn entries_cover_the_node_containers_and_both_kinds_of_vm() {
+        let d = parse_discovery_output(WITH_AGENTS).unwrap();
+        let entries = discovery_to_entries(&d, "pve.example", 2222, Some("root"));
+        let names: Vec<&str> = entries.iter().map(|e| e.name.as_str()).collect();
+        assert_eq!(
+            names,
+            ["pve1", "db (100)", "web (101)", "lab (102)", "off (103)"]
+        );
+
+        let node = &entries[0];
+        assert_eq!(node.host, "pve.example");
+        assert_eq!(node.port, Some(2222));
+        assert!(node.inherit_credentials);
+        assert_eq!(node.group.as_deref(), Some("pve1"));
+        assert_eq!(node.icon.as_deref(), Some(NODE_ICON));
+        assert_eq!(node.offer_as_jump_host, None, "the node is a gateway");
+
+        let ct = &entries[2];
+        assert_eq!(ct.host, "pve.example");
+        assert_eq!(ct.username.as_deref(), Some("root"));
+        assert!(ct.inherit_credentials);
+        let Some(ProtocolConfig::Ssh(ssh)) = &ct.protocol_config else {
+            panic!("expected an SSH config");
+        };
+        assert_eq!(ssh.key_source, SshKeySource::Inherit);
+        assert_eq!(ssh.startup_command.as_deref(), Some("exec pct enter 101"));
+        assert_eq!(ct.icon.as_deref(), Some("package-x-generic-symbolic"));
+        assert_eq!(ct.group_icon.as_deref(), Some(NODE_ICON));
+        assert_eq!(ct.offer_as_jump_host, Some(false));
+        assert_eq!(ct.stable_id.as_deref(), Some("proxmox:101"));
+
+        let ssh_vm = &entries[1];
+        assert_eq!(ssh_vm.host, "10.0.0.5");
+        assert_eq!(ssh_vm.port, Some(22));
+        assert_eq!(ssh_vm.username.as_deref(), Some("${vm_user}"));
+        assert_eq!(ssh_vm.jump_host.as_deref(), Some("pve1"));
+        assert!(!ssh_vm.inherit_credentials, "the VM's own password");
+        assert_eq!(ssh_vm.group.as_deref(), Some("pve2"));
+        assert_eq!(ssh_vm.icon.as_deref(), Some("computer-symbolic"));
+
+        let serial_vm = &entries[3];
+        assert_eq!(serial_vm.host, "pve.example");
+        assert_eq!(serial_vm.username.as_deref(), Some("root"));
+        assert!(!serial_vm.inherit_credentials, "the password is the VM's");
+        let Some(ProtocolConfig::Ssh(ssh)) = &serial_vm.protocol_config else {
+            panic!("expected an SSH config");
+        };
+        assert_eq!(
+            ssh.key_source,
+            SshKeySource::Inherit,
+            "the folder's key logs in to the host"
+        );
+        assert_eq!(ssh.startup_command.as_deref(), Some("exec qm terminal 102"));
+        let rules = &serial_vm.automation.as_ref().unwrap().expect_rules;
+        let responses: Vec<&str> = rules.iter().map(|r| r.response.as_str()).collect();
+        assert_eq!(responses, ["\\n", "${vm_user}\\n", "${password}\\n"]);
+        assert!(rules.iter().all(|r| r.validate_pattern().is_ok()));
+
+        let single = parse_discovery_output(
+            r#"pve
+[{"type":"lxc","vmid":1,"node":"pve"}]"#,
+        )
+        .unwrap();
+        let entries = discovery_to_entries(&single, "pve", 22, None);
+        assert!(entries.iter().all(|e| e.group.is_none()));
+        assert!(
+            entries.iter().all(|e| e.group_icon.is_none()),
+            "no node folder, no node icon"
+        );
+    }
+
+    #[test]
+    fn entries_become_connections_and_vms_jump_through_the_node() {
+        let d = parse_discovery_output(WITH_AGENTS).unwrap();
+        let entries = discovery_to_entries(&d, "pve", 22, Some("root"));
+        let plan = crate::dynamic_folder::plan_dynamic_refresh(uuid::Uuid::new_v4(), &entries);
+        assert_eq!(plan.subgroups.len(), 2);
+        let node_id = plan.connections[0].id;
+        let ProtocolConfig::Ssh(ssh) = &plan.connections[1].protocol_config else {
+            panic!("expected SSH");
+        };
+        assert_eq!(ssh.jump_host_id, Some(node_id));
+        assert_eq!(
+            plan.connections[3].automation.expect_rules.len(),
+            3,
+            "the serial console logs in by itself"
+        );
+        for conn in &plan.connections {
+            assert!(conn.is_dynamic);
+            assert_eq!(
+                conn.protocol_config.protocol_type(),
+                crate::models::ProtocolType::Ssh
+            );
+        }
+        assert_eq!(
+            plan.connections[2].password_source,
+            crate::models::PasswordSource::Inherit,
+            "a container logs in with the folder's credentials"
+        );
+    }
+}
