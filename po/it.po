@@ -18131,3 +18131,18 @@ msgstr "Password — nessuna salvata in {}"
 
 msgid "Vault entry: {}"
 msgstr "Voce del vault: {}"
+
+msgid "Server Setup"
+msgstr "Configurazione del server"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "«Command finished» richiede queste righe in ~/.bashrc o ~/.zshrc su ogni server"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "Copia le righe per ~/.bashrc o ~/.zshrc"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "«Command finished» richiede alcune righe sul server"
+
+msgid "Copy Lines"
+msgstr "Copia righe"

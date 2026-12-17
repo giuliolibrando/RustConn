@@ -16642,3 +16642,24 @@ msgstr ""
 #: rustconn/src/dialogs/connection/general_tab.rs:646
 msgid "Show password"
 msgstr ""
+
+#: rustconn/src/monitor_mode.rs:91
+msgid "Server Setup"
+msgstr ""
+
+#: rustconn/src/monitor_mode.rs:93
+msgid ""
+"Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr ""
+
+#: rustconn/src/monitor_mode.rs:99
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr ""
+
+#: rustconn/src/terminal/tab_menu.rs:1044
+msgid "Command finished needs a few lines on the server"
+msgstr ""
+
+#: rustconn/src/terminal/tab_menu.rs:1045
+msgid "Copy Lines"
+msgstr ""

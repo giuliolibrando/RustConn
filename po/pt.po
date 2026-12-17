@@ -18091,3 +18091,18 @@ msgstr "Palavra-passe — nenhuma guardada em {}"
 
 msgid "Vault entry: {}"
 msgstr "Entrada do cofre: {}"
+
+msgid "Server Setup"
+msgstr "Configuração do servidor"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "«Command finished» precisa destas linhas em ~/.bashrc ou ~/.zshrc em cada servidor"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "Copiar as linhas para ~/.bashrc ou ~/.zshrc"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "«Command finished» precisa de algumas linhas no servidor"
+
+msgid "Copy Lines"
+msgstr "Copiar linhas"

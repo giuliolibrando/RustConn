@@ -18142,3 +18142,18 @@ msgstr "Wachtwoord — geen opgeslagen in {}"
 
 msgid "Vault entry: {}"
 msgstr "Kluis-item: {}"
+
+msgid "Server Setup"
+msgstr "Serverconfiguratie"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "‘Command finished’ heeft deze regels nodig in ~/.bashrc of ~/.zshrc op elke server"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "De regels voor ~/.bashrc of ~/.zshrc kopiëren"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "‘Command finished’ heeft een paar regels op de server nodig"
+
+msgid "Copy Lines"
+msgstr "Regels kopiëren"

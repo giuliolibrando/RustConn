@@ -17968,3 +17968,18 @@ msgstr "Құпиясөз — {} ішінде сақталмаған"
 
 msgid "Vault entry: {}"
 msgstr "Қойма жазбасы: {}"
+
+msgid "Server Setup"
+msgstr "Серверді баптау"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "«Command finished» әр серверде ~/.bashrc немесе ~/.zshrc ішінде осы жолдарды қажет етеді"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "~/.bashrc немесе ~/.zshrc үшін жолдарды көшіру"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "«Command finished» серверде бірнеше жолды қажет етеді"
+
+msgid "Copy Lines"
+msgstr "Жолдарды көшіру"

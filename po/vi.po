@@ -17885,3 +17885,18 @@ msgstr "Mật khẩu — chưa lưu trong {}"
 
 msgid "Vault entry: {}"
 msgstr "Mục trong kho bí mật: {}"
+
+msgid "Server Setup"
+msgstr "Thiết lập máy chủ"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "“Command finished” cần các dòng này trong ~/.bashrc hoặc ~/.zshrc trên mỗi máy chủ"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "Sao chép các dòng cho ~/.bashrc hoặc ~/.zshrc"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "“Command finished” cần vài dòng trên máy chủ"
+
+msgid "Copy Lines"
+msgstr "Sao chép các dòng"

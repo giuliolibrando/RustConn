@@ -17969,3 +17969,18 @@ msgstr "Adgangskode — ingen gemt i {}"
 
 msgid "Vault entry: {}"
 msgstr "Vault-post: {}"
+
+msgid "Server Setup"
+msgstr "Serveropsætning"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "“Command finished” kræver disse linjer i ~/.bashrc eller ~/.zshrc på hver server"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "Kopiér linjerne til ~/.bashrc eller ~/.zshrc"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "“Command finished” kræver et par linjer på serveren"
+
+msgid "Copy Lines"
+msgstr "Kopiér linjer"

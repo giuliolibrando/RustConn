@@ -18054,3 +18054,18 @@ msgstr "Hasło — brak zapisanego w {}"
 
 msgid "Vault entry: {}"
 msgstr "Wpis w sejfie: {}"
+
+msgid "Server Setup"
+msgstr "Konfiguracja serwera"
+
+msgid "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
+msgstr "„Command finished” wymaga tych wierszy w ~/.bashrc lub ~/.zshrc na każdym serwerze"
+
+msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
+msgstr "Kopiuj wiersze do ~/.bashrc lub ~/.zshrc"
+
+msgid "Command finished needs a few lines on the server"
+msgstr "„Command finished” wymaga kilku wierszy na serwerze"
+
+msgid "Copy Lines"
+msgstr "Kopiuj wiersze"
