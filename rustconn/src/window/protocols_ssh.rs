@@ -269,6 +269,23 @@ pub(super) fn tunnel_identity_file(
 /// Extracted from `start_ssh_connection` and `reconnect_ssh_in_place`, which
 /// previously carried ~150 near-identical lines each — a fix to one path could
 /// silently miss the other.
+/// The host and user `ssh -G` is asked about: the connection's, with its
+/// `${...}` references resolved like the launch resolves them. Raw, a
+/// `${var}` user is not a valid login name, `ssh -G` fails, and a failed check
+/// turns automatic password delivery off.
+fn proxy_check_target(
+    state: &SharedAppState,
+    conn: &rustconn_core::Connection,
+) -> (String, Option<String>) {
+    let variables = super::protocols::resolve_globals_with_ask(state, conn.id);
+    (
+        substitute_variables(&conn.host, &variables),
+        conn.username
+            .as_ref()
+            .map(|user| substitute_variables(user, &variables)),
+    )
+}
+
 fn build_ssh_command_args(
     conn: &rustconn_core::Connection,
     connection_id: Uuid,
@@ -371,11 +388,8 @@ fn build_ssh_command_args(
     // hold, so a `None` fallback spawn still runs only when it mattered before.
     let declares_proxy = || -> bool {
         precomputed_declares_proxy.unwrap_or_else(|| {
-            rustconn_core::ssh_tunnel::ssh_config_declares_proxy(
-                &conn.host,
-                conn.port,
-                conn.username.as_deref(),
-            )
+            let (host, user) = proxy_check_target(state, conn);
+            rustconn_core::ssh_tunnel::ssh_config_declares_proxy(&host, conn.port, user.as_deref())
         })
     };
     let target_askpass_allowed = has_cached_target_password
@@ -1231,9 +1245,8 @@ fn start_ssh_connection_unlocked(
         // `build_ssh_command_args`. Here it runs in the same background phase as
         // the port check, so neither blocks the UI, and the answer is handed to
         // the internal start below (P3). It lives only for this connect cycle.
-        let gss_host = conn.host.clone();
+        let (gss_host, gss_user) = proxy_check_target(state, conn);
         let gss_port = conn.port;
-        let gss_user = conn.username.clone();
 
         // Run port check and `ssh -G` in the background thread, together.
         spawn_blocking_with_callback(

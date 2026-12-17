@@ -43,6 +43,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 - **The notes badge in the sidebar** - a connection with a description showed a pencil (`document-edit-symbolic`) next to its name, the same icon the app uses for edit buttons, so it read as an edit control and cluttered every documented row; connections imported from Ásbrú-CM all had one because Ásbrú fills in a description on its own. The description is still in the connection editor. The now unused "Has notes" string is removed from the translations. (`rustconn/src/sidebar/view.rs`, `docs/USER_GUIDE.md`)
+### Fixed
+- **A connection's own variables in the SSH host and username** - the **Data** tab says its **Local Variables** can be used with `${name}` in connection fields, but an SSH session resolved the host and username from global variables only, so a username such as `${vm_user}` reached `ssh` empty. The connection's local variables are now applied over the globals, and an `@ask:` variable still asks at connect. The check that asks `ssh -G` whether OpenSSH's own configuration routes the host through a proxy now uses the resolved host and username too: unresolved, OpenSSH rejected the `${...}` login name, the check failed, and the saved password was not sent. (`rustconn/src/window/protocols.rs`, `rustconn/src/window/protocols_ssh.rs`)
 
 ## [0.28.0] - 2026-12-17
 
