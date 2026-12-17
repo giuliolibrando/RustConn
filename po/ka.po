@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 15:15+0200\n"
+"POT-Creation-Date: 2026-12-17 07:21+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -18,12 +18,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: rustconn/src/alert.rs:15 rustconn/src/app.rs:2450
+#: rustconn/src/alert.rs:15 rustconn/src/app.rs:2477
 #: rustconn/src/dialogs/credential_transfer.rs:643
 #: rustconn/src/dialogs/credential_transfer.rs:652
 #: rustconn/src/dialogs/credential_transfer.rs:719
-#: rustconn/src/dialogs/export.rs:1163 rustconn/src/dialogs/history.rs:340
-#: rustconn/src/dialogs/import/sources.rs:710
+#: rustconn/src/dialogs/export.rs:1349 rustconn/src/dialogs/history.rs:340
+#: rustconn/src/dialogs/import/sources.rs:733
+#: rustconn/src/dialogs/import/sources.rs:1882
 #: rustconn/src/dialogs/key_setup.rs:1037
 #: rustconn/src/dialogs/portable_passphrase_change.rs:376
 #: rustconn/src/dialogs/recording.rs:831 rustconn/src/dialogs/recording.rs:843
@@ -33,7 +34,7 @@ msgstr ""
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1140 rustconn/src/split_view/adapter.rs:1560
 #: rustconn/src/terminal/tab_menu.rs:744 rustconn/src/vault_ops.rs:65
-#: rustconn/src/window/mod.rs:592
+#: rustconn/src/window/mod.rs:595
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
 #: rustconn/src/window/network_tools/tftp.rs:404
@@ -48,6 +49,7 @@ msgstr "დახურვა"
 #: rustconn/src/dialogs/credential_transfer.rs:457
 #: rustconn/src/dialogs/flatpak_components.rs:340
 #: rustconn/src/dialogs/history.rs:199
+#: rustconn/src/dialogs/import/sources.rs:1918
 #: rustconn/src/dialogs/install_client.rs:224
 #: rustconn/src/dialogs/kdbx_unlock.rs:112
 #: rustconn/src/dialogs/key_setup.rs:625 rustconn/src/dialogs/key_unlock.rs:70
@@ -87,7 +89,7 @@ msgstr "დახურვა"
 #: rustconn/src/window/edit_group.rs:2151
 #: rustconn/src/window/group_broadcast.rs:267
 #: rustconn/src/window/key_setup.rs:1022 rustconn/src/window/mc_launch.rs:625
-#: rustconn/src/window/mod.rs:591
+#: rustconn/src/window/mod.rs:594
 #: rustconn/src/window/network_tools/remote_edit.rs:96
 #: rustconn/src/window/network_tools/remote_edit.rs:195
 #: rustconn/src/window/network_tools/share.rs:98
@@ -108,7 +110,7 @@ msgstr "დახურვა"
 msgid "Cancel"
 msgstr "გაუქმება"
 
-#: rustconn/src/alert.rs:55 rustconn/src/alert.rs:66 rustconn/src/app.rs:2628
+#: rustconn/src/alert.rs:55 rustconn/src/alert.rs:66 rustconn/src/app.rs:2670
 #: rustconn/src/script_runner.rs:961 rustconn/src/toast.rs:295
 msgid "OK"
 msgstr "დიახ"
@@ -174,13 +176,13 @@ msgstr ""
 "{} არჩეულია, მაგრამ ის ჯერ ვერ ინახავს პაროლებს: {}. გახსენით პარამეტრები, "
 "შემდეგ საიდუმლოებები."
 
-#: rustconn/src/app.rs:2421 rustconn/src/window/edit_actions.rs:1997
+#: rustconn/src/app.rs:2448 rustconn/src/window/edit_actions.rs:1997
 #: rustconn/src/window/edit_actions.rs:2146
 #: rustconn/src/window/edit_actions.rs:2185
 msgid "Failed to open URL: {}"
 msgstr "ვერ გავხსენი URL: {}"
 
-#: rustconn/src/app.rs:2446
+#: rustconn/src/app.rs:2473
 msgid ""
 "Quit RustConn, then run this in a terminal and reproduce the problem:\n"
 "\n"
@@ -199,15 +201,15 @@ msgstr ""
 "ჟურნალში არასდროს ხვდება, მაგრამ მასში ჩანს ჰოსტების სახელები, "
 "მომხმარებლების სახელები და ფაილების გზები. გაზიარებამდე გადაათვალიერეთ."
 
-#: rustconn/src/app.rs:2449 rustconn/src/dialogs/settings/mod.rs:414
+#: rustconn/src/app.rs:2476 rustconn/src/dialogs/settings/mod.rs:414
 msgid "Debug Logging"
 msgstr "გამართვის ჟურნალი"
 
-#: rustconn/src/app.rs:2451 rustconn/src/dialogs/settings/cloud_sync_tab.rs:243
+#: rustconn/src/app.rs:2478 rustconn/src/dialogs/settings/cloud_sync_tab.rs:243
 msgid "Copy Command"
 msgstr "ბრძანების კოპირება"
 
-#: rustconn/src/app.rs:2467
+#: rustconn/src/app.rs:2494
 msgid ""
 "Modern connection manager for Linux with a GTK4/Wayland-native interface. "
 "Manage SSH, RDP, VNC, SPICE, Telnet, Serial, Kubernetes, and Zero Trust "
@@ -217,31 +219,31 @@ msgstr ""
 "მართეთ SSH, RDP, VNC, SPICE, Telnet, სერიული, Kubernetes-ის და ნულოვანი "
 "წვდომის კავშირები ერთი აპლიკაციიდან."
 
-#: rustconn/src/app.rs:2546
+#: rustconn/src/app.rs:2573
 msgid "User Guide"
 msgstr "მომხმარებლის სახელმძღვანელო"
 
-#: rustconn/src/app.rs:2548
+#: rustconn/src/app.rs:2575
 msgid "Installation"
 msgstr "დაყენება"
 
-#: rustconn/src/app.rs:2552
+#: rustconn/src/app.rs:2579
 msgid "Releases"
 msgstr "რელიზი"
 
-#: rustconn/src/app.rs:2556
+#: rustconn/src/app.rs:2583
 msgid "Changelog"
 msgstr "ცვლილებების ჟურნალი"
 
-#: rustconn/src/app.rs:2566
+#: rustconn/src/app.rs:2593
 msgid "Special Thanks"
 msgstr "განსაკუთრებული მადლობა"
 
-#: rustconn/src/app.rs:2582
+#: rustconn/src/app.rs:2609
 msgid "Made in Ukraine"
 msgstr "დამზადებულია უკრაინაში"
 
-#: rustconn/src/app.rs:2583
+#: rustconn/src/app.rs:2610
 msgid "All contributors and supporters"
 msgstr "ყველა მოხალისე და მხარდამჭერი"
 
@@ -345,8 +347,8 @@ msgstr "‘{}’-ს დაკავშირებამდე საჭირ�
 #: rustconn/src/dialogs/ask_prompt.rs:73 rustconn/src/dialogs/history.rs:105
 #: rustconn/src/dialogs/key_setup.rs:592 rustconn/src/dialogs/widgets.rs:1146
 #: rustconn/src/sidebar_ui.rs:493 rustconn/src/smart_folder_ui.rs:448
+#: rustconn/src/window/edit_dialogs.rs:840
 #: rustconn/src/window/edit_dialogs.rs:841
-#: rustconn/src/window/edit_dialogs.rs:842
 #: rustconn/src/window/network_tools/share.rs:650
 #: rustconn/src/window/startup.rs:688
 msgid "Connect"
@@ -417,13 +419,13 @@ msgstr "კლასტერის დეტალები"
 #: rustconn/src/dialogs/connection/advanced_tab.rs:918
 #: rustconn/src/dialogs/connection/general_tab.rs:108
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:107
-#: rustconn/src/dialogs/export.rs:383 rustconn/src/dialogs/settings/mod.rs:2120
+#: rustconn/src/dialogs/export.rs:403 rustconn/src/dialogs/settings/mod.rs:2120
 #: rustconn/src/dialogs/smart_folder.rs:118 rustconn/src/dialogs/snippet.rs:193
 #: rustconn/src/dialogs/template.rs:571
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:78
 #: rustconn/src/i18n_markers.rs:110
 #: rustconn/src/window/connection_dialogs.rs:422
-#: rustconn/src/window/edit_dialogs.rs:375
+#: rustconn/src/window/edit_dialogs.rs:374
 #: rustconn/src/window/edit_group.rs:112
 msgid "Name"
 msgstr "სახელი"
@@ -585,12 +587,13 @@ msgstr "ლოკალური გარსი"
 #: rustconn/src/dialogs/shortcuts.rs:195 rustconn/src/sidebar_ui.rs:783
 #: rustconn/src/sidebar_ui.rs:1585 rustconn/src/split_view/bridge.rs:2331
 #: rustconn/src/split_view/bridge.rs:2462
-#: rustconn/src/window/edit_dialogs.rs:834
+#: rustconn/src/window/edit_dialogs.rs:833
 msgid "Quick Connect"
 msgstr "სწრაფი დაკავშირება"
 
 #: rustconn/src/dialogs/command_palette.rs:695
 #: rustconn/src/dialogs/import/mod.rs:62 rustconn/src/dialogs/import/mod.rs:63
+#: rustconn/src/dialogs/import/sources.rs:1918
 #: rustconn/src/dialogs/settings/cloud_sync_tab.rs:184
 #: rustconn/src/dialogs/shortcuts.rs:193 rustconn/src/dialogs/widgets.rs:1144
 #: rustconn/src/split_view/bridge.rs:2338
@@ -599,7 +602,7 @@ msgid "Import"
 msgstr "შემოტანა"
 
 #: rustconn/src/dialogs/command_palette.rs:696
-#: rustconn/src/dialogs/export.rs:101 rustconn/src/dialogs/export.rs:102
+#: rustconn/src/dialogs/export.rs:109 rustconn/src/dialogs/export.rs:110
 #: rustconn/src/dialogs/shortcuts.rs:194 rustconn/src/dialogs/widgets.rs:1143
 msgid "Export"
 msgstr "გატანა"
@@ -1060,7 +1063,7 @@ msgstr "ჩართულია"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:830
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:463
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3477
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3504
 msgid "Disabled"
 msgstr "გამორთულია"
 
@@ -1661,7 +1664,7 @@ msgstr "(Root)"
 #: rustconn/src/dialogs/settings/network_tab.rs:58
 #: rustconn/src/dialogs/tunnel_builder/step_connection.rs:111
 #: rustconn/src/dialogs/widgets.rs:103 rustconn/src/dialogs/widgets.rs:496
-#: rustconn/src/window/edit_dialogs.rs:865
+#: rustconn/src/window/edit_dialogs.rs:864
 msgid "(None)"
 msgstr "(არცერთი)"
 
@@ -1753,7 +1756,7 @@ msgid "Connection successful. Latency: {} ms"
 msgstr "კავშირი წარმატებულია. დაყოვნება: {} მწმ"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1497
-#: rustconn/src/dialogs/export.rs:770
+#: rustconn/src/dialogs/export.rs:904
 msgid "Skipped"
 msgstr "გამოტოვებულია"
 
@@ -1802,7 +1805,7 @@ msgid "Script Test Successful"
 msgstr "სკრიპტის შემოწმება წარმატებულია"
 
 #: rustconn/src/dialogs/connection/dialog/build.rs:1595
-#: rustconn/src/dialogs/export.rs:322
+#: rustconn/src/dialogs/export.rs:341
 msgid "Output"
 msgstr "გამოტანა"
 
@@ -1828,9 +1831,9 @@ msgstr "კავშირის შემოწმება"
 #: rustconn/src/dialogs/connection/dialog/construction.rs:280
 #: rustconn/src/dialogs/connection/general_tab.rs:150
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:72
-#: rustconn/src/dialogs/export.rs:401 rustconn/src/dialogs/template.rs:234
+#: rustconn/src/dialogs/export.rs:421 rustconn/src/dialogs/template.rs:234
 #: rustconn/src/dialogs/template.rs:592 rustconn/src/split_view/bridge.rs:2070
-#: rustconn/src/window/edit_dialogs.rs:890
+#: rustconn/src/window/edit_dialogs.rs:889
 msgid "Protocol"
 msgstr "პროტოკოლი"
 
@@ -1851,10 +1854,10 @@ msgstr "https://example.com"
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:111
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:785
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:791
-#: rustconn/src/dialogs/export.rs:389 rustconn/src/dialogs/template.rs:609
+#: rustconn/src/dialogs/export.rs:409 rustconn/src/dialogs/template.rs:609
 #: rustconn/src/dialogs/template.rs:1898 rustconn/src/split_view/bridge.rs:2077
 #: rustconn/src/window/copy_field_actions.rs:221
-#: rustconn/src/window/edit_dialogs.rs:898
+#: rustconn/src/window/edit_dialogs.rs:897
 msgid "Host"
 msgstr "ჰოსტი"
 
@@ -1865,72 +1868,72 @@ msgid "hostname or IP"
 msgstr "ჰოსტის სახელი ან IP"
 
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:184
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:522
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:533
 msgid "Cannot Load Password"
 msgstr "პაროლის ჩატვირთვა შეუძლებელია"
 
 #: rustconn/src/dialogs/connection/dialog/passwords.rs:185
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:584
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:595
 msgid "Enter a connection name or host first."
 msgstr "ჯერ შეიყვანეთ კავშირის სახელი, ან ჰოსტი."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:401
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:493
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:501
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:413
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:504
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:512
 msgid "Password Not Found"
 msgstr "პაროლი აღმოჩენილი არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:402
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:494
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:502
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:414
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:505
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:513
 msgid "No password found in vault for this connection."
 msgstr "ამ კავშირისთვის საცავში პაროლი აღმოჩენილი არაა."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:411
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:509
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:423
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:520
 msgid "Failed to Load Password"
 msgstr "პაროლის ჩატვირთვა ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:412
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:510
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:424
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:521
 msgid "Could not load password from vault."
 msgstr "საცავიდან პაროლის ჩატვირთვა შეუძლებელია."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:423
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:748
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:435
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:770
 msgid "Vault Not Configured"
 msgstr "საცავი მორგებული არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:424
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:749
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:436
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:771
 msgid "Configure a secret backend in Settings → Secrets."
 msgstr "მოირგეთ საიდუმლო უკანაბოლო ფანჯრიდან მორგება → საიდუმლოები."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:523
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:534
 msgid "Password loading is only available for Vault source."
 msgstr "პაროლის ჩატვირთვა, მხოლოდ, საცავის წყაროსთვისაა ხელმისაწვდომი."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:564
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:575
 msgid "Test Not Available"
 msgstr "შემოწმება ხელმისაწვდომი არაა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:565
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:576
 msgid "Credential test is only available when Password Source is set to Vault."
 msgstr ""
 "ავტორიზაციის დეტალების ტესტი, მხოლოდ, მაშინაა ხელმისაწვდომი, როცა პაროლების "
 "წყარო საცავია."
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:583
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:594
 msgid "Cannot Test"
 msgstr "შემოწმება შეუძლებელია"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:712
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:779
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:734
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:800
 msgid "Credential Test Passed"
 msgstr "ავტორიზაციის დეტალების შემოწმება წარმატებულია"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:714
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:781
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:736
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:802
 msgid ""
 "Password found in vault.\n"
 "Lookup key: {}"
@@ -1938,15 +1941,15 @@ msgstr ""
 "პაროლი აღმოჩენილია საცავში.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:722
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:733
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:788
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:799
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:810
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:744
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:755
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:809
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:820
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:831
 msgid "Credential Test Failed"
 msgstr "ავტორიზაციის დეტალების შემოწმება ჩავარდა"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:724
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:746
 msgid ""
 "No password found in vault.\n"
 "Lookup key: {}"
@@ -1954,7 +1957,7 @@ msgstr ""
 "საცავში პაროლი აღმოჩენილი არაა.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:735
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:757
 msgid ""
 "Vault error. Check your KeePass configuration.\n"
 "Lookup key: {}"
@@ -1962,7 +1965,7 @@ msgstr ""
 "საცავის შეცდომა. შეამოწმეთ თქვენი KeePass-ის კონფიგურაცია.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:790
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:811
 msgid ""
 "Entry found but contains no password.\n"
 "Lookup key: {}"
@@ -1970,7 +1973,7 @@ msgstr ""
 "ჩანაწერი ნაპოვნია, მაგრამ ის პაროლს არ შეიცავს.\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:801
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:822
 msgid ""
 "No entry found in vault.\n"
 "Lookup key: {}"
@@ -1978,7 +1981,7 @@ msgstr ""
 "საცავში ჩანაწერი აღმოჩენილი არაა\n"
 "ძებნის გასაღები: {}"
 
-#: rustconn/src/dialogs/connection/dialog/passwords.rs:812
+#: rustconn/src/dialogs/connection/dialog/passwords.rs:833
 msgid ""
 "Backend error. Check your vault configuration.\n"
 "Lookup key: {}"
@@ -2446,9 +2449,9 @@ msgstr "SSH, Well-Known"
 #: rustconn/src/dialogs/connection/general_tab.rs:188
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:78
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:116
-#: rustconn/src/dialogs/export.rs:395 rustconn/src/dialogs/template.rs:618
+#: rustconn/src/dialogs/export.rs:415 rustconn/src/dialogs/template.rs:618
 #: rustconn/src/dialogs/wol.rs:93 rustconn/src/window/copy_field_actions.rs:187
-#: rustconn/src/window/edit_dialogs.rs:909
+#: rustconn/src/window/edit_dialogs.rs:908
 #: rustconn/src/window/network_tools/tftp.rs:124
 #: rustconn/src/window/network_tools/tftp.rs:127
 msgid "Port"
@@ -2486,7 +2489,7 @@ msgstr "აჩვენე ეს კავშირი სხვა კავ�
 #: rustconn/src/dialogs/connection/vnc.rs:379
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:85
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:391
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2390
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2417
 #: rustconn/src/dialogs/template.rs:686
 msgid "Authentication"
 msgstr "ავთენტიკაცია"
@@ -2495,11 +2498,11 @@ msgstr "ავთენტიკაცია"
 #: rustconn/src/dialogs/connection/general_tab.rs:264
 #: rustconn/src/dialogs/connection/web.rs:150
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:124
-#: rustconn/src/dialogs/export.rs:407 rustconn/src/dialogs/template.rs:625
+#: rustconn/src/dialogs/export.rs:427 rustconn/src/dialogs/template.rs:625
 #: rustconn/src/split_view/bridge.rs:2085
 #: rustconn/src/window/connection_dialogs.rs:501
 #: rustconn/src/window/copy_field_actions.rs:224
-#: rustconn/src/window/edit_dialogs.rs:918
+#: rustconn/src/window/edit_dialogs.rs:917
 #: rustconn/src/window/edit_group.rs:251
 msgid "Username"
 msgstr "მომხმარებლის სახელი"
@@ -2617,7 +2620,7 @@ msgid "Test the script command"
 msgstr "სკრიპტის ბრძანების შემოწმება"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:412
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2330
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2357
 #: rustconn/src/window/edit_group.rs:590
 msgid "KeePass Database"
 msgstr "KeePass-ის მონაცემთა ბაზა"
@@ -2639,19 +2642,19 @@ msgid "tag1, tag2, …"
 msgstr "ჭდე1, ჭდე2, …"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:436
-#: rustconn/src/dialogs/export.rs:419 rustconn/src/dialogs/snippet.rs:214
+#: rustconn/src/dialogs/export.rs:439 rustconn/src/dialogs/snippet.rs:214
 #: rustconn/src/dialogs/template.rs:633
 msgid "Tags"
 msgstr "ჭდეები"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:448
-#: rustconn/src/dialogs/export.rs:288 rustconn/src/dialogs/export.rs:413
+#: rustconn/src/dialogs/export.rs:307 rustconn/src/dialogs/export.rs:433
 #: rustconn/src/window/batch_edit.rs:110
 msgid "Group"
 msgstr "ჯგუფები"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:469
-#: rustconn/src/dialogs/export.rs:425 rustconn/src/dialogs/snippet.rs:200
+#: rustconn/src/dialogs/export.rs:445 rustconn/src/dialogs/snippet.rs:200
 #: rustconn/src/dialogs/template.rs:575
 #: rustconn/src/window/connection_dialogs.rs:740
 #: rustconn/src/window/edit_group.rs:1608
@@ -4024,7 +4027,7 @@ msgstr ""
 #: rustconn/src/dialogs/template.rs:691
 #: rustconn/src/window/connection_dialogs.rs:520
 #: rustconn/src/window/copy_field_actions.rs:225
-#: rustconn/src/window/edit_dialogs.rs:925
+#: rustconn/src/window/edit_dialogs.rs:924
 #: rustconn/src/window/edit_group.rs:279 rustconn/src/window/edit_group.rs:727
 #: rustconn/src/window/edit_group.rs:750 rustconn/src/window/mc_launch.rs:619
 msgid "Password"
@@ -4099,8 +4102,8 @@ msgid "Path to SSH key"
 msgstr "ბილიკი SSH გასაღებამდე"
 
 #: rustconn/src/dialogs/connection/ssh.rs:432
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2448
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2451
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2475
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2478
 msgid "Browse for key file"
 msgstr "გასაღების ფაილის პოვნა"
 
@@ -4112,7 +4115,7 @@ msgstr "SSH-ის გასაღების ფაილის პოვნ�
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:124
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:339
 #: rustconn/src/dialogs/key_setup.rs:515 rustconn/src/dialogs/key_setup.rs:539
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2461
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2488
 #: rustconn/src/dialogs/template.rs:737
 msgid "Key File"
 msgstr "გასაღების ფაილი"
@@ -4981,7 +4984,7 @@ msgstr ""
 "კავშირიდან"
 
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:68
-#: rustconn/src/dialogs/export.rs:763
+#: rustconn/src/dialogs/export.rs:897
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:74
 msgid "Summary"
 msgstr "შეჯამება"
@@ -5130,7 +5133,7 @@ msgid "Resource ID"
 msgstr "რესურსის ID"
 
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:1077
-#: rustconn/src/dialogs/icon_picker.rs:315
+#: rustconn/src/dialogs/icon_picker.rs:325
 msgid "More…"
 msgstr "მეტი…"
 
@@ -5295,7 +5298,7 @@ msgstr ""
 "ეს პაროლი არ ხსნის პორტატულ ფაილს. შეიყვანეთ პაროლი, რომლითაც შეიქმნა ფაილი."
 
 #: rustconn/src/dialogs/credential_transfer.rs:607
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2289
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2316
 msgid "Cannot open the portable file: {}"
 msgstr "შეუძლებელია პორტატული ფაილის გახსნა: {}"
 
@@ -5345,95 +5348,95 @@ msgstr ""
 msgid "Some Passwords Were Not Copied"
 msgstr "ზოგიერთი პაროლი არ იყო კოპირებული"
 
-#: rustconn/src/dialogs/export.rs:94
+#: rustconn/src/dialogs/export.rs:102
 msgid "Export Connections"
 msgstr "კავშირების გატანა"
 
-#: rustconn/src/dialogs/export.rs:187 rustconn/src/dialogs/export.rs:281
-#: rustconn/src/dialogs/export.rs:539
+#: rustconn/src/dialogs/export.rs:204 rustconn/src/dialogs/export.rs:300
+#: rustconn/src/dialogs/export.rs:559
 msgid "All connections"
 msgstr "ყველა შეერთება"
 
-#: rustconn/src/dialogs/export.rs:244
+#: rustconn/src/dialogs/export.rs:263
 msgid "Export Format"
 msgstr "გატანის ფორმატი"
 
-#: rustconn/src/dialogs/export.rs:245
+#: rustconn/src/dialogs/export.rs:264
 msgid "Select the format to export your connections to"
 msgstr "აირჩიეთ ფორმატი, რომელშიც თქვენი კავშირების გატანა მოხდება"
 
-#: rustconn/src/dialogs/export.rs:251 rustconn/src/dialogs/import/sources.rs:52
+#: rustconn/src/dialogs/export.rs:270 rustconn/src/dialogs/import/sources.rs:52
 msgid "RustConn Native (.rcn)"
 msgstr "RustConn-ის საკუთარი (.rcn)"
 
-#: rustconn/src/dialogs/export.rs:252 rustconn/src/dialogs/import/sources.rs:58
+#: rustconn/src/dialogs/export.rs:271 rustconn/src/dialogs/import/sources.rs:58
 #: rustconn/src/dialogs/import/sources.rs:521
 msgid "Ansible Inventory"
 msgstr "Ansible-ის ინვენტარი"
 
-#: rustconn/src/dialogs/export.rs:253 rustconn/src/dialogs/import/sources.rs:70
+#: rustconn/src/dialogs/export.rs:272 rustconn/src/dialogs/import/sources.rs:70
 #: rustconn/src/dialogs/import/sources.rs:251
 msgid "Asbru-CM"
 msgstr "Asbru-CM"
 
-#: rustconn/src/dialogs/export.rs:254 rustconn/src/dialogs/export.rs:888
+#: rustconn/src/dialogs/export.rs:273 rustconn/src/dialogs/export.rs:1022
 msgid "CSV (*.csv)"
 msgstr "CSV (*.csv)"
 
-#: rustconn/src/dialogs/export.rs:255
+#: rustconn/src/dialogs/export.rs:274
 #: rustconn/src/dialogs/import/sources.rs:106
 msgid "MobaXterm (.mxtsessions)"
 msgstr "MobaXterm (.mxtsessions)"
 
-#: rustconn/src/dialogs/export.rs:256
+#: rustconn/src/dialogs/export.rs:275
 msgid "RDP Files (.rdp)"
 msgstr "RDP ფაილები (.rdp)"
 
-#: rustconn/src/dialogs/export.rs:257
+#: rustconn/src/dialogs/export.rs:276
 #: rustconn/src/dialogs/import/sources.rs:136
 #: rustconn/src/dialogs/import/sources.rs:253
 msgid "Remmina"
 msgstr "Remmina"
 
-#: rustconn/src/dialogs/export.rs:258
+#: rustconn/src/dialogs/export.rs:277
 msgid "Royal TS (.rtsz)"
 msgstr "Royal TS (.rtsz)"
 
-#: rustconn/src/dialogs/export.rs:259
+#: rustconn/src/dialogs/export.rs:278
 msgid "SecureCRT (.ini)"
 msgstr "SecureCRT (.ini)"
 
-#: rustconn/src/dialogs/export.rs:260 rustconn/src/dialogs/export.rs:862
+#: rustconn/src/dialogs/export.rs:279 rustconn/src/dialogs/export.rs:996
 #: rustconn/src/dialogs/import/sources.rs:148
 #: rustconn/src/dialogs/import/sources.rs:249
 msgid "SSH Config"
 msgstr "SSH-ის მორგება"
 
-#: rustconn/src/dialogs/export.rs:267
+#: rustconn/src/dialogs/export.rs:286
 msgid "Format"
 msgstr "ფორმატი"
 
-#: rustconn/src/dialogs/export.rs:268
+#: rustconn/src/dialogs/export.rs:287
 msgid "Target export format"
 msgstr "სამიზნე გატანის ფორმატი"
 
-#: rustconn/src/dialogs/export.rs:277
+#: rustconn/src/dialogs/export.rs:296
 msgid "Export Scope"
 msgstr "გატანის მასშტაბი"
 
-#: rustconn/src/dialogs/export.rs:278
+#: rustconn/src/dialogs/export.rs:297
 msgid "Choose which connections to export"
 msgstr "აირჩიეთ, რომელი კავშირის გატანა გნებავთ"
 
-#: rustconn/src/dialogs/export.rs:289
+#: rustconn/src/dialogs/export.rs:308
 msgid "Export all or a specific group"
 msgstr "ყველაფრის, ან კონკრეტული ჯგუფის გატანა"
 
-#: rustconn/src/dialogs/export.rs:298
+#: rustconn/src/dialogs/export.rs:317
 msgid "Output Location"
 msgstr "გამოტანის მდებარეობა"
 
-#: rustconn/src/dialogs/export.rs:305
+#: rustconn/src/dialogs/export.rs:324
 msgid ""
 "Remmina, SecureCRT and RDP Files export to a directory (one file per "
 "connection).\n"
@@ -5443,205 +5446,263 @@ msgstr ""
 "შეერთებაზე).\n"
 "დანარჩენი ფორმატები ექსპორტდება ერთ ფაილში."
 
-#: rustconn/src/dialogs/export.rs:311
+#: rustconn/src/dialogs/export.rs:330
 msgid "Select output file or directory…"
 msgstr "აირჩიეთ გამოტანის ფაილი, ან საქაღალდე…"
 
-#: rustconn/src/dialogs/export.rs:317
+#: rustconn/src/dialogs/export.rs:336
 msgid "Browse…"
 msgstr "პოვნა…"
 
-#: rustconn/src/dialogs/export.rs:323
+#: rustconn/src/dialogs/export.rs:342
 msgid "Destination path"
 msgstr "სამიზნის ბილიკი"
 
-#: rustconn/src/dialogs/export.rs:333
+#: rustconn/src/dialogs/export.rs:352
 #: rustconn/src/dialogs/password_generator.rs:243
 #: rustconn/src/dialogs/tunnel_builder/step_forwards.rs:164
 msgid "Options"
 msgstr "მორგება"
 
-#: rustconn/src/dialogs/export.rs:338
+#: rustconn/src/dialogs/export.rs:357
 msgid "Include group hierarchy"
 msgstr "ჯგუფის იერარქიის ჩასმა"
 
-#: rustconn/src/dialogs/export.rs:339
+#: rustconn/src/dialogs/export.rs:358
 msgid "Preserve folder structure"
 msgstr "საქაღალდეების სტრუქტურის შენარჩუნება"
 
-#: rustconn/src/dialogs/export.rs:349
+#: rustconn/src/dialogs/export.rs:368
 msgid "Credentials Storage"
 msgstr "ავტორიზაციის დეტალების საცავი"
 
-#: rustconn/src/dialogs/export.rs:350
-msgid "Passwords stay in your password manager. To take the ones stored on this computer along, turn on Include passwords below."
-msgstr "პაროლები რჩება თქვენს პაროლების მმართველში. ამ კომპიუტერზე შენახულის თან წასაღებად ქვემოთ ჩართეთ „პაროლების ჩართვა“."
+#: rustconn/src/dialogs/export.rs:369
+msgid ""
+"Passwords stay in your password manager. To take the ones stored on this "
+"computer along, turn on Include passwords below."
+msgstr ""
+"პაროლები რჩება თქვენს პაროლების მმართველში. ამ კომპიუტერზე შენახულის თან "
+"წასაღებად ქვემოთ ჩართეთ „პაროლების ჩართვა“."
 
-#: rustconn/src/dialogs/export.rs:361
+#: rustconn/src/dialogs/export.rs:381
 msgid "CSV Options"
 msgstr "CSV -ის მორგება"
 
-#: rustconn/src/dialogs/export.rs:362
+#: rustconn/src/dialogs/export.rs:382
 msgid "Configure CSV export settings"
 msgstr "CSV-ში გატანის მორგება"
 
-#: rustconn/src/dialogs/export.rs:368
+#: rustconn/src/dialogs/export.rs:388
 msgid "Comma"
 msgstr "მძიმე"
 
-#: rustconn/src/dialogs/export.rs:368
+#: rustconn/src/dialogs/export.rs:388
 msgid "Semicolon"
 msgstr "წერტილმძიმე"
 
-#: rustconn/src/dialogs/export.rs:368
+#: rustconn/src/dialogs/export.rs:388
 msgid "Tab"
 msgstr "ჩანართი"
 
-#: rustconn/src/dialogs/export.rs:375
+#: rustconn/src/dialogs/export.rs:395
 msgid "Delimiter"
 msgstr "გამყოფი"
 
-#: rustconn/src/dialogs/export.rs:376
+#: rustconn/src/dialogs/export.rs:396
 msgid "Field separator character"
 msgstr "ველის გამყოფი სიმბოლო"
 
-#: rustconn/src/dialogs/export.rs:462
+#: rustconn/src/dialogs/export.rs:482
 msgid "Exporting…"
 msgstr "გატანა…"
 
-#: rustconn/src/dialogs/export.rs:476
+#: rustconn/src/dialogs/export.rs:496
 msgid "Preparing export…"
 msgstr "გატანის მომზადება…"
 
-#: rustconn/src/dialogs/export.rs:489
+#: rustconn/src/dialogs/export.rs:509
 msgid "Export Complete"
 msgstr "გატანა დასრულდა"
 
-#: rustconn/src/dialogs/export.rs:504 rustconn/src/dialogs/import/mod.rs:204
+#: rustconn/src/dialogs/export.rs:524 rustconn/src/dialogs/import/mod.rs:204
 msgid "Details"
 msgstr "დეტალები"
 
-#: rustconn/src/dialogs/export.rs:725
+#: rustconn/src/dialogs/export.rs:654 rustconn/src/window/remote_script.rs:345
+msgid "Passwords"
+msgstr "პაროლები"
+
+#: rustconn/src/dialogs/export.rs:657
+msgid "Include passwords"
+msgstr "პაროლების ჩართვა"
+
+#: rustconn/src/dialogs/export.rs:659
+msgid ""
+"Only for passwords stored on this computer. The whole file is encrypted with "
+"a passphrase you choose."
+msgstr ""
+"მხოლოდ ამ კომპიუტერზე შენახული პაროლებისთვის. მთელი ფაილი დაიშიფრება თქვენ "
+"მიერ არჩეული საიდუმლო ფრაზით."
+
+#: rustconn/src/dialogs/export.rs:665
+msgid "Export passphrase"
+msgstr "ექსპორტის საიდუმლო ფრაზა"
+
+#: rustconn/src/dialogs/export.rs:670
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1954
+msgid "Confirm passphrase"
+msgstr "დაადასტურეთ პაროლი"
+
+#: rustconn/src/dialogs/export.rs:695
+msgid ""
+"Not available with {}: only passwords stored on this computer can be "
+"included."
+msgstr ""
+"მიუწვდომელია {}-თან: შეიძლება ჩაირთოს მხოლოდ ამ კომპიუტერზე შენახული "
+"პაროლები."
+
+#: rustconn/src/dialogs/export.rs:741
+msgid "{} password(s) included; the file is encrypted with your passphrase."
+msgstr "ჩართული პაროლები: {}; ფაილი დაშიფრულია თქვენი საიდუმლო ფრაზით."
+
+#: rustconn/src/dialogs/export.rs:746
+msgid "{} connection(s) have no stored password."
+msgstr "შენახული პაროლის გარეშე კავშირები: {}."
+
+#: rustconn/src/dialogs/export.rs:752
+msgid "{} password(s) could not be read and are not included."
+msgstr "წაუკითხავი და გამოტოვებული პაროლები: {}."
+
+#: rustconn/src/dialogs/export.rs:859
 msgid "Successfully exported {} connection(s) to {} format."
 msgstr "{} კავშირი წარმატებით იქნა გატანილი ფორმატში {}."
 
-#: rustconn/src/dialogs/export.rs:737
+#: rustconn/src/dialogs/export.rs:871
 msgid "{} connection(s) were skipped (unsupported protocol)."
 msgstr "{} კავშირი გამოტოვებულია (მხარდაუჭერელი პროტოკოლი)."
 
-#: rustconn/src/dialogs/export.rs:754
+#: rustconn/src/dialogs/export.rs:888
 msgid "Output files:"
 msgstr "გამოტანის ფაილები:"
 
-#: rustconn/src/dialogs/export.rs:767
+#: rustconn/src/dialogs/export.rs:901
 msgid "Exported"
 msgstr "გატანილია"
 
-#: rustconn/src/dialogs/export.rs:780 rustconn/src/dialogs/import/mod.rs:504
+#: rustconn/src/dialogs/export.rs:914 rustconn/src/dialogs/import/mod.rs:512
 msgid "Warnings ({}):"
 msgstr "გაფრთხილებები ({}):"
 
-#: rustconn/src/dialogs/export.rs:788
+#: rustconn/src/dialogs/export.rs:922
 msgid "No connections were exported."
 msgstr "კავშირები არ გატანილა."
 
-#: rustconn/src/dialogs/export.rs:825
+#: rustconn/src/dialogs/export.rs:959
 msgid "Select Export Directory"
 msgstr "აირჩიეთ გატანის საქაღალდე"
 
-#: rustconn/src/dialogs/export.rs:843
+#: rustconn/src/dialogs/export.rs:977
 msgid "Select Export File"
 msgstr "აირჩიეთ გასატანი ფაილი"
 
-#: rustconn/src/dialogs/export.rs:858
+#: rustconn/src/dialogs/export.rs:992
 msgid "Ansible Inventory (*.ini, *.yml)"
 msgstr "Ansible Inventory (*.ini, *.yml)"
 
-#: rustconn/src/dialogs/export.rs:867
+#: rustconn/src/dialogs/export.rs:1001
 msgid "Asbru-CM YAML (*.yml)"
 msgstr "Asbru-CM YAML (*.yml)"
 
-#: rustconn/src/dialogs/export.rs:872
+#: rustconn/src/dialogs/export.rs:1006
 msgid "Remmina (*.remmina)"
 msgstr "Remmina (*.remmina)"
 
-#: rustconn/src/dialogs/export.rs:876
+#: rustconn/src/dialogs/export.rs:1010
 #: rustconn/src/dialogs/import/sources.rs:582
 msgid "RustConn Native (*.rcn)"
 msgstr "RustConn-ის საკუთარი (*.rcn)"
 
-#: rustconn/src/dialogs/export.rs:880
+#: rustconn/src/dialogs/export.rs:1014
 msgid "Royal TS (*.rtsz)"
 msgstr "Royal TS (*.rtsz)"
 
-#: rustconn/src/dialogs/export.rs:884
-#: rustconn/src/dialogs/import/sources.rs:930
+#: rustconn/src/dialogs/export.rs:1018
+#: rustconn/src/dialogs/import/sources.rs:953
 msgid "MobaXterm Sessions (*.mxtsessions)"
 msgstr "MobaXterm Sessions (*.mxtsessions)"
 
-#: rustconn/src/dialogs/export.rs:893
+#: rustconn/src/dialogs/export.rs:1027
 msgid "SecureCRT Sessions (*.ini)"
 msgstr "SecureCRT-ის სესიები (*.ini)"
 
-#: rustconn/src/dialogs/export.rs:898
-#: rustconn/src/dialogs/import/sources.rs:1377
+#: rustconn/src/dialogs/export.rs:1032
+#: rustconn/src/dialogs/import/sources.rs:1400
 msgid "RDP Files (*.rdp)"
 msgstr "RDP ფაილები (.rdp)"
 
-#: rustconn/src/dialogs/export.rs:935
+#: rustconn/src/dialogs/export.rs:1071
 msgid "Select output directory…"
 msgstr "აირჩიეთ გამოტანის საქაღალდე…"
 
-#: rustconn/src/dialogs/export.rs:937
+#: rustconn/src/dialogs/export.rs:1073
 msgid "Select output file…"
 msgstr "გამომავალი ფაილის არჩევა…"
 
-#: rustconn/src/dialogs/export.rs:998
+#: rustconn/src/dialogs/export.rs:1138
 msgid "Select an output file or directory"
 msgstr "აირჩიეთ გამომავალი ფაილი ან საქაღალდე"
 
-#: rustconn/src/dialogs/export.rs:1054
+#: rustconn/src/dialogs/export.rs:1203
+msgid "Enter a passphrase to encrypt the export"
+msgstr "შეიყვანეთ საიდუმლო ფრაზა ექსპორტის დასაშიფრად"
+
+#: rustconn/src/dialogs/export.rs:1207
+msgid "The passphrases do not match"
+msgstr "საიდუმლო ფრაზები არ ემთხვევა"
+
+#: rustconn/src/dialogs/export.rs:1226
 msgid "Exporting to {}…"
 msgstr "გატანა ფაილში {}…"
 
-#: rustconn/src/dialogs/export.rs:1109
+#: rustconn/src/dialogs/export.rs:1281
 msgid "Writing output files…"
 msgstr "გამომავალი ფაილების ჩაწერა…"
 
-#: rustconn/src/dialogs/export.rs:1139
+#: rustconn/src/dialogs/export.rs:1325
 msgid "Export complete"
 msgstr "გატანა დასრულდა"
 
-#: rustconn/src/dialogs/export.rs:1150 rustconn/src/dialogs/import/mod.rs:625
-#: rustconn/src/dialogs/import/mod.rs:956
+#: rustconn/src/dialogs/export.rs:1336 rustconn/src/dialogs/import/mod.rs:633
+#: rustconn/src/dialogs/import/mod.rs:964
 #: rustconn/src/dialogs/import/sources.rs:353
 #: rustconn/src/dialogs/import/sources.rs:445
 #: rustconn/src/dialogs/import/sources.rs:541
-#: rustconn/src/dialogs/import/sources.rs:647
-#: rustconn/src/dialogs/import/sources.rs:701
-#: rustconn/src/dialogs/import/sources.rs:804
-#: rustconn/src/dialogs/import/sources.rs:895
-#: rustconn/src/dialogs/import/sources.rs:986
-#: rustconn/src/dialogs/import/sources.rs:1075
-#: rustconn/src/dialogs/import/sources.rs:1164
-#: rustconn/src/dialogs/import/sources.rs:1255
-#: rustconn/src/dialogs/import/sources.rs:1343
-#: rustconn/src/dialogs/import/sources.rs:1429
-#: rustconn/src/dialogs/import/sources.rs:1545
-#: rustconn/src/dialogs/import/sources.rs:1700
+#: rustconn/src/dialogs/import/sources.rs:670
+#: rustconn/src/dialogs/import/sources.rs:724
+#: rustconn/src/dialogs/import/sources.rs:827
+#: rustconn/src/dialogs/import/sources.rs:918
+#: rustconn/src/dialogs/import/sources.rs:1009
+#: rustconn/src/dialogs/import/sources.rs:1098
+#: rustconn/src/dialogs/import/sources.rs:1187
+#: rustconn/src/dialogs/import/sources.rs:1278
+#: rustconn/src/dialogs/import/sources.rs:1366
+#: rustconn/src/dialogs/import/sources.rs:1452
+#: rustconn/src/dialogs/import/sources.rs:1568
+#: rustconn/src/dialogs/import/sources.rs:1723
+#: rustconn/src/dialogs/import/sources.rs:1973
 #: rustconn/src/dialogs/widgets.rs:1149
 msgid "Done"
 msgstr "მზადაა"
 
-#: rustconn/src/dialogs/export.rs:1155 rustconn/src/dialogs/recording.rs:698
+#: rustconn/src/dialogs/export.rs:1341 rustconn/src/dialogs/recording.rs:698
 msgid "Export failed"
 msgstr "გატანის შეცდომა"
 
-#: rustconn/src/dialogs/export.rs:1156
+#: rustconn/src/dialogs/export.rs:1342
 msgid "Export Failed"
 msgstr "გატანის შეცდომა"
 
-#: rustconn/src/dialogs/export.rs:1158
+#: rustconn/src/dialogs/export.rs:1344
 msgid ""
 "Could not write the export file: {}. Check destination permissions and free "
 "disk space."
@@ -5843,7 +5904,7 @@ msgstr "გავასუფავო ისტორია?"
 msgid "All connection history entries will be permanently removed."
 msgstr "კავშირის ისტორიის ჩანაწერები სამუდამოდ წაიშლება."
 
-#: rustconn/src/dialogs/history.rs:200 rustconn/src/dialogs/icon_picker.rs:330
+#: rustconn/src/dialogs/history.rs:200 rustconn/src/dialogs/icon_picker.rs:340
 #: rustconn/src/embedded_web/navigation.rs:531
 #: rustconn/src/terminal/playback.rs:255 rustconn/src/window/edit_group.rs:707
 #: rustconn/src/window/edit_group.rs:1224
@@ -5874,12 +5935,12 @@ msgstr "ისტორიიდან წაშლა"
 msgid "Remove entry from history"
 msgstr "ჩანაწერის წაშლა ისტორიიდან"
 
-#: rustconn/src/dialogs/icon_picker.rs:196
-#: rustconn/src/dialogs/icon_picker.rs:199
+#: rustconn/src/dialogs/icon_picker.rs:197
+#: rustconn/src/dialogs/icon_picker.rs:200
 msgid "Choose Icon"
 msgstr "ხატულის არჩევა"
 
-#: rustconn/src/dialogs/icon_picker.rs:257 rustconn/src/dialogs/script.rs:195
+#: rustconn/src/dialogs/icon_picker.rs:258 rustconn/src/dialogs/script.rs:195
 #: rustconn/src/dialogs/script.rs:196 rustconn/src/dialogs/shortcuts.rs:201
 #: rustconn/src/sidebar_ui.rs:1540 rustconn/src/split_view/bridge.rs:2465
 #: rustconn/src/window/remote_script.rs:486
@@ -5889,11 +5950,11 @@ msgstr "ხატულის არჩევა"
 msgid "Search"
 msgstr "ძებნა"
 
-#: rustconn/src/dialogs/icon_picker.rs:288
+#: rustconn/src/dialogs/icon_picker.rs:289
 msgid "Icons"
 msgstr "ხატულები"
 
-#: rustconn/src/dialogs/icon_picker.rs:289
+#: rustconn/src/dialogs/icon_picker.rs:290
 msgid "Emoji"
 msgstr "ემოჯი"
 
@@ -5933,16 +5994,17 @@ msgstr "წარმატებით იქნა შემოტანილ�
 #: rustconn/src/dialogs/import/sources.rs:343
 #: rustconn/src/dialogs/import/sources.rs:435
 #: rustconn/src/dialogs/import/sources.rs:531
-#: rustconn/src/dialogs/import/sources.rs:637
-#: rustconn/src/dialogs/import/sources.rs:794
-#: rustconn/src/dialogs/import/sources.rs:885
-#: rustconn/src/dialogs/import/sources.rs:976
-#: rustconn/src/dialogs/import/sources.rs:1065
-#: rustconn/src/dialogs/import/sources.rs:1154
-#: rustconn/src/dialogs/import/sources.rs:1245
-#: rustconn/src/dialogs/import/sources.rs:1333
-#: rustconn/src/dialogs/import/sources.rs:1419
-#: rustconn/src/dialogs/import/sources.rs:1535
+#: rustconn/src/dialogs/import/sources.rs:660
+#: rustconn/src/dialogs/import/sources.rs:817
+#: rustconn/src/dialogs/import/sources.rs:908
+#: rustconn/src/dialogs/import/sources.rs:999
+#: rustconn/src/dialogs/import/sources.rs:1088
+#: rustconn/src/dialogs/import/sources.rs:1177
+#: rustconn/src/dialogs/import/sources.rs:1268
+#: rustconn/src/dialogs/import/sources.rs:1356
+#: rustconn/src/dialogs/import/sources.rs:1442
+#: rustconn/src/dialogs/import/sources.rs:1558
+#: rustconn/src/dialogs/import/sources.rs:1961
 msgid ""
 "Successfully imported {} connection(s) and {} group(s).\n"
 "Connections will be added to '{} Import' group."
@@ -5996,6 +6058,22 @@ msgstr "{} ცვლადი გამოტოვებულია (პაკ
 
 #: rustconn/src/dialogs/import/mod.rs:436
 msgid ""
+"Connection '{}': its saved password could not be decrypted, so it was not "
+"imported. The connection asks for a password on connect."
+msgstr ""
+"კავშირი „{}“: შენახული პაროლის გაშიფვრა ვერ მოხერხდა, ამიტომ არ იქნა "
+"იმპორტირებული. კავშირი დაკავშირებისას პაროლს მოითხოვს."
+
+#: rustconn/src/dialogs/import/mod.rs:440
+msgid ""
+"Connection '{}': Ásbrú does not keep its password in its config file, so it "
+"was not imported. The connection asks for a password on connect."
+msgstr ""
+"კავშირი „{}“: Ásbrú მის პაროლს კონფიგურაციის ფაილში არ ინახავს, ამიტომ არ "
+"იქნა იმპორტირებული. დაკავშირებისას კავშირი პაროლს მოითხოვს."
+
+#: rustconn/src/dialogs/import/mod.rs:444
+msgid ""
 "Connection '{}' was an FTP session, imported as SFTP — RustConn has no FTP "
 "client. Check the port (SFTP uses 22), the credentials and whether the "
 "server speaks SFTP before connecting."
@@ -6004,11 +6082,11 @@ msgstr ""
 "კლიენტი. დაკავშირებამდე შეამოწმეთ პორტი (SFTP იყენებს 22-ს), სერთიფიკატები "
 "და ემხრება თუ არა სერვერი SFTP-ს."
 
-#: rustconn/src/dialogs/import/mod.rs:440
+#: rustconn/src/dialogs/import/mod.rs:448
 msgid "Connection {} has no name. It was imported as it is; give it a name."
 msgstr "კავშირს {} სახელი არ აქვს. ის უცვლელად შემოვიდა; დაარქვით სახელი."
 
-#: rustconn/src/dialogs/import/mod.rs:444
+#: rustconn/src/dialogs/import/mod.rs:452
 msgid ""
 "Connection '{}' has no host. It was imported as it is; set a host before "
 "connecting."
@@ -6016,14 +6094,14 @@ msgstr ""
 "კავშირს „{}“ ჰოსტი არ აქვს. ის უცვლელად შემოვიდა; დაკავშირებამდე მიუთითეთ "
 "ჰოსტი."
 
-#: rustconn/src/dialogs/import/mod.rs:448
+#: rustconn/src/dialogs/import/mod.rs:456
 msgid ""
 "Connection '{}' has port 0. It was imported as it is; set a port before "
 "connecting."
 msgstr ""
 "კავშირის „{}“ პორტია 0. ის უცვლელად შემოვიდა; დაკავშირებამდე მიუთითეთ პორტი."
 
-#: rustconn/src/dialogs/import/mod.rs:452
+#: rustconn/src/dialogs/import/mod.rs:460
 msgid ""
 "Connection '{}' uses a jump host that is not part of this import. It was "
 "imported as it is; check its jump host before connecting."
@@ -6031,7 +6109,7 @@ msgstr ""
 "კავშირი „{}“ იყენებს შუალედურ ჰოსტს, რომელიც ამ შემოტანაში არ შედის. ის "
 "უცვლელად შემოვიდა; დაკავშირებამდე შეამოწმეთ მისი შუალედური ჰოსტი."
 
-#: rustconn/src/dialogs/import/mod.rs:456
+#: rustconn/src/dialogs/import/mod.rs:464
 msgid ""
 "Connection '{}' uses an SSH tunnel that could not be imported as a jump "
 "host. It was imported without it; set a jump host before connecting."
@@ -6039,11 +6117,11 @@ msgstr ""
 "კავშირი „{}“ იყენებს SSH-გვირაბს, რომლის იმპორტიც jump host-ად ვერ მოხერხდა. "
 "იგი გვირაბის გარეშე შემოვიდა; დაკავშირებამდე მიუთითეთ jump host."
 
-#: rustconn/src/dialogs/import/mod.rs:460
+#: rustconn/src/dialogs/import/mod.rs:468
 msgid "Group {} has no name. It was imported as it is; give it a name."
 msgstr "ჯგუფს {} სახელი არ აქვს. ის უცვლელად შემოვიდა; დაარქვით სახელი."
 
-#: rustconn/src/dialogs/import/mod.rs:464
+#: rustconn/src/dialogs/import/mod.rs:472
 msgid ""
 "Snippet {} has no name or no command. It was imported as it is; complete it "
 "before running."
@@ -6051,56 +6129,56 @@ msgstr ""
 "ფრაგმენტს {} სახელი ან ბრძანება არ აქვს. ის უცვლელად შემოვიდა; გაშვებამდე "
 "შეავსეთ."
 
-#: rustconn/src/dialogs/import/mod.rs:478
+#: rustconn/src/dialogs/import/mod.rs:486
 msgid "Imported connections:"
 msgstr "შემოტანილი კავშირები:"
 
-#: rustconn/src/dialogs/import/mod.rs:491
+#: rustconn/src/dialogs/import/mod.rs:499
 msgid "Skipped {} entries:"
 msgstr "გამოტოვებულია {} ჩანაწერი:"
 
-#: rustconn/src/dialogs/import/mod.rs:517
+#: rustconn/src/dialogs/import/mod.rs:525
 msgid "Errors ({}):"
 msgstr "შეცდომები ({}):"
 
-#: rustconn/src/dialogs/import/mod.rs:525
+#: rustconn/src/dialogs/import/mod.rs:533
 msgid "No connections found in the selected source."
 msgstr "მონიშნულ წყაროში კავშირები აღმოჩენილი არაა."
 
-#: rustconn/src/dialogs/import/mod.rs:598
-#: rustconn/src/dialogs/import/mod.rs:712
-#: rustconn/src/dialogs/import/mod.rs:1069
-#: rustconn/src/dialogs/import/mod.rs:1087
-#: rustconn/src/dialogs/import/mod.rs:1105
-#: rustconn/src/dialogs/import/mod.rs:1123
-#: rustconn/src/dialogs/import/mod.rs:1141
+#: rustconn/src/dialogs/import/mod.rs:606
+#: rustconn/src/dialogs/import/mod.rs:720
+#: rustconn/src/dialogs/import/mod.rs:1077
+#: rustconn/src/dialogs/import/mod.rs:1095
+#: rustconn/src/dialogs/import/mod.rs:1113
+#: rustconn/src/dialogs/import/mod.rs:1131
+#: rustconn/src/dialogs/import/mod.rs:1149
 #: rustconn/src/dialogs/import/sources.rs:322
 #: rustconn/src/dialogs/import/sources.rs:415
 #: rustconn/src/dialogs/import/sources.rs:511
-#: rustconn/src/dialogs/import/sources.rs:606
-#: rustconn/src/dialogs/import/sources.rs:774
-#: rustconn/src/dialogs/import/sources.rs:863
-#: rustconn/src/dialogs/import/sources.rs:954
-#: rustconn/src/dialogs/import/sources.rs:1045
-#: rustconn/src/dialogs/import/sources.rs:1134
-#: rustconn/src/dialogs/import/sources.rs:1227
-#: rustconn/src/dialogs/import/sources.rs:1313
-#: rustconn/src/dialogs/import/sources.rs:1401
-#: rustconn/src/dialogs/import/sources.rs:1492
+#: rustconn/src/dialogs/import/sources.rs:607
+#: rustconn/src/dialogs/import/sources.rs:797
+#: rustconn/src/dialogs/import/sources.rs:886
+#: rustconn/src/dialogs/import/sources.rs:977
+#: rustconn/src/dialogs/import/sources.rs:1068
+#: rustconn/src/dialogs/import/sources.rs:1157
+#: rustconn/src/dialogs/import/sources.rs:1250
+#: rustconn/src/dialogs/import/sources.rs:1336
+#: rustconn/src/dialogs/import/sources.rs:1424
+#: rustconn/src/dialogs/import/sources.rs:1515
 msgid "Importing from {}…"
 msgstr "შემოტანა {}-დან…"
 
-#: rustconn/src/dialogs/import/mod.rs:615
-#: rustconn/src/dialogs/import/mod.rs:945
-#: rustconn/src/dialogs/import/mod.rs:1163
+#: rustconn/src/dialogs/import/mod.rs:623
+#: rustconn/src/dialogs/import/mod.rs:953
+#: rustconn/src/dialogs/import/mod.rs:1171
 msgid "Import complete"
 msgstr "შემოტანა დასრულებულია"
 
-#: rustconn/src/dialogs/import/mod.rs:1057
+#: rustconn/src/dialogs/import/mod.rs:1065
 msgid "Starting import from {}…"
 msgstr "{}-დან შემოტანის დასაწყისი…"
 
-#: rustconn/src/dialogs/import/mod.rs:1151
+#: rustconn/src/dialogs/import/mod.rs:1159
 msgid "Querying libvirt daemon…"
 msgstr "libvirt-ის დემონისთვის მოთხოვნის გაგზავნა…"
 
@@ -6142,7 +6220,7 @@ msgstr "შემოტანა კონკრეტული Asbru-CM YAML �
 
 #: rustconn/src/dialogs/import/sources.rs:82
 #: rustconn/src/dialogs/import/sources.rs:268
-#: rustconn/src/dialogs/import/sources.rs:1526
+#: rustconn/src/dialogs/import/sources.rs:1549
 msgid "CSV"
 msgstr "CSV"
 
@@ -6275,12 +6353,13 @@ msgid "Ansible File"
 msgstr "Ansible-ის ფაილი"
 
 #: rustconn/src/dialogs/import/sources.rs:256
-#: rustconn/src/dialogs/import/sources.rs:625
+#: rustconn/src/dialogs/import/sources.rs:648
+#: rustconn/src/dialogs/import/sources.rs:1955
 msgid "RustConn Native"
 msgstr "RustConn-ის საკუთარი"
 
 #: rustconn/src/dialogs/import/sources.rs:257
-#: rustconn/src/dialogs/import/sources.rs:783
+#: rustconn/src/dialogs/import/sources.rs:806
 msgid "Royal TS"
 msgstr "Royal TS"
 
@@ -6289,32 +6368,32 @@ msgid "Remote Desktop Manager"
 msgstr "დისტანციური სამუშაო დაფის მმართველი"
 
 #: rustconn/src/dialogs/import/sources.rs:259
-#: rustconn/src/dialogs/import/sources.rs:964
+#: rustconn/src/dialogs/import/sources.rs:987
 msgid "MobaXterm"
 msgstr "MobaXterm"
 
 #: rustconn/src/dialogs/import/sources.rs:260
-#: rustconn/src/dialogs/import/sources.rs:1054
+#: rustconn/src/dialogs/import/sources.rs:1077
 msgid "PuTTY"
 msgstr "PuTTY"
 
 #: rustconn/src/dialogs/import/sources.rs:261
-#: rustconn/src/dialogs/import/sources.rs:1143
+#: rustconn/src/dialogs/import/sources.rs:1166
 msgid "mRemoteNG"
 msgstr "mRemoteNG"
 
 #: rustconn/src/dialogs/import/sources.rs:262
-#: rustconn/src/dialogs/import/sources.rs:1322
+#: rustconn/src/dialogs/import/sources.rs:1345
 msgid "Virt-Viewer"
 msgstr "Virt-Viewer"
 
 #: rustconn/src/dialogs/import/sources.rs:263
-#: rustconn/src/dialogs/import/sources.rs:1666
+#: rustconn/src/dialogs/import/sources.rs:1689
 msgid "Multiple Files"
 msgstr "ერთზე მეტი ფაილი"
 
 #: rustconn/src/dialogs/import/sources.rs:265
-#: rustconn/src/dialogs/import/sources.rs:1234
+#: rustconn/src/dialogs/import/sources.rs:1257
 msgid "Libvirt XML"
 msgstr "Libvirt XML"
 
@@ -6323,12 +6402,12 @@ msgid "Libvirt Daemon"
 msgstr "Libvirt დემონი"
 
 #: rustconn/src/dialogs/import/sources.rs:267
-#: rustconn/src/dialogs/import/sources.rs:1408
+#: rustconn/src/dialogs/import/sources.rs:1431
 msgid "RDP File"
 msgstr "RDP ფაილი"
 
 #: rustconn/src/dialogs/import/sources.rs:269
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:787
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:809
 msgid "Unknown"
 msgstr "უცნობი"
 
@@ -6360,7 +6439,7 @@ msgstr "Ansible-ის ინვენტარის ფაილები"
 msgid "Select RustConn Native File"
 msgstr "აირჩიეთ RustConn საკუთარი ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:680
+#: rustconn/src/dialogs/import/sources.rs:703
 #: rustconn/src/dialogs/settings/cloud_sync_tab.rs:38
 #: rustconn/src/window/edit_group.rs:1014
 #: rustconn/src/window/edit_group.rs:1065
@@ -6368,7 +6447,7 @@ msgstr "აირჩიეთ RustConn საკუთარი ფაილი"
 msgid "Cloud Sync"
 msgstr "ღრუბლოვანი სინქრონიზაცია"
 
-#: rustconn/src/dialogs/import/sources.rs:691
+#: rustconn/src/dialogs/import/sources.rs:714
 msgid ""
 "Imported {} connection(s) from Cloud Sync file '{}'\n"
 "Group '{}' will be created in Import mode."
@@ -6376,104 +6455,106 @@ msgstr ""
 "შემოტანილია {} კავშირი ღრუბლოვანი სინქრონიზაციის ფაილიდან '{}'\n"
 "ჯგუფი '{}' შეიქმნება შემოტანის რეჟიმში."
 
-#: rustconn/src/dialogs/import/sources.rs:706
+#: rustconn/src/dialogs/import/sources.rs:729
+#: rustconn/src/dialogs/import/sources.rs:1878
 #: rustconn/src/window/connection_dialogs.rs:1092
 msgid "Import Failed"
 msgstr "შემოტანის შეცდომა"
 
-#: rustconn/src/dialogs/import/sources.rs:707
+#: rustconn/src/dialogs/import/sources.rs:730
+#: rustconn/src/dialogs/import/sources.rs:1880
 msgid "Error: {}"
 msgstr "შეცდომა: {}"
 
-#: rustconn/src/dialogs/import/sources.rs:743
+#: rustconn/src/dialogs/import/sources.rs:766
 msgid "Select Royal TS File"
 msgstr "აირჩიეთ Royal TS-ის ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:750
+#: rustconn/src/dialogs/import/sources.rs:773
 msgid "Royal TS files (*.rtsz, *.rtsx)"
 msgstr "Royal TS ფაილები (*.rtsz, *.rtsx)"
 
-#: rustconn/src/dialogs/import/sources.rs:833
+#: rustconn/src/dialogs/import/sources.rs:856
 msgid "Select RDM JSON File"
 msgstr "აირჩიეთ RDM-ის JSON ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:839
+#: rustconn/src/dialogs/import/sources.rs:862
 msgid "JSON files"
 msgstr "JSON ფაილები"
 
-#: rustconn/src/dialogs/import/sources.rs:873
+#: rustconn/src/dialogs/import/sources.rs:896
 msgid "RDM JSON"
 msgstr "RDM JSON"
 
-#: rustconn/src/dialogs/import/sources.rs:924
+#: rustconn/src/dialogs/import/sources.rs:947
 msgid "Select MobaXterm Session File"
 msgstr "აირჩიეთ MobaXterm-ის სესიის ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1015
+#: rustconn/src/dialogs/import/sources.rs:1038
 msgid "Select PuTTY Registry Export File"
 msgstr "აირჩიეთ PuTTY-ის რეესტრის ექსპორტის ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1021
+#: rustconn/src/dialogs/import/sources.rs:1044
 msgid "PuTTY Registry Export (*.reg)"
 msgstr "PuTTY-ის რეესტრის ექსპორტი (*.reg)"
 
-#: rustconn/src/dialogs/import/sources.rs:1104
+#: rustconn/src/dialogs/import/sources.rs:1127
 msgid "Select mRemoteNG Connections File"
 msgstr "აირჩიეთ mRemoteNG-ის კავშირების ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1110
+#: rustconn/src/dialogs/import/sources.rs:1133
 msgid "mRemoteNG Connections (*.xml)"
 msgstr "mRemoteNG-ის კავშირები (*.xml)"
 
-#: rustconn/src/dialogs/import/sources.rs:1193
+#: rustconn/src/dialogs/import/sources.rs:1216
 msgid "Select Libvirt Domain XML File"
 msgstr "აირჩიეთ Libvirt დომენის XML ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1199
+#: rustconn/src/dialogs/import/sources.rs:1222
 msgid "XML files (*.xml)"
 msgstr "XML ფაილები (*.xml)"
 
-#: rustconn/src/dialogs/import/sources.rs:1202
+#: rustconn/src/dialogs/import/sources.rs:1225
 msgid "All files"
 msgstr "ყველა ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1283
+#: rustconn/src/dialogs/import/sources.rs:1306
 msgid "Select Virt-Viewer File"
 msgstr "აირჩიეთ Virt-Viewer-ის ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1289
+#: rustconn/src/dialogs/import/sources.rs:1312
 msgid "Virt-Viewer files (*.vv)"
 msgstr "Virt-Viewer-ის ფაილები (*.vv)"
 
-#: rustconn/src/dialogs/import/sources.rs:1371
+#: rustconn/src/dialogs/import/sources.rs:1394
 msgid "Select RDP File"
 msgstr "აირჩიეთ RDP ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1461
+#: rustconn/src/dialogs/import/sources.rs:1484
 msgid "Select CSV File"
 msgstr "აირჩეთ CSV ფაილი"
 
-#: rustconn/src/dialogs/import/sources.rs:1468
+#: rustconn/src/dialogs/import/sources.rs:1491
 msgid "CSV files (*.csv, *.tsv)"
 msgstr "CSV ფაილები (*.csv, *.tsv)"
 
-#: rustconn/src/dialogs/import/sources.rs:1577
+#: rustconn/src/dialogs/import/sources.rs:1600
 msgid "Select Files to Import"
 msgstr "აირჩიეთ შემოსატანი ფაილები"
 
-#: rustconn/src/dialogs/import/sources.rs:1597
+#: rustconn/src/dialogs/import/sources.rs:1620
 msgid "All supported formats"
 msgstr "ყველა მხარდაჭერილი ფორმატი"
 
-#: rustconn/src/dialogs/import/sources.rs:1636
+#: rustconn/src/dialogs/import/sources.rs:1659
 msgid "Importing from {} files…"
 msgstr "შემოტანა {}-ის ფაილებიდან…"
 
-#: rustconn/src/dialogs/import/sources.rs:1654
+#: rustconn/src/dialogs/import/sources.rs:1677
 msgid "Importing {}…"
 msgstr "{}-ის შემოტანა…"
 
-#: rustconn/src/dialogs/import/sources.rs:1675
+#: rustconn/src/dialogs/import/sources.rs:1698
 msgid ""
 "Imported {} connection(s) and {} group(s) from {} files ({} errors).\n"
 "Connections will be added to 'Multiple Files Import' group."
@@ -6482,13 +6563,50 @@ msgstr ""
 "შეცდომები).\n"
 "კავშირები დაემატება „მრავალჯერადი ფაილის იმპორტის“ ჯგუფს."
 
-#: rustconn/src/dialogs/import/sources.rs:1685
+#: rustconn/src/dialogs/import/sources.rs:1708
 msgid ""
 "Imported {} connection(s) and {} group(s) from {} files.\n"
 "Connections will be added to 'Multiple Files Import' group."
 msgstr ""
 "იმპორტირებულია {} კავშირი(ები) და {} ჯგუფი(ები) {} ფაილებიდან.\n"
 "კავშირები დაემატება „მრავალჯერადი ფაილის იმპორტის“ ჯგუფს."
+
+#: rustconn/src/dialogs/import/sources.rs:1765
+msgid ""
+"This file was exported with passwords and is encrypted. Import it on its own "
+"with RustConn Native."
+msgstr ""
+"ეს ფაილი ექსპორტირებულია პაროლებით და დაშიფრულია. შემოიტანეთ ცალკე RustConn "
+"Native-ით."
+
+#: rustconn/src/dialogs/import/sources.rs:1900
+msgid "Encrypted Export"
+msgstr "დაშიფრული ექსპორტი"
+
+#: rustconn/src/dialogs/import/sources.rs:1902
+msgid ""
+"This file was exported with passwords. Enter the passphrase it was exported "
+"with."
+msgstr ""
+"ეს ფაილი ექსპორტირებულია პაროლებით. შეიყვანეთ ექსპორტის საიდუმლო ფრაზა."
+
+#: rustconn/src/dialogs/import/sources.rs:1907
+#: rustconn/src/dialogs/key_unlock.rs:56
+#: rustconn/src/dialogs/portable_unlock.rs:75
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1949
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2209
+msgid "Passphrase"
+msgstr "პაროლის ფრაზა"
+
+#: rustconn/src/dialogs/import/sources.rs:1932
+msgid "Decrypting…"
+msgstr "გაშიფვრა…"
+
+#: rustconn/src/dialogs/import/sources.rs:1982
+#: rustconn/src/dialogs/key_unlock.rs:198
+#: rustconn/src/dialogs/portable_unlock.rs:242
+msgid "Incorrect passphrase"
+msgstr "არასწორი საიდუმლო ფრაზა"
 
 #: rustconn/src/dialogs/install_client.rs:116
 msgid "Run this command in a terminal:"
@@ -6528,7 +6646,7 @@ msgstr ""
 "პაროლი მეხსიერებაში შეინახება მხოლოდ ამ სესიისთვის."
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:80
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2404
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2431
 msgid "Database password"
 msgstr "მონაცემთა ბაზის პაროლი"
 
@@ -6542,13 +6660,13 @@ msgid "Unlock & Connect"
 msgstr "განბლოკვა და დაკავშირება"
 
 #: rustconn/src/dialogs/kdbx_unlock.rs:147
-#: rustconn/src/dialogs/portable_unlock.rs:130
+#: rustconn/src/dialogs/portable_unlock.rs:137
 msgid "Verifying…"
 msgstr "დადასტურება…"
 
-#: rustconn/src/dialogs/kdbx_unlock.rs:188
-#: rustconn/src/dialogs/portable_unlock.rs:166
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2916
+#: rustconn/src/dialogs/kdbx_unlock.rs:193
+#: rustconn/src/dialogs/portable_unlock.rs:180
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2943
 msgid "Verification failed"
 msgstr "შემოწმების შეცდომა"
 
@@ -6982,27 +7100,15 @@ msgstr ""
 msgid "Unlock SSH Key"
 msgstr "SSH გასაღების განბლოკვა"
 
-#: rustconn/src/dialogs/key_unlock.rs:56
-#: rustconn/src/dialogs/portable_unlock.rs:75
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1922
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2182
-msgid "Passphrase"
-msgstr "პაროლის ფრაზა"
-
 #: rustconn/src/dialogs/key_unlock.rs:71
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1193
 msgid "Unlock"
 msgstr "განბლოკვა"
 
 #: rustconn/src/dialogs/key_unlock.rs:148
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1238
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1240
 msgid "Unlocking…"
 msgstr "განბლოკვა…"
-
-#: rustconn/src/dialogs/key_unlock.rs:198
-#: rustconn/src/dialogs/portable_unlock.rs:211
-msgid "Incorrect passphrase"
-msgstr "არასწორი საიდუმლო ფრაზა"
 
 #: rustconn/src/dialogs/log_viewer.rs:40 rustconn/src/dialogs/log_viewer.rs:135
 #: rustconn/src/window/ui.rs:320
@@ -7399,7 +7505,7 @@ msgstr ""
 "ორიგინალები ინახება, ასე რომ, თუ გადაიფიქრებთ, არაფერი დაიკარგება."
 
 #: rustconn/src/dialogs/portable_migration.rs:59
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2193
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2220
 msgid "Copy Credentials"
 msgstr "დააკოპირეთ რწმუნებათა სიგელები"
 
@@ -7550,7 +7656,7 @@ msgstr ""
 "შეიყვანეთ საიდუმლო ფრაზა „{}“ განბლოკვისთვის.\n"
 "საიდუმლო ფრაზა შეინახება მეხსიერებაში მხოლოდ ამ სესიისთვის."
 
-#: rustconn/src/dialogs/portable_unlock.rs:212
+#: rustconn/src/dialogs/portable_unlock.rs:243
 msgid "Cannot open the file: {}"
 msgstr "ფაილის გახსნა შეუძლებელია: {}"
 
@@ -7616,7 +7722,7 @@ msgstr "შეიყვანეთ ახალი საჩვენებე�
 #: rustconn/src/dialogs/recording.rs:524 rustconn/src/dialogs/workspace.rs:127
 #: rustconn/src/dialogs/workspace.rs:238
 #: rustconn/src/sidebar/saved_searches.rs:238
-#: rustconn/src/window/edit_dialogs.rs:361
+#: rustconn/src/window/edit_dialogs.rs:360
 msgid "Rename"
 msgstr "სახელის გადარქმევა"
 
@@ -7695,8 +7801,8 @@ msgstr "შემოტანა ჩავარდა"
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:307 rustconn/src/toast.rs:132
 #: rustconn/src/toast.rs:373 rustconn/src/window/clusters.rs:605
 #: rustconn/src/window/connection_dialogs.rs:940
-#: rustconn/src/window/edit_dialogs.rs:434
-#: rustconn/src/window/edit_dialogs.rs:538
+#: rustconn/src/window/edit_dialogs.rs:433
+#: rustconn/src/window/edit_dialogs.rs:537
 #: rustconn/src/window/edit_group.rs:2026 rustconn/src/window/workspaces.rs:375
 #: rustconn/src/window/workspaces.rs:390
 msgid "Error"
@@ -7935,10 +8041,10 @@ msgid "Refresh client detection"
 msgstr "კლიენტების აღმოჩენის განახლება"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:346
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:87
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:97
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:773
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1017
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2889
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2916
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:68
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:210
 msgid "Checking…"
@@ -8029,15 +8135,15 @@ msgid "Using embedded {} (external not found)"
 msgstr "გამოიყენება ჩაშენებული {} (გარე აღმოჩენილი არაა)"
 
 #: rustconn/src/dialogs/settings/clients_tab.rs:606
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:86
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1737
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2612
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3068
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3077
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3085
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3102
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3109
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3115
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:96
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1764
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2639
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3095
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3104
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3112
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3129
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3136
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3142
 msgid "Not installed"
 msgstr "დაყენებული არაა"
 
@@ -8611,102 +8717,102 @@ msgstr ""
 "OpenSSH-ის სინტაქსი, მაგალითად user@bastion. ჯაჭვდება გლობალური შუალედური "
 "ჰოსტის შემდეგ, როცა ორივეა მითითებული"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:84
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:94
 msgid "Ready"
 msgstr "მზადაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:199
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:209
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:358
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:404
 msgid "No keyring service responding"
 msgstr "ბრელოკის სერვისი არ პასუხობს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:216
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:226
 msgid "Turn on KeePass integration below"
 msgstr "ჩართეთ KeePass ინტეგრაცია ქვემოთ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:219
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:229
 msgid "Choose a database file below"
 msgstr "აირჩიეთ მონაცემთა ბაზის ფაილი ქვემოთ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:221
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:231
 msgid "Database file not found: {}"
 msgstr "მონაცემთა ბაზის ფაილი ვერ მოიძებნა: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:238
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:248
 msgid "Enter the file's passphrase below"
 msgstr "შეიყვანეთ ფაილის საიდუმლო ფრაზა ქვემოთ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:625
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:647
 msgid "Initialized at {}"
 msgstr "Initialized at {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:632
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:654
 msgid "Not initialized (run 'pass init <gpg-id>')"
 msgstr "ინიციალიზებული არაა (გაუშვით 'pass init <gpg-id>')"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:637
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:659
 msgid "Cannot determine store directory"
 msgstr "საცავის საქაღალდის დადგენა შეუძლებელია"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:680
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:900
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:702
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:922
 msgid "Signed in: {}"
 msgstr "შესულია: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:681
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:902
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:703
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:924
 msgid "Signed in"
 msgstr "Შესული"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:685
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:907
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:911
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:707
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:929
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:933
 msgid "Not signed in"
 msgstr "შესული არ ბრძანდებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:686
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:788
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:914
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:937
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:708
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:810
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:936
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:959
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:199
 msgid "Error checking status"
 msgstr "შეცდომა სტატუსის შემოწმებისას"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:783
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1314
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:805
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1318
 msgid "Unlocked"
 msgstr "განბლოკილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:784
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:806
 msgid "Locked"
 msgstr "დაბლოკილია"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:785
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1323
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:807
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1350
 msgid "Not logged in"
 msgstr "შესული არ ბრძანდებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:786
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:808
 msgid "Status: {}"
 msgstr "სტატუსი: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:909
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:931
 msgid "Session expired"
 msgstr "სესიის დრო გავიდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:926
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3472
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:948
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3499
 msgid "Configured"
 msgstr "მორგებულია"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:930
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:934
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:952
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:956
 #: rustconn/src/embedded_vnc/ui.rs:345
 msgid "Not configured"
 msgstr "მორგებული არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:932
+#: rustconn/src/dialogs/settings/secrets_tab/detection.rs:954
 msgid "Authentication failed"
 msgstr "ავთენტიკაცია ჩავარდა"
 
@@ -8806,12 +8912,12 @@ msgid "Enter the passphrase that will protect the portable file"
 msgstr "შეიყვანეთ პაროლი, რომელიც დაიცავს პორტატულ ფაილს"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:750
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2015
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2042
 msgid "The two passphrases do not match"
 msgstr "ორი საიდუმლო ფრაზა არ ემთხვევა"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:754
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2030
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2057
 msgid ""
 "Repeat the passphrase to confirm it. A new file cannot be recovered if the "
 "passphrase is wrong."
@@ -8865,11 +8971,11 @@ msgstr ""
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1110
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1129
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1379
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1497
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1634
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1702
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1406
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1524
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1661
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1729
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2642
 #: rustconn/src/dialogs/settings/secrets_tab/proton_login.rs:188
 msgid "Detecting…"
 msgstr "მიმდინარეობს აღმოჩენა…"
@@ -8936,49 +9042,49 @@ msgstr "საცავის სტატუსი"
 msgid "Login with 'bw login' in terminal first"
 msgstr "ჯერ შედით ტერმინალში ბრძანებიტ 'bw login'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1230
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1300
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1232
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1304
 msgid "Enter password"
 msgstr "შეიყვანეთ პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1321
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1348
 msgid "Invalid password"
 msgstr "არასწორი პაროლი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1325
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1352
 msgid "Unlock failed"
 msgstr "განბლოკვა ჩავარდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1339
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1453
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1581
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1675
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1760
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2373
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1366
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1480
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1608
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1702
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1787
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2400
 msgid "Read-only mode"
 msgstr "მხოლოდ წაკითხვის რეჟიმი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1340
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1454
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1582
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1676
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1761
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2374
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1367
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1609
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1703
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1788
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2401
 msgid "Block writes to this vault; only read secrets"
 msgstr "დაბლოკეთ ჩაწერა ამ საცავში; მხოლოდ საიდუმლოების წაკითხვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1345
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1459
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1587
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1681
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2379
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1372
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1614
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1708
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2406
 msgid "Search from vault root"
 msgstr "ძებნა საცავის ძირიდან"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1347
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1461
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1589
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2381
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1374
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1488
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1616
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2408
 msgid ""
 "Look up secrets anywhere in the vault, not just the RustConn folder. The "
 "first entry with a matching name is used"
@@ -8986,11 +9092,11 @@ msgstr ""
 "მოძებნეთ საიდუმლოები საცავის ნებისმიერ ადგილას, არა მხოლოდ RustConn "
 "საქაღალდეში. გამოიყენება პირველი ჩანაწერი შესაბამისი სახელით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1353
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1380
 msgid "Keep the CLI running (faster)"
 msgstr "CLI-ის გაშვებულად დატოვება (უფრო სწრაფი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1355
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1382
 msgid ""
 "Keep one Bitwarden CLI process running for the session instead of starting "
 "one per lookup. Much faster, but the unlocked vault stays in the CLI's "
@@ -9001,180 +9107,180 @@ msgstr ""
 "განბლოკილი სარდაფი CLI-ის მეხსიერებაში რჩება, სანამ განბლოკილია. ძველი CLI-"
 "ის შემთხვევაში ავტომატურად გამოიყენება წინა რეჟიმი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1364
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1391
 msgid "1Password"
 msgstr "1Password"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1365
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1392
 msgid "Configure 1Password CLI integration"
 msgstr "1Password CLI-ის ინტეგრაციის მორგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1370
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1397
 msgid "Service Account Token"
 msgstr "სერვისის ანგარიშის ტოკენი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1372
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1399
 msgid "For headless/automated access (OP_SERVICE_ACCOUNT_TOKEN)"
 msgstr "უთავო/ავტომატიზებული წვდომისთვის (OP_SERVICE_ACCOUNT_TOKEN)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1389
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1416
 msgid "Save token"
 msgstr "ტოკენის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1396
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1709
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1423
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1736
 msgid "Sign In"
 msgstr "შესვლა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1399
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1426
 msgid "Sign in to 1Password (opens terminal)"
 msgstr "1Password-ში შესვლა (გახსნის ტერმინალს)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1411
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1723
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1438
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1750
 msgid "Account Status"
 msgstr "ანგარიშის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1413
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1440
 msgid "Sign in with 'op signin' in terminal or use biometric unlock"
 msgstr ""
 "შესვლა ბრძანებით 'op signin' ტერმინალში, ან ბიომეტრიული განბლოკვის "
 "გამოყენებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1425
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1452
 msgid "Opening terminal…"
 msgstr "ტერმინალის გახსნა…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1438
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1751
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1465
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1778
 msgid "Check terminal"
 msgstr "ტერმინალის შემოწმება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1444
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1753
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1471
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1780
 msgid "No terminal found"
 msgstr "ტერმინალი აღმოჩენილი არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1497
 msgid "Passbolt"
 msgstr "Passbolt"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1471
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1498
 msgid "Configure Passbolt CLI integration"
 msgstr "Passbolt CLI-ის ინტეგრაციის მორგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1508
 msgid "Server URL"
 msgstr "სერვერის URL"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1482
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1509
 msgid "Passbolt web vault address"
 msgstr "Passbolt ვებსაცავის მისამართი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1490
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1517
 msgid "GPG Passphrase"
 msgstr "GPG-ის საკვანძო ფრაზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1491
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1518
 msgid "Required to decrypt credentials from Passbolt"
 msgstr "აუცილებელია Passbolt-ის ავტორიზაციის დეტალების გასაშიფრად"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1506
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2074
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1533
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2101
 msgid "Save passphrase"
 msgstr "საკვანძო ფრაზის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1513
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1540
 msgid "Open Vault"
 msgstr "საცავის გახსნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1516
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1543
 msgid "Open Passbolt web vault in browser"
 msgstr "Passbolt ვებსაცავის გახსნა ბრაუზერში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1528
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1555
 msgid "Server Status"
 msgstr "სერვერის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1529
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1556
 msgid "Configure with 'passbolt configure' in terminal"
 msgstr "მორგება ტერმინალში ბრძანებით 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1563
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1590
 msgid "Failed to open browser"
 msgstr "ბრაუზერის გახსნის შედომა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1572
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1599
 msgid "Enter server URL or run 'passbolt configure'"
 msgstr "შეიყვანეთ სერვერის URL, ან გაუსვით 'passbolt configure'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1598
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1625
 msgid "Pass"
 msgstr "ბილეთი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1599
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1626
 msgid "Configure Pass (passwordstore.org) integration"
 msgstr "Pass-ის (passwordstore.org) ინტეგრაციის მროგება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1604
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1631
 msgid "~/.password-store"
 msgstr "~/.password-store"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1612
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1615
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1639
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1642
 msgid "Choose password store directory"
 msgstr "აირჩიეთ პაროლის შენახვის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1626
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1653
 msgid "Store Directory"
 msgstr "საცავის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1627
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1654
 msgid "Location of password-store (leave empty for default)"
 msgstr "პაროლის საცავის მდებარეობა (ნაგულისხმევისთვის დატოვეთ ცარიელი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1641
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1668
 msgid "Initialization Status"
 msgstr "ინიციალიზაციის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1642
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1669
 msgid "Run 'pass init &lt;gpg-id&gt;' to initialize"
 msgstr "ინიციალიზაციისთვის გაუშვით 'pass init &lt;gpg-id&gt;'"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1653
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1680
 msgid "Select Password Store Directory"
 msgstr "აირჩიეთ პაროლის შენახვის საქაღალდე"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1683
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1710
 msgid "Look up secrets anywhere in the vault, not just the RustConn folder"
 msgstr ""
 "მოძებნეთ საიდუმლოები საცავის ნებისმიერ ადგილას, არა მხოლოდ RustConn "
 "საქაღალდეში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1695
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1722
 msgid "Proton Pass"
 msgstr "Proton Pass"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1697
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1724
 msgid ""
 "Credentials are kept in a vault named RustConn, created on the first save"
 msgstr ""
 "ავტორიზაციის მონაცემები ინახება საცავში სახელად RustConn, რომელიც პირველი "
 "შენახვისას იქმნება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1711
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1738
 msgid "Sign in to Proton Pass (opens terminal)"
 msgstr "Proton Pass-ში შესვლა (გახსნის ტერმინალს)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1724
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1751
 msgid "Sign in with 'pass-cli login' in a terminal"
 msgstr "შედით ტერმინალში 'pass-cli login' ბრძანებით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1766
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1793
 msgid "Search all vaults"
 msgstr "ძებნა ყველა საცავში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1768
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1795
 msgid ""
 "Look up secrets in every vault, not just RustConn. The first entry with a "
 "matching name is used"
@@ -9182,11 +9288,11 @@ msgstr ""
 "მოძებნეთ საიდუმლოები ყველა საცავში, არა მხოლოდ RustConn-ში. გამოიყენება "
 "პირველი ჩანაწერი შესაბამისი სახელით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1782
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1809
 msgid "Encrypted File"
 msgstr "დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1784
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1811
 msgid ""
 "Credentials in a file on this computer. The key is derived from this "
 "machine, so the file cannot be opened anywhere else — and cannot be "
@@ -9196,16 +9302,16 @@ msgstr ""
 "ამიტომ ფაილის სხვაგან გახსნა შეუძლებელია — და მისი აღდგენა შეუძლებელია, თუ "
 "მანქანა დაიკარგება."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1790
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1842
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1817
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1869
 msgid "File path"
 msgstr "ფაილის გზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1810
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1837
 msgid "Portable Encrypted File"
 msgstr "პორტატული დაშიფრული ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1812
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1839
 msgid ""
 "Credentials in a file encrypted with a passphrase you choose. Put it in a "
 "folder your cloud client syncs and the same file opens on your other "
@@ -9217,15 +9323,15 @@ msgstr ""
 "იხსნება თქვენს სხვა კომპიუტერებზე. პაროლის აღდგენის გზა არ არსებობს, ამიტომ "
 "მას ორჯერ ითხოვენ."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1829
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1856
 msgid "Browse"
 msgstr "დათვალიერება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1833
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1860
 msgid "Browse for portable credential file"
 msgstr "დაათვალიერეთ პორტატული საკრედიტო ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1843
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1870
 msgid ""
 "Name a file inside a folder your cloud client syncs. Leave empty for the "
 "default location."
@@ -9233,23 +9339,19 @@ msgstr ""
 "დაასახელეთ ფაილი საქაღალდეში, რომელსაც თქვენი ღრუბლოვანი კლიენტი "
 "სინქრონიზებს. დატოვეთ ცარიელი ნაგულისხმევი ადგილისთვის."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1894
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1921
 msgid "Select Portable Credential File"
 msgstr "აირჩიეთ პორტატული საკრედიტო ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:1927
-msgid "Confirm passphrase"
-msgstr "დაადასტურეთ პაროლი"
-
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2090
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2117
 msgid "Create File"
 msgstr "შექმენით ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2095
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2122
 msgid "Set up the file"
 msgstr "დააყენეთ ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2097
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2124
 msgid ""
 "Create the file now, or check that your passphrase opens one that is already "
 "there"
@@ -9257,20 +9359,20 @@ msgstr ""
 "შექმენით ფაილი ახლა, ან შეამოწმეთ, რომ თქვენი პაროლი ხსნის ისეთს, რომელიც "
 "უკვე არსებობს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2129
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2156
 msgid "Setting up the file…"
 msgstr "მიმდინარეობს ფაილის დაყენება…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2145
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2172
 msgid "Created {}"
 msgstr "შეიქმნა {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2149
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2176
 msgid "That file is already there and your passphrase opens it"
 msgstr "ეს ფაილი უკვე არის და თქვენი პაროლი ხსნის მას"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2154
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2286
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2181
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2313
 msgid ""
 "That passphrase does not open the existing portable file. Enter the "
 "passphrase the file was created with."
@@ -9278,111 +9380,111 @@ msgstr ""
 "ეს საიდუმლო ფრაზა არ ხსნის არსებულ პორტატულ ფაილს. შეიყვანეთ პაროლი, "
 "რომლითაც შეიქმნა ფაილი."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2159
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2186
 msgid "Cannot set up the file: {}"
 msgstr "ფაილის დაყენება შეუძლებელია: {}"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2162
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2189
 msgid "Could not set up the file"
 msgstr "ფაილის დაყენება ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2177
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2204
 msgid "Change Passphrase…"
 msgstr "პაროლის შეცვლა…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2184
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2211
 msgid ""
 "Choose a new passphrase and encrypt every password in the file again under it"
 msgstr "აირჩიეთ ახალი პაროლი და დაშიფრეთ ყველა პაროლი ფაილში მის ქვეშ"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2195
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2222
 msgid ""
 "Copy passwords from the machine-bound encrypted file into this portable file"
 msgstr ""
 "დააკოპირეთ პაროლები მანქანით შეკრული დაშიფრული ფაილიდან ამ პორტატულ ფაილში"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2201
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2228
 msgid "Existing passwords"
 msgstr "არსებული პაროლები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2203
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2230
 msgid "Re-encrypt credentials from the machine-bound file with your passphrase"
 msgstr ""
 "ხელახლა დაშიფრეთ რწმუნებათა სიგელები მანქანით შეკრული ფაილიდან თქვენი "
 "საიდუმლო ფრაზით"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2249
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2276
 msgid "No stored passwords to copy"
 msgstr "არ არის შენახული პაროლები კოპირებისთვის"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2267
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2294
 msgid "Checking the passphrase…"
 msgstr "საიდუმლო ფრაზის შემოწმება…"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2292
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2319
 msgid "Could not check the passphrase"
 msgstr "პაროლის შემოწმება ვერ მოხერხდა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2332
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2359
 msgid ""
 "Configure KDBX file integration (works with KeePassXC, GNOME Secrets, etc.)"
 msgstr ""
 "KDBX-ის ფაილთან ინტეგრაციის მორგება (მუშაობს KeePassXC-თან, GNOME Secrets-"
 "თან და ა.შ.)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2337
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2364
 msgid "KDBX Integration"
 msgstr "KDBX-თან Integration"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2338
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2365
 msgid "Enable direct database access"
 msgstr "მონაცემთა ბაზის პირდაპირი წვდომის ჩართვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2344
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2371
 msgid "Select .kdbx file"
 msgstr "აირჩიეთ .kdbx ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2351
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2378
 msgid "Browse for database file"
 msgstr "მონაცემთა ბაზის ფაილის პოვნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2354
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2381
 msgid "Browse for KeePass database file"
 msgstr "KeePass-ის მონაცემთა ბაზის ფაილის პოვნა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2365
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2392
 msgid "Database File"
 msgstr "ბაზის ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2391
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2418
 msgid "Database unlock methods"
 msgstr "მონაცემთა ბაზის განბლოკვის მეთოდები"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2396
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2423
 msgid "Use password"
 msgstr "პაროლის გამოყენება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2411
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2438
 msgid "Not connected"
 msgstr "დაკავშირებული არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2427
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2454
 msgid "Save password"
 msgstr "პაროლის შენახვა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2435
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2462
 msgid "Use key file"
 msgstr "გასაღების ფაილის გამოყენება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2441
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2468
 msgid "Select .keyx or .key file"
 msgstr "აირჩიეთ .keyx ან .key ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2470
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2497
 msgid "YubiKey slot (Challenge-Response)"
 msgstr "YubiKey-ის სლოტი (გამოწვევა-პასუხი)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2473
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
 msgid ""
 "YubiKey Challenge-Response slot for unlocking, as slot or slot:serial (e.g. "
 "2 or 2:12345678). Touch the key when it blinks."
@@ -9390,66 +9492,66 @@ msgstr ""
 "YubiKey-ის გამოწვევა-პასუხის სლოტი განსაბლოკად, ფორმატში slot ან slot:serial "
 "(მაგ., 2 ან 2:12345678). შეეხეთ გასაღებს, როცა ის ციმციმებს."
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2481
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2508
 msgid "KDBX Status"
 msgstr "KDBX-ის სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2486
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2513
 msgid "Check"
 msgstr "შემოწმება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2488
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2515
 msgid "Test database connection"
 msgstr "ბაზასთან მიერთების ტესტირება"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2500
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2527
 msgid "Connection Status"
 msgstr "მიერთების სტატუსი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2700
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3640
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2727
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3667
 msgid "Token loaded from keyring"
 msgstr "ტოკენი ჩაიტვირთა ბრელოკიდან"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2763
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2790
 #: rustconn/src/dialogs/widgets.rs:1086 rustconn/src/dialogs/widgets.rs:1091
 #: rustconn/src/dialogs/widgets.rs:1103
 msgid "Select KeePass Database"
 msgstr "აირჩიეთ KeePass-ის მონაცემთა ბაზა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2769
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2796
 #: rustconn/src/dialogs/widgets.rs:1099
 msgid "KeePass Database (*.kdbx)"
 msgstr "KeePass-ის მონაცემთა ბაზა (*.kdbx)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2797
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2824
 msgid "Select Key File"
 msgstr "აირჩიეთ გასაღების ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2804
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2831
 msgid "Key Files (*.keyx, *.key)"
 msgstr "გასაღების ფაილები (*.keyx, *.key)"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2808
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2835
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:638
 msgid "All Files"
 msgstr "ყველა ფაილი"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2845
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2872
 msgid "No database selected"
 msgstr "მონაცემთა ბაზა არჩეული არაა"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2887
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2914
 msgid "Checking… touch your YubiKey when it blinks"
 msgstr "მოწმდება… შეეხეთ თქვენს YubiKey-ს, როცა ის ციმციმებს"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2910
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:2937
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
 #: rustconn/src/sidebar/view.rs:891
 msgid "Connected"
 msgstr "დაკავშირებულია"
 
-#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3474
+#: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3501
 msgid "Database path required"
 msgstr "მონაცემთა ბაზის ბილიკი აუცილებელია"
 
@@ -10579,7 +10681,7 @@ msgstr "ფრაგმენტის შესრულება"
 msgid "Find in Terminal"
 msgstr "იპოვნეთ ტერმინალში"
 
-#: rustconn/src/dialogs/shortcuts.rs:213 rustconn/src/dialogs/shortcuts.rs:817
+#: rustconn/src/dialogs/shortcuts.rs:213 rustconn/src/dialogs/shortcuts.rs:818
 #: rustconn/src/terminal/split_close.rs:113
 #: rustconn/src/terminal/tab_menu.rs:149
 msgid "Close Tab"
@@ -11911,8 +12013,7 @@ msgstr "დაკავშირება…"
 msgid "Disconnect"
 msgstr "გათიშვა"
 
-#. Translators: screen-reader name of a remote desktop view; {} is the
-#. connection name.
+#. Translators: screen-reader name of a remote desktop view; {} is the connection name.
 #: rustconn/src/embedded.rs:145 rustconn/src/embedded.rs:231
 msgid "Remote desktop {}"
 msgstr "დაშორებული სამუშაო მაგიდა {}"
@@ -11940,14 +12041,12 @@ msgstr ""
 msgid "Right Ctrl releases the keyboard and mouse grab"
 msgstr "მარჯვენა Ctrl ათავისუფლებს კლავიატურისა და თაგუნას ჩაჭერას"
 
-#. Translators: the first {} is the protocol (RDP, VNC), the second the
-#. connection name.
+#. Translators: the first {} is the protocol (RDP, VNC), the second the connection name.
 #: rustconn/src/embedded.rs:243
 msgid "{} session - {} (embedded)"
 msgstr "{} სესია - {} (ჩაშენებული)"
 
-#. Translators: the first {} is the protocol (RDP, VNC), the second the
-#. connection name.
+#. Translators: the first {} is the protocol (RDP, VNC), the second the connection name.
 #: rustconn/src/embedded.rs:249
 msgid "{} session - {} (external window)"
 msgstr "{} სესია - {} (გარე ფანჯარა)"
@@ -13473,7 +13572,7 @@ msgstr "ახალი სესიის გახსნა"
 msgid "Move to New Window"
 msgstr "ახალ ფანჯარაში გადატანა"
 
-#: rustconn/src/sidebar_ui.rs:603 rustconn/src/terminal/config.rs:668
+#: rustconn/src/sidebar_ui.rs:603 rustconn/src/terminal/config.rs:670
 msgid "Execute Snippet…"
 msgstr "ფრაგმენტის გაშვება…"
 
@@ -14313,7 +14412,7 @@ msgstr ""
 msgid "Save to This Computer"
 msgstr "ამ კომპიუტერზე შენახვა"
 
-#: rustconn/src/vault_ops.rs:2427
+#: rustconn/src/vault_ops.rs:2440
 msgid ""
 "SPA keys moved to the secret store. connections.toml.pre-spa-vault.bak still "
 "holds them. It is deleted after the first successful SPA connection"
@@ -14322,18 +14421,18 @@ msgstr ""
 "spa-vault.bak მათ კვლავ შეიცავს. ის წაიშლება SPA-ით პირველი წარმატებული "
 "დაკავშირების შემდეგ"
 
-#: rustconn/src/vault_ops.rs:2435
+#: rustconn/src/vault_ops.rs:2448
 msgid ""
 "SPA keys could not be moved to the vault and stay in the connection file"
 msgstr ""
 "SPA-ის გასაღებების საცავში გადატანა ვერ მოხერხდა და ისინი კავშირის ფაილში "
 "რჩება"
 
-#: rustconn/src/vault_ops.rs:2490
+#: rustconn/src/vault_ops.rs:2503
 msgid "Unused SPA keys could not be removed from the vault"
 msgstr "SPA-ის გამოუყენებელი გასაღებების საცავიდან წაშლა ვერ მოხერხდა"
 
-#: rustconn/src/vault_ops.rs:2555
+#: rustconn/src/vault_ops.rs:2568
 msgid ""
 "SPA keys were not copied to the new connection; open it and enter them again"
 msgstr ""
@@ -15088,44 +15187,44 @@ msgid "SSH agent not running — file manager may not authenticate."
 msgstr ""
 "SSH აგენტი გაშვებული არაა — ფაილების მმართველს ავთენტიკაცია არ შეუძლია."
 
-#: rustconn/src/window/edit_dialogs.rs:300
+#: rustconn/src/window/edit_dialogs.rs:299
 msgid "Failed to update vault entry: {}"
 msgstr "საცავის ჩანაწერის განახლების შეცდომა: {}"
 
-#: rustconn/src/window/edit_dialogs.rs:321
+#: rustconn/src/window/edit_dialogs.rs:320
 msgid "Error Updating Connection"
 msgstr "კავშირის განახლების შეცდომა"
 
-#: rustconn/src/window/edit_dialogs.rs:352
+#: rustconn/src/window/edit_dialogs.rs:351
 msgid "Rename Group"
 msgstr "ჯგუფის სახელის გადარქმევა"
 
-#: rustconn/src/window/edit_dialogs.rs:354
+#: rustconn/src/window/edit_dialogs.rs:353
 msgid "Rename Connection"
 msgstr "კავშირის სახელის გადარქმევა"
 
-#: rustconn/src/window/edit_dialogs.rs:396
+#: rustconn/src/window/edit_dialogs.rs:395
 msgid "Name cannot be empty"
 msgstr "სახელი ცარიელი ვერ იქნება"
 
-#: rustconn/src/window/edit_dialogs.rs:413
+#: rustconn/src/window/edit_dialogs.rs:412
 #: rustconn/src/window/edit_group.rs:1788
 msgid "Group with name '{}' already exists"
 msgstr "ჯგუფი სახელით '{}' უკვე არსებობს"
 
-#: rustconn/src/window/edit_dialogs.rs:511
+#: rustconn/src/window/edit_dialogs.rs:510
 msgid "Failed to rename vault entry: {}"
 msgstr "საცავის ჩანაწერის სახელის გადარქმევის შეცდომა: {}"
 
-#: rustconn/src/window/edit_dialogs.rs:854
+#: rustconn/src/window/edit_dialogs.rs:853
 msgid "⚠ This connection will not be saved"
 msgstr "⚠ ამ კავშირის შენახვა შეუძლებელია"
 
-#: rustconn/src/window/edit_dialogs.rs:876
+#: rustconn/src/window/edit_dialogs.rs:875
 msgid "Template"
 msgstr "ნიმუში"
 
-#: rustconn/src/window/edit_dialogs.rs:934
+#: rustconn/src/window/edit_dialogs.rs:933
 msgid "Recent"
 msgstr "უახლესი"
 
@@ -15365,7 +15464,7 @@ msgstr "შესვლის შემდეგ შესასრულებ�
 msgid "Delete script"
 msgstr "სკრიპტის წაშლა"
 
-#: rustconn/src/window/entry_dialogs.rs:280
+#: rustconn/src/window/entry_dialogs.rs:282
 msgid "Successfully exported {} connection(s). {} skipped."
 msgstr "წარმატებით იქნა ექსპორტირებული {} კავშირი(ებ). {} გამოტოვებულია."
 
@@ -15641,15 +15740,15 @@ msgstr ""
 msgid "RustConn - {}"
 msgstr "RustConn - {}"
 
-#: rustconn/src/window/mod.rs:585
+#: rustconn/src/window/mod.rs:588
 msgid "Close RustConn?"
 msgstr "დაიხუროს RustConn?"
 
-#: rustconn/src/window/mod.rs:587
+#: rustconn/src/window/mod.rs:590
 msgid "{} session tab(s) are open. Active connections will be disconnected."
 msgstr "{} სესიის ჩანართი(ები) ღიაა. აქტიური კავშირები გაითიშება."
 
-#: rustconn/src/window/mod.rs:624
+#: rustconn/src/window/mod.rs:627
 msgid ""
 "Settings could not be read, so defaults are in use. The unreadable file was "
 "kept as {}."
@@ -15657,7 +15756,7 @@ msgstr ""
 "პარამეტრების წაკითხვა ვერ მოხერხდა, ამიტომ გამოიყენება ნაგულისხმევი "
 "მნიშვნელობები. წაუკითხავი ფაილი შენახულია როგორც {}."
 
-#: rustconn/src/window/mod.rs:629
+#: rustconn/src/window/mod.rs:632
 msgid ""
 "These settings were saved by a newer RustConn ({}). A backup is kept before "
 "they are changed."
@@ -15665,7 +15764,7 @@ msgstr ""
 "ეს პარამეტრები შენახულია RustConn-ის უფრო ახალი ვერსიით ({}). მათ შეცვლამდე "
 "ინახება სარეზერვო ასლი."
 
-#: rustconn/src/window/mod.rs:654
+#: rustconn/src/window/mod.rs:657
 msgid "Cloud sync failed for '{}': {}"
 msgstr "ღრუბელთან სინქრონიზაცია ჩავარდა ელემენტისთვის '{}': {}"
 
@@ -16602,10 +16701,6 @@ msgstr "ეს ორობითი ფაილია და არა სკ�
 msgid "Hosts"
 msgstr "ჰოსტები"
 
-#: rustconn/src/window/remote_script.rs:345
-msgid "Passwords"
-msgstr "პაროლები"
-
 #: rustconn/src/window/remote_script.rs:347
 msgid ""
 "For hosts set to ask at connect. A host whose field is empty gets no "
@@ -17118,11 +17213,11 @@ msgstr "პარამეტრის შენახვა შეუძლე�
 msgid "Could not save preference"
 msgstr "პარამეტრის შენახვა შეუძლებელია"
 
-#: rustconn/src/window/snippet_actions.rs:205
+#: rustconn/src/window/snippet_actions.rs:206
 msgid "Select some text in the terminal first"
 msgstr "ჯერ მონიშნეთ ტექსტი ტერმინალში"
 
-#: rustconn/src/window/snippet_actions.rs:230
+#: rustconn/src/window/snippet_actions.rs:231
 msgid "Could Not Save Snippet"
 msgstr "ფრაგმენტის შენახვა ვერ მოხერხდა"
 
@@ -17773,55 +17868,3 @@ msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kuber
 
 #~ msgid "Cluster has been saved successfully."
 #~ msgstr "კლასტერის შენახვა წარმატებულია."
-
-#: rustconn/src/dialogs/export.rs
-msgid "Include passwords"
-msgstr "პაროლების ჩართვა"
-
-#: rustconn/src/dialogs/export.rs
-msgid "Only for passwords stored on this computer. The whole file is encrypted with a passphrase you choose."
-msgstr "მხოლოდ ამ კომპიუტერზე შენახული პაროლებისთვის. მთელი ფაილი დაიშიფრება თქვენ მიერ არჩეული საიდუმლო ფრაზით."
-
-#: rustconn/src/dialogs/export.rs
-msgid "Export passphrase"
-msgstr "ექსპორტის საიდუმლო ფრაზა"
-
-#: rustconn/src/dialogs/export.rs
-msgid "Not available with {}: only passwords stored on this computer can be included."
-msgstr "მიუწვდომელია {}-თან: შეიძლება ჩაირთოს მხოლოდ ამ კომპიუტერზე შენახული პაროლები."
-
-#: rustconn/src/dialogs/export.rs
-msgid "{} password(s) included; the file is encrypted with your passphrase."
-msgstr "ჩართული პაროლები: {}; ფაილი დაშიფრულია თქვენი საიდუმლო ფრაზით."
-
-#: rustconn/src/dialogs/export.rs
-msgid "{} connection(s) have no stored password."
-msgstr "შენახული პაროლის გარეშე კავშირები: {}."
-
-#: rustconn/src/dialogs/export.rs
-msgid "{} password(s) could not be read and are not included."
-msgstr "წაუკითხავი და გამოტოვებული პაროლები: {}."
-
-#: rustconn/src/dialogs/export.rs
-msgid "Enter a passphrase to encrypt the export"
-msgstr "შეიყვანეთ საიდუმლო ფრაზა ექსპორტის დასაშიფრად"
-
-#: rustconn/src/dialogs/export.rs
-msgid "The passphrases do not match"
-msgstr "საიდუმლო ფრაზები არ ემთხვევა"
-
-#: rustconn/src/dialogs/import/sources.rs
-msgid "This file was exported with passwords and is encrypted. Import it on its own with RustConn Native."
-msgstr "ეს ფაილი ექსპორტირებულია პაროლებით და დაშიფრულია. შემოიტანეთ ცალკე RustConn Native-ით."
-
-#: rustconn/src/dialogs/import/sources.rs
-msgid "Encrypted Export"
-msgstr "დაშიფრული ექსპორტი"
-
-#: rustconn/src/dialogs/import/sources.rs
-msgid "This file was exported with passwords. Enter the passphrase it was exported with."
-msgstr "ეს ფაილი ექსპორტირებულია პაროლებით. შეიყვანეთ ექსპორტის საიდუმლო ფრაზა."
-
-#: rustconn/src/dialogs/import/sources.rs
-msgid "Decrypting…"
-msgstr "გაშიფვრა…"
