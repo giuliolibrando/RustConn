@@ -16659,3 +16659,11 @@ msgstr ""
 #: rustconn/src/terminal/tab_menu.rs:1045
 msgid "Copy Lines"
 msgstr ""
+
+#: rustconn/src/dialogs/settings/clients_tab.rs:74
+msgid "SFTP Client"
+msgstr ""
+
+#: rustconn/src/dialogs/settings/clients_tab.rs:75
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr ""

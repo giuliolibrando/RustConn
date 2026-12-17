@@ -18153,3 +18153,9 @@ msgstr "‘Command finished’ heeft een paar regels op de server nodig"
 
 msgid "Copy Lines"
 msgstr "Regels kopiëren"
+
+msgid "SFTP Client"
+msgstr "SFTP-client"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Installeer FileZilla om SFTP in een bestandsoverdrachtprogramma te openen"

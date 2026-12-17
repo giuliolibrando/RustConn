@@ -18067,3 +18067,9 @@ msgstr "“Command finished” serverda bir necha qatorni talab qiladi"
 
 msgid "Copy Lines"
 msgstr "Qatorlarni nusxalash"
+
+msgid "SFTP Client"
+msgstr "SFTP mijozi"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "SFTPni fayl uzatish ilovasida ochish uchun FileZilla o'rnating"

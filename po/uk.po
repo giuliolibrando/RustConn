@@ -18003,3 +18003,9 @@ msgstr "Для «Command finished» потрібно кілька рядків �
 
 msgid "Copy Lines"
 msgstr "Скопіювати рядки"
+
+msgid "SFTP Client"
+msgstr "Клієнт SFTP"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Встановіть FileZilla, щоб відкривати SFTP у програмі для передавання файлів"

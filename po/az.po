@@ -17973,3 +17973,9 @@ msgstr "“Command finished” serverdə bir neçə sətir tələb edir"
 
 msgid "Copy Lines"
 msgstr "Sətirləri kopyala"
+
+msgid "SFTP Client"
+msgstr "SFTP müştərisi"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "SFTP-ni fayl ötürmə tətbiqində açmaq üçün FileZilla quraşdırın"

@@ -17980,3 +17980,9 @@ msgstr "“Command finished” kræver et par linjer på serveren"
 
 msgid "Copy Lines"
 msgstr "Kopiér linjer"
+
+msgid "SFTP Client"
+msgstr "SFTP-klient"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Installér FileZilla for at åbne SFTP i et filoverførselsprogram"

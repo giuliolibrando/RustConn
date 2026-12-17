@@ -17996,3 +17996,9 @@ msgstr "”Command finished” kräver några rader på servern"
 
 msgid "Copy Lines"
 msgstr "Kopiera rader"
+
+msgid "SFTP Client"
+msgstr "SFTP-klient"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Installera FileZilla för att öppna SFTP i ett filöverföringsprogram"

@@ -18142,3 +18142,9 @@ msgstr "«Command finished» richiede alcune righe sul server"
 
 msgid "Copy Lines"
 msgstr "Copia righe"
+
+msgid "SFTP Client"
+msgstr "Client SFTP"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Installa FileZilla per aprire SFTP in un'app di trasferimento file"

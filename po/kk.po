@@ -17979,3 +17979,9 @@ msgstr "«Command finished» серверде бірнеше жолды қаже
 
 msgid "Copy Lines"
 msgstr "Жолдарды көшіру"
+
+msgid "SFTP Client"
+msgstr "SFTP клиенті"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "SFTP-ні файл тасымалдау қолданбасында ашу үшін FileZilla орнатыңыз"

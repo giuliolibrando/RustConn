@@ -18046,3 +18046,9 @@ msgstr "„Command finished“-ს სერვერზე რამდენ�
 
 msgid "Copy Lines"
 msgstr "სტრიქონების კოპირება"
+
+msgid "SFTP Client"
+msgstr "SFTP კლიენტი"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "დააყენეთ FileZilla, რომ SFTP ფაილების გადაცემის აპში გაიხსნას"

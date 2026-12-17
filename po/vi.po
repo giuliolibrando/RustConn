@@ -17896,3 +17896,9 @@ msgstr "“Command finished” cần vài dòng trên máy chủ"
 
 msgid "Copy Lines"
 msgstr "Sao chép các dòng"
+
+msgid "SFTP Client"
+msgstr "Ứng dụng khách SFTP"
+
+msgid "Install FileZilla to open SFTP in a file-transfer app"
+msgstr "Cài đặt FileZilla để mở SFTP trong ứng dụng truyền tệp"
