@@ -18019,3 +18019,6 @@ msgstr "Кліент SFTP"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Усталюйце FileZilla, каб адкрываць SFTP у праграме для перадачы файлаў"
+
+msgid "Terminal Font"
+msgstr "Шрыфт тэрмінала"

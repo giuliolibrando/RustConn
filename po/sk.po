@@ -18015,3 +18015,6 @@ msgstr "Klient SFTP"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Nainštalujte FileZilla, aby sa SFTP otváralo v aplikácii na prenos súborov"
+
+msgid "Terminal Font"
+msgstr "Písmo terminálu"

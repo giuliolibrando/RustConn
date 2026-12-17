@@ -18048,3 +18048,6 @@ msgstr "SFTP კლიენტი"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "დააყენეთ FileZilla, რომ SFTP ფაილების გადაცემის აპში გაიხსნას"
+
+msgid "Terminal Font"
+msgstr "ტერმინალის შრიფტი"

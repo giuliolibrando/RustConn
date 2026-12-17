@@ -18069,3 +18069,6 @@ msgstr "SFTP mijozi"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "SFTPni fayl uzatish ilovasida ochish uchun FileZilla o'rnating"
+
+msgid "Terminal Font"
+msgstr "Terminal shrifti"

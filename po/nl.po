@@ -18155,3 +18155,6 @@ msgstr "SFTP-client"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "Installeer FileZilla om SFTP in een bestandsoverdrachtprogramma te openen"
+
+msgid "Terminal Font"
+msgstr "Terminallettertype"

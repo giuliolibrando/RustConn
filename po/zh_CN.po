@@ -17402,3 +17402,6 @@ msgstr "SFTP 客户端"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "安装 FileZilla 以在文件传输应用中打开 SFTP"
+
+msgid "Terminal Font"
+msgstr "终端字体"

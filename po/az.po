@@ -17975,3 +17975,6 @@ msgstr "SFTP müştərisi"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "SFTP-ni fayl ötürmə tətbiqində açmaq üçün FileZilla quraşdırın"
+
+msgid "Terminal Font"
+msgstr "Terminal şrifti"

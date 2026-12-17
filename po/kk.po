@@ -17981,3 +17981,6 @@ msgstr "SFTP клиенті"
 
 msgid "Install FileZilla to open SFTP in a file-transfer app"
 msgstr "SFTP-ні файл тасымалдау қолданбасында ашу үшін FileZilla орнатыңыз"
+
+msgid "Terminal Font"
+msgstr "Терминал қарпі"
