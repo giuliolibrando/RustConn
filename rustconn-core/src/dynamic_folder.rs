@@ -238,13 +238,26 @@ pub fn entry_to_connection(entry: &DynamicConnectionEntry, group_id: Uuid) -> Co
     conn
 }
 
+/// Whether `value` is nothing but one `${name}` variable reference: a default
+/// an entry offers, which the user may replace with a value of their own.
+fn is_variable_reference(value: &str) -> bool {
+    value
+        .trim()
+        .strip_prefix("${")
+        .and_then(|rest| rest.strip_suffix('}'))
+        .is_some_and(|name| {
+            !name.is_empty() && name.chars().all(|c| c.is_ascii_alphanumeric() || c == '_')
+        })
+}
+
 /// Keeps the credentials the user set on the connections a refresh replaces.
 ///
 /// A refresh deletes the folder's connections and creates them again from the
 /// entries, under the same ids (see [`stable_connection_id`]). For each
 /// planned connection whose id is among `existing`, every credential its entry
 /// leaves unset is taken from the existing connection: the username (when the
-/// entry names none), the password source (unless the entry inherits the
+/// entry names none, or only a variable such as `${vm_user}` that the user
+/// replaced with a name), the password source (unless the entry inherits the
 /// folder's credentials), the domain, the SSH key and authentication (when the
 /// entry leaves the key source at its default) and the connection's own
 /// variables (those the entry does not set). What the entry sets still wins.
@@ -263,7 +276,13 @@ pub fn keep_user_credentials(
         let Some(old) = existing.iter().find(|c| c.id == planned.id) else {
             continue;
         };
-        if entry.username.is_none() {
+        let entry_user = entry.username.as_deref();
+        if entry_user.is_none_or(is_variable_reference)
+            && old
+                .username
+                .as_deref()
+                .is_some_and(|user| !user.trim().is_empty())
+        {
             planned.username.clone_from(&old.username);
         }
         if !entry.inherit_credentials {
@@ -1147,6 +1166,38 @@ mod tests {
             PasswordSource::default(),
             "nothing to keep"
         );
+    }
+
+    #[test]
+    fn a_name_typed_over_a_variable_username_survives_a_refresh() {
+        let base = Uuid::new_v4();
+        let json = r#"[
+            {"name":"vm","host":"10.0.0.5","stable_id":"vm-1","username":"${vm_user}"},
+            {"name":"other","host":"10.0.0.6","stable_id":"vm-2","username":"${vm_user}"}
+        ]"#;
+        let (entries, _) = parse_entries(json).unwrap();
+        let mut first = plan_dynamic_refresh(base, &entries);
+        first.connections[0].username = Some("root".into());
+        first.connections[1].username = Some("  ".into());
+
+        let mut second = plan_dynamic_refresh(base, &entries);
+        keep_user_credentials(&mut second, &entries, &first.connections);
+        assert_eq!(second.connections[0].username.as_deref(), Some("root"));
+        assert_eq!(
+            second.connections[1].username.as_deref(),
+            Some("${vm_user}"),
+            "a blank username is not a name"
+        );
+    }
+
+    #[test]
+    fn only_a_lone_variable_is_a_username_default() {
+        assert!(is_variable_reference("${vm_user}"));
+        assert!(is_variable_reference(" ${a1} "));
+        assert!(!is_variable_reference("root"));
+        assert!(!is_variable_reference("${a}-admin"));
+        assert!(!is_variable_reference("${}"));
+        assert!(!is_variable_reference("${a b}"));
     }
 
     #[test]
