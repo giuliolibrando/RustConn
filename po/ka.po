@@ -17748,8 +17748,8 @@ msgstr "SSH მომხმარებელი"
 
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
 #: rustconn/src/window/edit_group.rs:1191
-msgid "pct and qm need root"
-msgstr "pct-სა და qm-ს root სჭირდება"
+msgid "Root, or a user that may use sudo"
+msgstr "root ან მომხმარებელი, რომელსაც sudo-ს გამოყენება შეუძლია"
 
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78
 msgid ""

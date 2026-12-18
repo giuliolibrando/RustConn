@@ -1188,7 +1188,7 @@ pub fn show_edit_group_dialog(
                 .map_or("root", |p| p.username.as_deref().unwrap_or("")),
         )
         .build();
-    proxmox_user_row.set_tooltip_text(Some(&i18n("pct and qm need root")));
+    proxmox_user_row.set_tooltip_text(Some(&i18n("Root, or a user that may use sudo")));
     dynamic_expander.add_row(&proxmox_user_row);
 
     // How a virtual machine is opened when the host or this computer reaches

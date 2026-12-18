@@ -16697,7 +16697,7 @@ msgstr ""
 
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:69
 #: rustconn/src/window/edit_group.rs:1191
-msgid "pct and qm need root"
+msgid "Root, or a user that may use sudo"
 msgstr ""
 
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:78

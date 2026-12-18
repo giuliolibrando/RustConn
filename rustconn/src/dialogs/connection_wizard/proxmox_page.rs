@@ -66,7 +66,7 @@ impl ProxmoxPage {
             .title(i18n("SSH User"))
             .text("root")
             .build();
-        user_row.set_tooltip_text(Some(&i18n("pct and qm need root")));
+        user_row.set_tooltip_text(Some(&i18n("Root, or a user that may use sudo")));
         host_group.add(&name_row);
         host_group.add(&host_row);
         host_group.add(&port_row);
