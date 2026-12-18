@@ -282,7 +282,8 @@ fn proxy_check_target(
         substitute_variables(&conn.host, &variables),
         conn.username
             .as_ref()
-            .map(|user| substitute_variables(user, &variables)),
+            .map(|user| substitute_variables(user, &variables))
+            .filter(|user| !user.trim().is_empty()),
     )
 }
 
@@ -927,7 +928,11 @@ pub(super) fn build_key_setup_launch(
     let username = conn
         .username
         .as_ref()
-        .map(|u| substitute_variables(u, &global_variables));
+        .map(|u| substitute_variables(u, &global_variables))
+        // A username made only of a variable that is not set resolves to
+        // nothing; `@host` is not a destination ssh accepts, so leave the
+        // user to ssh's own default instead.
+        .filter(|u| !u.trim().is_empty());
 
     let (identity, extra_args, _use_waypipe, _jump_host_chain, jump_host_passwords, allowed) =
         build_ssh_command_args(
@@ -1442,7 +1447,11 @@ fn start_ssh_connection_internal(
     let username = conn
         .username
         .as_ref()
-        .map(|u| substitute_variables(u, &global_variables));
+        .map(|u| substitute_variables(u, &global_variables))
+        // A username made only of a variable that is not set resolves to
+        // nothing; `@host` is not a destination ssh accepts, so leave the
+        // user to ssh's own default instead.
+        .filter(|u| !u.trim().is_empty());
 
     // Retrieve the target credential resolved from the vault earlier. The
     // initial connect caches it just before this, so this is a cache hit; the
@@ -1860,7 +1869,11 @@ fn reconnect_ssh_after_unlock(
     let username = conn
         .username
         .as_ref()
-        .map(|u| substitute_variables(u, &global_variables));
+        .map(|u| substitute_variables(u, &global_variables))
+        // A username made only of a variable that is not set resolves to
+        // nothing; `@host` is not a destination ssh accepts, so leave the
+        // user to ssh's own default instead.
+        .filter(|u| !u.trim().is_empty());
 
     // Collect groups for SSH inheritance resolution
     let groups: Vec<rustconn_core::ConnectionGroup> = state
