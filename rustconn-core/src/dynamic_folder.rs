@@ -218,7 +218,7 @@ pub fn entry_to_connection(entry: &DynamicConnectionEntry, group_id: Uuid) -> Co
     conn.tags = entry.tags.clone();
     conn.description = entry.description.clone();
     conn.icon = entry.icon.clone().filter(|icon| !icon.trim().is_empty());
-    conn.is_dynamic = true;
+    conn.is_dynamic = !entry.standalone;
     if let Some(offer) = entry.offer_as_jump_host {
         conn.offer_as_jump_host = offer;
     }
@@ -497,6 +497,53 @@ pub fn plan_dynamic_refresh(
     }
 }
 
+/// What a refresh does with the ordinary connections of `standalone` entries.
+#[derive(Debug, Default, PartialEq, Eq)]
+pub struct StandaloneChanges {
+    /// Connections made by an earlier refresh whose entry is gone, to delete.
+    pub delete: Vec<Uuid>,
+    /// Every connection the refresh now keeps for a `standalone` entry, to
+    /// store as [`DynamicFolderConfig::standalone_connections`].
+    ///
+    /// [`DynamicFolderConfig::standalone_connections`]: crate::models::DynamicFolderConfig::standalone_connections
+    pub ids: Vec<Uuid>,
+}
+
+/// Settles the ordinary connections of `standalone` entries.
+///
+/// Call it after [`keep_user_credentials`] and after the folder's generated
+/// connections are deleted. The plan keeps a `standalone` entry's connection
+/// only when no connection has its id yet, so one the user edited is never
+/// replaced. A connection an earlier refresh made (`previous`) whose entry is
+/// gone is returned for deletion, as long as it is still an ordinary
+/// connection inside the folder (`subtree`); one the user moved out is left.
+pub fn settle_standalone(
+    plan: &mut DynamicRefreshPlan,
+    previous: &[Uuid],
+    existing: &[Connection],
+    subtree: &[Uuid],
+) -> StandaloneChanges {
+    let ids: Vec<Uuid> = plan
+        .connections
+        .iter()
+        .filter(|c| !c.is_dynamic)
+        .map(|c| c.id)
+        .collect();
+    plan.connections
+        .retain(|c| c.is_dynamic || !existing.iter().any(|e| e.id == c.id));
+    let delete = previous
+        .iter()
+        .filter(|id| !ids.contains(id))
+        .filter(|id| {
+            existing.iter().any(|c| {
+                c.id == **id && !c.is_dynamic && c.group_id.is_some_and(|g| subtree.contains(&g))
+            })
+        })
+        .copied()
+        .collect();
+    StandaloneChanges { delete, ids }
+}
+
 /// The update a refresh makes to a sub-group that already exists: the planned
 /// icon, when the existing sub-group has none.
 ///
@@ -675,6 +722,7 @@ mod tests {
             description: None,
             protocol_config: None,
             inherit_credentials: false,
+            standalone: false,
             icon: None,
             group_icon: None,
             offer_as_jump_host: None,
@@ -702,6 +750,7 @@ mod tests {
             description: None,
             protocol_config: None,
             inherit_credentials: false,
+            standalone: false,
             icon: None,
             group_icon: None,
             offer_as_jump_host: None,
@@ -720,6 +769,7 @@ mod tests {
             description: None,
             protocol_config: None,
             inherit_credentials: false,
+            standalone: false,
             icon: None,
             group_icon: None,
             offer_as_jump_host: None,
@@ -745,6 +795,7 @@ mod tests {
             description: None,
             protocol_config: None,
             inherit_credentials: false,
+            standalone: false,
             icon: None,
             group_icon: None,
             offer_as_jump_host: None,
@@ -752,6 +803,64 @@ mod tests {
             jump_host: None,
             automation: None,
         }
+    }
+
+    fn standalone_entry(name: &str) -> DynamicConnectionEntry {
+        DynamicConnectionEntry {
+            standalone: true,
+            stable_id: Some(format!("node:{name}")),
+            ..entry_in(name, name, None)
+        }
+    }
+
+    #[test]
+    fn a_standalone_entry_is_made_once_then_left_as_edited() {
+        let base = Uuid::new_v4();
+        let entries = vec![standalone_entry("pve1"), entry_in("ct", "pve1", None)];
+
+        let mut first = plan_dynamic_refresh(base, &entries);
+        let changes = settle_standalone(&mut first, &[], &[], &[base]);
+        assert_eq!(first.connections.len(), 2, "made on the first refresh");
+        assert!(!first.connections[0].is_dynamic);
+        assert!(first.connections[1].is_dynamic);
+        assert_eq!(changes.ids, vec![first.connections[0].id]);
+        assert!(changes.delete.is_empty());
+
+        // The user edits the node; the next refresh does not replace it.
+        let mut edited = first.connections[0].clone();
+        edited.username = Some("admin".to_string());
+        let mut second = plan_dynamic_refresh(base, &entries);
+        let again = settle_standalone(
+            &mut second,
+            &changes.ids,
+            std::slice::from_ref(&edited),
+            &[base],
+        );
+        assert_eq!(second.connections.len(), 1, "only the generated one");
+        assert!(second.connections[0].is_dynamic);
+        assert_eq!(again.ids, changes.ids);
+        assert!(again.delete.is_empty());
+    }
+
+    #[test]
+    fn a_standalone_connection_goes_when_its_entry_does() {
+        let base = Uuid::new_v4();
+        let mut first = plan_dynamic_refresh(base, &[standalone_entry("pve2")]);
+        let made = settle_standalone(&mut first, &[], &[], &[base]);
+        let node = first.connections[0].clone();
+
+        let mut later = plan_dynamic_refresh(base, &[entry_in("ct", "pve1", None)]);
+        let changes =
+            settle_standalone(&mut later, &made.ids, std::slice::from_ref(&node), &[base]);
+        assert_eq!(changes.delete, vec![node.id]);
+        assert!(changes.ids.is_empty());
+
+        // One the user moved out of the folder is left alone.
+        let mut moved = node;
+        moved.group_id = Some(Uuid::new_v4());
+        let mut later = plan_dynamic_refresh(base, &[]);
+        let changes = settle_standalone(&mut later, &made.ids, &[moved], &[base]);
+        assert!(changes.delete.is_empty());
     }
 
     #[test]

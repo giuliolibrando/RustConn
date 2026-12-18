@@ -716,6 +716,7 @@ fn node_entry(
         stable_id: Some(format!("proxmox-node:{name}")),
         jump_host,
         automation: None,
+        standalone: true,
     }
 }
 
@@ -797,6 +798,7 @@ pub fn discovery_to_entries(
             // A guest is no gateway to anything else.
             offer_as_jump_host: Some(false),
             stable_id: Some(format!("proxmox:{}", guest.vmid)),
+            standalone: false,
             jump_host: None,
             automation: None,
         };
@@ -1467,8 +1469,12 @@ mod tests {
             3,
             "the serial console logs in by itself"
         );
+        assert!(
+            !plan.connections[0].is_dynamic,
+            "a node is an ordinary connection the user can edit"
+        );
         for conn in &plan.connections {
-            assert!(conn.is_dynamic);
+            assert_eq!(conn.is_dynamic, !conn.tags.iter().any(|t| t == "node"));
             assert_eq!(
                 conn.protocol_config.protocol_type(),
                 crate::models::ProtocolType::Ssh
