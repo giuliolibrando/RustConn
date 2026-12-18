@@ -17796,3 +17796,15 @@ msgstr "კლასტერის კვანძი; საქაღალდ
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "შეიყვანეთ Proxmox ჰოსტი"
+
+msgid "SSH Through the Host"
+msgstr "SSH ჰოსტის გავლით"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "SSH-ით ჰოსტისთვის ხელმისაწვდომი VM-ის გახსნა ჰოსტით, როგორც შუალედური"
+
+msgid "Serial Console Fallback"
+msgstr "სერიული კონსოლი სარეზერვოდ"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "VM-ის გახსნა სერიულ კონსოლზე, თუ SSH გზა არ აქვს"

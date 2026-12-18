@@ -17767,3 +17767,15 @@ msgstr "Вузел кластара; ключ або пароль папкі ў�
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Увядзіце хост Proxmox"
+
+msgid "SSH Through the Host"
+msgstr "SSH праз хост"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Адкрываць ВМ, да якой хост даступны па SSH, з хостам як прамежкавым"
+
+msgid "Serial Console Fallback"
+msgstr "Рэзерв праз паслядоўную кансоль"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Адкрываць ВМ без маршруту SSH у яе паслядоўнай кансолі"

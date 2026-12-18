@@ -34,6 +34,8 @@ pub(super) fn cmd_dynamic_folder(
             proxmox_host,
             proxmox_port,
             proxmox_user,
+            proxmox_no_jump,
+            proxmox_no_serial,
             workdir,
             timeout,
             refresh_interval,
@@ -43,9 +45,13 @@ pub(super) fn cmd_dynamic_folder(
             &FolderSource {
                 script: script.unwrap_or_default(),
                 proxmox: proxmox_host.map(|host| rustconn_core::models::ProxmoxSource {
-                    host,
-                    port: proxmox_port,
-                    username: Some(proxmox_user),
+                    ssh_through_host: !proxmox_no_jump,
+                    serial_fallback: !proxmox_no_serial,
+                    ..rustconn_core::models::ProxmoxSource::new(
+                        host,
+                        proxmox_port,
+                        Some(proxmox_user),
+                    )
                 }),
             },
             workdir.as_deref(),
@@ -187,6 +193,9 @@ fn cmd_dynamic_folder_show(config_path: Option<&Path>, name: &str) -> Result<(),
             .map(|u| format!("{u}@"))
             .unwrap_or_default();
         println!("Proxmox Host:      {user}{}:{}", pve.host, pve.port);
+        let on_off = |on: bool| if on { "on" } else { "off" };
+        println!("SSH Through Host:  {}", on_off(pve.ssh_through_host));
+        println!("Serial Fallback:   {}", on_off(pve.serial_fallback));
     } else {
         println!("Script:            {}", df.script);
     }

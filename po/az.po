@@ -17723,3 +17723,15 @@ msgstr "Klasterin düyünü; qovluğun açarı və ya parolu SSH ilə daxil olur
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Proxmox hostunu daxil edin"
+
+msgid "SSH Through the Host"
+msgstr "Host üzərindən SSH"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Hostun SSH ilə çatdığı VM-i hostu keçid hostu kimi istifadə edərək açın"
+
+msgid "Serial Console Fallback"
+msgstr "Serial konsol ehtiyatı"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "SSH yolu olmayan VM-i serial konsolunda açın"

@@ -17811,3 +17811,15 @@ msgstr "Węzeł klastra; klucz lub hasło folderu loguje przez SSH"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Wprowadź host Proxmox"
+
+msgid "SSH Through the Host"
+msgstr "SSH przez hosta"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Otwieraj VM osiągalną z hosta przez SSH, z hostem jako hostem pośrednim"
+
+msgid "Serial Console Fallback"
+msgstr "Zapasowa konsola szeregowa"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Otwieraj VM bez trasy SSH na jej konsoli szeregowej"

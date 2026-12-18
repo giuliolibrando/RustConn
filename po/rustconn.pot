@@ -16742,3 +16742,19 @@ msgstr ""
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr ""
+
+#: rustconn/src/window/edit_group.rs:1197
+msgid "SSH Through the Host"
+msgstr ""
+
+#: rustconn/src/window/edit_group.rs:1199
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr ""
+
+#: rustconn/src/window/edit_group.rs:1206
+msgid "Serial Console Fallback"
+msgstr ""
+
+#: rustconn/src/window/edit_group.rs:1207
+msgid "Open a VM with no SSH route on its serial console"
+msgstr ""

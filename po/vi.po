@@ -17654,3 +17654,15 @@ msgstr "Một nút của cụm; khóa hoặc mật khẩu của thư mục đăn
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Nhập máy chủ Proxmox"
+
+msgid "SSH Through the Host"
+msgstr "SSH qua máy chủ"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Mở VM mà máy chủ kết nối được qua SSH, dùng máy chủ làm jump host"
+
+msgid "Serial Console Fallback"
+msgstr "Dự phòng bằng bảng điều khiển nối tiếp"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Mở VM không có đường SSH trên bảng điều khiển nối tiếp của nó"

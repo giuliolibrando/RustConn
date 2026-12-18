@@ -17733,3 +17733,15 @@ msgstr "En node i klyngen; mappens nøgle eller adgangskode logger ind via SSH"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Angiv Proxmox-værten"
+
+msgid "SSH Through the Host"
+msgstr "SSH via værten"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Åbn en VM, som værten når over SSH, med værten som jump-vært"
+
+msgid "Serial Console Fallback"
+msgstr "Seriel konsol som reserve"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Åbn en VM uden SSH-rute på dens serielle konsol"

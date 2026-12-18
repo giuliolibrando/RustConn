@@ -187,11 +187,11 @@ impl ProxmoxPage {
         let password = self.password_row.text();
         ProxmoxFolderRequest {
             name: self.name_row.text().trim().to_string(),
-            source: ProxmoxSource {
-                host: self.host_row.text().trim().to_string(),
-                port: self.port_row.value() as u16,
-                username: (!user.is_empty()).then_some(user),
-            },
+            source: ProxmoxSource::new(
+                self.host_row.text().trim(),
+                self.port_row.value() as u16,
+                (!user.is_empty()).then_some(user),
+            ),
             key_path: (!key.is_empty()).then(|| PathBuf::from(key)),
             password: (!password.is_empty()).then(|| SecretString::from(password.to_string())),
         }

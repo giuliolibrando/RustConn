@@ -17975,3 +17975,15 @@ msgstr ""
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Saisissez l'hôte Proxmox"
+
+msgid "SSH Through the Host"
+msgstr "SSH via l'hôte"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Ouvrir une VM que l'hôte atteint en SSH avec l'hôte comme rebond"
+
+msgid "Serial Console Fallback"
+msgstr "Console série en secours"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Ouvrir une VM sans accès SSH sur sa console série"

@@ -17743,3 +17743,15 @@ msgstr "En nod i klustret; mappens nyckel eller lösenord loggar in via SSH"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Ange Proxmox-värden"
+
+msgid "SSH Through the Host"
+msgstr "SSH via värden"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Öppna en VM som värden når över SSH med värden som jump-värd"
+
+msgid "Serial Console Fallback"
+msgstr "Seriekonsol som reserv"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Öppna en VM utan SSH-väg på dess seriekonsol"

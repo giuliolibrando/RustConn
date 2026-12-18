@@ -17812,3 +17812,15 @@ msgstr "Klaster tuguni; jild kaliti yoki paroli SSH orqali kiradi"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Proxmox xostini kiriting"
+
+msgid "SSH Through the Host"
+msgstr "Xost orqali SSH"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Xost SSH orqali yetadigan VM ni xostni oraliq xost sifatida ishlatib ochish"
+
+msgid "Serial Console Fallback"
+msgstr "Serial konsol zaxirasi"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "SSH yo'li yo'q VM ni uning serial konsolida ochish"

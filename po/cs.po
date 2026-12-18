@@ -17730,3 +17730,15 @@ msgstr "Uzel clusteru; klíč nebo heslo složky se přihlásí přes SSH"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Zadejte hostitele Proxmox"
+
+msgid "SSH Through the Host"
+msgstr "SSH přes hostitele"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Otevřít VM, kterou hostitel dosáhne přes SSH, s hostitelem jako jump hostem"
+
+msgid "Serial Console Fallback"
+msgstr "Záloha přes sériovou konzoli"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "Otevřít VM bez cesty SSH na její sériové konzoli"

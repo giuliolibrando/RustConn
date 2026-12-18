@@ -17161,3 +17161,15 @@ msgstr "集群的一个节点；文件夹的密钥或密码通过 SSH 登录"
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "请输入 Proxmox 主机"
+
+msgid "SSH Through the Host"
+msgstr "通过主机 SSH"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "通过 SSH 打开主机可达的虚拟机，并以主机为跳板"
+
+msgid "Serial Console Fallback"
+msgstr "串行控制台后备"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "在串行控制台上打开没有 SSH 路径的虚拟机"

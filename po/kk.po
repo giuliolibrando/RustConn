@@ -17730,3 +17730,15 @@ msgstr "Кластер түйіні; қалтаның кілті немесе п
 #: rustconn/src/window/edit_group.rs:2049
 msgid "Enter the Proxmox host"
 msgstr "Proxmox хостын енгізіңіз"
+
+msgid "SSH Through the Host"
+msgstr "Хост арқылы SSH"
+
+msgid "Open a VM the host reaches over SSH with the host as jump host"
+msgstr "Хост SSH арқылы жететін VM-ді хостты аралық хост ретінде қолданып ашу"
+
+msgid "Serial Console Fallback"
+msgstr "Сериялық консоль резерві"
+
+msgid "Open a VM with no SSH route on its serial console"
+msgstr "SSH жолы жоқ VM-ді оның сериялық консолінде ашу"
