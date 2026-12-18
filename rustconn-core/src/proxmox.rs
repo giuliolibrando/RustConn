@@ -564,11 +564,11 @@ fn no_way_in(guest: &ProxmoxGuest, routes: Routes) -> String {
             .map(ToString::to_string)
             .collect();
         let who = if routes.through_host {
-            "neither the Proxmox host nor this computer"
+            "neither the Proxmox host nor this computer can"
         } else {
-            "this computer"
+            "this computer cannot"
         };
-        format!("{who} can open port 22 on {}", addresses.join(", "))
+        format!("{who} open port 22 on {}", addresses.join(", "))
     };
     let from = if routes.through_host {
         "from the host or from this computer"
@@ -1098,7 +1098,7 @@ mod tests {
         };
         let command = ssh.startup_command.as_deref().unwrap();
         assert!(
-            command.contains("this computer can open port 22 on 192.0.2.7"),
+            command.contains("this computer cannot open port 22 on 192.0.2.7"),
             "{command}"
         );
         assert!(!command.contains("Proxmox host"), "{command}");
