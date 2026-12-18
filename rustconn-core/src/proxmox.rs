@@ -52,7 +52,7 @@ use crate::models::{
 /// The first line of the output is the host's own node name, so the console
 /// commands can tell a local guest from one on another cluster node; the next
 /// is the cluster resource list as JSON. Then, for each running VM whose QEMU
-/// guest agent answers within five seconds (all asked in parallel):
+/// guest agent answers within ten seconds (all asked in parallel):
 ///
 /// - `@@agent <vmid>` and, on the next line, the agent's
 ///   `network-get-interfaces` JSON;
@@ -61,7 +61,11 @@ use crate::models::{
 ///
 /// and, for each running VM whose configuration it could read, `@@serial
 /// <vmid> yes` or `no`: whether the VM has a serial port (`serial0`), the one
-/// `qm terminal` opens.
+/// `qm terminal` opens. The configuration is read from the cluster file system
+/// (`/etc/pve/nodes/<node>/qemu-server/<vmid>.conf`, up to its first snapshot
+/// section) rather than through `pvesh`: every `pvesh` call starts a Perl
+/// interpreter, about half a second of CPU, and a host with many VMs asked
+/// twice per VM at once let some calls run past their time limit.
 ///
 /// The running VMs are picked out of the listing with Perl's core `JSON::PP`,
 /// which every Proxmox host has (its tools are written in Perl). Without it the
@@ -72,9 +76,9 @@ pub const DISCOVERY_COMMAND: &str = concat!(
     "d=$(mktemp -d) || exit 0\n",
     "printf '%s' \"$r\" | perl -MJSON::PP -0777 -ne 'for (@{decode_json($_)}) { print \"$_->{node} $_->{vmid}\\n\" if ($_->{type} // \"\") eq \"qemu\" && ($_->{status} // \"\") eq \"running\" && !$_->{template} }' 2>/dev/null",
     " | { while read -r n i; do {",
-    " timeout 5 pvesh get \"/nodes/$n/qemu/$i/config\" --output-format json > \"$d/$i.cfg\" 2>/dev/null",
-    " && { grep -q '\"serial0\"' \"$d/$i.cfg\" && echo yes || echo no; } > \"$d/$i.serial\";",
-    " timeout 5 pvesh get \"/nodes/$n/qemu/$i/agent/network-get-interfaces\" --output-format json > \"$d/$i.agent\" 2>/dev/null;",
+    " c=/etc/pve/nodes/$n/qemu-server/$i.conf; [ -r \"$c\" ]",
+    " && { sed '/^\\[/q' \"$c\" | grep -q '^serial0:' && echo yes || echo no; } > \"$d/$i.serial\";",
+    " timeout 10 pvesh get \"/nodes/$n/qemu/$i/agent/network-get-interfaces\" --output-format json > \"$d/$i.agent\" 2>/dev/null;",
     " for a in $(grep -o '\"ip-address\":\"[0-9.]*\"' \"$d/$i.agent\" 2>/dev/null | cut -d'\"' -f4); do",
     " timeout 2 bash -c \": </dev/tcp/$a/22\" 2>/dev/null && printf '%s ' \"$a\" >> \"$d/$i.ssh\";",
     " done; } & done; wait; }\n",
