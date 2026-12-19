@@ -34,7 +34,13 @@ pub(super) fn cmd_show(
 
     let backend = crate::util::backend_profile_label(&config_manager, chosen_backend(connection));
     match format {
-        OutputFormat::Json => print_json(connection, &connections, &groups, backend.as_deref()),
+        OutputFormat::Json => {
+            let json = connection_json(connection, &connections, &groups, backend.as_deref())?;
+            let text = serde_json::to_string_pretty(&json)
+                .map_err(|e| CliError::Config(format!("JSON serialization failed: {e}")))?;
+            println!("{text}");
+            Ok(())
+        }
         OutputFormat::Csv => print_csv(connection),
         OutputFormat::Table => print_table(connection, &connections, backend.as_deref()),
     }
@@ -114,18 +120,22 @@ fn protocol_setting_rows(settings: &serde_json::Value) -> Vec<(String, String)> 
     rows
 }
 
-/// Build a full JSON representation of a connection (without secrets).
+/// A full JSON representation of a connection (without secrets), as `show
+/// --format json` prints it and the MCP `show_connection` tool returns it.
+///
+/// # Errors
+/// Returns [`CliError::Config`] if the protocol settings cannot be serialized.
 #[expect(
     clippy::too_many_lines,
     reason = "JSON output documents every persisted Connection field; \
               splitting wouldn't reduce surface area"
 )]
-fn print_json(
+pub(super) fn connection_json(
     connection: &Connection,
     connections: &[Connection],
     groups: &[rustconn_core::models::ConnectionGroup],
     backend: Option<&str>,
-) -> Result<(), CliError> {
+) -> Result<serde_json::Value, CliError> {
     let group_name = connection
         .group_id
         .and_then(|gid| groups.iter().find(|g| g.id == gid).map(|g| g.name.clone()));
@@ -498,10 +508,7 @@ fn print_json(
         }
     }
 
-    let json = serde_json::to_string_pretty(&obj)
-        .map_err(|e| CliError::Config(format!("JSON serialization failed: {e}")))?;
-    println!("{json}");
-    Ok(())
+    Ok(obj)
 }
 
 /// Print connection details as CSV (key,value pairs).
@@ -855,7 +862,7 @@ fn print_table(
 
 /// The backend profile the connection chooses: none while its "Use a
 /// Different Backend" switch is off, when the choice is kept but not used.
-fn chosen_backend(connection: &rustconn_core::models::Connection) -> Option<uuid::Uuid> {
+pub(super) fn chosen_backend(connection: &rustconn_core::models::Connection) -> Option<uuid::Uuid> {
     connection
         .secret_backend
         .filter(|_| !connection.secret_backend_off)
