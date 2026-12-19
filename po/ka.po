@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.20.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 12:18+0100\n"
+"POT-Creation-Date: 2026-12-19 13:24+0100\n"
 "PO-Revision-Date: 2026-08-19 09:53+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -33,7 +33,7 @@ msgstr ""
 #: rustconn/src/dialogs/terminal_search.rs:151
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1159 rustconn/src/split_view/adapter.rs:1560
-#: rustconn/src/terminal/tab_menu.rs:744 rustconn/src/vault_ops.rs:65
+#: rustconn/src/terminal/tab_menu.rs:765 rustconn/src/vault_ops.rs:65
 #: rustconn/src/window/mod.rs:595
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
@@ -81,8 +81,8 @@ msgstr "დახურვა"
 #: rustconn/src/terminal/split_close.rs:112
 #: rustconn/src/terminal/split_close.rs:405
 #: rustconn/src/terminal/split_close.rs:453
-#: rustconn/src/terminal/tab_menu.rs:452 rustconn/src/terminal/tab_menu.rs:743
-#: rustconn/src/terminal/tab_menu.rs:1136 rustconn/src/vault_ops.rs:315
+#: rustconn/src/terminal/tab_menu.rs:473 rustconn/src/terminal/tab_menu.rs:764
+#: rustconn/src/terminal/tab_menu.rs:1157 rustconn/src/vault_ops.rs:315
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:1011
@@ -300,8 +300,8 @@ msgstr "{} — RustConn"
 #: rustconn/src/embedded_rdp/polling_handlers.rs:85
 #: rustconn/src/embedded_vnc/ui.rs:86
 #: rustconn/src/terminal/session_lifecycle.rs:795
-#: rustconn/src/terminal/tab_labels.rs:665
-#: rustconn/src/terminal/tab_labels.rs:999
+#: rustconn/src/terminal/tab_labels.rs:675
+#: rustconn/src/terminal/tab_labels.rs:1020
 msgid "Session disconnected"
 msgstr "სესია გათიშულია"
 
@@ -558,8 +558,8 @@ msgstr "გაუშვით ერთხელ ტერმინალში 
 #: rustconn/src/embedded_session_toolbar.rs:1266
 #: rustconn/src/embedded_session_toolbar.rs:1276
 #: rustconn/src/monitor_mode.rs:97 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1576
-#: rustconn/src/terminal/tab_menu_hosted.rs:180
+#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1597
+#: rustconn/src/terminal/tab_menu_hosted.rs:183
 #: rustconn/src/window/connection_details.rs:151
 msgid "Copy"
 msgstr "კოპირება"
@@ -859,7 +859,7 @@ msgstr "მარჯვნივ გაყოფა"
 #: rustconn/src/dialogs/shortcuts.rs:232 rustconn/src/sidebar_ui.rs:580
 #: rustconn/src/split_view/adapter.rs:216
 #: rustconn/src/terminal/split_close.rs:454
-#: rustconn/src/terminal/tab_menu.rs:1503
+#: rustconn/src/terminal/tab_menu.rs:1524
 msgid "Remove Split"
 msgstr "გაყოფის წაშლა"
 
@@ -885,14 +885,14 @@ msgstr "ჩანართის შეცვლა"
 
 #: rustconn/src/dialogs/command_palette.rs:708 rustconn/src/sidebar_ui.rs:632
 #: rustconn/src/terminal/script_recorder.rs:202
-#: rustconn/src/terminal/tab_menu.rs:1624
-#: rustconn/src/terminal/tab_menu_hosted.rs:216
+#: rustconn/src/terminal/tab_menu.rs:1645
+#: rustconn/src/terminal/tab_menu_hosted.rs:219
 msgid "Share Session (read-only)"
 msgstr "სესიის გაზიარება (მხოლოდ წასაკითხად)"
 
 #: rustconn/src/dialogs/command_palette.rs:709
-#: rustconn/src/terminal/tab_menu.rs:1622
-#: rustconn/src/terminal/tab_menu_hosted.rs:214
+#: rustconn/src/terminal/tab_menu.rs:1643
+#: rustconn/src/terminal/tab_menu_hosted.rs:217
 #: rustconn/src/window/network_tools/share.rs:258
 #: rustconn/src/window/network_tools/share.rs:621
 msgid "Stop Sharing"
@@ -900,14 +900,14 @@ msgstr "გაზიარების შეჩერება"
 
 #: rustconn/src/dialogs/command_palette.rs:710
 #: rustconn/src/terminal/script_recorder.rs:192
-#: rustconn/src/terminal/tab_menu.rs:1610
-#: rustconn/src/terminal/tab_menu_hosted.rs:202
+#: rustconn/src/terminal/tab_menu.rs:1631
+#: rustconn/src/terminal/tab_menu_hosted.rs:205
 msgid "Stop Script Recording"
 msgstr "სკრიპტის ჩაწერის შეჩერება"
 
 #: rustconn/src/dialogs/command_palette.rs:711
 #: rustconn/src/terminal/script_recorder.rs:206
-#: rustconn/src/terminal/tab_menu.rs:1639
+#: rustconn/src/terminal/tab_menu.rs:1661
 msgid "Start TFTP Server"
 msgstr "TFTP სერვერის გაშვება"
 
@@ -916,8 +916,8 @@ msgid "Edit Remote File"
 msgstr "დაშორებული ფაილის ჩასწორება"
 
 #: rustconn/src/dialogs/command_palette.rs:713
-#: rustconn/src/terminal/tab_menu.rs:1590
-#: rustconn/src/terminal/tab_menu_hosted.rs:192
+#: rustconn/src/terminal/tab_menu.rs:1611
+#: rustconn/src/terminal/tab_menu_hosted.rs:195
 msgid "Terminal Theme…"
 msgstr "ტერმინალის თემა…"
 
@@ -1032,8 +1032,8 @@ msgstr "ტერმინალის გამოტანილის ფა�
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:344
 #: rustconn/src/dialogs/settings/monitoring_tab.rs:172
-#: rustconn/src/terminal/tab_menu.rs:1487
-#: rustconn/src/terminal/tab_menu_hosted.rs:168
+#: rustconn/src/terminal/tab_menu.rs:1508
+#: rustconn/src/terminal/tab_menu_hosted.rs:171
 msgid "Activity Monitor"
 msgstr "აქტივობის მონიტორი"
 
@@ -1165,8 +1165,8 @@ msgid "HMAC Key"
 msgstr "HMAC გასაღები"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:263
-#: rustconn/src/window/network_tools.rs:267
+#: rustconn/src/window/network_tools.rs:351
+#: rustconn/src/window/network_tools.rs:355
 msgid "Access"
 msgstr "წვდომა"
 
@@ -3565,8 +3565,8 @@ msgstr ""
 #: rustconn/src/embedded_session_toolbar.rs:794
 #: rustconn/src/split_view/adapter.rs:272
 #: rustconn/src/split_view/adapter.rs:1120
-#: rustconn/src/terminal/tab_labels.rs:682
-#: rustconn/src/terminal/tab_labels.rs:990
+#: rustconn/src/terminal/tab_labels.rs:697
+#: rustconn/src/terminal/tab_labels.rs:1011
 msgid "View Only"
 msgstr "მხოლოდ ნახვა"
 
@@ -11038,7 +11038,7 @@ msgstr "იპოვნეთ ტერმინალში"
 
 #: rustconn/src/dialogs/shortcuts.rs:219 rustconn/src/dialogs/shortcuts.rs:827
 #: rustconn/src/terminal/split_close.rs:113
-#: rustconn/src/terminal/tab_menu.rs:149
+#: rustconn/src/terminal/tab_menu.rs:152
 msgid "Close Tab"
 msgstr "ჩანართის დახურვა"
 
@@ -13043,7 +13043,7 @@ msgstr "CMD (ადმინის უფლებებით)"
 #: rustconn/src/embedded_rdp/mod.rs:704 rustconn/src/embedded_vnc/ui.rs:89
 #: rustconn/src/split_view/adapter.rs:204 rustconn/src/terminal/config.rs:652
 #: rustconn/src/terminal/session_lifecycle.rs:833
-#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1416
+#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1437
 msgid "Reconnect"
 msgstr "თავიდან დაკავშირება"
 
@@ -13994,7 +13994,7 @@ msgstr "რჩეულებში დამატება"
 msgid "Duplicate as Range…"
 msgstr "დიაპაზონად დუბლირება…"
 
-#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1550
+#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1571
 msgid "Duplicate via Wizard…"
 msgstr "დუბლირება ოსტატით…"
 
@@ -14004,7 +14004,7 @@ msgstr "ახალი სესიის გახსნა"
 
 #: rustconn/src/sidebar_ui.rs:586 rustconn/src/split_view/adapter.rs:213
 #: rustconn/src/split_view/adapter.rs:1510
-#: rustconn/src/terminal/tab_menu.rs:1511
+#: rustconn/src/terminal/tab_menu.rs:1532
 msgid "Move to New Window"
 msgstr "ახალ ფანჯარაში გადატანა"
 
@@ -14016,18 +14016,18 @@ msgstr "ფრაგმენტის გაშვება…"
 msgid "Session Log…"
 msgstr "სესიის ჟურნალი…"
 
-#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1565
+#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1586
 msgid "Open SFTP"
 msgstr "SFTP-ის გახსნა"
 
 #: rustconn/src/sidebar_ui.rs:622 rustconn/src/terminal/script_recorder.rs:210
-#: rustconn/src/terminal/tab_menu.rs:1632
+#: rustconn/src/terminal/tab_menu.rs:1654
 msgid "Edit Remote File…"
 msgstr "დაშორებული ფაილის ჩასწორება…"
 
 #: rustconn/src/sidebar_ui.rs:637 rustconn/src/terminal/script_recorder.rs:197
-#: rustconn/src/terminal/tab_menu.rs:1614
-#: rustconn/src/terminal/tab_menu_hosted.rs:206
+#: rustconn/src/terminal/tab_menu.rs:1635
+#: rustconn/src/terminal/tab_menu_hosted.rs:209
 msgid "Record Script…"
 msgstr "სკრიპტის ჩაწერა…"
 
@@ -14560,56 +14560,68 @@ msgstr "პანელები:"
 msgid "This session is shared read-only"
 msgstr "ეს სესია გაზიარებულია მხოლოდ წასაკითხად"
 
-#: rustconn/src/terminal/tab_menu.rs:147
+#: rustconn/src/terminal/tab_labels.rs:684
+msgid "Shared with AI assistants"
+msgstr "გაზიარებულია AI ასისტენტებთან"
+
+#: rustconn/src/terminal/tab_menu.rs:150
 msgid "Close Tab…"
 msgstr "ჩანართის დახურვა…"
 
-#: rustconn/src/terminal/tab_menu.rs:391
+#: rustconn/src/terminal/tab_menu.rs:211
+msgid "Stop Sharing with AI Assistant"
+msgstr "AI ასისტენტთან გაზიარების შეწყვეტა"
+
+#: rustconn/src/terminal/tab_menu.rs:215
+msgid "Share with AI Assistant"
+msgstr "AI ასისტენტთან გაზიარება"
+
+#: rustconn/src/terminal/tab_menu.rs:412
 msgid "Set Tab Group"
 msgstr "ჩანართების ჯგუფის დაყენება"
 
-#: rustconn/src/terminal/tab_menu.rs:399
+#: rustconn/src/terminal/tab_menu.rs:420
 msgid "New group name…"
 msgstr "ახალი ჯგუფის სახელი…"
 
-#: rustconn/src/terminal/tab_menu.rs:404
+#: rustconn/src/terminal/tab_menu.rs:425
 msgid "Enter a group name for this tab"
 msgstr "შეიყვანეთ ჯგუფის სახელი ამ ჩანართისთვის"
 
-#: rustconn/src/terminal/tab_menu.rs:409
+#: rustconn/src/terminal/tab_menu.rs:430
 msgid "Existing groups:"
 msgstr "არსებული ჯგუფები:"
 
-#: rustconn/src/terminal/tab_menu.rs:437
+#: rustconn/src/terminal/tab_menu.rs:458
 msgid "or enter a new name:"
 msgstr "ან შეიყვანეთ ახალი სახელი:"
 
-#: rustconn/src/terminal/tab_menu.rs:453 rustconn/src/terminal/tab_menu.rs:1137
+#: rustconn/src/terminal/tab_menu.rs:474 rustconn/src/terminal/tab_menu.rs:1158
 #: rustconn/src/window/batch_edit.rs:63
 msgid "Apply"
 msgstr "გადატარება"
 
-#: rustconn/src/terminal/tab_menu.rs:732
+#: rustconn/src/terminal/tab_menu.rs:753
 msgid "Close all tabs in group “{}”?"
 msgstr "დაიხუროს ჯგუფის „{}“ ყველა ჩანართი?"
 
-#: rustconn/src/terminal/tab_menu.rs:740 rustconn/src/terminal/tab_menu.rs:1451
+#: rustconn/src/terminal/tab_menu.rs:761 rustconn/src/terminal/tab_menu.rs:1472
 msgid "Close All in Group"
 msgstr "ჯგუფში ყველას დახურვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1044
+#: rustconn/src/terminal/tab_menu.rs:1065
 msgid "Command finished needs a few lines on the server"
 msgstr "„Command finished“-ს სერვერზე რამდენიმე სტრიქონი სჭირდება"
 
-#: rustconn/src/terminal/tab_menu.rs:1045
+#: rustconn/src/terminal/tab_menu.rs:1066
 msgid "Copy Lines"
 msgstr "სტრიქონების კოპირება"
 
-#: rustconn/src/terminal/tab_menu.rs:1118
+#: rustconn/src/terminal/tab_menu.rs:1139
 msgid "Rename Tab"
 msgstr "ჩანართის გადარქმნა"
 
-#: rustconn/src/terminal/tab_menu.rs:1120
+#: rustconn/src/terminal/tab_menu.rs:1141
 msgid ""
 "The label names this tab only. Leave it empty to go back to the tab's own "
 "name."
@@ -14617,103 +14629,103 @@ msgstr ""
 "ჭდე მხოლოდ ამ ჩანართს არქმევს სახელს. დატოვეთ ცარიელი, რომ ჩანართის საკუთარ "
 "სახელს დაუბრუნდეთ."
 
-#: rustconn/src/terminal/tab_menu.rs:1126
-#: rustconn/src/terminal/tab_menu.rs:1133
+#: rustconn/src/terminal/tab_menu.rs:1147
+#: rustconn/src/terminal/tab_menu.rs:1154
 msgid "Tab name"
 msgstr "ჩანართის სახელი"
 
-#: rustconn/src/terminal/tab_menu.rs:1251
+#: rustconn/src/terminal/tab_menu.rs:1272
 msgid "Save Output"
 msgstr "გამონატანის შენახვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1257
+#: rustconn/src/terminal/tab_menu.rs:1278
 msgid "Text files"
 msgstr "ტექსტური ფაილები"
 
-#: rustconn/src/terminal/tab_menu.rs:1283
+#: rustconn/src/terminal/tab_menu.rs:1304
 msgid "Output saved"
 msgstr "გამონატანი შენახულია"
 
-#: rustconn/src/terminal/tab_menu.rs:1293
+#: rustconn/src/terminal/tab_menu.rs:1314
 msgid "Could not save output"
 msgstr "გამონატანის შენახვა ვერ მოხერხდა"
 
-#: rustconn/src/terminal/tab_menu.rs:1344
+#: rustconn/src/terminal/tab_menu.rs:1365
 msgid "Move to New Window on {}"
 msgstr "ახალ ფანჯარაში გადატანა {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1364
+#: rustconn/src/terminal/tab_menu.rs:1385
 msgid "Monitor {} ({})"
 msgstr "{}-ის მონიტორინგი ({})"
 
-#: rustconn/src/terminal/tab_menu.rs:1365
+#: rustconn/src/terminal/tab_menu.rs:1386
 msgid "Monitor {}"
 msgstr "{}-ის მონიტორინგი"
 
-#: rustconn/src/terminal/tab_menu.rs:1423
+#: rustconn/src/terminal/tab_menu.rs:1444
 msgid "Unpin Tab"
 msgstr "ჩანართის ჩამოხსნა"
 
-#: rustconn/src/terminal/tab_menu.rs:1425
+#: rustconn/src/terminal/tab_menu.rs:1446
 msgid "Pin Tab"
 msgstr "ჩანართის მიმაგრება"
 
-#: rustconn/src/terminal/tab_menu.rs:1437
-#: rustconn/src/terminal/tab_menu_hosted.rs:162
+#: rustconn/src/terminal/tab_menu.rs:1458
+#: rustconn/src/terminal/tab_menu_hosted.rs:165
 msgid "Rename Tab…"
 msgstr "ჩანართის გადარქმნა…"
 
-#: rustconn/src/terminal/tab_menu.rs:1447
+#: rustconn/src/terminal/tab_menu.rs:1468
 msgid "Set Group…"
 msgstr "ჯგუფის დაყენება…"
 
-#: rustconn/src/terminal/tab_menu.rs:1449
+#: rustconn/src/terminal/tab_menu.rs:1470
 msgid "Remove from Group"
 msgstr "ჯგუფიდან წაშლა"
 
-#: rustconn/src/terminal/tab_menu.rs:1461
+#: rustconn/src/terminal/tab_menu.rs:1482
 msgid "Remove from Tab Broadcast"
 msgstr "მაუწყებლობიდან ამოშლა"
 
-#: rustconn/src/terminal/tab_menu.rs:1463
+#: rustconn/src/terminal/tab_menu.rs:1484
 msgid "Add to Tab Broadcast"
 msgstr "მაუწყებლობაში დამატება"
 
-#: rustconn/src/terminal/tab_menu.rs:1498
+#: rustconn/src/terminal/tab_menu.rs:1519
 msgid "Split with Other Tabs…"
 msgstr "გაყოფა სხვა ჩანართებთან…"
 
-#: rustconn/src/terminal/tab_menu.rs:1542
-#: rustconn/src/terminal/tab_menu_hosted.rs:172
+#: rustconn/src/terminal/tab_menu.rs:1563
+#: rustconn/src/terminal/tab_menu_hosted.rs:175
 msgid "Duplicate Tab"
 msgstr "ჩანართის დუბლირება"
 
-#: rustconn/src/terminal/tab_menu.rs:1556
+#: rustconn/src/terminal/tab_menu.rs:1577
 msgid "Edit Connection…"
 msgstr "შეერთების ჩასწორება…"
 
-#: rustconn/src/terminal/tab_menu.rs:1588
-#: rustconn/src/terminal/tab_menu_hosted.rs:191
+#: rustconn/src/terminal/tab_menu.rs:1609
+#: rustconn/src/terminal/tab_menu_hosted.rs:194
 msgid "Save Output…"
 msgstr "გამონატანის შენახვა…"
 
-#: rustconn/src/terminal/tab_menu.rs:1646
+#: rustconn/src/terminal/tab_menu.rs:1668
 msgid "Close Others"
 msgstr "სხვების დახურვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1651
+#: rustconn/src/terminal/tab_menu.rs:1673
 msgid "Close to the Left"
 msgstr "მარცხნივ მყოფების დახურვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1652
+#: rustconn/src/terminal/tab_menu.rs:1674
 msgid "Close to the Right"
 msgstr "მარჯვნივ მყოფების დახურვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1656
+#: rustconn/src/terminal/tab_menu.rs:1678
 msgid "Close All Ungrouped"
 msgstr "ყველა დაუჯგუფებლის დახურვა"
 
-#: rustconn/src/terminal/tab_menu.rs:1660
+#: rustconn/src/terminal/tab_menu.rs:1682
 msgid "Close All Tabs"
 msgstr "ყველა ჩანართის დახურვა"
 
@@ -15359,14 +15371,14 @@ msgstr "სესიას საკუთარ ფანჯარაში ვ
 msgid "Could not move the session back to the main window."
 msgstr "სესიას მთავარ ფანჯარაში ვერ დააბრუნებთ."
 
-#: rustconn/src/window/detach_actions.rs:1056
-#: rustconn/src/window/detach_actions.rs:1080
+#: rustconn/src/window/detach_actions.rs:1063
+#: rustconn/src/window/detach_actions.rs:1087
 #: rustconn/src/window/group_broadcast.rs:464
 msgid "Tab Broadcast disabled — keystrokes go to the focused tab only"
 msgstr ""
 "ჯგუფური მაუწყებლობა გამორთულია — კლავიშები მხოლოდ ფოკუსირებულ ჩანართზე მიდის"
 
-#: rustconn/src/window/detach_actions.rs:1105
+#: rustconn/src/window/detach_actions.rs:1112
 msgid "Tab Broadcast needs two or more terminal tabs"
 msgstr "ჯგუფური მაუწყებლობისთვის საჭიროა მინიმუმ ორი ტერმინალის ჩანართი"
 
@@ -16366,34 +16378,50 @@ msgstr "ქსელი შეზღუდულია — სრული კ�
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "ქსელი შეიცვალა — შესაბამისი სესიების ტავიდან დაკავშირება…"
 
-#: rustconn/src/window/network_tools.rs:88
+#: rustconn/src/window/network_tools.rs:110
+msgid "Only a terminal tab can be shared with an AI assistant"
+msgstr "AI ასისტენტთან მხოლოდ ტერმინალის ჩანართის გაზიარებაა შესაძლებელი"
+
+#: rustconn/src/window/network_tools.rs:122
+msgid "An AI assistant can now read this terminal"
+msgstr "AI ასისტენტს ახლა შეუძლია ამ ტერმინალის წაკითხვა"
+
+#: rustconn/src/window/network_tools.rs:127
+msgid "Could not share with AI assistants: {}"
+msgstr "AI ასისტენტებთან გაზიარება ვერ მოხერხდა: {}"
+
+#: rustconn/src/window/network_tools.rs:143
+msgid "No longer shared with AI assistants"
+msgstr "აღარ არის გაზიარებული AI ასისტენტებთან"
+
+#: rustconn/src/window/network_tools.rs:164
 msgid "Sharing stopped"
 msgstr "გაზიარება შეჩერდა"
 
-#: rustconn/src/window/network_tools.rs:90
+#: rustconn/src/window/network_tools.rs:166
 msgid "Nothing is being shared"
 msgstr "არაფერი გაზიარებულა"
 
-#: rustconn/src/window/network_tools.rs:147
+#: rustconn/src/window/network_tools.rs:235
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "ამ კავშირს ღია სესია არ აქვს"
 
-#: rustconn/src/window/network_tools.rs:220
+#: rustconn/src/window/network_tools.rs:308
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "დაშორებული ფაილების რედაქტორი"
 
-#: rustconn/src/window/network_tools.rs:221
+#: rustconn/src/window/network_tools.rs:309
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "კავშირი ვერ მოიძებნა"
 
-#: rustconn/src/window/network_tools.rs:242
+#: rustconn/src/window/network_tools.rs:330
 msgid "This computer only"
 msgstr "მხოლოდ ეს კომპიუტერი"
 
-#: rustconn/src/window/network_tools.rs:253
+#: rustconn/src/window/network_tools.rs:341
 msgid "Internet — WebTransport in a browser"
 msgstr "ინტერნეტი — WebTransport ბრაუზერში"
 

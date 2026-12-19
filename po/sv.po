@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 12:18+0100\n"
+"POT-Creation-Date: 2026-12-19 13:24+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Swedish\n"
@@ -32,7 +32,7 @@ msgstr ""
 #: rustconn/src/dialogs/terminal_search.rs:151
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1159 rustconn/src/split_view/adapter.rs:1560
-#: rustconn/src/terminal/tab_menu.rs:744 rustconn/src/vault_ops.rs:65
+#: rustconn/src/terminal/tab_menu.rs:765 rustconn/src/vault_ops.rs:65
 #: rustconn/src/window/mod.rs:595
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
@@ -80,8 +80,8 @@ msgstr "Stäng"
 #: rustconn/src/terminal/split_close.rs:112
 #: rustconn/src/terminal/split_close.rs:405
 #: rustconn/src/terminal/split_close.rs:453
-#: rustconn/src/terminal/tab_menu.rs:452 rustconn/src/terminal/tab_menu.rs:743
-#: rustconn/src/terminal/tab_menu.rs:1136 rustconn/src/vault_ops.rs:315
+#: rustconn/src/terminal/tab_menu.rs:473 rustconn/src/terminal/tab_menu.rs:764
+#: rustconn/src/terminal/tab_menu.rs:1157 rustconn/src/vault_ops.rs:315
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:1011
@@ -299,8 +299,8 @@ msgstr "{} — RustConn"
 #: rustconn/src/embedded_rdp/polling_handlers.rs:85
 #: rustconn/src/embedded_vnc/ui.rs:86
 #: rustconn/src/terminal/session_lifecycle.rs:795
-#: rustconn/src/terminal/tab_labels.rs:665
-#: rustconn/src/terminal/tab_labels.rs:999
+#: rustconn/src/terminal/tab_labels.rs:675
+#: rustconn/src/terminal/tab_labels.rs:1020
 msgid "Session disconnected"
 msgstr "Session frånkopplad"
 
@@ -555,8 +555,8 @@ msgstr "Kör en gång i en terminal för att logga in det här kontot"
 #: rustconn/src/embedded_session_toolbar.rs:1266
 #: rustconn/src/embedded_session_toolbar.rs:1276
 #: rustconn/src/monitor_mode.rs:97 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1576
-#: rustconn/src/terminal/tab_menu_hosted.rs:180
+#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1597
+#: rustconn/src/terminal/tab_menu_hosted.rs:183
 #: rustconn/src/window/connection_details.rs:151
 msgid "Copy"
 msgstr "Kopiera"
@@ -856,7 +856,7 @@ msgstr "Dela åt höger"
 #: rustconn/src/dialogs/shortcuts.rs:232 rustconn/src/sidebar_ui.rs:580
 #: rustconn/src/split_view/adapter.rs:216
 #: rustconn/src/terminal/split_close.rs:454
-#: rustconn/src/terminal/tab_menu.rs:1503
+#: rustconn/src/terminal/tab_menu.rs:1524
 msgid "Remove Split"
 msgstr "Ta bort delning"
 
@@ -882,14 +882,14 @@ msgstr "Växla flik"
 
 #: rustconn/src/dialogs/command_palette.rs:708 rustconn/src/sidebar_ui.rs:632
 #: rustconn/src/terminal/script_recorder.rs:202
-#: rustconn/src/terminal/tab_menu.rs:1624
-#: rustconn/src/terminal/tab_menu_hosted.rs:216
+#: rustconn/src/terminal/tab_menu.rs:1645
+#: rustconn/src/terminal/tab_menu_hosted.rs:219
 msgid "Share Session (read-only)"
 msgstr "Dela session (skrivskyddad)"
 
 #: rustconn/src/dialogs/command_palette.rs:709
-#: rustconn/src/terminal/tab_menu.rs:1622
-#: rustconn/src/terminal/tab_menu_hosted.rs:214
+#: rustconn/src/terminal/tab_menu.rs:1643
+#: rustconn/src/terminal/tab_menu_hosted.rs:217
 #: rustconn/src/window/network_tools/share.rs:258
 #: rustconn/src/window/network_tools/share.rs:621
 msgid "Stop Sharing"
@@ -897,14 +897,14 @@ msgstr "Sluta dela"
 
 #: rustconn/src/dialogs/command_palette.rs:710
 #: rustconn/src/terminal/script_recorder.rs:192
-#: rustconn/src/terminal/tab_menu.rs:1610
-#: rustconn/src/terminal/tab_menu_hosted.rs:202
+#: rustconn/src/terminal/tab_menu.rs:1631
+#: rustconn/src/terminal/tab_menu_hosted.rs:205
 msgid "Stop Script Recording"
 msgstr "Stoppa skriptinspelning"
 
 #: rustconn/src/dialogs/command_palette.rs:711
 #: rustconn/src/terminal/script_recorder.rs:206
-#: rustconn/src/terminal/tab_menu.rs:1639
+#: rustconn/src/terminal/tab_menu.rs:1661
 msgid "Start TFTP Server"
 msgstr "Starta TFTP-server"
 
@@ -913,8 +913,8 @@ msgid "Edit Remote File"
 msgstr "Redigera fjärrfil"
 
 #: rustconn/src/dialogs/command_palette.rs:713
-#: rustconn/src/terminal/tab_menu.rs:1590
-#: rustconn/src/terminal/tab_menu_hosted.rs:192
+#: rustconn/src/terminal/tab_menu.rs:1611
+#: rustconn/src/terminal/tab_menu_hosted.rs:195
 msgid "Terminal Theme…"
 msgstr "Terminaltema…"
 
@@ -1028,8 +1028,8 @@ msgstr "Spara terminalutdata till fil"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:344
 #: rustconn/src/dialogs/settings/monitoring_tab.rs:172
-#: rustconn/src/terminal/tab_menu.rs:1487
-#: rustconn/src/terminal/tab_menu_hosted.rs:168
+#: rustconn/src/terminal/tab_menu.rs:1508
+#: rustconn/src/terminal/tab_menu_hosted.rs:171
 msgid "Activity Monitor"
 msgstr "Aktivitetsövervakning"
 
@@ -1158,8 +1158,8 @@ msgid "HMAC Key"
 msgstr "HMAC-nyckel"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:263
-#: rustconn/src/window/network_tools.rs:267
+#: rustconn/src/window/network_tools.rs:351
+#: rustconn/src/window/network_tools.rs:355
 msgid "Access"
 msgstr "Åtkomst"
 
@@ -3542,8 +3542,8 @@ msgstr ""
 #: rustconn/src/embedded_session_toolbar.rs:794
 #: rustconn/src/split_view/adapter.rs:272
 #: rustconn/src/split_view/adapter.rs:1120
-#: rustconn/src/terminal/tab_labels.rs:682
-#: rustconn/src/terminal/tab_labels.rs:990
+#: rustconn/src/terminal/tab_labels.rs:697
+#: rustconn/src/terminal/tab_labels.rs:1011
 msgid "View Only"
 msgstr "Endast visning"
 
@@ -10994,7 +10994,7 @@ msgstr "Sök i terminalen"
 
 #: rustconn/src/dialogs/shortcuts.rs:219 rustconn/src/dialogs/shortcuts.rs:827
 #: rustconn/src/terminal/split_close.rs:113
-#: rustconn/src/terminal/tab_menu.rs:149
+#: rustconn/src/terminal/tab_menu.rs:152
 msgid "Close Tab"
 msgstr "Stäng flik"
 
@@ -13003,7 +13003,7 @@ msgstr "CMD (Admin)"
 #: rustconn/src/embedded_rdp/mod.rs:704 rustconn/src/embedded_vnc/ui.rs:89
 #: rustconn/src/split_view/adapter.rs:204 rustconn/src/terminal/config.rs:652
 #: rustconn/src/terminal/session_lifecycle.rs:833
-#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1416
+#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1437
 msgid "Reconnect"
 msgstr "Återanslut"
 
@@ -13955,7 +13955,7 @@ msgstr "Lägg till i favoriter"
 msgid "Duplicate as Range…"
 msgstr "Duplicera som intervall…"
 
-#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1550
+#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1571
 msgid "Duplicate via Wizard…"
 msgstr "Duplicera via guide…"
 
@@ -13965,7 +13965,7 @@ msgstr "Öppna ny session"
 
 #: rustconn/src/sidebar_ui.rs:586 rustconn/src/split_view/adapter.rs:213
 #: rustconn/src/split_view/adapter.rs:1510
-#: rustconn/src/terminal/tab_menu.rs:1511
+#: rustconn/src/terminal/tab_menu.rs:1532
 msgid "Move to New Window"
 msgstr "Flytta till nytt fönster"
 
@@ -13977,18 +13977,18 @@ msgstr "Kör kodsnutt…"
 msgid "Session Log…"
 msgstr "Sessionslogg…"
 
-#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1565
+#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1586
 msgid "Open SFTP"
 msgstr "Öppna SFTP"
 
 #: rustconn/src/sidebar_ui.rs:622 rustconn/src/terminal/script_recorder.rs:210
-#: rustconn/src/terminal/tab_menu.rs:1632
+#: rustconn/src/terminal/tab_menu.rs:1654
 msgid "Edit Remote File…"
 msgstr "Redigera fjärrfil…"
 
 #: rustconn/src/sidebar_ui.rs:637 rustconn/src/terminal/script_recorder.rs:197
-#: rustconn/src/terminal/tab_menu.rs:1614
-#: rustconn/src/terminal/tab_menu_hosted.rs:206
+#: rustconn/src/terminal/tab_menu.rs:1635
+#: rustconn/src/terminal/tab_menu_hosted.rs:209
 msgid "Record Script…"
 msgstr "Spela in skript…"
 
@@ -14521,56 +14521,68 @@ msgstr "Paneler:"
 msgid "This session is shared read-only"
 msgstr "Den här sessionen delas skrivskyddat"
 
-#: rustconn/src/terminal/tab_menu.rs:147
+#: rustconn/src/terminal/tab_labels.rs:684
+msgid "Shared with AI assistants"
+msgstr "Delas med AI-assistenter"
+
+#: rustconn/src/terminal/tab_menu.rs:150
 msgid "Close Tab…"
 msgstr "Stäng flik…"
 
-#: rustconn/src/terminal/tab_menu.rs:391
+#: rustconn/src/terminal/tab_menu.rs:211
+msgid "Stop Sharing with AI Assistant"
+msgstr "Sluta dela med AI-assistent"
+
+#: rustconn/src/terminal/tab_menu.rs:215
+msgid "Share with AI Assistant"
+msgstr "Dela med AI-assistent"
+
+#: rustconn/src/terminal/tab_menu.rs:412
 msgid "Set Tab Group"
 msgstr "Ange flikgrupp"
 
-#: rustconn/src/terminal/tab_menu.rs:399
+#: rustconn/src/terminal/tab_menu.rs:420
 msgid "New group name…"
 msgstr "Nytt gruppnamn…"
 
-#: rustconn/src/terminal/tab_menu.rs:404
+#: rustconn/src/terminal/tab_menu.rs:425
 msgid "Enter a group name for this tab"
 msgstr "Ange ett gruppnamn för denna flik"
 
-#: rustconn/src/terminal/tab_menu.rs:409
+#: rustconn/src/terminal/tab_menu.rs:430
 msgid "Existing groups:"
 msgstr "Befintliga grupper:"
 
-#: rustconn/src/terminal/tab_menu.rs:437
+#: rustconn/src/terminal/tab_menu.rs:458
 msgid "or enter a new name:"
 msgstr "eller ange ett nytt namn:"
 
-#: rustconn/src/terminal/tab_menu.rs:453 rustconn/src/terminal/tab_menu.rs:1137
+#: rustconn/src/terminal/tab_menu.rs:474 rustconn/src/terminal/tab_menu.rs:1158
 #: rustconn/src/window/batch_edit.rs:63
 msgid "Apply"
 msgstr "Tillämpa"
 
-#: rustconn/src/terminal/tab_menu.rs:732
+#: rustconn/src/terminal/tab_menu.rs:753
 msgid "Close all tabs in group “{}”?"
 msgstr "Stäng alla flikar i gruppen “{}”?"
 
-#: rustconn/src/terminal/tab_menu.rs:740 rustconn/src/terminal/tab_menu.rs:1451
+#: rustconn/src/terminal/tab_menu.rs:761 rustconn/src/terminal/tab_menu.rs:1472
 msgid "Close All in Group"
 msgstr "Stäng alla i grupp"
 
-#: rustconn/src/terminal/tab_menu.rs:1044
+#: rustconn/src/terminal/tab_menu.rs:1065
 msgid "Command finished needs a few lines on the server"
 msgstr "”Command finished” kräver några rader på servern"
 
-#: rustconn/src/terminal/tab_menu.rs:1045
+#: rustconn/src/terminal/tab_menu.rs:1066
 msgid "Copy Lines"
 msgstr "Kopiera rader"
 
-#: rustconn/src/terminal/tab_menu.rs:1118
+#: rustconn/src/terminal/tab_menu.rs:1139
 msgid "Rename Tab"
 msgstr "Byt om fliken"
 
-#: rustconn/src/terminal/tab_menu.rs:1120
+#: rustconn/src/terminal/tab_menu.rs:1141
 msgid ""
 "The label names this tab only. Leave it empty to go back to the tab's own "
 "name."
@@ -14578,103 +14590,103 @@ msgstr ""
 "Etiketten namnger bara den här fliken. Lämna den tom för att återgå till "
 "flikens eget namn."
 
-#: rustconn/src/terminal/tab_menu.rs:1126
-#: rustconn/src/terminal/tab_menu.rs:1133
+#: rustconn/src/terminal/tab_menu.rs:1147
+#: rustconn/src/terminal/tab_menu.rs:1154
 msgid "Tab name"
 msgstr "Fliknamn"
 
-#: rustconn/src/terminal/tab_menu.rs:1251
+#: rustconn/src/terminal/tab_menu.rs:1272
 msgid "Save Output"
 msgstr "Spara utdata"
 
-#: rustconn/src/terminal/tab_menu.rs:1257
+#: rustconn/src/terminal/tab_menu.rs:1278
 msgid "Text files"
 msgstr "Textfiler"
 
-#: rustconn/src/terminal/tab_menu.rs:1283
+#: rustconn/src/terminal/tab_menu.rs:1304
 msgid "Output saved"
 msgstr "Utdata sparad"
 
-#: rustconn/src/terminal/tab_menu.rs:1293
+#: rustconn/src/terminal/tab_menu.rs:1314
 msgid "Could not save output"
 msgstr "Kunde inte spara utdata"
 
-#: rustconn/src/terminal/tab_menu.rs:1344
+#: rustconn/src/terminal/tab_menu.rs:1365
 msgid "Move to New Window on {}"
 msgstr "Flytta till nytt fönster på {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1364
+#: rustconn/src/terminal/tab_menu.rs:1385
 msgid "Monitor {} ({})"
 msgstr "Skärm {} ({})"
 
-#: rustconn/src/terminal/tab_menu.rs:1365
+#: rustconn/src/terminal/tab_menu.rs:1386
 msgid "Monitor {}"
 msgstr "Skärm {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1423
+#: rustconn/src/terminal/tab_menu.rs:1444
 msgid "Unpin Tab"
 msgstr "Lossa flik"
 
-#: rustconn/src/terminal/tab_menu.rs:1425
+#: rustconn/src/terminal/tab_menu.rs:1446
 msgid "Pin Tab"
 msgstr "Fäst flik"
 
-#: rustconn/src/terminal/tab_menu.rs:1437
-#: rustconn/src/terminal/tab_menu_hosted.rs:162
+#: rustconn/src/terminal/tab_menu.rs:1458
+#: rustconn/src/terminal/tab_menu_hosted.rs:165
 msgid "Rename Tab…"
 msgstr "Byt om fliken…"
 
-#: rustconn/src/terminal/tab_menu.rs:1447
+#: rustconn/src/terminal/tab_menu.rs:1468
 msgid "Set Group…"
 msgstr "Ange grupp…"
 
-#: rustconn/src/terminal/tab_menu.rs:1449
+#: rustconn/src/terminal/tab_menu.rs:1470
 msgid "Remove from Group"
 msgstr "Ta bort från grupp"
 
-#: rustconn/src/terminal/tab_menu.rs:1461
+#: rustconn/src/terminal/tab_menu.rs:1482
 msgid "Remove from Tab Broadcast"
 msgstr "Ta bort från sändning"
 
-#: rustconn/src/terminal/tab_menu.rs:1463
+#: rustconn/src/terminal/tab_menu.rs:1484
 msgid "Add to Tab Broadcast"
 msgstr "Lägg till i sändning"
 
-#: rustconn/src/terminal/tab_menu.rs:1498
+#: rustconn/src/terminal/tab_menu.rs:1519
 msgid "Split with Other Tabs…"
 msgstr "Dela med andra flikar…"
 
-#: rustconn/src/terminal/tab_menu.rs:1542
-#: rustconn/src/terminal/tab_menu_hosted.rs:172
+#: rustconn/src/terminal/tab_menu.rs:1563
+#: rustconn/src/terminal/tab_menu_hosted.rs:175
 msgid "Duplicate Tab"
 msgstr "Duplicera flik"
 
-#: rustconn/src/terminal/tab_menu.rs:1556
+#: rustconn/src/terminal/tab_menu.rs:1577
 msgid "Edit Connection…"
 msgstr "Redigera anslutning…"
 
-#: rustconn/src/terminal/tab_menu.rs:1588
-#: rustconn/src/terminal/tab_menu_hosted.rs:191
+#: rustconn/src/terminal/tab_menu.rs:1609
+#: rustconn/src/terminal/tab_menu_hosted.rs:194
 msgid "Save Output…"
 msgstr "Spara utdata…"
 
-#: rustconn/src/terminal/tab_menu.rs:1646
+#: rustconn/src/terminal/tab_menu.rs:1668
 msgid "Close Others"
 msgstr "Stäng övriga"
 
-#: rustconn/src/terminal/tab_menu.rs:1651
+#: rustconn/src/terminal/tab_menu.rs:1673
 msgid "Close to the Left"
 msgstr "Stäng till vänster"
 
-#: rustconn/src/terminal/tab_menu.rs:1652
+#: rustconn/src/terminal/tab_menu.rs:1674
 msgid "Close to the Right"
 msgstr "Stäng till höger"
 
-#: rustconn/src/terminal/tab_menu.rs:1656
+#: rustconn/src/terminal/tab_menu.rs:1678
 msgid "Close All Ungrouped"
 msgstr "Stäng alla ogrupperade"
 
-#: rustconn/src/terminal/tab_menu.rs:1660
+#: rustconn/src/terminal/tab_menu.rs:1682
 msgid "Close All Tabs"
 msgstr "Stäng alla flikar"
 
@@ -15321,15 +15333,15 @@ msgstr "Kunde inte flytta sessionen till ett eget fönster."
 msgid "Could not move the session back to the main window."
 msgstr "Kunde inte flytta sessionen tillbaka till huvudfönstret."
 
-#: rustconn/src/window/detach_actions.rs:1056
-#: rustconn/src/window/detach_actions.rs:1080
+#: rustconn/src/window/detach_actions.rs:1063
+#: rustconn/src/window/detach_actions.rs:1087
 #: rustconn/src/window/group_broadcast.rs:464
 msgid "Tab Broadcast disabled — keystrokes go to the focused tab only"
 msgstr ""
 "Gruppsändning inaktiverad — tangenttryckningar går bara till den fokuserade "
 "fliken"
 
-#: rustconn/src/window/detach_actions.rs:1105
+#: rustconn/src/window/detach_actions.rs:1112
 msgid "Tab Broadcast needs two or more terminal tabs"
 msgstr "Gruppsändning kräver två eller fler terminalflikar"
 
@@ -16319,34 +16331,50 @@ msgstr "Nätverk begränsat — full anslutning ännu inte tillgänglig"
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "Nätverk ändrat — återansluter berörda sessioner…"
 
-#: rustconn/src/window/network_tools.rs:88
+#: rustconn/src/window/network_tools.rs:110
+msgid "Only a terminal tab can be shared with an AI assistant"
+msgstr "Endast en terminalflik kan delas med en AI-assistent"
+
+#: rustconn/src/window/network_tools.rs:122
+msgid "An AI assistant can now read this terminal"
+msgstr "En AI-assistent kan nu läsa den här terminalen"
+
+#: rustconn/src/window/network_tools.rs:127
+msgid "Could not share with AI assistants: {}"
+msgstr "Kunde inte dela med AI-assistenter: {}"
+
+#: rustconn/src/window/network_tools.rs:143
+msgid "No longer shared with AI assistants"
+msgstr "Delas inte längre med AI-assistenter"
+
+#: rustconn/src/window/network_tools.rs:164
 msgid "Sharing stopped"
 msgstr "Delningen har stoppats"
 
-#: rustconn/src/window/network_tools.rs:90
+#: rustconn/src/window/network_tools.rs:166
 msgid "Nothing is being shared"
 msgstr "Ingenting delas"
 
-#: rustconn/src/window/network_tools.rs:147
+#: rustconn/src/window/network_tools.rs:235
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "Den anslutningen har ingen öppen session"
 
-#: rustconn/src/window/network_tools.rs:220
+#: rustconn/src/window/network_tools.rs:308
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "Redigerare för fjärrfiler"
 
-#: rustconn/src/window/network_tools.rs:221
+#: rustconn/src/window/network_tools.rs:309
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "Anslutningen hittades inte"
 
-#: rustconn/src/window/network_tools.rs:242
+#: rustconn/src/window/network_tools.rs:330
 msgid "This computer only"
 msgstr "Endast den här datorn"
 
-#: rustconn/src/window/network_tools.rs:253
+#: rustconn/src/window/network_tools.rs:341
 msgid "Internet — WebTransport in a browser"
 msgstr "Internet — WebTransport i en webbläsare"
 
