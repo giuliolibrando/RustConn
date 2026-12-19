@@ -110,6 +110,7 @@ pub mod startup_gate;
 pub mod sync;
 pub mod tab_title;
 pub mod template;
+pub mod terminal_share;
 pub mod terminal_themes;
 pub mod testing;
 pub mod tmux_control;
