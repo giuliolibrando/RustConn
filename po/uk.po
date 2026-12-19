@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 14:18+0100\n"
+"POT-Creation-Date: 2026-12-19 15:13+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: Mykola Zubkov <zubkov139@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -23,8 +23,110 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: rustconn/src/alert.rs:15 rustconn/src/app.rs:2477
-#: rustconn/src/dialogs/credential_transfer.rs:643
+#: rustconn/src/ai_share.rs:161
+msgid "Shared “{}” with Read and Write"
+msgstr "Надано доступ до «{}» для читання і запису"
+
+#: rustconn/src/ai_share.rs:163
+msgid "Shared “{}” read-only"
+msgstr "Надано доступ до «{}» лише для читання"
+
+#: rustconn/src/ai_share.rs:176
+msgid "Stopped sharing “{}”"
+msgstr "Припинено доступ до «{}»"
+
+#: rustconn/src/ai_share.rs:361
+msgid "Let the AI Assistant Type?"
+msgstr "Дозволити ШІ-асистенту вводити?"
+
+#: rustconn/src/ai_share.rs:363
+msgid ""
+"An AI assistant wants to type this into “{}”. It runs with the rights of "
+"that session."
+msgstr ""
+"ШІ-асистент хоче ввести це в «{}». Це виконується з правами цього сеансу."
+
+#: rustconn/src/ai_share.rs:368 rustconn/src/ai_share.rs:439
+msgid "Deny"
+msgstr "Відхилити"
+
+#: rustconn/src/ai_share.rs:369
+msgid "Allow Once"
+msgstr "Дозволити один раз"
+
+#: rustconn/src/ai_share.rs:370
+msgid "Allow Until Sharing Stops"
+msgstr "Дозволяти до припинення доступу"
+
+#: rustconn/src/ai_share.rs:380
+msgid "Did not allow typing into “{}”"
+msgstr "Не дозволено вводити в «{}»"
+
+#: rustconn/src/ai_share.rs:390
+msgid "Allowed typing into “{}” until sharing stops"
+msgstr "Дозволено вводити в «{}» до припинення доступу"
+
+#: rustconn/src/ai_share.rs:403
+msgid "Typed into “{}”: {}"
+msgstr "Введено в «{}»: {}"
+
+#: rustconn/src/ai_share.rs:418
+msgid "An AI assistant wants to open “{}” ({})."
+msgstr "ШІ-асистент хоче відкрити «{}» ({})."
+
+#: rustconn/src/ai_share.rs:420 rustconn/src/dialogs/install_client.rs:234
+#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
+#: rustconn/src/window/mc_launch.rs:626
+msgid "Open"
+msgstr "Відкрий"
+
+#: rustconn/src/ai_share.rs:426
+msgid "An AI assistant wants to run this command on {}:"
+msgstr "ШІ-асистент хоче виконати цю команду на {}:"
+
+#: rustconn/src/ai_share.rs:430 rustconn/src/dialogs/script.rs:257
+#: rustconn/src/embedded_rdp/mod.rs:1316
+#: rustconn/src/window/remote_script.rs:970
+#: rustconn/src/window/remote_script.rs:1377
+#: rustconn/src/window/snippets.rs:114
+msgid "Run"
+msgstr "Запусти"
+
+#: rustconn/src/ai_share.rs:435
+msgid "Allow the AI Assistant?"
+msgstr "Дозволити ШІ-асистенту?"
+
+#: rustconn/src/ai_share.rs:454
+msgid "Allowed: {}"
+msgstr "Дозволено: {}"
+
+#: rustconn/src/ai_share.rs:456
+msgid "Did not allow: {}"
+msgstr "Не дозволено: {}"
+
+#: rustconn/src/ai_share.rs:574
+msgid "Nothing yet."
+msgstr "Поки нічого."
+
+#: rustconn/src/ai_share.rs:579
+msgid "What AI assistants did through RustConn since it started, newest last."
+msgstr ""
+"Що ШІ-асистенти зробили через RustConn від його запуску, найновіше внизу."
+
+#: rustconn/src/ai_share.rs:582
+msgid ""
+"What AI assistants did through RustConn since it started, newest last. The "
+"full record is in {}."
+msgstr ""
+"Що ШІ-асистенти зробили через RustConn від його запуску, найновіше внизу. "
+"Повний журнал у {}."
+
+#: rustconn/src/ai_share.rs:587 rustconn/src/window/ui.rs:326
+msgid "AI Assistant Activity"
+msgstr "Дії ШІ-асистента"
+
+#: rustconn/src/ai_share.rs:589 rustconn/src/alert.rs:15
+#: rustconn/src/app.rs:2477 rustconn/src/dialogs/credential_transfer.rs:643
 #: rustconn/src/dialogs/credential_transfer.rs:652
 #: rustconn/src/dialogs/credential_transfer.rs:719
 #: rustconn/src/dialogs/export.rs:1349 rustconn/src/dialogs/history.rs:340
@@ -161,7 +263,7 @@ msgstr ""
 #: rustconn/src/dialogs/settings/mod.rs:254
 #: rustconn/src/dialogs/shortcuts.rs:212 rustconn/src/embedded_rdp/mod.rs:470
 #: rustconn/src/split_view/bridge.rs:2481 rustconn/src/window/ui.rs:97
-#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:343
+#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:347
 msgid "Settings"
 msgstr "Устави"
 
@@ -320,17 +422,17 @@ msgstr "Перемісти до головного вікна"
 #: rustconn/src/dialogs/command_palette.rs:705
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:58
 #: rustconn/src/dialogs/shortcuts.rs:188 rustconn/src/dialogs/shortcuts.rs:346
-#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:360
+#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:364
 msgid "Keyboard Shortcuts"
 msgstr "Клавіятурні скоротини"
 
 #: rustconn/src/detached_window.rs:596 rustconn/src/dialogs/shortcuts.rs:189
-#: rustconn/src/window/ui.rs:361
+#: rustconn/src/window/ui.rs:365
 msgid "Help"
 msgstr "Довідка"
 
 #: rustconn/src/detached_window.rs:597 rustconn/src/tray.rs:334
-#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:362
+#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:366
 msgid "About RustConn"
 msgstr "Про RustConn"
 
@@ -1170,8 +1272,8 @@ msgid "HMAC Key"
 msgstr "Ключ HMAC"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:374
-#: rustconn/src/window/network_tools.rs:378
+#: rustconn/src/window/network_tools.rs:387
+#: rustconn/src/window/network_tools.rs:391
 msgid "Access"
 msgstr "Доступ"
 
@@ -5994,7 +6096,7 @@ msgstr ""
 "на диску."
 
 #: rustconn/src/dialogs/flatpak_components.rs:75
-#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:348
+#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:352
 msgid "Components"
 msgstr "Складники"
 
@@ -6895,12 +6997,6 @@ msgstr "Виконай цю команду в терміналі:"
 #: rustconn/src/window/protocols.rs:3034 rustconn/src/window/protocols.rs:3058
 msgid "{} is required"
 msgstr "Потрібно: {}"
-
-#: rustconn/src/dialogs/install_client.rs:234
-#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
-#: rustconn/src/window/mc_launch.rs:626
-msgid "Open"
-msgstr "Відкрий"
 
 #: rustconn/src/dialogs/install_client.rs:257
 msgid "Install in RustConn"
@@ -8128,13 +8224,6 @@ msgstr "Ідентифікатор скрипту"
 #: rustconn/src/dialogs/script.rs:249 rustconn/src/dialogs/script.rs:298
 msgid "Select or create a script."
 msgstr "Обери або створи скрипт."
-
-#: rustconn/src/dialogs/script.rs:257 rustconn/src/embedded_rdp/mod.rs:1316
-#: rustconn/src/window/remote_script.rs:970
-#: rustconn/src/window/remote_script.rs:1377
-#: rustconn/src/window/snippets.rs:114
-msgid "Run"
-msgstr "Запусти"
 
 #: rustconn/src/dialogs/script.rs:445
 msgid "Editing script. Save writes it back to the library."
@@ -9842,7 +9931,7 @@ msgstr "Перевірка… торкнись YubiKey, коли він блим
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3155
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
-#: rustconn/src/sidebar/view.rs:892
+#: rustconn/src/sidebar/view.rs:908
 msgid "Connected"
 msgstr "З'єднано"
 
@@ -10891,11 +10980,11 @@ msgstr "Перейменуй вибраний елемент"
 msgid "Duplicate connection (sidebar)"
 msgstr "Дублюй з'єднок (бічна панель)"
 
-#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:334
+#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:338
 msgid "Copy Connection"
 msgstr "Скопіюй з'єднок"
 
-#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:336
+#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:340
 msgid "Paste Connection"
 msgstr "Устав з'єднок"
 
@@ -10955,7 +11044,7 @@ msgid "View"
 msgstr "Вигляд"
 
 #: rustconn/src/dialogs/shortcuts.rs:187 rustconn/src/tray.rs:341
-#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:363
+#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:367
 msgid "Quit"
 msgstr "Вийди"
 
@@ -13132,7 +13221,7 @@ msgid "RDP session running in external window"
 msgstr "Сеанс RDP працює у зовнішньому вікні"
 
 #: rustconn/src/embedded_rdp/ui.rs:178 rustconn/src/session/vnc.rs:359
-#: rustconn/src/sidebar/view.rs:903 rustconn/src/window/remote_script.rs:589
+#: rustconn/src/sidebar/view.rs:919 rustconn/src/window/remote_script.rs:589
 #: rustconn/src/window/session_start.rs:32
 msgid "Connection failed"
 msgstr "З'єднування не вдалося"
@@ -13482,7 +13571,7 @@ msgstr "Швидкість"
 msgid "Fit to screen"
 msgstr "За розміром екрана"
 
-#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:354
+#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:358
 msgid "Fullscreen"
 msgstr "Повноекранний"
 
@@ -13775,15 +13864,15 @@ msgstr "Фільтруй за протоколом (фільтри активн�
 msgid "Trash"
 msgstr "Кошик"
 
-#: rustconn/src/sidebar/mod.rs:2184
+#: rustconn/src/sidebar/mod.rs:2199
 msgid "Open Password Vault (Active)"
 msgstr "Відкрий сховище паролів (активне)"
 
-#: rustconn/src/sidebar/mod.rs:2189
+#: rustconn/src/sidebar/mod.rs:2204
 msgid "Password Vault Not Found"
 msgstr "Сховище паролів не знайдено"
 
-#: rustconn/src/sidebar/mod.rs:2192
+#: rustconn/src/sidebar/mod.rs:2207
 msgid "Password Vault Disabled"
 msgstr "Сховище паролів вимкнено"
 
@@ -13868,37 +13957,45 @@ msgstr "Є нотатки"
 msgid "Recording session"
 msgstr "Триває запис сеансу"
 
-#: rustconn/src/sidebar/view.rs:338 rustconn/src/sidebar/view.rs:340
+#: rustconn/src/sidebar/view.rs:347 rustconn/src/sidebar/view.rs:349
 msgid "Running in external window"
 msgstr "Працює в зовнішньому вікні"
 
-#: rustconn/src/sidebar/view.rs:357 rustconn/src/sidebar/view.rs:359
+#: rustconn/src/sidebar/view.rs:366 rustconn/src/sidebar/view.rs:368
 msgid "Part of a split view"
 msgstr "Частина розділеного вигляду"
 
-#: rustconn/src/sidebar/view.rs:580
+#: rustconn/src/sidebar/view.rs:589
 msgid "Trash, {} deleted items"
 msgstr "Кошик, видалених елементів: {}"
 
-#: rustconn/src/sidebar/view.rs:585
+#: rustconn/src/sidebar/view.rs:594
 msgid "{}, deleted"
 msgstr "{}, видалено"
 
-#: rustconn/src/sidebar/view.rs:762
+#: rustconn/src/sidebar/view.rs:778
 msgid "Master — synced to cloud"
 msgstr "Головний — синхронізовано до хмари"
 
-#: rustconn/src/sidebar/view.rs:764
+#: rustconn/src/sidebar/view.rs:780
 msgid "Import — synced from cloud"
 msgstr "Імпорт — синхронізовано з хмари"
 
-#: rustconn/src/sidebar/view.rs:788
+#: rustconn/src/sidebar/view.rs:804
 msgid "Sync error: {}"
 msgstr "Помилка синхронізації: {}"
 
-#: rustconn/src/sidebar/view.rs:897
+#: rustconn/src/sidebar/view.rs:913
 msgid "Connecting"
 msgstr "З'єднування"
+
+#: rustconn/src/sidebar/view.rs:1104 rustconn/src/terminal/tab_labels.rs:684
+msgid "Shared with AI assistants, read-only"
+msgstr "Надано доступ ШІ-асистентам, лише читання"
+
+#: rustconn/src/sidebar/view.rs:1108 rustconn/src/terminal/tab_labels.rs:689
+msgid "Shared with AI assistants, who can type in it"
+msgstr "Надано доступ ШІ-асистентам, які можуть у ньому писати"
 
 #: rustconn/src/sidebar_ui.rs:420 rustconn/src/window/clusters.rs:380
 msgid "Connect All"
@@ -14522,14 +14619,6 @@ msgstr "Панелі:"
 msgid "This session is shared read-only"
 msgstr "Цей сеанс надано лише для перегляду"
 
-#: rustconn/src/terminal/tab_labels.rs:684
-msgid "Shared with AI assistants, read-only"
-msgstr "Надано доступ ШІ-асистентам, лише читання"
-
-#: rustconn/src/terminal/tab_labels.rs:689
-msgid "Shared with AI assistants, who can type in it"
-msgstr "Надано доступ ШІ-асистентам, які можуть у ньому писати"
-
 #: rustconn/src/terminal/tab_menu.rs:151
 msgid "Close Tab…"
 msgstr "Закрий вкладинку…"
@@ -14733,7 +14822,7 @@ msgid "Show Window"
 msgstr "Покажи вікно"
 
 #: rustconn/src/tray.rs:274 rustconn/src/tray.rs:647
-#: rustconn/src/window/sorting.rs:184
+#: rustconn/src/window/sorting.rs:185
 msgid "Favorites"
 msgstr "Улюблені"
 
@@ -16348,54 +16437,54 @@ msgstr "Мережу обмежено — повне з'єднування ще 
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "Мережу змінено — перез'єднування порушених сеансів…"
 
-#: rustconn/src/window/network_tools.rs:121
+#: rustconn/src/window/network_tools.rs:126
 msgid "No longer shared with AI assistants"
 msgstr "Доступ ШІ-асистентам більше не надано"
 
-#: rustconn/src/window/network_tools.rs:146
+#: rustconn/src/window/network_tools.rs:151
 msgid "Only a terminal tab can be shared with an AI assistant"
 msgstr "Доступ ШІ-асистенту можна надати лише до вкладки термінала"
 
-#: rustconn/src/window/network_tools.rs:158
+#: rustconn/src/window/network_tools.rs:163
 msgid "An AI assistant can now read and type in this terminal"
 msgstr "ШІ-асистент тепер може читати цей термінал і писати в ньому"
 
-#: rustconn/src/window/network_tools.rs:163
+#: rustconn/src/window/network_tools.rs:168
 msgid "An AI assistant can now read this terminal"
 msgstr "ШІ-асистент тепер може читати цей термінал"
 
-#: rustconn/src/window/network_tools.rs:168
+#: rustconn/src/window/network_tools.rs:173
 msgid "Could not share with AI assistants: {}"
 msgstr "Не вдалося надати доступ ШІ-асистентам: {}"
 
-#: rustconn/src/window/network_tools.rs:187
+#: rustconn/src/window/network_tools.rs:192
 msgid "Sharing stopped"
 msgstr "Спільний доступ припинено"
 
-#: rustconn/src/window/network_tools.rs:189
+#: rustconn/src/window/network_tools.rs:194
 msgid "Nothing is being shared"
 msgstr "Нічого не надано у спільний доступ"
 
-#: rustconn/src/window/network_tools.rs:258
+#: rustconn/src/window/network_tools.rs:271
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "Цей з'єднок не має відкритого сеансу"
 
-#: rustconn/src/window/network_tools.rs:331
+#: rustconn/src/window/network_tools.rs:344
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "Редактор віддалених файлів"
 
-#: rustconn/src/window/network_tools.rs:332
+#: rustconn/src/window/network_tools.rs:345
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "З'єднок не знайдено"
 
-#: rustconn/src/window/network_tools.rs:353
+#: rustconn/src/window/network_tools.rs:366
 msgid "This computer only"
 msgstr "Лише цей комп'ютер"
 
-#: rustconn/src/window/network_tools.rs:364
+#: rustconn/src/window/network_tools.rs:377
 msgid "Internet — WebTransport in a browser"
 msgstr "Інтернет — WebTransport у переглядачі"
 
@@ -17839,17 +17928,17 @@ msgstr "Спочатку відкрий сеанс термінала, перш 
 msgid "Enter Variable Values"
 msgstr "Уведи значину змінниць"
 
-#: rustconn/src/window/sorting.rs:413
+#: rustconn/src/window/sorting.rs:414
 msgid "Moved into the collapsed group “{}”"
 msgstr "Переміщено до згорнутої групи «{}»"
 
-#: rustconn/src/window/sorting.rs:501 rustconn/src/window/sorting.rs:522
+#: rustconn/src/window/sorting.rs:502 rustconn/src/window/sorting.rs:523
 msgid ""
 "Imported folders are managed by sync and their structure cannot be changed"
 msgstr ""
 "Імпортованими теками керує синхронізація, їхню структуру не можна змінити"
 
-#: rustconn/src/window/sorting.rs:533
+#: rustconn/src/window/sorting.rs:534
 msgid "Cannot move a folder into one of its own subfolders"
 msgstr "Не можна перемістити теку до однієї з її вкладених тек"
 
@@ -18024,23 +18113,23 @@ msgstr "Wake-on-LAN…"
 msgid "Tools"
 msgstr "Інструменти"
 
-#: rustconn/src/window/ui.rs:327
+#: rustconn/src/window/ui.rs:331
 msgid "Sessions"
 msgstr "Сеанси"
 
-#: rustconn/src/window/ui.rs:332
+#: rustconn/src/window/ui.rs:336
 msgid "Import Connections…"
 msgstr "Імпортуй з'єднки…"
 
-#: rustconn/src/window/ui.rs:333
+#: rustconn/src/window/ui.rs:337
 msgid "Export Connections…"
 msgstr "Експортуй з'єднки…"
 
-#: rustconn/src/window/ui.rs:355
+#: rustconn/src/window/ui.rs:359
 msgid "Compact Interface"
 msgstr "Компактний інтерфейс"
 
-#: rustconn/src/window/ui.rs:357
+#: rustconn/src/window/ui.rs:361
 msgid "Keyboard Passthrough"
 msgstr "Передача клавіятури"
 

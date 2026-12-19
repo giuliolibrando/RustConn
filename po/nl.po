@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 14:18+0100\n"
+"POT-Creation-Date: 2026-12-19 15:13+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Dutch\n"
@@ -17,8 +17,111 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: rustconn/src/alert.rs:15 rustconn/src/app.rs:2477
-#: rustconn/src/dialogs/credential_transfer.rs:643
+#: rustconn/src/ai_share.rs:161
+msgid "Shared “{}” with Read and Write"
+msgstr "“{}” gedeeld met lezen en schrijven"
+
+#: rustconn/src/ai_share.rs:163
+msgid "Shared “{}” read-only"
+msgstr "“{}” gedeeld als alleen-lezen"
+
+#: rustconn/src/ai_share.rs:176
+msgid "Stopped sharing “{}”"
+msgstr "Delen van “{}” gestopt"
+
+#: rustconn/src/ai_share.rs:361
+msgid "Let the AI Assistant Type?"
+msgstr "AI-assistent laten typen?"
+
+#: rustconn/src/ai_share.rs:363
+msgid ""
+"An AI assistant wants to type this into “{}”. It runs with the rights of "
+"that session."
+msgstr ""
+"Een AI-assistent wil dit typen in “{}”. Het draait met de rechten van die "
+"sessie."
+
+#: rustconn/src/ai_share.rs:368 rustconn/src/ai_share.rs:439
+msgid "Deny"
+msgstr "Weigeren"
+
+#: rustconn/src/ai_share.rs:369
+msgid "Allow Once"
+msgstr "Eenmaal toestaan"
+
+#: rustconn/src/ai_share.rs:370
+msgid "Allow Until Sharing Stops"
+msgstr "Toestaan tot het delen stopt"
+
+#: rustconn/src/ai_share.rs:380
+msgid "Did not allow typing into “{}”"
+msgstr "Typen in “{}” niet toegestaan"
+
+#: rustconn/src/ai_share.rs:390
+msgid "Allowed typing into “{}” until sharing stops"
+msgstr "Typen in “{}” toegestaan tot het delen stopt"
+
+#: rustconn/src/ai_share.rs:403
+msgid "Typed into “{}”: {}"
+msgstr "Getypt in “{}”: {}"
+
+#: rustconn/src/ai_share.rs:418
+msgid "An AI assistant wants to open “{}” ({})."
+msgstr "Een AI-assistent wil “{}” openen ({})."
+
+#: rustconn/src/ai_share.rs:420 rustconn/src/dialogs/install_client.rs:234
+#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
+#: rustconn/src/window/mc_launch.rs:626
+msgid "Open"
+msgstr "Openen"
+
+#: rustconn/src/ai_share.rs:426
+msgid "An AI assistant wants to run this command on {}:"
+msgstr "Een AI-assistent wil deze opdracht uitvoeren op {}:"
+
+#: rustconn/src/ai_share.rs:430 rustconn/src/dialogs/script.rs:257
+#: rustconn/src/embedded_rdp/mod.rs:1316
+#: rustconn/src/window/remote_script.rs:970
+#: rustconn/src/window/remote_script.rs:1377
+#: rustconn/src/window/snippets.rs:114
+msgid "Run"
+msgstr "Uitvoeren"
+
+#: rustconn/src/ai_share.rs:435
+msgid "Allow the AI Assistant?"
+msgstr "AI-assistent toestaan?"
+
+#: rustconn/src/ai_share.rs:454
+msgid "Allowed: {}"
+msgstr "Toegestaan: {}"
+
+#: rustconn/src/ai_share.rs:456
+msgid "Did not allow: {}"
+msgstr "Niet toegestaan: {}"
+
+#: rustconn/src/ai_share.rs:574
+msgid "Nothing yet."
+msgstr "Nog niets."
+
+#: rustconn/src/ai_share.rs:579
+msgid "What AI assistants did through RustConn since it started, newest last."
+msgstr ""
+"Wat AI-assistenten via RustConn deden sinds het startte, nieuwste onderaan."
+
+#: rustconn/src/ai_share.rs:582
+msgid ""
+"What AI assistants did through RustConn since it started, newest last. The "
+"full record is in {}."
+msgstr ""
+"Wat AI-assistenten via RustConn deden sinds het startte, nieuwste onderaan. "
+"Het volledige logboek staat in {}."
+
+#: rustconn/src/ai_share.rs:587 rustconn/src/window/ui.rs:326
+msgid "AI Assistant Activity"
+msgstr "Activiteit van AI-assistent"
+
+#: rustconn/src/ai_share.rs:589 rustconn/src/alert.rs:15
+#: rustconn/src/app.rs:2477 rustconn/src/dialogs/credential_transfer.rs:643
 #: rustconn/src/dialogs/credential_transfer.rs:652
 #: rustconn/src/dialogs/credential_transfer.rs:719
 #: rustconn/src/dialogs/export.rs:1349 rustconn/src/dialogs/history.rs:340
@@ -156,7 +259,7 @@ msgstr ""
 #: rustconn/src/dialogs/settings/mod.rs:254
 #: rustconn/src/dialogs/shortcuts.rs:212 rustconn/src/embedded_rdp/mod.rs:470
 #: rustconn/src/split_view/bridge.rs:2481 rustconn/src/window/ui.rs:97
-#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:343
+#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:347
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -316,17 +419,17 @@ msgstr "Naar hoofdvenster verplaatsen"
 #: rustconn/src/dialogs/command_palette.rs:705
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:58
 #: rustconn/src/dialogs/shortcuts.rs:188 rustconn/src/dialogs/shortcuts.rs:346
-#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:360
+#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:364
 msgid "Keyboard Shortcuts"
 msgstr "Sneltoetsen"
 
 #: rustconn/src/detached_window.rs:596 rustconn/src/dialogs/shortcuts.rs:189
-#: rustconn/src/window/ui.rs:361
+#: rustconn/src/window/ui.rs:365
 msgid "Help"
 msgstr "Hulp"
 
 #: rustconn/src/detached_window.rs:597 rustconn/src/tray.rs:334
-#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:362
+#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:366
 msgid "About RustConn"
 msgstr "Over RustConn"
 
@@ -1167,8 +1270,8 @@ msgid "HMAC Key"
 msgstr "HMAC-sleutel"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:374
-#: rustconn/src/window/network_tools.rs:378
+#: rustconn/src/window/network_tools.rs:387
+#: rustconn/src/window/network_tools.rs:391
 msgid "Access"
 msgstr "Toegang"
 
@@ -6020,7 +6123,7 @@ msgstr ""
 "bestemming en de vrije schijfruimte."
 
 #: rustconn/src/dialogs/flatpak_components.rs:75
-#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:348
+#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:352
 msgid "Components"
 msgstr "componenten"
 
@@ -6935,12 +7038,6 @@ msgstr "Voer deze opdracht uit in een terminal:"
 #: rustconn/src/window/protocols.rs:3034 rustconn/src/window/protocols.rs:3058
 msgid "{} is required"
 msgstr "{} is vereist"
-
-#: rustconn/src/dialogs/install_client.rs:234
-#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
-#: rustconn/src/window/mc_launch.rs:626
-msgid "Open"
-msgstr "Openen"
 
 #: rustconn/src/dialogs/install_client.rs:257
 msgid "Install in RustConn"
@@ -8187,13 +8284,6 @@ msgstr "Script-ID"
 #: rustconn/src/dialogs/script.rs:249 rustconn/src/dialogs/script.rs:298
 msgid "Select or create a script."
 msgstr "Selecteer of maak een script."
-
-#: rustconn/src/dialogs/script.rs:257 rustconn/src/embedded_rdp/mod.rs:1316
-#: rustconn/src/window/remote_script.rs:970
-#: rustconn/src/window/remote_script.rs:1377
-#: rustconn/src/window/snippets.rs:114
-msgid "Run"
-msgstr "Uitvoeren"
 
 #: rustconn/src/dialogs/script.rs:445
 msgid "Editing script. Save writes it back to the library."
@@ -9919,7 +10009,7 @@ msgstr "Controleren… raak je YubiKey aan wanneer deze knippert"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3155
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
-#: rustconn/src/sidebar/view.rs:892
+#: rustconn/src/sidebar/view.rs:908
 msgid "Connected"
 msgstr "Verbonden"
 
@@ -10969,11 +11059,11 @@ msgstr "Geselecteerd item hernoemen"
 msgid "Duplicate connection (sidebar)"
 msgstr "Verbinding dupliceren (zijbalk)"
 
-#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:334
+#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:338
 msgid "Copy Connection"
 msgstr "Verbinding kopiëren"
 
-#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:336
+#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:340
 msgid "Paste Connection"
 msgstr "Verbinding plakken"
 
@@ -11032,7 +11122,7 @@ msgid "View"
 msgstr "Weergave"
 
 #: rustconn/src/dialogs/shortcuts.rs:187 rustconn/src/tray.rs:341
-#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:363
+#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:367
 msgid "Quit"
 msgstr "Afsluiten"
 
@@ -13235,7 +13325,7 @@ msgid "RDP session running in external window"
 msgstr "RDP-sessie draait in extern venster"
 
 #: rustconn/src/embedded_rdp/ui.rs:178 rustconn/src/session/vnc.rs:359
-#: rustconn/src/sidebar/view.rs:903 rustconn/src/window/remote_script.rs:589
+#: rustconn/src/sidebar/view.rs:919 rustconn/src/window/remote_script.rs:589
 #: rustconn/src/window/session_start.rs:32
 msgid "Connection failed"
 msgstr "Verbinding mislukt"
@@ -13586,7 +13676,7 @@ msgstr "Snelheid"
 msgid "Fit to screen"
 msgstr "Aanpassen aan scherm"
 
-#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:354
+#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:358
 msgid "Fullscreen"
 msgstr "Volledig scherm"
 
@@ -13881,15 +13971,15 @@ msgstr "Filteren op protocol (filters actief)"
 msgid "Trash"
 msgstr "Prullenbak"
 
-#: rustconn/src/sidebar/mod.rs:2184
+#: rustconn/src/sidebar/mod.rs:2199
 msgid "Open Password Vault (Active)"
 msgstr "Wachtwoordkluis openen (actief)"
 
-#: rustconn/src/sidebar/mod.rs:2189
+#: rustconn/src/sidebar/mod.rs:2204
 msgid "Password Vault Not Found"
 msgstr "Wachtwoordkluis niet gevonden"
 
-#: rustconn/src/sidebar/mod.rs:2192
+#: rustconn/src/sidebar/mod.rs:2207
 msgid "Password Vault Disabled"
 msgstr "Wachtwoordkluis uitgeschakeld"
 
@@ -13974,37 +14064,45 @@ msgstr "Heeft notities"
 msgid "Recording session"
 msgstr "Sessie wordt opgenomen"
 
-#: rustconn/src/sidebar/view.rs:338 rustconn/src/sidebar/view.rs:340
+#: rustconn/src/sidebar/view.rs:347 rustconn/src/sidebar/view.rs:349
 msgid "Running in external window"
 msgstr "Actief in een extern venster"
 
-#: rustconn/src/sidebar/view.rs:357 rustconn/src/sidebar/view.rs:359
+#: rustconn/src/sidebar/view.rs:366 rustconn/src/sidebar/view.rs:368
 msgid "Part of a split view"
 msgstr "Onderdeel van een gesplitste weergave"
 
-#: rustconn/src/sidebar/view.rs:580
+#: rustconn/src/sidebar/view.rs:589
 msgid "Trash, {} deleted items"
 msgstr "Prullenbak, {} verwijderde items"
 
-#: rustconn/src/sidebar/view.rs:585
+#: rustconn/src/sidebar/view.rs:594
 msgid "{}, deleted"
 msgstr "{}, verwijderd"
 
-#: rustconn/src/sidebar/view.rs:762
+#: rustconn/src/sidebar/view.rs:778
 msgid "Master — synced to cloud"
 msgstr "Master — gesynchroniseerd naar de cloud"
 
-#: rustconn/src/sidebar/view.rs:764
+#: rustconn/src/sidebar/view.rs:780
 msgid "Import — synced from cloud"
 msgstr "Import — gesynchroniseerd vanuit de cloud"
 
-#: rustconn/src/sidebar/view.rs:788
+#: rustconn/src/sidebar/view.rs:804
 msgid "Sync error: {}"
 msgstr "Synchronisatiefout: {}"
 
-#: rustconn/src/sidebar/view.rs:897
+#: rustconn/src/sidebar/view.rs:913
 msgid "Connecting"
 msgstr "Verbinden"
+
+#: rustconn/src/sidebar/view.rs:1104 rustconn/src/terminal/tab_labels.rs:684
+msgid "Shared with AI assistants, read-only"
+msgstr "Gedeeld met AI-assistenten, alleen-lezen"
+
+#: rustconn/src/sidebar/view.rs:1108 rustconn/src/terminal/tab_labels.rs:689
+msgid "Shared with AI assistants, who can type in it"
+msgstr "Gedeeld met AI-assistenten, die erin kunnen typen"
 
 #: rustconn/src/sidebar_ui.rs:420 rustconn/src/window/clusters.rs:380
 msgid "Connect All"
@@ -14633,14 +14731,6 @@ msgstr "Deelvensters:"
 msgid "This session is shared read-only"
 msgstr "Deze sessie wordt alleen-lezen gedeeld"
 
-#: rustconn/src/terminal/tab_labels.rs:684
-msgid "Shared with AI assistants, read-only"
-msgstr "Gedeeld met AI-assistenten, alleen-lezen"
-
-#: rustconn/src/terminal/tab_labels.rs:689
-msgid "Shared with AI assistants, who can type in it"
-msgstr "Gedeeld met AI-assistenten, die erin kunnen typen"
-
 #: rustconn/src/terminal/tab_menu.rs:151
 msgid "Close Tab…"
 msgstr "Tabblad sluiten…"
@@ -14844,7 +14934,7 @@ msgid "Show Window"
 msgstr "Venster tonen"
 
 #: rustconn/src/tray.rs:274 rustconn/src/tray.rs:647
-#: rustconn/src/window/sorting.rs:184
+#: rustconn/src/window/sorting.rs:185
 msgid "Favorites"
 msgstr "Favorieten"
 
@@ -16490,54 +16580,54 @@ msgstr "Netwerk beperkt — volledige connectiviteit nog niet beschikbaar"
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "Netwerk gewijzigd — getroffen sessies worden opnieuw verbonden…"
 
-#: rustconn/src/window/network_tools.rs:121
+#: rustconn/src/window/network_tools.rs:126
 msgid "No longer shared with AI assistants"
 msgstr "Niet meer gedeeld met AI-assistenten"
 
-#: rustconn/src/window/network_tools.rs:146
+#: rustconn/src/window/network_tools.rs:151
 msgid "Only a terminal tab can be shared with an AI assistant"
 msgstr "Alleen een terminaltabblad kan met een AI-assistent worden gedeeld"
 
-#: rustconn/src/window/network_tools.rs:158
+#: rustconn/src/window/network_tools.rs:163
 msgid "An AI assistant can now read and type in this terminal"
 msgstr "Een AI-assistent kan deze terminal nu lezen en erin typen"
 
-#: rustconn/src/window/network_tools.rs:163
+#: rustconn/src/window/network_tools.rs:168
 msgid "An AI assistant can now read this terminal"
 msgstr "Een AI-assistent kan deze terminal nu lezen"
 
-#: rustconn/src/window/network_tools.rs:168
+#: rustconn/src/window/network_tools.rs:173
 msgid "Could not share with AI assistants: {}"
 msgstr "Kan niet delen met AI-assistenten: {}"
 
-#: rustconn/src/window/network_tools.rs:187
+#: rustconn/src/window/network_tools.rs:192
 msgid "Sharing stopped"
 msgstr "Delen gestopt"
 
-#: rustconn/src/window/network_tools.rs:189
+#: rustconn/src/window/network_tools.rs:194
 msgid "Nothing is being shared"
 msgstr "Er wordt niets gedeeld"
 
-#: rustconn/src/window/network_tools.rs:258
+#: rustconn/src/window/network_tools.rs:271
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "Die verbinding heeft geen open sessie"
 
-#: rustconn/src/window/network_tools.rs:331
+#: rustconn/src/window/network_tools.rs:344
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "Editor voor bestanden op afstand"
 
-#: rustconn/src/window/network_tools.rs:332
+#: rustconn/src/window/network_tools.rs:345
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "Verbinding niet gevonden"
 
-#: rustconn/src/window/network_tools.rs:353
+#: rustconn/src/window/network_tools.rs:366
 msgid "This computer only"
 msgstr "Alleen deze computer"
 
-#: rustconn/src/window/network_tools.rs:364
+#: rustconn/src/window/network_tools.rs:377
 msgid "Internet — WebTransport in a browser"
 msgstr "Internet — WebTransport in een browser"
 
@@ -17981,18 +18071,18 @@ msgstr "Open eerst een terminalsessie voordat je een snippet uitvoert."
 msgid "Enter Variable Values"
 msgstr "Variabelewaarden invoeren"
 
-#: rustconn/src/window/sorting.rs:413
+#: rustconn/src/window/sorting.rs:414
 msgid "Moved into the collapsed group “{}”"
 msgstr "Verplaatst naar de ingeklapte groep “{}”"
 
-#: rustconn/src/window/sorting.rs:501 rustconn/src/window/sorting.rs:522
+#: rustconn/src/window/sorting.rs:502 rustconn/src/window/sorting.rs:523
 msgid ""
 "Imported folders are managed by sync and their structure cannot be changed"
 msgstr ""
 "Geïmporteerde mappen worden beheerd door synchronisatie en hun structuur kan "
 "niet worden gewijzigd"
 
-#: rustconn/src/window/sorting.rs:533
+#: rustconn/src/window/sorting.rs:534
 msgid "Cannot move a folder into one of its own subfolders"
 msgstr "Een map kan niet naar een van zijn eigen submappen worden verplaatst"
 
@@ -18170,23 +18260,23 @@ msgstr "Wake-on-LAN…"
 msgid "Tools"
 msgstr "Hulpmiddelen"
 
-#: rustconn/src/window/ui.rs:327
+#: rustconn/src/window/ui.rs:331
 msgid "Sessions"
 msgstr "Sessies"
 
-#: rustconn/src/window/ui.rs:332
+#: rustconn/src/window/ui.rs:336
 msgid "Import Connections…"
 msgstr "Verbindingen importeren…"
 
-#: rustconn/src/window/ui.rs:333
+#: rustconn/src/window/ui.rs:337
 msgid "Export Connections…"
 msgstr "Verbindingen exporteren…"
 
-#: rustconn/src/window/ui.rs:355
+#: rustconn/src/window/ui.rs:359
 msgid "Compact Interface"
 msgstr "Compacte interface"
 
-#: rustconn/src/window/ui.rs:357
+#: rustconn/src/window/ui.rs:361
 msgid "Keyboard Passthrough"
 msgstr "Toetsenbord-passthrough"
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.24.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 14:18+0100\n"
+"POT-Creation-Date: 2026-12-19 15:13+0100\n"
 "PO-Revision-Date: 2026-11-08 19:05+0000\n"
 "Last-Translator: Naim Shafiev\n"
 "Language-Team: Azerbaijani\n"
@@ -16,8 +16,112 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: rustconn/src/alert.rs:15 rustconn/src/app.rs:2477
-#: rustconn/src/dialogs/credential_transfer.rs:643
+#: rustconn/src/ai_share.rs:161
+msgid "Shared “{}” with Read and Write"
+msgstr "“{}” oxuma və yazma ilə paylaşıldı"
+
+#: rustconn/src/ai_share.rs:163
+msgid "Shared “{}” read-only"
+msgstr "“{}” yalnız oxuma ilə paylaşıldı"
+
+#: rustconn/src/ai_share.rs:176
+msgid "Stopped sharing “{}”"
+msgstr "“{}” paylaşımı dayandırıldı"
+
+#: rustconn/src/ai_share.rs:361
+msgid "Let the AI Assistant Type?"
+msgstr "Süni intellekt köməkçisinə yazmağa icazə verilsin?"
+
+#: rustconn/src/ai_share.rs:363
+msgid ""
+"An AI assistant wants to type this into “{}”. It runs with the rights of "
+"that session."
+msgstr ""
+"Süni intellekt köməkçisi bunu “{}” daxilinə yazmaq istəyir. O, həmin "
+"sessiyanın hüquqları ilə işləyir."
+
+#: rustconn/src/ai_share.rs:368 rustconn/src/ai_share.rs:439
+msgid "Deny"
+msgstr "Rədd et"
+
+#: rustconn/src/ai_share.rs:369
+msgid "Allow Once"
+msgstr "Bir dəfə icazə ver"
+
+#: rustconn/src/ai_share.rs:370
+msgid "Allow Until Sharing Stops"
+msgstr "Paylaşım dayanana qədər icazə ver"
+
+#: rustconn/src/ai_share.rs:380
+msgid "Did not allow typing into “{}”"
+msgstr "“{}” daxilinə yazmağa icazə verilmədi"
+
+#: rustconn/src/ai_share.rs:390
+msgid "Allowed typing into “{}” until sharing stops"
+msgstr "“{}” daxilinə yazmağa paylaşım dayanana qədər icazə verildi"
+
+#: rustconn/src/ai_share.rs:403
+msgid "Typed into “{}”: {}"
+msgstr "“{}” daxilinə yazıldı: {}"
+
+#: rustconn/src/ai_share.rs:418
+msgid "An AI assistant wants to open “{}” ({})."
+msgstr "Süni intellekt köməkçisi “{}” açmaq istəyir ({})."
+
+#: rustconn/src/ai_share.rs:420 rustconn/src/dialogs/install_client.rs:234
+#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
+#: rustconn/src/window/mc_launch.rs:626
+msgid "Open"
+msgstr "Aç"
+
+#: rustconn/src/ai_share.rs:426
+msgid "An AI assistant wants to run this command on {}:"
+msgstr "Süni intellekt köməkçisi bu əmri {} üzərində icra etmək istəyir:"
+
+#: rustconn/src/ai_share.rs:430 rustconn/src/dialogs/script.rs:257
+#: rustconn/src/embedded_rdp/mod.rs:1316
+#: rustconn/src/window/remote_script.rs:970
+#: rustconn/src/window/remote_script.rs:1377
+#: rustconn/src/window/snippets.rs:114
+msgid "Run"
+msgstr "İşə sal"
+
+#: rustconn/src/ai_share.rs:435
+msgid "Allow the AI Assistant?"
+msgstr "Süni intellekt köməkçisinə icazə verilsin?"
+
+#: rustconn/src/ai_share.rs:454
+msgid "Allowed: {}"
+msgstr "İcazə verildi: {}"
+
+#: rustconn/src/ai_share.rs:456
+msgid "Did not allow: {}"
+msgstr "İcazə verilmədi: {}"
+
+#: rustconn/src/ai_share.rs:574
+msgid "Nothing yet."
+msgstr "Hələ heç nə yoxdur."
+
+#: rustconn/src/ai_share.rs:579
+msgid "What AI assistants did through RustConn since it started, newest last."
+msgstr ""
+"Süni intellekt köməkçilərinin RustConn başlayandan bəri onun vasitəsilə "
+"etdikləri, ən yenisi sonda."
+
+#: rustconn/src/ai_share.rs:582
+msgid ""
+"What AI assistants did through RustConn since it started, newest last. The "
+"full record is in {}."
+msgstr ""
+"Süni intellekt köməkçilərinin RustConn başlayandan bəri onun vasitəsilə "
+"etdikləri, ən yenisi sonda. Tam qeyd {} daxilindədir."
+
+#: rustconn/src/ai_share.rs:587 rustconn/src/window/ui.rs:326
+msgid "AI Assistant Activity"
+msgstr "Süni intellekt köməkçisinin fəaliyyəti"
+
+#: rustconn/src/ai_share.rs:589 rustconn/src/alert.rs:15
+#: rustconn/src/app.rs:2477 rustconn/src/dialogs/credential_transfer.rs:643
 #: rustconn/src/dialogs/credential_transfer.rs:652
 #: rustconn/src/dialogs/credential_transfer.rs:719
 #: rustconn/src/dialogs/export.rs:1349 rustconn/src/dialogs/history.rs:340
@@ -155,7 +259,7 @@ msgstr ""
 #: rustconn/src/dialogs/settings/mod.rs:254
 #: rustconn/src/dialogs/shortcuts.rs:212 rustconn/src/embedded_rdp/mod.rs:470
 #: rustconn/src/split_view/bridge.rs:2481 rustconn/src/window/ui.rs:97
-#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:343
+#: rustconn/src/window/ui.rs:99 rustconn/src/window/ui.rs:347
 msgid "Settings"
 msgstr "Tənzimləmələr"
 
@@ -315,17 +419,17 @@ msgstr "Əsas pəncərəyə köçür"
 #: rustconn/src/dialogs/command_palette.rs:705
 #: rustconn/src/dialogs/settings/keybindings_tab.rs:58
 #: rustconn/src/dialogs/shortcuts.rs:188 rustconn/src/dialogs/shortcuts.rs:346
-#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:360
+#: rustconn/src/split_view/bridge.rs:2463 rustconn/src/window/ui.rs:364
 msgid "Keyboard Shortcuts"
 msgstr "Klaviatura qısayolları"
 
 #: rustconn/src/detached_window.rs:596 rustconn/src/dialogs/shortcuts.rs:189
-#: rustconn/src/window/ui.rs:361
+#: rustconn/src/window/ui.rs:365
 msgid "Help"
 msgstr "Kömək"
 
 #: rustconn/src/detached_window.rs:597 rustconn/src/tray.rs:334
-#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:362
+#: rustconn/src/tray.rs:714 rustconn/src/window/ui.rs:366
 msgid "About RustConn"
 msgstr "RustConn haqqında"
 
@@ -1161,8 +1265,8 @@ msgid "HMAC Key"
 msgstr "HMAC açarı"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:374
-#: rustconn/src/window/network_tools.rs:378
+#: rustconn/src/window/network_tools.rs:387
+#: rustconn/src/window/network_tools.rs:391
 msgid "Access"
 msgstr "Giriş"
 
@@ -5981,7 +6085,7 @@ msgstr ""
 "yoxlayın."
 
 #: rustconn/src/dialogs/flatpak_components.rs:75
-#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:348
+#: rustconn/src/dialogs/install_client.rs:259 rustconn/src/window/ui.rs:352
 msgid "Components"
 msgstr "Komponentlər"
 
@@ -6886,12 +6990,6 @@ msgstr "Bu əmri terminalda işlədin:"
 #: rustconn/src/window/protocols.rs:3034 rustconn/src/window/protocols.rs:3058
 msgid "{} is required"
 msgstr "{} tələb olunur"
-
-#: rustconn/src/dialogs/install_client.rs:234
-#: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
-#: rustconn/src/window/mc_launch.rs:626
-msgid "Open"
-msgstr "Aç"
 
 #: rustconn/src/dialogs/install_client.rs:257
 msgid "Install in RustConn"
@@ -8119,13 +8217,6 @@ msgstr "Skript ID-si"
 #: rustconn/src/dialogs/script.rs:249 rustconn/src/dialogs/script.rs:298
 msgid "Select or create a script."
 msgstr "Skript seçin və ya yaradın."
-
-#: rustconn/src/dialogs/script.rs:257 rustconn/src/embedded_rdp/mod.rs:1316
-#: rustconn/src/window/remote_script.rs:970
-#: rustconn/src/window/remote_script.rs:1377
-#: rustconn/src/window/snippets.rs:114
-msgid "Run"
-msgstr "İşə sal"
 
 #: rustconn/src/dialogs/script.rs:445
 msgid "Editing script. Save writes it back to the library."
@@ -9833,7 +9924,7 @@ msgstr "Yoxlanılır… YubiKey yanıb-sönəndə ona toxunun"
 
 #: rustconn/src/dialogs/settings/secrets_tab/mod.rs:3155
 #: rustconn/src/embedded_rdp/ui.rs:169 rustconn/src/embedded_vnc/ui.rs:365
-#: rustconn/src/sidebar/view.rs:892
+#: rustconn/src/sidebar/view.rs:908
 msgid "Connected"
 msgstr "Qoşulub"
 
@@ -10873,11 +10964,11 @@ msgstr "Seçilmiş elementin adını dəyiş"
 msgid "Duplicate connection (sidebar)"
 msgstr "Bağlantını dublikat et (yan panel)"
 
-#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:334
+#: rustconn/src/dialogs/shortcuts.rs:92 rustconn/src/window/ui.rs:338
 msgid "Copy Connection"
 msgstr "Bağlantını kopyala"
 
-#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:336
+#: rustconn/src/dialogs/shortcuts.rs:93 rustconn/src/window/ui.rs:340
 msgid "Paste Connection"
 msgstr "Bağlantını yapışdır"
 
@@ -10936,7 +11027,7 @@ msgid "View"
 msgstr "Görünüş"
 
 #: rustconn/src/dialogs/shortcuts.rs:187 rustconn/src/tray.rs:341
-#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:363
+#: rustconn/src/tray.rs:720 rustconn/src/window/ui.rs:367
 msgid "Quit"
 msgstr "Çıx"
 
@@ -13123,7 +13214,7 @@ msgid "RDP session running in external window"
 msgstr "RDP sessiyası xarici pəncərədə işləyir"
 
 #: rustconn/src/embedded_rdp/ui.rs:178 rustconn/src/session/vnc.rs:359
-#: rustconn/src/sidebar/view.rs:903 rustconn/src/window/remote_script.rs:589
+#: rustconn/src/sidebar/view.rs:919 rustconn/src/window/remote_script.rs:589
 #: rustconn/src/window/session_start.rs:32
 msgid "Connection failed"
 msgstr "Bağlantı alınmadı"
@@ -13474,7 +13565,7 @@ msgstr "Sürət"
 msgid "Fit to screen"
 msgstr "Ekrana uyğunlaşdır"
 
-#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:354
+#: rustconn/src/i18n_markers.rs:77 rustconn/src/window/ui.rs:358
 msgid "Fullscreen"
 msgstr "Tam ekran"
 
@@ -13767,15 +13858,15 @@ msgstr "Protokola görə süz (süzgəclər aktivdir)"
 msgid "Trash"
 msgstr "Zibil qutusu"
 
-#: rustconn/src/sidebar/mod.rs:2184
+#: rustconn/src/sidebar/mod.rs:2199
 msgid "Open Password Vault (Active)"
 msgstr "Parol anbarını aç (aktiv)"
 
-#: rustconn/src/sidebar/mod.rs:2189
+#: rustconn/src/sidebar/mod.rs:2204
 msgid "Password Vault Not Found"
 msgstr "Parol anbarı tapılmadı"
 
-#: rustconn/src/sidebar/mod.rs:2192
+#: rustconn/src/sidebar/mod.rs:2207
 msgid "Password Vault Disabled"
 msgstr "Parol anbarı deaktivdir"
 
@@ -13860,37 +13951,45 @@ msgstr "Qeydləri var"
 msgid "Recording session"
 msgstr "Sessiya yazılır"
 
-#: rustconn/src/sidebar/view.rs:338 rustconn/src/sidebar/view.rs:340
+#: rustconn/src/sidebar/view.rs:347 rustconn/src/sidebar/view.rs:349
 msgid "Running in external window"
 msgstr "Xarici pəncərədə işləyir"
 
-#: rustconn/src/sidebar/view.rs:357 rustconn/src/sidebar/view.rs:359
+#: rustconn/src/sidebar/view.rs:366 rustconn/src/sidebar/view.rs:368
 msgid "Part of a split view"
 msgstr "Bölünmüş görünüşün hissəsi"
 
-#: rustconn/src/sidebar/view.rs:580
+#: rustconn/src/sidebar/view.rs:589
 msgid "Trash, {} deleted items"
 msgstr "Zibil qutusu, {} silinmiş element"
 
-#: rustconn/src/sidebar/view.rs:585
+#: rustconn/src/sidebar/view.rs:594
 msgid "{}, deleted"
 msgstr "{}, silinib"
 
-#: rustconn/src/sidebar/view.rs:762
+#: rustconn/src/sidebar/view.rs:778
 msgid "Master — synced to cloud"
 msgstr "Master — buludla sinxronlaşdırılıb"
 
-#: rustconn/src/sidebar/view.rs:764
+#: rustconn/src/sidebar/view.rs:780
 msgid "Import — synced from cloud"
 msgstr "İmport — buluddan sinxronlaşdırılıb"
 
-#: rustconn/src/sidebar/view.rs:788
+#: rustconn/src/sidebar/view.rs:804
 msgid "Sync error: {}"
 msgstr "Sinxronizasiya xətası: {}"
 
-#: rustconn/src/sidebar/view.rs:897
+#: rustconn/src/sidebar/view.rs:913
 msgid "Connecting"
 msgstr "Qoşulur"
+
+#: rustconn/src/sidebar/view.rs:1104 rustconn/src/terminal/tab_labels.rs:684
+msgid "Shared with AI assistants, read-only"
+msgstr "Sİ köməkçiləri ilə paylaşılıb, yalnız oxuma"
+
+#: rustconn/src/sidebar/view.rs:1108 rustconn/src/terminal/tab_labels.rs:689
+msgid "Shared with AI assistants, who can type in it"
+msgstr "Sİ köməkçiləri ilə paylaşılıb, onlar burada yaza bilər"
 
 #: rustconn/src/sidebar_ui.rs:420 rustconn/src/window/clusters.rs:380
 msgid "Connect All"
@@ -14514,14 +14613,6 @@ msgstr "Panellər:"
 msgid "This session is shared read-only"
 msgstr "Bu sessiya yalnız oxumaq üçün paylaşılıb"
 
-#: rustconn/src/terminal/tab_labels.rs:684
-msgid "Shared with AI assistants, read-only"
-msgstr "Sİ köməkçiləri ilə paylaşılıb, yalnız oxuma"
-
-#: rustconn/src/terminal/tab_labels.rs:689
-msgid "Shared with AI assistants, who can type in it"
-msgstr "Sİ köməkçiləri ilə paylaşılıb, onlar burada yaza bilər"
-
 #: rustconn/src/terminal/tab_menu.rs:151
 msgid "Close Tab…"
 msgstr "Tabı bağla…"
@@ -14724,7 +14815,7 @@ msgid "Show Window"
 msgstr "Pəncərəni göstər"
 
 #: rustconn/src/tray.rs:274 rustconn/src/tray.rs:647
-#: rustconn/src/window/sorting.rs:184
+#: rustconn/src/window/sorting.rs:185
 msgid "Favorites"
 msgstr "Seçilmişlər"
 
@@ -16323,54 +16414,54 @@ msgstr "Şəbəkə məhduddur — tam əlaqə hələ mövcud deyil"
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "Şəbəkə dəyişdi — təsirlənən sessiyalar yenidən qoşulur…"
 
-#: rustconn/src/window/network_tools.rs:121
+#: rustconn/src/window/network_tools.rs:126
 msgid "No longer shared with AI assistants"
 msgstr "Artıq Sİ köməkçiləri ilə paylaşılmır"
 
-#: rustconn/src/window/network_tools.rs:146
+#: rustconn/src/window/network_tools.rs:151
 msgid "Only a terminal tab can be shared with an AI assistant"
 msgstr "Sİ köməkçisi ilə yalnız terminal vərəqi paylaşıla bilər"
 
-#: rustconn/src/window/network_tools.rs:158
+#: rustconn/src/window/network_tools.rs:163
 msgid "An AI assistant can now read and type in this terminal"
 msgstr "Sİ köməkçisi indi bu terminalı oxuya və burada yaza bilər"
 
-#: rustconn/src/window/network_tools.rs:163
+#: rustconn/src/window/network_tools.rs:168
 msgid "An AI assistant can now read this terminal"
 msgstr "Sİ köməkçisi indi bu terminalı oxuya bilər"
 
-#: rustconn/src/window/network_tools.rs:168
+#: rustconn/src/window/network_tools.rs:173
 msgid "Could not share with AI assistants: {}"
 msgstr "Sİ köməkçiləri ilə paylaşmaq mümkün olmadı: {}"
 
-#: rustconn/src/window/network_tools.rs:187
+#: rustconn/src/window/network_tools.rs:192
 msgid "Sharing stopped"
 msgstr "Paylaşma dayandırıldı"
 
-#: rustconn/src/window/network_tools.rs:189
+#: rustconn/src/window/network_tools.rs:194
 msgid "Nothing is being shared"
 msgstr "Heç nə paylaşılmır"
 
-#: rustconn/src/window/network_tools.rs:258
+#: rustconn/src/window/network_tools.rs:271
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "Bu bağlantının açıq sessiyası yoxdur"
 
-#: rustconn/src/window/network_tools.rs:331
+#: rustconn/src/window/network_tools.rs:344
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "Uzaq fayl redaktoru"
 
-#: rustconn/src/window/network_tools.rs:332
+#: rustconn/src/window/network_tools.rs:345
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "Qoşulma tapılmadı"
 
-#: rustconn/src/window/network_tools.rs:353
+#: rustconn/src/window/network_tools.rs:366
 msgid "This computer only"
 msgstr "Yalnız bu kompüter"
 
-#: rustconn/src/window/network_tools.rs:364
+#: rustconn/src/window/network_tools.rs:377
 msgid "Internet — WebTransport in a browser"
 msgstr "İnternet — brauzerdə WebTransport"
 
@@ -17799,18 +17890,18 @@ msgstr "Fraqmenti icra etməzdən əvvəl əvvəlcə terminal sessiyası açın.
 msgid "Enter Variable Values"
 msgstr "Dəyişən dəyərlərini daxil edin"
 
-#: rustconn/src/window/sorting.rs:413
+#: rustconn/src/window/sorting.rs:414
 msgid "Moved into the collapsed group “{}”"
 msgstr "Yığılmış “{}” qrupuna köçürüldü"
 
-#: rustconn/src/window/sorting.rs:501 rustconn/src/window/sorting.rs:522
+#: rustconn/src/window/sorting.rs:502 rustconn/src/window/sorting.rs:523
 msgid ""
 "Imported folders are managed by sync and their structure cannot be changed"
 msgstr ""
 "İdxal edilmiş qovluqlar sinxronizasiya ilə idarə olunur və onların strukturu "
 "dəyişdirilə bilməz"
 
-#: rustconn/src/window/sorting.rs:533
+#: rustconn/src/window/sorting.rs:534
 msgid "Cannot move a folder into one of its own subfolders"
 msgstr "Qovluq öz alt qovluqlarından birinə köçürülə bilməz"
 
@@ -17985,23 +18076,23 @@ msgstr "Wake-on-LAN…"
 msgid "Tools"
 msgstr "Alətlər"
 
-#: rustconn/src/window/ui.rs:327
+#: rustconn/src/window/ui.rs:331
 msgid "Sessions"
 msgstr "Sessiyalar"
 
-#: rustconn/src/window/ui.rs:332
+#: rustconn/src/window/ui.rs:336
 msgid "Import Connections…"
 msgstr "Bağlantıları idxal et…"
 
-#: rustconn/src/window/ui.rs:333
+#: rustconn/src/window/ui.rs:337
 msgid "Export Connections…"
 msgstr "Bağlantıları eksport et…"
 
-#: rustconn/src/window/ui.rs:355
+#: rustconn/src/window/ui.rs:359
 msgid "Compact Interface"
 msgstr "Yığcam interfeys"
 
-#: rustconn/src/window/ui.rs:357
+#: rustconn/src/window/ui.rs:361
 msgid "Keyboard Passthrough"
 msgstr "Klaviatura ötürməsi"
 
