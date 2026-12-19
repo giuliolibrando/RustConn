@@ -894,6 +894,7 @@ impl ConnectionDialog {
             protocol_stack,
             view_stack: view_stack.clone(),
             password_source_dropdown,
+            pw_source_row,
             password_entry,
             password_load_button,
             vault_test_button,
