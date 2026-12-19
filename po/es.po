@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 13:24+0100\n"
+"POT-Creation-Date: 2026-12-19 14:18+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Spanish\n"
@@ -32,7 +32,7 @@ msgstr ""
 #: rustconn/src/dialogs/terminal_search.rs:151
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1159 rustconn/src/split_view/adapter.rs:1560
-#: rustconn/src/terminal/tab_menu.rs:765 rustconn/src/vault_ops.rs:65
+#: rustconn/src/terminal/tab_menu.rs:786 rustconn/src/vault_ops.rs:65
 #: rustconn/src/window/mod.rs:595
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
@@ -80,8 +80,8 @@ msgstr "Cerrar"
 #: rustconn/src/terminal/split_close.rs:112
 #: rustconn/src/terminal/split_close.rs:405
 #: rustconn/src/terminal/split_close.rs:453
-#: rustconn/src/terminal/tab_menu.rs:473 rustconn/src/terminal/tab_menu.rs:764
-#: rustconn/src/terminal/tab_menu.rs:1157 rustconn/src/vault_ops.rs:315
+#: rustconn/src/terminal/tab_menu.rs:494 rustconn/src/terminal/tab_menu.rs:785
+#: rustconn/src/terminal/tab_menu.rs:1178 rustconn/src/vault_ops.rs:315
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:1011
@@ -300,7 +300,7 @@ msgstr "{} — RustConn"
 #: rustconn/src/embedded_vnc/ui.rs:86
 #: rustconn/src/terminal/session_lifecycle.rs:795
 #: rustconn/src/terminal/tab_labels.rs:675
-#: rustconn/src/terminal/tab_labels.rs:1020
+#: rustconn/src/terminal/tab_labels.rs:1030
 msgid "Session disconnected"
 msgstr "Sesión desconectada"
 
@@ -556,7 +556,7 @@ msgstr "Ejecútelo una vez en un terminal para iniciar sesión en esta cuenta"
 #: rustconn/src/embedded_session_toolbar.rs:1266
 #: rustconn/src/embedded_session_toolbar.rs:1276
 #: rustconn/src/monitor_mode.rs:97 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1597
+#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1618
 #: rustconn/src/terminal/tab_menu_hosted.rs:183
 #: rustconn/src/window/connection_details.rs:151
 msgid "Copy"
@@ -861,7 +861,7 @@ msgstr "Dividir a la derecha"
 #: rustconn/src/dialogs/shortcuts.rs:232 rustconn/src/sidebar_ui.rs:580
 #: rustconn/src/split_view/adapter.rs:216
 #: rustconn/src/terminal/split_close.rs:454
-#: rustconn/src/terminal/tab_menu.rs:1524
+#: rustconn/src/terminal/tab_menu.rs:1545
 msgid "Remove Split"
 msgstr "Quitar la división"
 
@@ -887,13 +887,13 @@ msgstr "Cambiar de pestaña"
 
 #: rustconn/src/dialogs/command_palette.rs:708 rustconn/src/sidebar_ui.rs:632
 #: rustconn/src/terminal/script_recorder.rs:202
-#: rustconn/src/terminal/tab_menu.rs:1645
+#: rustconn/src/terminal/tab_menu.rs:1666
 #: rustconn/src/terminal/tab_menu_hosted.rs:219
 msgid "Share Session (read-only)"
 msgstr "Compartir sesión (solo lectura)"
 
 #: rustconn/src/dialogs/command_palette.rs:709
-#: rustconn/src/terminal/tab_menu.rs:1643
+#: rustconn/src/terminal/tab_menu.rs:231 rustconn/src/terminal/tab_menu.rs:1664
 #: rustconn/src/terminal/tab_menu_hosted.rs:217
 #: rustconn/src/window/network_tools/share.rs:258
 #: rustconn/src/window/network_tools/share.rs:621
@@ -902,14 +902,14 @@ msgstr "Detener uso compartido"
 
 #: rustconn/src/dialogs/command_palette.rs:710
 #: rustconn/src/terminal/script_recorder.rs:192
-#: rustconn/src/terminal/tab_menu.rs:1631
+#: rustconn/src/terminal/tab_menu.rs:1652
 #: rustconn/src/terminal/tab_menu_hosted.rs:205
 msgid "Stop Script Recording"
 msgstr "Detener grabación de script"
 
 #: rustconn/src/dialogs/command_palette.rs:711
 #: rustconn/src/terminal/script_recorder.rs:206
-#: rustconn/src/terminal/tab_menu.rs:1661
+#: rustconn/src/terminal/tab_menu.rs:1682
 msgid "Start TFTP Server"
 msgstr "Iniciar servidor TFTP"
 
@@ -918,7 +918,7 @@ msgid "Edit Remote File"
 msgstr "Editar archivo remoto"
 
 #: rustconn/src/dialogs/command_palette.rs:713
-#: rustconn/src/terminal/tab_menu.rs:1611
+#: rustconn/src/terminal/tab_menu.rs:1632
 #: rustconn/src/terminal/tab_menu_hosted.rs:195
 msgid "Terminal Theme…"
 msgstr "Tema del terminal…"
@@ -1033,7 +1033,7 @@ msgstr "Guardar salida del terminal en archivo"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:344
 #: rustconn/src/dialogs/settings/monitoring_tab.rs:172
-#: rustconn/src/terminal/tab_menu.rs:1508
+#: rustconn/src/terminal/tab_menu.rs:1529
 #: rustconn/src/terminal/tab_menu_hosted.rs:171
 msgid "Activity Monitor"
 msgstr "Monitor de actividad"
@@ -1163,8 +1163,8 @@ msgid "HMAC Key"
 msgstr "Clave HMAC"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:557
-#: rustconn/src/window/network_tools.rs:351
-#: rustconn/src/window/network_tools.rs:355
+#: rustconn/src/window/network_tools.rs:374
+#: rustconn/src/window/network_tools.rs:378
 msgid "Access"
 msgstr "Acceso"
 
@@ -3561,8 +3561,8 @@ msgstr ""
 #: rustconn/src/embedded_session_toolbar.rs:794
 #: rustconn/src/split_view/adapter.rs:272
 #: rustconn/src/split_view/adapter.rs:1120
-#: rustconn/src/terminal/tab_labels.rs:697
-#: rustconn/src/terminal/tab_labels.rs:1011
+#: rustconn/src/terminal/tab_labels.rs:702
+#: rustconn/src/terminal/tab_labels.rs:1021
 msgid "View Only"
 msgstr "Solo lectura"
 
@@ -11075,7 +11075,7 @@ msgstr "Buscar en el terminal"
 
 #: rustconn/src/dialogs/shortcuts.rs:219 rustconn/src/dialogs/shortcuts.rs:827
 #: rustconn/src/terminal/split_close.rs:113
-#: rustconn/src/terminal/tab_menu.rs:152
+#: rustconn/src/terminal/tab_menu.rs:153
 msgid "Close Tab"
 msgstr "Cerrar pestaña"
 
@@ -13103,7 +13103,7 @@ msgstr "CMD (Admin)"
 #: rustconn/src/embedded_rdp/mod.rs:704 rustconn/src/embedded_vnc/ui.rs:89
 #: rustconn/src/split_view/adapter.rs:204 rustconn/src/terminal/config.rs:652
 #: rustconn/src/terminal/session_lifecycle.rs:833
-#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1437
+#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1458
 msgid "Reconnect"
 msgstr "Reconectar"
 
@@ -14058,7 +14058,7 @@ msgstr "Añadir a favoritos"
 msgid "Duplicate as Range…"
 msgstr "Duplicar como rango…"
 
-#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1571
+#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1592
 msgid "Duplicate via Wizard…"
 msgstr "Duplicar mediante asistente…"
 
@@ -14068,7 +14068,7 @@ msgstr "Abrir nueva sesión"
 
 #: rustconn/src/sidebar_ui.rs:586 rustconn/src/split_view/adapter.rs:213
 #: rustconn/src/split_view/adapter.rs:1510
-#: rustconn/src/terminal/tab_menu.rs:1532
+#: rustconn/src/terminal/tab_menu.rs:1553
 msgid "Move to New Window"
 msgstr "Mover a una ventana nueva"
 
@@ -14080,17 +14080,17 @@ msgstr "Ejecutar fragmento…"
 msgid "Session Log…"
 msgstr "Registro de sesión…"
 
-#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1586
+#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1607
 msgid "Open SFTP"
 msgstr "Abrir SFTP"
 
 #: rustconn/src/sidebar_ui.rs:622 rustconn/src/terminal/script_recorder.rs:210
-#: rustconn/src/terminal/tab_menu.rs:1654
+#: rustconn/src/terminal/tab_menu.rs:1675
 msgid "Edit Remote File…"
 msgstr "Editar archivo remoto…"
 
 #: rustconn/src/sidebar_ui.rs:637 rustconn/src/terminal/script_recorder.rs:197
-#: rustconn/src/terminal/tab_menu.rs:1635
+#: rustconn/src/terminal/tab_menu.rs:1656
 #: rustconn/src/terminal/tab_menu_hosted.rs:209
 msgid "Record Script…"
 msgstr "Grabar script…"
@@ -14626,67 +14626,83 @@ msgid "This session is shared read-only"
 msgstr "Esta sesión se comparte en solo lectura"
 
 #: rustconn/src/terminal/tab_labels.rs:684
-msgid "Shared with AI assistants"
-msgstr "Compartido con asistentes de IA"
+msgid "Shared with AI assistants, read-only"
+msgstr "Compartido con asistentes de IA, solo lectura"
 
-#: rustconn/src/terminal/tab_menu.rs:150
+#: rustconn/src/terminal/tab_labels.rs:689
+msgid "Shared with AI assistants, who can type in it"
+msgstr "Compartido con asistentes de IA, que pueden escribir en él"
+
+#: rustconn/src/terminal/tab_menu.rs:151
 msgid "Close Tab…"
 msgstr "Cerrar pestaña…"
 
-#: rustconn/src/terminal/tab_menu.rs:211
-msgid "Stop Sharing with AI Assistant"
-msgstr "Dejar de compartir con el asistente de IA"
+#: rustconn/src/terminal/tab_menu.rs:217
+msgid "Read Only"
+msgstr "Solo lectura"
 
-#: rustconn/src/terminal/tab_menu.rs:215
+#: rustconn/src/terminal/tab_menu.rs:218
+msgid "Read and Write"
+msgstr "Lectura y escritura"
+
+#: rustconn/src/terminal/tab_menu.rs:224
 msgid "Share with AI Assistant"
 msgstr "Compartir con el asistente de IA"
 
-#: rustconn/src/terminal/tab_menu.rs:412
+#: rustconn/src/terminal/tab_menu.rs:234
+msgid "Shared with AI Assistant (Read and Write)"
+msgstr "Compartido con el asistente de IA (lectura y escritura)"
+
+#: rustconn/src/terminal/tab_menu.rs:236
+msgid "Shared with AI Assistant (Read Only)"
+msgstr "Compartido con el asistente de IA (solo lectura)"
+
+#: rustconn/src/terminal/tab_menu.rs:433
 msgid "Set Tab Group"
 msgstr "Establecer grupo de pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:420
+#: rustconn/src/terminal/tab_menu.rs:441
 msgid "New group name…"
 msgstr "Nuevo nombre de grupo…"
 
-#: rustconn/src/terminal/tab_menu.rs:425
+#: rustconn/src/terminal/tab_menu.rs:446
 msgid "Enter a group name for this tab"
 msgstr "Introduzca un nombre de grupo para esta pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:430
+#: rustconn/src/terminal/tab_menu.rs:451
 msgid "Existing groups:"
 msgstr "Grupos existentes:"
 
-#: rustconn/src/terminal/tab_menu.rs:458
+#: rustconn/src/terminal/tab_menu.rs:479
 msgid "or enter a new name:"
 msgstr "o ingrese un nuevo nombre:"
 
-#: rustconn/src/terminal/tab_menu.rs:474 rustconn/src/terminal/tab_menu.rs:1158
+#: rustconn/src/terminal/tab_menu.rs:495 rustconn/src/terminal/tab_menu.rs:1179
 #: rustconn/src/window/batch_edit.rs:63
 msgid "Apply"
 msgstr "Aplicar"
 
-#: rustconn/src/terminal/tab_menu.rs:753
+#: rustconn/src/terminal/tab_menu.rs:774
 msgid "Close all tabs in group “{}”?"
 msgstr "¿Cerrar todas las pestañas del grupo “{}”?"
 
-#: rustconn/src/terminal/tab_menu.rs:761 rustconn/src/terminal/tab_menu.rs:1472
+#: rustconn/src/terminal/tab_menu.rs:782 rustconn/src/terminal/tab_menu.rs:1493
 msgid "Close All in Group"
 msgstr "Cerrar todo en el grupo"
 
-#: rustconn/src/terminal/tab_menu.rs:1065
+#: rustconn/src/terminal/tab_menu.rs:1086
 msgid "Command finished needs a few lines on the server"
 msgstr "«Command finished» necesita unas líneas en el servidor"
 
-#: rustconn/src/terminal/tab_menu.rs:1066
+#: rustconn/src/terminal/tab_menu.rs:1087
 msgid "Copy Lines"
 msgstr "Copiar líneas"
 
-#: rustconn/src/terminal/tab_menu.rs:1139
+#: rustconn/src/terminal/tab_menu.rs:1160
 msgid "Rename Tab"
 msgstr "Renombrar pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:1141
+#: rustconn/src/terminal/tab_menu.rs:1162
 msgid ""
 "The label names this tab only. Leave it empty to go back to the tab's own "
 "name."
@@ -14694,103 +14710,103 @@ msgstr ""
 "La etiqueta solo da nombre a esta pestaña. Déjela vacía para volver al "
 "nombre propio de la pestaña."
 
-#: rustconn/src/terminal/tab_menu.rs:1147
-#: rustconn/src/terminal/tab_menu.rs:1154
+#: rustconn/src/terminal/tab_menu.rs:1168
+#: rustconn/src/terminal/tab_menu.rs:1175
 msgid "Tab name"
 msgstr "Nombre de la pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:1272
+#: rustconn/src/terminal/tab_menu.rs:1293
 msgid "Save Output"
 msgstr "Guardar salida"
 
-#: rustconn/src/terminal/tab_menu.rs:1278
+#: rustconn/src/terminal/tab_menu.rs:1299
 msgid "Text files"
 msgstr "Archivos de texto"
 
-#: rustconn/src/terminal/tab_menu.rs:1304
+#: rustconn/src/terminal/tab_menu.rs:1325
 msgid "Output saved"
 msgstr "Salida guardada"
 
-#: rustconn/src/terminal/tab_menu.rs:1314
+#: rustconn/src/terminal/tab_menu.rs:1335
 msgid "Could not save output"
 msgstr "No se pudo guardar la salida"
 
-#: rustconn/src/terminal/tab_menu.rs:1365
+#: rustconn/src/terminal/tab_menu.rs:1386
 msgid "Move to New Window on {}"
 msgstr "Mover a una ventana nueva en {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1385
+#: rustconn/src/terminal/tab_menu.rs:1406
 msgid "Monitor {} ({})"
 msgstr "Monitor {} ({})"
 
-#: rustconn/src/terminal/tab_menu.rs:1386
+#: rustconn/src/terminal/tab_menu.rs:1407
 msgid "Monitor {}"
 msgstr "Monitor {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1444
+#: rustconn/src/terminal/tab_menu.rs:1465
 msgid "Unpin Tab"
 msgstr "Desfijar pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:1446
+#: rustconn/src/terminal/tab_menu.rs:1467
 msgid "Pin Tab"
 msgstr "Fijar pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:1458
+#: rustconn/src/terminal/tab_menu.rs:1479
 #: rustconn/src/terminal/tab_menu_hosted.rs:165
 msgid "Rename Tab…"
 msgstr "Renombrar pestaña…"
 
-#: rustconn/src/terminal/tab_menu.rs:1468
+#: rustconn/src/terminal/tab_menu.rs:1489
 msgid "Set Group…"
 msgstr "Establecer grupo…"
 
-#: rustconn/src/terminal/tab_menu.rs:1470
+#: rustconn/src/terminal/tab_menu.rs:1491
 msgid "Remove from Group"
 msgstr "Quitar del grupo"
 
-#: rustconn/src/terminal/tab_menu.rs:1482
+#: rustconn/src/terminal/tab_menu.rs:1503
 msgid "Remove from Tab Broadcast"
 msgstr "Quitar de la difusión"
 
-#: rustconn/src/terminal/tab_menu.rs:1484
+#: rustconn/src/terminal/tab_menu.rs:1505
 msgid "Add to Tab Broadcast"
 msgstr "Añadir a la difusión"
 
-#: rustconn/src/terminal/tab_menu.rs:1519
+#: rustconn/src/terminal/tab_menu.rs:1540
 msgid "Split with Other Tabs…"
 msgstr "Dividir con otras pestañas…"
 
-#: rustconn/src/terminal/tab_menu.rs:1563
+#: rustconn/src/terminal/tab_menu.rs:1584
 #: rustconn/src/terminal/tab_menu_hosted.rs:175
 msgid "Duplicate Tab"
 msgstr "Duplicar pestaña"
 
-#: rustconn/src/terminal/tab_menu.rs:1577
+#: rustconn/src/terminal/tab_menu.rs:1598
 msgid "Edit Connection…"
 msgstr "Editar conexión…"
 
-#: rustconn/src/terminal/tab_menu.rs:1609
+#: rustconn/src/terminal/tab_menu.rs:1630
 #: rustconn/src/terminal/tab_menu_hosted.rs:194
 msgid "Save Output…"
 msgstr "Guardar salida…"
 
-#: rustconn/src/terminal/tab_menu.rs:1668
+#: rustconn/src/terminal/tab_menu.rs:1689
 msgid "Close Others"
 msgstr "Cerrar otras"
 
-#: rustconn/src/terminal/tab_menu.rs:1673
+#: rustconn/src/terminal/tab_menu.rs:1694
 msgid "Close to the Left"
 msgstr "Cerrar a la izquierda"
 
-#: rustconn/src/terminal/tab_menu.rs:1674
+#: rustconn/src/terminal/tab_menu.rs:1695
 msgid "Close to the Right"
 msgstr "Cerrar a la derecha"
 
-#: rustconn/src/terminal/tab_menu.rs:1678
+#: rustconn/src/terminal/tab_menu.rs:1699
 msgid "Close All Ungrouped"
 msgstr "Cerrar todas sin grupo"
 
-#: rustconn/src/terminal/tab_menu.rs:1682
+#: rustconn/src/terminal/tab_menu.rs:1703
 msgid "Close All Tabs"
 msgstr "Cerrar todas las pestañas"
 
@@ -16457,50 +16473,54 @@ msgstr "Red limitada — conectividad completa aún no disponible"
 msgid "Network changed — reconnecting affected sessions…"
 msgstr "Red cambiada — reconectando sesiones afectadas…"
 
-#: rustconn/src/window/network_tools.rs:110
-msgid "Only a terminal tab can be shared with an AI assistant"
-msgstr "Solo una pestaña de terminal se puede compartir con un asistente de IA"
-
-#: rustconn/src/window/network_tools.rs:122
-msgid "An AI assistant can now read this terminal"
-msgstr "Un asistente de IA ya puede leer este terminal"
-
-#: rustconn/src/window/network_tools.rs:127
-msgid "Could not share with AI assistants: {}"
-msgstr "No se pudo compartir con los asistentes de IA: {}"
-
-#: rustconn/src/window/network_tools.rs:143
+#: rustconn/src/window/network_tools.rs:121
 msgid "No longer shared with AI assistants"
 msgstr "Ya no se comparte con asistentes de IA"
 
-#: rustconn/src/window/network_tools.rs:164
+#: rustconn/src/window/network_tools.rs:146
+msgid "Only a terminal tab can be shared with an AI assistant"
+msgstr "Solo una pestaña de terminal se puede compartir con un asistente de IA"
+
+#: rustconn/src/window/network_tools.rs:158
+msgid "An AI assistant can now read and type in this terminal"
+msgstr "Un asistente de IA ya puede leer y escribir en este terminal"
+
+#: rustconn/src/window/network_tools.rs:163
+msgid "An AI assistant can now read this terminal"
+msgstr "Un asistente de IA ya puede leer este terminal"
+
+#: rustconn/src/window/network_tools.rs:168
+msgid "Could not share with AI assistants: {}"
+msgstr "No se pudo compartir con los asistentes de IA: {}"
+
+#: rustconn/src/window/network_tools.rs:187
 msgid "Sharing stopped"
 msgstr "Uso compartido detenido"
 
-#: rustconn/src/window/network_tools.rs:166
+#: rustconn/src/window/network_tools.rs:189
 msgid "Nothing is being shared"
 msgstr "No se está compartiendo nada"
 
-#: rustconn/src/window/network_tools.rs:235
+#: rustconn/src/window/network_tools.rs:258
 #: rustconn/src/window/script_actions.rs:99
 msgid "That connection has no open session"
 msgstr "Esa conexión no tiene ninguna sesión abierta"
 
-#: rustconn/src/window/network_tools.rs:308
+#: rustconn/src/window/network_tools.rs:331
 #: rustconn/src/window/network_tools/remote_edit.rs:69
 msgid "Remote file editor"
 msgstr "Editor de archivos remotos"
 
-#: rustconn/src/window/network_tools.rs:309
+#: rustconn/src/window/network_tools.rs:332
 #: rustconn/src/window/network_tools/remote_edit.rs:70
 msgid "Connection not found"
 msgstr "Conexión no encontrada"
 
-#: rustconn/src/window/network_tools.rs:330
+#: rustconn/src/window/network_tools.rs:353
 msgid "This computer only"
 msgstr "Solo este equipo"
 
-#: rustconn/src/window/network_tools.rs:341
+#: rustconn/src/window/network_tools.rs:364
 msgid "Internet — WebTransport in a browser"
 msgstr "Internet — WebTransport en un navegador"
 
