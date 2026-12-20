@@ -4379,6 +4379,15 @@ RustConn window runs, the server asks through the client instead (MCP
 *elicitation*), and a client that cannot ask is refused. With `--no-confirm`
 the server acts without asking, for allow lists you trust as they are.
 
+The window asks only for `rustconn-cli`: before it shows the dialog it checks
+which program sent the question (its executable must be named `rustconn-cli…`,
+`rustconn-cli-dev` included), and the dialog says which one it was. Another
+program running as you cannot put a question of its own in front of you this
+way. When the window cannot tell which program asks, as between two Flatpak
+instances, it does not ask, and the server asks through the client instead.
+This tells programs apart, it does not lock out a program that runs as you: such
+a program could start `rustconn-cli` itself.
+
 **Sharing a terminal.** In a terminal tab's menu, **Share with AI Assistant**
 has two choices:
 
@@ -4408,8 +4417,10 @@ reads again later, or sends Ctrl+C.
 
 **What the assistant did.** Every share, every answer you gave and everything
 typed into a tab, with the time, is in **Menu → Sessions → AI Assistant
-Activity**, and in `ai-activity.log` in the configuration directory (readable
-only by you; past 1 MiB it moves to `ai-activity.log.1`).
+Activity** while RustConn runs. The same record goes to `ai-activity.log` in the
+configuration directory (readable only by you; past 1 MiB it moves to
+`ai-activity.log.1`), except the typed text: the file says how many characters
+were typed into which tab, since the assistant may have typed anything.
 
 Once a tab is shared, the same submenu switches it to the other permission or
 **Stop Sharing**; closing the tab ends it too. Only tabs shared this way can be
@@ -4419,7 +4430,12 @@ has, a root shell included: once you allow typing until sharing stops, nothing
 asks again, so share that way only the tabs you are watching. The window serves
 the socket while it runs, in a folder only your user can open
 (`$XDG_RUNTIME_DIR/rustconn`, or `/tmp/rustconn-<uid>` on macOS); it answers
-about shared tabs only. Whatever is on the screen goes to the assistant, so stop
+about shared tabs only. In a Flatpak the folder is
+`$XDG_RUNTIME_DIR/app/io.github.totoshko88.RustConn/rustconn`, which Flatpak
+shares between the window and `flatpak run --command=rustconn-cli`, and a
+`rustconn-cli` installed on the host looks there too when no other window runs.
+A snap's apps share one runtime folder, so `rustconn.rustconn-cli` finds the
+snap's window. Whatever is on the screen goes to the assistant, so stop
 sharing before you type or show anything secret.
 
 **Setting it up.** Claude Code:
@@ -4442,7 +4458,10 @@ Claude Desktop, in `claude_desktop_config.json`:
 }
 ```
 
-In a Flatpak, the command is `flatpak run --command=rustconn-cli io.github.totoshko88.RustConn mcp`.
+In a Flatpak, the command is `flatpak run --command=rustconn-cli io.github.totoshko88.RustConn mcp`
+(the window then cannot tell that `rustconn-cli` asks, so actions are confirmed
+through the client, or not at all with `--no-confirm`). In the snap it is
+`rustconn.rustconn-cli mcp`.
 `--config <DIR>` serves another configuration directory, and its window's shared
 tabs.
 

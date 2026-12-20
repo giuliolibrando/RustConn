@@ -1520,7 +1520,9 @@ no tool ever returns a password.
 `run_command` and `open_connection` ask the user to confirm each call in the
 RustConn window, or through the client (MCP elicitation) when no window runs,
 unless `--no-confirm` is given; a client that cannot ask is then refused. The
-first `send_input` into a shared tab is always confirmed in the window. See [AI Assistants (MCP)](USER_GUIDE.md#ai-assistants-mcp).
+window asks only when it can see that `rustconn-cli` sent the question (not
+between two Flatpak instances, where the client asks). The first `send_input`
+into a shared tab is always confirmed in the window. See [AI Assistants (MCP)](USER_GUIDE.md#ai-assistants-mcp).
 
 ```bash
 claude mcp add rustconn -- rustconn-cli mcp --allow-run Lab --allow-terminals
