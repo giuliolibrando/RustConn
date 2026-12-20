@@ -349,11 +349,17 @@ mod tests {
             groups: Vec::new(),
             settings: AppSettings::default(),
         };
-        let ab = plan(vec![a.clone(), b.clone()]);
-        let ba = plan(vec![b, a.clone()]);
+        let a_then_b = plan(vec![a.clone(), b.clone()]);
+        let b_then_a = plan(vec![b, a.clone()]);
         let only_a = plan(vec![a]);
-        assert_eq!(ab.fingerprint("uptime"), ba.fingerprint("uptime"));
-        assert_ne!(ab.fingerprint("uptime"), ab.fingerprint("reboot"));
-        assert_ne!(ab.fingerprint("uptime"), only_a.fingerprint("uptime"));
+        assert_eq!(
+            a_then_b.fingerprint("uptime"),
+            b_then_a.fingerprint("uptime")
+        );
+        assert_ne!(
+            a_then_b.fingerprint("uptime"),
+            a_then_b.fingerprint("reboot")
+        );
+        assert_ne!(a_then_b.fingerprint("uptime"), only_a.fingerprint("uptime"));
     }
 }

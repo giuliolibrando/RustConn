@@ -360,7 +360,7 @@ mod tests {
             Err(ProxmoxSourceError::BadCharacter("host"))
         );
         assert_eq!(
-            source("pve.lan", Some("ro ot")).validate(),
+            source("pve.lan", Some("root user")).validate(),
             Err(ProxmoxSourceError::BadCharacter("user"))
         );
     }
