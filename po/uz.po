@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 10:23+0100\n"
+"POT-Creation-Date: 2026-12-20 10:25+0100\n"
 "PO-Revision-Date: 2026-04-25 10:46+0000\n"
 "Last-Translator: RustConn Team\n"
 "Language-Team: Uzbek\n"
@@ -75,7 +75,7 @@ msgstr "Sun’iy intellekt yordamchisi “{}” ni ochmoqchi ({})."
 
 #: rustconn/src/ai_share.rs:436 rustconn/src/dialogs/install_client.rs:234
 #: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
-#: rustconn/src/window/mc_launch.rs:626
+#: rustconn/src/window/mc_launch.rs:636
 msgid "Open"
 msgstr "Ochish"
 
@@ -144,8 +144,8 @@ msgstr "Sun’iy intellekt yordamchisi faoliyati"
 #: rustconn/src/dialogs/terminal_search.rs:151
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1159 rustconn/src/split_view/adapter.rs:1560
-#: rustconn/src/terminal/tab_menu.rs:794 rustconn/src/vault_ops.rs:65
-#: rustconn/src/window/mod.rs:595
+#: rustconn/src/terminal/tab_menu.rs:827 rustconn/src/vault_ops.rs:65
+#: rustconn/src/window/mod.rs:601
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
 #: rustconn/src/window/network_tools/tftp.rs:404
@@ -184,7 +184,7 @@ msgstr "Yopish"
 #: rustconn/src/dialogs/variable_setup.rs:85
 #: rustconn/src/dialogs/workspace.rs:237 rustconn/src/dialogs/workspace.rs:303
 #: rustconn/src/embedded_rdp/autotype.rs:177 rustconn/src/script_runner.rs:906
-#: rustconn/src/session_group_window.rs:502
+#: rustconn/src/session_group_window.rs:501
 #: rustconn/src/sidebar/saved_searches.rs:179
 #: rustconn/src/split_view/adapter.rs:1559
 #: rustconn/src/terminal/link_open.rs:341
@@ -192,8 +192,8 @@ msgstr "Yopish"
 #: rustconn/src/terminal/split_close.rs:112
 #: rustconn/src/terminal/split_close.rs:405
 #: rustconn/src/terminal/split_close.rs:453
-#: rustconn/src/terminal/tab_menu.rs:502 rustconn/src/terminal/tab_menu.rs:793
-#: rustconn/src/terminal/tab_menu.rs:1186 rustconn/src/vault_ops.rs:315
+#: rustconn/src/terminal/tab_menu.rs:535 rustconn/src/terminal/tab_menu.rs:826
+#: rustconn/src/terminal/tab_menu.rs:1223 rustconn/src/vault_ops.rs:315
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:1011
@@ -201,8 +201,8 @@ msgstr "Yopish"
 #: rustconn/src/window/edit_group.rs:2365
 #: rustconn/src/window/edit_group.rs:3111
 #: rustconn/src/window/group_broadcast.rs:267
-#: rustconn/src/window/key_setup.rs:1022 rustconn/src/window/mc_launch.rs:625
-#: rustconn/src/window/mod.rs:594
+#: rustconn/src/window/key_setup.rs:1027 rustconn/src/window/mc_launch.rs:635
+#: rustconn/src/window/mod.rs:600
 #: rustconn/src/window/network_tools/remote_edit.rs:96
 #: rustconn/src/window/network_tools/remote_edit.rs:195
 #: rustconn/src/window/network_tools/share.rs:98
@@ -400,7 +400,7 @@ msgstr "Buyruq makrosi «{}»: {}"
 msgid "Connecting to {}…"
 msgstr "{} ga ulanmoqda…"
 
-#: rustconn/src/detached_window.rs:65 rustconn/src/session_group_window.rs:574
+#: rustconn/src/detached_window.rs:65 rustconn/src/session_group_window.rs:573
 msgid "{} — RustConn"
 msgstr "{} — RustConn"
 
@@ -410,9 +410,9 @@ msgstr "{} — RustConn"
 #: rustconn/src/embedded_rdp/mod.rs:701 rustconn/src/embedded_rdp/mod.rs:2231
 #: rustconn/src/embedded_rdp/polling_handlers.rs:85
 #: rustconn/src/embedded_vnc/ui.rs:86
-#: rustconn/src/terminal/session_lifecycle.rs:795
-#: rustconn/src/terminal/tab_labels.rs:675
-#: rustconn/src/terminal/tab_labels.rs:1030
+#: rustconn/src/terminal/session_lifecycle.rs:799
+#: rustconn/src/terminal/tab_labels.rs:739
+#: rustconn/src/terminal/tab_labels.rs:1196
 msgid "Session disconnected"
 msgstr "Seans uzildi"
 
@@ -420,7 +420,7 @@ msgstr "Seans uzildi"
 msgid "Press F11 to leave fullscreen"
 msgstr "Toʻliq ekrandan chiqish uchun F11 tugmasini bosing"
 
-#: rustconn/src/detached_window.rs:578 rustconn/src/session_group_window.rs:597
+#: rustconn/src/detached_window.rs:578 rustconn/src/session_group_window.rs:596
 msgid "Move to Main Window"
 msgstr "Asosiy oynaga koʻchirish"
 
@@ -660,8 +660,9 @@ msgstr "Ushbu hisobga kirish uchun terminalda bir marta ishga tushiring"
 #: rustconn/src/embedded_session_toolbar.rs:1253
 #: rustconn/src/embedded_session_toolbar.rs:1266
 #: rustconn/src/embedded_session_toolbar.rs:1276
-#: rustconn/src/monitor_mode.rs:97 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1626
+#: rustconn/src/monitor_mode.rs:99 rustconn/src/monitor_mode.rs:110
+#: rustconn/src/sidebar_ui.rs:306 rustconn/src/terminal/config.rs:417
+#: rustconn/src/terminal/tab_menu.rs:1681
 #: rustconn/src/terminal/tab_menu_hosted.rs:183
 #: rustconn/src/window/connection_details.rs:151
 msgid "Copy"
@@ -676,12 +677,12 @@ msgid "Could Not Save Settings"
 msgstr "Sozlamalarni saqlab bo‘lmadi"
 
 #: rustconn/src/dialogs/backend_profiles.rs:707
-#: rustconn/src/window/settings_glue.rs:309
+#: rustconn/src/window/settings_glue.rs:314
 msgid "Credentials Not Saved to Keyring"
 msgstr "Hisob ma’lumotlari kalitlar to‘plamiga saqlanmadi"
 
 #: rustconn/src/dialogs/backend_profiles.rs:709
-#: rustconn/src/window/settings_glue.rs:311
+#: rustconn/src/window/settings_glue.rs:316
 msgid ""
 "The system keyring did not accept the credentials, so they are kept for this "
 "session only and will be gone after a restart. Check that your keyring "
@@ -795,7 +796,7 @@ msgid "Select at least one connection or set an auto-membership pattern"
 msgstr "Kamida bitta ulanishni tanlang yoki avto-aʼzolik namunasini belgilang"
 
 #: rustconn/src/dialogs/cluster.rs:298
-#: rustconn/src/dialogs/settings/ui_tab.rs:537
+#: rustconn/src/dialogs/settings/ui_tab.rs:558
 #: rustconn/src/dialogs/shortcuts.rs:181 rustconn/src/sidebar_ui.rs:1530
 msgid "Connections"
 msgstr "Ulanishlar"
@@ -836,7 +837,7 @@ msgstr ""
 "ishlating."
 
 #: rustconn/src/dialogs/cluster.rs:683
-#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:376
+#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:385
 msgid "{} connection"
 msgid_plural "{} connections"
 msgstr[0] "{} ulanish"
@@ -883,7 +884,7 @@ msgstr "Natija topilmadi"
 
 #: rustconn/src/dialogs/command_palette.rs:691
 #: rustconn/src/dialogs/connection_wizard/mod.rs:518
-#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:296
+#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:301
 #: rustconn/src/dialogs/shortcuts.rs:196 rustconn/src/sidebar_ui.rs:678
 #: rustconn/src/sidebar_ui.rs:784 rustconn/src/sidebar_ui.rs:1562
 #: rustconn/src/split_view/bridge.rs:2330 rustconn/src/window/ui.rs:265
@@ -899,8 +900,8 @@ msgstr "Yangi guruh"
 
 #: rustconn/src/dialogs/command_palette.rs:693
 #: rustconn/src/dialogs/settings/terminal_tab.rs:553
-#: rustconn/src/dialogs/settings/ui_tab.rs:642
-#: rustconn/src/dialogs/settings/ui_tab.rs:972
+#: rustconn/src/dialogs/settings/ui_tab.rs:663
+#: rustconn/src/dialogs/settings/ui_tab.rs:997
 #: rustconn/src/dialogs/shortcuts.rs:202
 #: rustconn/src/split_view/adapter.rs:2219
 #: rustconn/src/split_view/bridge.rs:2475 rustconn/src/tray.rs:312
@@ -960,7 +961,7 @@ msgstr "Oʻngga boʻlish"
 #: rustconn/src/dialogs/shortcuts.rs:232 rustconn/src/sidebar_ui.rs:580
 #: rustconn/src/split_view/adapter.rs:216
 #: rustconn/src/terminal/split_close.rs:454
-#: rustconn/src/terminal/tab_menu.rs:1553
+#: rustconn/src/terminal/tab_menu.rs:1608
 msgid "Remove Split"
 msgstr "Boʻlishni olib tashlash"
 
@@ -974,8 +975,8 @@ msgid "Join Shared Session…"
 msgstr "Ulashilgan seansga qoʻshilish…"
 
 #: rustconn/src/dialogs/command_palette.rs:706
-#: rustconn/src/dialogs/shortcuts.rs:222 rustconn/src/terminal/mod.rs:723
-#: rustconn/src/terminal/mod.rs:729
+#: rustconn/src/dialogs/shortcuts.rs:222 rustconn/src/terminal/mod.rs:728
+#: rustconn/src/terminal/mod.rs:734
 msgid "Tab Overview"
 msgstr "Varaqlar ko'rinishi"
 
@@ -986,13 +987,13 @@ msgstr "Varaqni almashtirish"
 
 #: rustconn/src/dialogs/command_palette.rs:708 rustconn/src/sidebar_ui.rs:632
 #: rustconn/src/terminal/script_recorder.rs:202
-#: rustconn/src/terminal/tab_menu.rs:1674
+#: rustconn/src/terminal/tab_menu.rs:1729
 #: rustconn/src/terminal/tab_menu_hosted.rs:219
 msgid "Share Session (read-only)"
 msgstr "Seansni ulashish (faqat koʻrish)"
 
 #: rustconn/src/dialogs/command_palette.rs:709
-#: rustconn/src/terminal/tab_menu.rs:239 rustconn/src/terminal/tab_menu.rs:1672
+#: rustconn/src/terminal/tab_menu.rs:272 rustconn/src/terminal/tab_menu.rs:1727
 #: rustconn/src/terminal/tab_menu_hosted.rs:217
 #: rustconn/src/window/network_tools/share.rs:258
 #: rustconn/src/window/network_tools/share.rs:621
@@ -1001,14 +1002,14 @@ msgstr "Ulashishni toʻxtatish"
 
 #: rustconn/src/dialogs/command_palette.rs:710
 #: rustconn/src/terminal/script_recorder.rs:192
-#: rustconn/src/terminal/tab_menu.rs:1660
+#: rustconn/src/terminal/tab_menu.rs:1715
 #: rustconn/src/terminal/tab_menu_hosted.rs:205
 msgid "Stop Script Recording"
 msgstr "Skript yozib olishni toʻxtatish"
 
 #: rustconn/src/dialogs/command_palette.rs:711
 #: rustconn/src/terminal/script_recorder.rs:206
-#: rustconn/src/terminal/tab_menu.rs:1690
+#: rustconn/src/terminal/tab_menu.rs:1745
 msgid "Start TFTP Server"
 msgstr "TFTP serverini ishga tushirish"
 
@@ -1017,7 +1018,7 @@ msgid "Edit Remote File"
 msgstr "Masofaviy faylni tahrirlash"
 
 #: rustconn/src/dialogs/command_palette.rs:713
-#: rustconn/src/terminal/tab_menu.rs:1640
+#: rustconn/src/terminal/tab_menu.rs:1695
 #: rustconn/src/terminal/tab_menu_hosted.rs:195
 msgid "Terminal Theme…"
 msgstr "Terminal mavzusi…"
@@ -1033,7 +1034,7 @@ msgid "Override terminal colors for this connection"
 msgstr "Ushbu ulanish uchun terminal ranglarini qayta belgilash"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:91
-#: rustconn/src/dialogs/settings/ui_tab.rs:585
+#: rustconn/src/dialogs/settings/ui_tab.rs:606
 msgid "Custom"
 msgstr "Maxsus"
 
@@ -1132,7 +1133,7 @@ msgstr "Terminal chiqishini faylga saqlash"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:344
 #: rustconn/src/dialogs/settings/monitoring_tab.rs:172
-#: rustconn/src/terminal/tab_menu.rs:1537
+#: rustconn/src/terminal/tab_menu.rs:1592
 #: rustconn/src/terminal/tab_menu_hosted.rs:171
 msgid "Activity Monitor"
 msgstr "Faoliyat monitori"
@@ -1383,7 +1384,7 @@ msgstr "Global sozlamadan foydalanish"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:830
 #: rustconn/src/dialogs/connection/dialog/rows.rs:450
-#: rustconn/src/dialogs/settings/ui_tab.rs:700
+#: rustconn/src/dialogs/settings/ui_tab.rs:721
 #: rustconn/src/window/edit_group.rs:2647
 msgid "Enabled"
 msgstr "Yoqilgan"
@@ -2349,7 +2350,7 @@ msgstr ""
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:93
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:94
 #: rustconn/src/dialogs/connection_wizard/proxmox_page.rs:251
-#: rustconn/src/window/edit_group.rs:856 rustconn/src/window/key_setup.rs:389
+#: rustconn/src/window/edit_group.rs:856 rustconn/src/window/key_setup.rs:392
 msgid "Select SSH Key"
 msgstr "SSH kalitini tanlash"
 
@@ -2754,6 +2755,7 @@ msgid "Identity"
 msgstr "Identifikatsiya"
 
 #: rustconn/src/dialogs/connection/general_tab.rs:107
+#: rustconn/src/dialogs/settings/ui_tab.rs:479
 msgid "Connection name"
 msgstr "Ulanish nomi"
 
@@ -3662,8 +3664,8 @@ msgstr ""
 #: rustconn/src/embedded_session_toolbar.rs:794
 #: rustconn/src/split_view/adapter.rs:272
 #: rustconn/src/split_view/adapter.rs:1120
-#: rustconn/src/terminal/tab_labels.rs:702
-#: rustconn/src/terminal/tab_labels.rs:1021
+#: rustconn/src/terminal/tab_labels.rs:766
+#: rustconn/src/terminal/tab_labels.rs:1187
 msgid "View Only"
 msgstr "Faqat ko'rish"
 
@@ -4378,7 +4380,7 @@ msgstr "Har satrda bitta muntazam ifoda; bo'sh bo'lsa — ichki namunalar"
 #: rustconn/src/window/copy_field_actions.rs:225
 #: rustconn/src/window/edit_dialogs.rs:956
 #: rustconn/src/window/edit_group.rs:279 rustconn/src/window/edit_group.rs:791
-#: rustconn/src/window/edit_group.rs:814 rustconn/src/window/mc_launch.rs:619
+#: rustconn/src/window/edit_group.rs:814 rustconn/src/window/mc_launch.rs:629
 msgid "Password"
 msgstr "Parol"
 
@@ -5347,7 +5349,7 @@ msgid "Choose key file"
 msgstr "Kalit faylni tanlash"
 
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:135
-#: rustconn/src/dialogs/settings/ui_tab.rs:123
+#: rustconn/src/dialogs/settings/ui_tab.rs:127
 msgid "Appearance"
 msgstr "Ko'rinish"
 
@@ -5362,7 +5364,7 @@ msgstr "Emoji yoki belgi nomi (ixtiyoriy)"
 
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:165
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:424
-#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:268
+#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:273
 msgid "Advanced…"
 msgstr "Kengaytirilgan…"
 
@@ -5370,8 +5372,8 @@ msgstr "Kengaytirilgan…"
 #: rustconn/src/dialogs/connection_wizard/auth_page.rs:170
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:427
 #: rustconn/src/dialogs/connection_wizard/connection_page.rs:429
-#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:271
-#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:273
+#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:276
+#: rustconn/src/dialogs/connection_wizard/protocol_page.rs:278
 msgid "Open full connection editor"
 msgstr "Toʻliq ulanish muharririni ochish"
 
@@ -5621,7 +5623,7 @@ msgstr "Ko'chma faylning parol iborasi"
 #: rustconn/src/dialogs/credential_transfer.rs:152
 #: rustconn/src/dialogs/key_setup.rs:628
 #: rustconn/src/dialogs/network_scan.rs:268 rustconn/src/dialogs/script.rs:266
-#: rustconn/src/session_group_window.rs:603
+#: rustconn/src/session_group_window.rs:602
 #: rustconn/src/terminal/playback.rs:264 rustconn/src/window/construct.rs:934
 #: rustconn/src/window/remote_script.rs:974
 msgid "Stop"
@@ -7026,7 +7028,7 @@ msgid "Run this command in a terminal:"
 msgstr "Ushbu buyruqni terminalda bajaring:"
 
 #: rustconn/src/dialogs/install_client.rs:119
-#: rustconn/src/window/protocols.rs:3034 rustconn/src/window/protocols.rs:3058
+#: rustconn/src/window/protocols.rs:3176 rustconn/src/window/protocols.rs:3200
 msgid "{} is required"
 msgstr "{} talab qilinadi"
 
@@ -7036,7 +7038,7 @@ msgstr "RustConn-ga o'rnatish"
 
 #: rustconn/src/dialogs/install_client.rs:289
 #: rustconn/src/dialogs/tunnel_builder/step_review.rs:228
-#: rustconn/src/monitor_mode.rs:103
+#: rustconn/src/monitor_mode.rs:105
 #: rustconn/src/window/copy_field_actions.rs:402
 msgid "Copied"
 msgstr "Nusxalandi"
@@ -8166,7 +8168,7 @@ msgstr "Bu yozuv fayllarini diskdan butunlay o'chiradi."
 #: rustconn/src/sidebar/saved_searches.rs:265 rustconn/src/sidebar_ui.rs:700
 #: rustconn/src/smart_folder_ui.rs:416 rustconn/src/smart_folder_ui.rs:476
 #: rustconn/src/window/clusters.rs:640 rustconn/src/window/edit_actions.rs:614
-#: rustconn/src/window/key_setup.rs:1023 rustconn/src/window/operations.rs:174
+#: rustconn/src/window/key_setup.rs:1028 rustconn/src/window/operations.rs:174
 #: rustconn/src/window/smart_folders.rs:173 rustconn/src/window/snippets.rs:451
 #: rustconn/src/window/snippets.rs:513 rustconn/src/window/templates.rs:151
 msgid "Delete"
@@ -8583,8 +8585,8 @@ msgstr "RustConn"
 #: rustconn/src/dialogs/settings/clients_tab.rs:694
 #: rustconn/src/dialogs/settings/terminal_tab.rs:285
 #: rustconn/src/dialogs/settings/terminal_tab.rs:322
-#: rustconn/src/dialogs/settings/ui_tab.rs:130
-#: rustconn/src/dialogs/settings/ui_tab.rs:171
+#: rustconn/src/dialogs/settings/ui_tab.rs:134
+#: rustconn/src/dialogs/settings/ui_tab.rs:175
 msgid "System"
 msgstr "Tizim"
 
@@ -10132,7 +10134,7 @@ msgid "Not available"
 msgstr "Mavjud emas"
 
 #: rustconn/src/dialogs/settings/ssh_agent_tab.rs:269
-#: rustconn/src/dialogs/tunnel.rs:415 rustconn/src/window/remote_script.rs:1787
+#: rustconn/src/dialogs/tunnel.rs:415 rustconn/src/window/remote_script.rs:1790
 msgid "Running"
 msgstr "Ishlayapti"
 
@@ -10255,8 +10257,8 @@ msgid "Colors"
 msgstr "Ranglar"
 
 #: rustconn/src/dialogs/settings/terminal_tab.rs:91
-#: rustconn/src/dialogs/settings/ui_tab.rs:154
-#: rustconn/src/dialogs/settings/ui_tab.rs:209
+#: rustconn/src/dialogs/settings/ui_tab.rs:158
+#: rustconn/src/dialogs/settings/ui_tab.rs:213
 msgid "Theme"
 msgstr "Mavzu"
 
@@ -10593,55 +10595,55 @@ msgstr "Yorqin oq"
 msgid "Terminal Font"
 msgstr "Terminal shrifti"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:117
+#: rustconn/src/dialogs/settings/ui_tab.rs:121
 msgid "Interface"
 msgstr "Interfeys"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:131
-#: rustconn/src/dialogs/settings/ui_tab.rs:176
+#: rustconn/src/dialogs/settings/ui_tab.rs:135
+#: rustconn/src/dialogs/settings/ui_tab.rs:180
 msgid "Light"
 msgstr "Yorug'"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:132
-#: rustconn/src/dialogs/settings/ui_tab.rs:181
+#: rustconn/src/dialogs/settings/ui_tab.rs:136
+#: rustconn/src/dialogs/settings/ui_tab.rs:185
 msgid "Dark"
 msgstr "Qorong'i"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:221
+#: rustconn/src/dialogs/settings/ui_tab.rs:225
 msgid "Language"
 msgstr "Til"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:222
-#: rustconn/src/dialogs/settings/ui_tab.rs:238
-#: rustconn/src/dialogs/settings/ui_tab.rs:670
+#: rustconn/src/dialogs/settings/ui_tab.rs:226
+#: rustconn/src/dialogs/settings/ui_tab.rs:242
+#: rustconn/src/dialogs/settings/ui_tab.rs:691
 msgid "Restart required to apply"
 msgstr "Qo'llash uchun qayta ishga tushirish kerak"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:237
+#: rustconn/src/dialogs/settings/ui_tab.rs:241
 msgid "Rendering"
 msgstr "Ko'rsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:246
+#: rustconn/src/dialogs/settings/ui_tab.rs:250
 msgid "Sidebar width"
 msgstr "Yon panel kengligi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:247
+#: rustconn/src/dialogs/settings/ui_tab.rs:251
 msgid "Width of the connection sidebar in pixels"
 msgstr "Ulanishlar yon panelining kengligi pikselda"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:262
+#: rustconn/src/dialogs/settings/ui_tab.rs:266
 msgid "Resize sidebar by dragging"
 msgstr "Yon panel kengligini tortib o'zgartirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:263
+#: rustconn/src/dialogs/settings/ui_tab.rs:267
 msgid "Drag the sidebar's edge to change the width above"
 msgstr "Yuqoridagi kenglikni o'zgartirish uchun yon panel chetini torting"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:271
+#: rustconn/src/dialogs/settings/ui_tab.rs:275
 msgid "Compact interface"
 msgstr "Ixcham interfeys"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:273
+#: rustconn/src/dialogs/settings/ui_tab.rs:277
 msgid ""
 "Reduce header bar, tab bar, and toolbar height for a denser layout. Applied "
 "instantly"
@@ -10649,11 +10651,11 @@ msgstr ""
 "Zichroq joylashuv uchun sarlavha paneli, varaqlar paneli va asboblar paneli "
 "balandligini kamaytiradi. Darhol qoʻllanadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:280
+#: rustconn/src/dialogs/settings/ui_tab.rs:284
 msgid "Compact automatically on small windows"
 msgstr "Kichik oynalarda avtomatik ixchamlash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:282
+#: rustconn/src/dialogs/settings/ui_tab.rs:286
 msgid ""
 "Switch to compact chrome when the window becomes short or narrow, and back "
 "when it grows"
@@ -10661,11 +10663,11 @@ msgstr ""
 "Oyna kichik yoki tor bo'lganda ixcham ko'rinishga o'tish, kattlashganda "
 "qaytish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:293
+#: rustconn/src/dialogs/settings/ui_tab.rs:297
 msgid "Open session toolbar on hover"
 msgstr "Seans panelini sichqoncha yaqinlashtirilganda ochish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:295
+#: rustconn/src/dialogs/settings/ui_tab.rs:299
 msgid ""
 "Reveal the floating viewer toolbar (RDP, VNC and the embedded browser) from "
 "its handle on the top edge of the pane when the pointer touches it. When "
@@ -10677,48 +10679,48 @@ msgstr ""
 "O‘chirilganda tutqichni bosish kerak. Suzuvchi asboblar paneliga ega "
 "bo‘lmagan terminal seanslariga ta’sir qilmaydi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:304
+#: rustconn/src/dialogs/settings/ui_tab.rs:308
 msgid "Top centre"
 msgstr "Yuqori markaz"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:305
+#: rustconn/src/dialogs/settings/ui_tab.rs:309
 msgid "Top left"
 msgstr "Yuqori chap"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:306
+#: rustconn/src/dialogs/settings/ui_tab.rs:310
 msgid "Top right"
 msgstr "Yuqori oʻng"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:307
+#: rustconn/src/dialogs/settings/ui_tab.rs:311
 msgid "Bottom centre"
 msgstr "Pastki markaz"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:308
+#: rustconn/src/dialogs/settings/ui_tab.rs:312
 msgid "Bottom left"
 msgstr "Pastki chap"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:309
+#: rustconn/src/dialogs/settings/ui_tab.rs:313
 msgid "Bottom right"
 msgstr "Pastki oʻng"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:314
+#: rustconn/src/dialogs/settings/ui_tab.rs:318
 msgid "Session toolbar position"
 msgstr "Sessiya asboblar panelining joylashuvi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:316
+#: rustconn/src/dialogs/settings/ui_tab.rs:320
 msgid "Handle position in RDP, VNC and browser sessions opened afterwards"
 msgstr ""
 "Keyin ochiladigan RDP, VNC va brauzer sessiyalarida tutqichning joylashuvi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:337
+#: rustconn/src/dialogs/settings/ui_tab.rs:341
 msgid "Always on while Compact interface is enabled above"
 msgstr "Yuqorida ixcham interfeys yoqilgan boʻlsa, doimo yoqiq"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:363
+#: rustconn/src/dialogs/settings/ui_tab.rs:367
 msgid "Sidebar row spacing"
 msgstr "Yon panel qatorlari oralig‘i"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:365
+#: rustconn/src/dialogs/settings/ui_tab.rs:369
 msgid ""
 "Vertical space above and below each connection row, in pixels. Lower values "
 "fit more hosts on screen. Applied instantly"
@@ -10726,19 +10728,19 @@ msgstr ""
 "Har bir ulanish qatori ustidagi va ostidagi vertikal bo‘sh joy, piksellarda. "
 "Pastroq qiymatlar ekranda ko‘proq xostlarni ko‘rsatadi. Darhol qo‘llanadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:380
+#: rustconn/src/dialogs/settings/ui_tab.rs:384
 msgid "Sidebar text size"
 msgstr "Yon panel matni o‘lchami"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:382
+#: rustconn/src/dialogs/settings/ui_tab.rs:386
 msgid "Font size of the connection names in the sidebar. Applied instantly"
 msgstr "Yon paneldagi ulanish nomlari shrifti o‘lchami. Darhol qo‘llanadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:427
+#: rustconn/src/dialogs/settings/ui_tab.rs:431
 msgid "Send terminal control shortcuts to the session"
 msgstr "Terminal boshqaruv tugmalar birikmalarini seansga yuborish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:429
+#: rustconn/src/dialogs/settings/ui_tab.rs:433
 msgid ""
 "While a terminal or remote viewer is focused, let Ctrl+F/P/N and similar "
 "chords reach the session instead of the app"
@@ -10746,20 +10748,20 @@ msgstr ""
 "Terminal yoki masofaviy ko‘ruvchi fokusda bo‘lganda, Ctrl+F/P/N va shunga "
 "o‘xshash birikmalar ilova o‘rniga seansga yetib borishiga ruxsat berish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:438
+#: rustconn/src/dialogs/settings/ui_tab.rs:442
 msgid "Remember keyboard passthrough"
 msgstr "Klaviatura passthrough-ni eslab qolish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:440
+#: rustconn/src/dialogs/settings/ui_tab.rs:444
 msgid "Restore the passthrough state (Ctrl+Shift+Backspace) on the next start"
 msgstr ""
 "Keyingi ishga tushirishda passthrough holatini (Ctrl+Shift+Backspace) tiklash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:446
+#: rustconn/src/dialogs/settings/ui_tab.rs:450
 msgid "Auto-capture shortcuts in remote desktop"
 msgstr "Masofaviy ish stolida tezkor tugmalarni avtomatik ushlash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:448
+#: rustconn/src/dialogs/settings/ui_tab.rs:452
 msgid ""
 "Forward Alt+Tab, Super and other desktop shortcuts to Windows RDP and VNC "
 "sessions while focused"
@@ -10767,23 +10769,47 @@ msgstr ""
 "Fokusda boʻlganda Alt+Tab, Super va boshqa ish stoli tezkor tugmalarini "
 "Windows RDP va VNC sessiyalariga uzatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:457
+#: rustconn/src/dialogs/settings/ui_tab.rs:461
 msgid "Window"
 msgstr "Oyna"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:461
+#: rustconn/src/dialogs/settings/ui_tab.rs:465
 msgid "Remember size"
 msgstr "Hajmni eslab qolish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:462
+#: rustconn/src/dialogs/settings/ui_tab.rs:466
 msgid "Restore window geometry on startup"
 msgstr "Ishga tushganda oyna geometriyasini tiklash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:470
+#: rustconn/src/dialogs/settings/ui_tab.rs:474
+msgid "Tab Title"
+msgstr "Varaq sarlavhasi"
+
+#: rustconn/src/dialogs/settings/ui_tab.rs:476
+msgid ""
+"How tabs name a connection. The window title follows the tab, and the tab "
+"tooltip always shows the full folder path"
+msgstr ""
+"Varaqlar ulanishni qanday nomlaydi. Oyna sarlavhasi varaqqa ergashadi, varaq "
+"maslahati esa har doim jildlarning to‘liq yo‘lini ko‘rsatadi"
+
+#: rustconn/src/dialogs/settings/ui_tab.rs:480
+msgid "Parent folder / Connection name"
+msgstr "Yuqori jild / Ulanish nomi"
+
+#: rustconn/src/dialogs/settings/ui_tab.rs:481
+msgid "Full folder path / Connection name"
+msgstr "Jildlarning to‘liq yo‘li / Ulanish nomi"
+
+#: rustconn/src/dialogs/settings/ui_tab.rs:482
+msgid "Connection name / Host name"
+msgstr "Ulanish nomi / Xost nomi"
+
+#: rustconn/src/dialogs/settings/ui_tab.rs:491
 msgid "Show connection in window title"
 msgstr "Oyna sarlavhasida ulanishni ko‘rsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:472
+#: rustconn/src/dialogs/settings/ui_tab.rs:493
 msgid ""
 "Append the active connection name to the window title, so time-tracking "
 "tools can identify it"
@@ -10791,21 +10817,21 @@ msgstr ""
 "Faol ulanish nomini oyna sarlavhasiga qo'shish, vaqtni kuzatish vositalari "
 "aniqlay olishi uchun"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:478
+#: rustconn/src/dialogs/settings/ui_tab.rs:499
 msgid "Show hierarchy path in header"
 msgstr "Sarlavhada ierarxiya yoʻlini koʻrsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:480
+#: rustconn/src/dialogs/settings/ui_tab.rs:501
 msgid ""
 "Show the groups that contain the active connection below the window title"
 msgstr ""
 "Faol ulanishni oʻz ichiga olgan guruhlarni oyna sarlavhasi ostida koʻrsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:490
+#: rustconn/src/dialogs/settings/ui_tab.rs:511
 msgid "Show connection name in split panes"
 msgstr "Bo'lingan panellarda ulanish nomini ko'rsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:492
+#: rustconn/src/dialogs/settings/ui_tab.rs:513
 msgid ""
 "Display a compact header with the connection name at the top of each split-"
 "view pane"
@@ -10813,13 +10839,13 @@ msgstr ""
 "Bo'lingan ko'rinishning har bir paneli yuqorisida ulanish nomi bilan ixcham "
 "sarlavha ko'rsatadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:503
+#: rustconn/src/dialogs/settings/ui_tab.rs:524
 msgid "Hide hover controls in split panes"
 msgstr ""
 "Bo‘lingan panellarda sichqoncha ustiga olib borilganda boshqaruvlarni "
 "yashirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:505
+#: rustconn/src/dialogs/settings/ui_tab.rs:526
 msgid ""
 "Hide the reveal arrow with the close/detach/reconnect buttons at the middle "
 "of the right edge of every split-view pane (all protocols). Close and detach "
@@ -10830,11 +10856,11 @@ msgstr ""
 "strelkasini yashirish. Yopish va ajratish panel menyusidan (Shift+F10) va "
 "yon paneldan foydalanish mumkinligicha qoladi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:515
+#: rustconn/src/dialogs/settings/ui_tab.rs:536
 msgid "Show directional tab-close items"
 msgstr "Varaqlarni yo'nalish bo'yicha yopish bandlarini ko'rsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:517
+#: rustconn/src/dialogs/settings/ui_tab.rs:538
 msgid ""
 "Add \"Close to the Left\" and \"Close to the Right\" to the tab menu's close "
 "options"
@@ -10842,11 +10868,11 @@ msgstr ""
 "Varaq menyusining yopish variantlariga «Chapdagilarni yopish» va "
 "«O'ngdagilarni yopish» qo'shish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:526
+#: rustconn/src/dialogs/settings/ui_tab.rs:547
 msgid "Confirm before closing a connected tab"
 msgstr "Ulangan yorliqni yopishdan oldin tasdiqlash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:528
+#: rustconn/src/dialogs/settings/ui_tab.rs:549
 msgid ""
 "Ask first when closing a tab with a live session. Connecting, disconnected "
 "and local shell tabs close without asking"
@@ -10854,15 +10880,15 @@ msgstr ""
 "Faol seansli yorliqni yopishdan oldin so‘rash. Hali ulanayotgan, uzilgan "
 "yorliqlar va lokal qobiqlar so‘ramasdan yopiladi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:538
+#: rustconn/src/dialogs/settings/ui_tab.rs:559
 msgid "Behavior when opening a connection from the sidebar"
 msgstr "Yon paneldan ulanishni ochish tartibi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:544
+#: rustconn/src/dialogs/settings/ui_tab.rs:565
 msgid "Open a new session on every double-click"
 msgstr "Har bir ikki marta bosishda yangi seans ochish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:546
+#: rustconn/src/dialogs/settings/ui_tab.rs:567
 msgid ""
 "Double-clicking a connection always starts another session instead of "
 "focusing the one already open"
@@ -10870,11 +10896,11 @@ msgstr ""
 "Ulanishni ikki marta bosish har doim yana bir seans ochadi, allaqachon "
 "ochilgan seansga o'tmaydi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:555
+#: rustconn/src/dialogs/settings/ui_tab.rs:576
 msgid "Auto-hide the sidebar on connect"
 msgstr "Ulanishda yon panelni avtomatik yashirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:557
+#: rustconn/src/dialogs/settings/ui_tab.rs:578
 msgid ""
 "Hide the connection list when a session opens, to free space. It returns "
 "when you show it again or when the last session closes"
@@ -10882,11 +10908,11 @@ msgstr ""
 "Sessiya ochilganda joy bo‘shatish uchun ulanishlar ro‘yxatini yashiradi. U "
 "qayta ko‘rsatganingizda yoki oxirgi sessiya yopilganda qaytadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:564
+#: rustconn/src/dialogs/settings/ui_tab.rs:585
 msgid "Open tunnelled browser in the embedded browser"
 msgstr "Tunnellangan brauzerni oʻrnatilganda ochish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:566
+#: rustconn/src/dialogs/settings/ui_tab.rs:587
 msgid ""
 "‘Open Browser via Tunnel’ uses the in-app browser; turn off to launch an "
 "external Chromium browser in incognito mode instead"
@@ -10894,31 +10920,31 @@ msgstr ""
 "«Brauzerni tunnel orqali ochish» oʻrnatilgan brauzerdan foydalanadi; tashqi "
 "Chromium brauzerini yashirin rejimda ishga tushirish uchun oʻchiring"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:575
+#: rustconn/src/dialogs/settings/ui_tab.rs:596
 msgid "Tunnelled browser start page"
 msgstr "Tunnellangan brauzerning boshlang‘ich sahifasi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:582
+#: rustconn/src/dialogs/settings/ui_tab.rs:603
 msgid "Google"
 msgstr "Google"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:583
+#: rustconn/src/dialogs/settings/ui_tab.rs:604
 msgid "DuckDuckGo"
 msgstr "DuckDuckGo"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:584
+#: rustconn/src/dialogs/settings/ui_tab.rs:605
 msgid "ifconfig.me (show exit IP)"
 msgstr "ifconfig.me (chiquvchi IP ko‘rsatish)"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:592
+#: rustconn/src/dialogs/settings/ui_tab.rs:613
 msgid "Fill in a common start page, or Custom to type your own"
 msgstr "Keng tarqalgan boshlang‘ich sahifani to‘ldiring yoki Custom"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:613
+#: rustconn/src/dialogs/settings/ui_tab.rs:634
 msgid "External browser command (tunnelled)"
 msgstr "Tunnel uchun tashqi brauzer (buyruq)"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:617
+#: rustconn/src/dialogs/settings/ui_tab.rs:638
 msgid ""
 "Command or path to a Chromium-based browser for the external tunnelled "
 "browser (e.g. chromium, brave-browser). Leave empty to auto-detect."
@@ -10926,78 +10952,78 @@ msgstr ""
 "Tashqi tunnellangan brauzer uchun Chromium asosidagi brauzer buyrug‘i yoki "
 "yo‘li (masalan, chromium, brave-browser). Avtoaniqlash uchun bo‘sh qoldiring."
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:632
+#: rustconn/src/dialogs/settings/ui_tab.rs:653
 msgid "Startup"
 msgstr "Ishga tushirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:633
+#: rustconn/src/dialogs/settings/ui_tab.rs:654
 msgid "Action to perform when the application starts"
 msgstr "Dastur ishga tushganda bajariladigan amal"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:638
+#: rustconn/src/dialogs/settings/ui_tab.rs:659
 msgid "On startup"
 msgstr "Ishga tushganda"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:639
+#: rustconn/src/dialogs/settings/ui_tab.rs:660
 msgid "Open session automatically"
 msgstr "Sessiyani avtomatik ochish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:641
-#: rustconn/src/dialogs/settings/ui_tab.rs:972
+#: rustconn/src/dialogs/settings/ui_tab.rs:662
+#: rustconn/src/dialogs/settings/ui_tab.rs:997
 msgid "Do Nothing"
 msgstr "Hech narsa qilmaslik"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:654
+#: rustconn/src/dialogs/settings/ui_tab.rs:675
 msgid "Show Welcome tab"
 msgstr "«Xush kelibsiz» varagʻini koʻrsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:655
+#: rustconn/src/dialogs/settings/ui_tab.rs:676
 msgid "Display Welcome tab when no session opens at startup"
 msgstr ""
 "Ishga tushganda hech qanday sessiya ochilmasa «Xush kelibsiz» varagʻini "
 "koʻrsatish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:663
+#: rustconn/src/dialogs/settings/ui_tab.rs:684
 msgid "Requires desktop environment with tray support"
 msgstr "Trey qo'llab-quvvatlaydigan ish stoli muhiti talab qilinadi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:669
+#: rustconn/src/dialogs/settings/ui_tab.rs:690
 msgid "System Tray"
 msgstr "Tizim treyi"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:676
+#: rustconn/src/dialogs/settings/ui_tab.rs:697
 msgid "Minimize to tray"
 msgstr "Trey ga kichraytirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:677
+#: rustconn/src/dialogs/settings/ui_tab.rs:698
 msgid "Hide window instead of closing"
 msgstr "Yopish o'rniga oynani yashirish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:694
+#: rustconn/src/dialogs/settings/ui_tab.rs:715
 msgid "Session Restore"
 msgstr "Sessiyani tiklash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:695
+#: rustconn/src/dialogs/settings/ui_tab.rs:716
 msgid "Restore previous connections on startup"
 msgstr "Ishga tushganda oldingi ulanishlarni tiklash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:701
+#: rustconn/src/dialogs/settings/ui_tab.rs:722
 msgid "Reconnect to previous sessions on startup"
 msgstr "Ishga tushganda oldingi sessiyalarga qayta ulanish"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:706
+#: rustconn/src/dialogs/settings/ui_tab.rs:727
 msgid "Ask first"
 msgstr "Avval so'rash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:707
+#: rustconn/src/dialogs/settings/ui_tab.rs:728
 msgid "Prompt before restoring sessions"
 msgstr "Sessiyalarni tiklashdan oldin so'rash"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:712
+#: rustconn/src/dialogs/settings/ui_tab.rs:733
 msgid "Max age"
 msgstr "Maksimal yosh"
 
-#: rustconn/src/dialogs/settings/ui_tab.rs:713
+#: rustconn/src/dialogs/settings/ui_tab.rs:734
 msgid "Hours before sessions expire"
 msgstr "Sessiyalar tugashidan oldingi soatlar"
 
@@ -11139,7 +11165,7 @@ msgstr "Terminalda qidirish"
 
 #: rustconn/src/dialogs/shortcuts.rs:219 rustconn/src/dialogs/shortcuts.rs:827
 #: rustconn/src/terminal/split_close.rs:113
-#: rustconn/src/terminal/tab_menu.rs:153
+#: rustconn/src/terminal/tab_menu.rs:186
 msgid "Close Tab"
 msgstr "Varaqni yopish"
 
@@ -11202,7 +11228,7 @@ msgid "Toggle Split Broadcast"
 msgstr "Bo'lingan ko'rinishda uzatishni almashtirish"
 
 #: rustconn/src/dialogs/shortcuts.rs:242
-#: rustconn/src/session_group_window.rs:743 rustconn/src/window/ui.rs:186
+#: rustconn/src/session_group_window.rs:742 rustconn/src/window/ui.rs:186
 msgid "Toggle Tab Broadcast"
 msgstr "Guruh translatsiyasini almashtirish"
 
@@ -13161,13 +13187,13 @@ msgstr "CMD (Admin)"
 
 #: rustconn/src/embedded_rdp/mod.rs:704 rustconn/src/embedded_vnc/ui.rs:89
 #: rustconn/src/split_view/adapter.rs:204 rustconn/src/terminal/config.rs:652
-#: rustconn/src/terminal/session_lifecycle.rs:833
-#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1466
+#: rustconn/src/terminal/session_lifecycle.rs:837
+#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1521
 msgid "Reconnect"
 msgstr "Qayta ulanish"
 
 #: rustconn/src/embedded_rdp/mod.rs:706 rustconn/src/embedded_vnc/ui.rs:91
-#: rustconn/src/terminal/session_lifecycle.rs:835
+#: rustconn/src/terminal/session_lifecycle.rs:839
 #: rustconn/src/terminal/spawn.rs:198
 msgid "Reconnect to this session"
 msgstr "Bu seansga qayta ulanish"
@@ -13230,7 +13256,7 @@ msgid "Connection may have been lost while the computer slept"
 msgstr "Kompyuter uxlab turganda ulanish uzilgan bo'lishi mumkin"
 
 #: rustconn/src/embedded_rdp/polling_handlers.rs:182
-#: rustconn/src/embedded_vnc/mod.rs:812
+#: rustconn/src/embedded_vnc/mod.rs:828
 msgid "Copy remote clipboard to local"
 msgstr "Masofaviy almashish buferini mahalliyga nusxalash"
 
@@ -13390,7 +13416,7 @@ msgstr "Haqiqiy o‘lchamda ko‘rsatish va masshtablash o‘rniga aylantirish"
 msgid "Show session toolbar"
 msgstr "Sessiya asboblar panelini ko‘rsatish"
 
-#: rustconn/src/embedded_vnc/mod.rs:685
+#: rustconn/src/embedded_vnc/mod.rs:701
 msgid ""
 "VNC encryption not supported. Install TigerVNC and enable 'Accept "
 "Certificate'."
@@ -13398,7 +13424,7 @@ msgstr ""
 "VNC shifrlash qo'llab-quvvatlanmaydi. TigerVNC o'rnating va «Sertifikatni "
 "qabul qilish» ni yoqing."
 
-#: rustconn/src/embedded_vnc/mod.rs:775
+#: rustconn/src/embedded_vnc/mod.rs:791
 msgid "Using external viewer (unsupported encryption)"
 msgstr "Tashqi ko'ruvchi ishlatilmoqda (qo'llab-quvvatlanmaydigan shifrlash)"
 
@@ -13707,22 +13733,22 @@ msgstr "Jimlik"
 msgid "Command finished"
 msgstr "Buyruq tugadi"
 
-#: rustconn/src/monitor_mode.rs:91
-msgid "Server Setup"
-msgstr "Server sozlamasi"
-
 #: rustconn/src/monitor_mode.rs:93
+msgid "Server Setup"
+msgstr "Serverni sozlash"
+
+#: rustconn/src/monitor_mode.rs:95
 msgid ""
 "Command finished needs these lines in ~/.bashrc or ~/.zshrc on each server"
 msgstr ""
-"“Command finished” har bir serverda ~/.bashrc yoki ~/.zshrc faylida shu "
+"«Buyruq tugadi» har bir serverdagi ~/.bashrc yoki ~/.zshrc faylida ushbu "
 "qatorlarni talab qiladi"
 
-#: rustconn/src/monitor_mode.rs:99
+#: rustconn/src/monitor_mode.rs:101
 msgid "Copy the lines for ~/.bashrc or ~/.zshrc"
-msgstr "Qatorlarni ~/.bashrc yoki ~/.zshrc uchun nusxalash"
+msgstr "~/.bashrc yoki ~/.zshrc uchun qatorlarni nusxalash"
 
-#: rustconn/src/monitor_mode.rs:126
+#: rustconn/src/monitor_mode.rs:134
 msgid "Command finished needs shell integration on the remote host"
 msgstr "«Buyruq tugadi» masofaviy xostda shell integratsiyasini talab qiladi"
 
@@ -13778,8 +13804,8 @@ msgstr "“{}” skriptini ishga tushirib boʻlmadi: {}"
 msgid "Auto-run script “{}” could not be loaded: {}"
 msgstr "“{}” avtomatik skriptini yuklab boʻlmadi: {}"
 
-#: rustconn/src/session/vnc.rs:586 rustconn/src/window/protocols.rs:1903
-#: rustconn/src/window/rdp_vnc.rs:1856
+#: rustconn/src/session/vnc.rs:586 rustconn/src/window/protocols.rs:2029
+#: rustconn/src/window/rdp_vnc.rs:1861
 msgid "No VNC viewer found. Install TigerVNC or Remmina."
 msgstr "VNC ko'ruvchisi topilmadi. TigerVNC yoki Remmina o'rnating."
 
@@ -13805,71 +13831,71 @@ msgstr ""
 "VNC ko'ruvchisini (RealVNC yoki TigerVNC) o'rnating yoki macOS ekran "
 "ulashish vositasidan (Screen Sharing) foydalaning"
 
-#: rustconn/src/session_group_window.rs:189
+#: rustconn/src/session_group_window.rs:188
 msgid "Show Tabs"
 msgstr "Varaqlarni koʻrsatish"
 
-#: rustconn/src/session_group_window.rs:189
+#: rustconn/src/session_group_window.rs:188
 msgid "Go back to one tab at a time"
 msgstr "Bir vaqtda bitta varaqqa qaytish"
 
-#: rustconn/src/session_group_window.rs:192
-#: rustconn/src/session_group_window.rs:701
-#: rustconn/src/session_group_window.rs:707
+#: rustconn/src/session_group_window.rs:191
+#: rustconn/src/session_group_window.rs:700
+#: rustconn/src/session_group_window.rs:706
 msgid "Tile Tabs"
 msgstr "Varaqlarni plitka qilish"
 
-#: rustconn/src/session_group_window.rs:193
-#: rustconn/src/session_group_window.rs:706
+#: rustconn/src/session_group_window.rs:192
+#: rustconn/src/session_group_window.rs:705
 msgid "Show all tabs of this window side by side"
 msgstr "Bu oynaning barcha varaqlarini yonma-yon koʻrsatish"
 
-#: rustconn/src/session_group_window.rs:313
+#: rustconn/src/session_group_window.rs:312
 #: rustconn/src/split_view/adapter.rs:207
 #: rustconn/src/split_view/adapter.rs:1130
 msgid "Broadcast"
 msgstr "Translyatsiya"
 
-#: rustconn/src/session_group_window.rs:318
+#: rustconn/src/session_group_window.rs:317
 #: rustconn/src/split_view/adapter.rs:1139
 msgid "Untick to keep this pane out of the keystroke broadcast"
 msgstr ""
 "Bu panelni klavishlar uzatishidan chiqarish uchun belgini olib tashlang"
 
-#: rustconn/src/session_group_window.rs:503
+#: rustconn/src/session_group_window.rs:502
 #: rustconn/src/terminal/split_close.rs:406
 #: rustconn/src/terminal/split_close.rs:455
 msgid "Close All Sessions"
 msgstr "Barcha seanslarni yopish"
 
-#: rustconn/src/session_group_window.rs:733 rustconn/src/window/ui.rs:176
+#: rustconn/src/session_group_window.rs:732 rustconn/src/window/ui.rs:176
 msgid "Tab Broadcast"
 msgstr "Guruh translatsiyasi"
 
-#: rustconn/src/session_group_window.rs:739
+#: rustconn/src/session_group_window.rs:738
 msgid "Mirror keystrokes to all tabs in this window"
 msgstr "Tugma bosishlarni shu oynadagi barcha varaqlarga aks ettirish"
 
-#: rustconn/src/session_group_window.rs:819
-#: rustconn/src/session_group_window.rs:955
+#: rustconn/src/session_group_window.rs:818
+#: rustconn/src/session_group_window.rs:954
 msgid "Close this window?"
 msgstr "Bu oyna yopilsinmi?"
 
-#: rustconn/src/session_group_window.rs:821
-#: rustconn/src/session_group_window.rs:957
+#: rustconn/src/session_group_window.rs:820
+#: rustconn/src/session_group_window.rs:956
 msgid "This ends all {} sessions in this window."
 msgstr "Bu shu oynadagi barcha {} seansni tugatadi."
 
-#: rustconn/src/session_group_window.rs:827
+#: rustconn/src/session_group_window.rs:826
 #: rustconn/src/terminal/split_close.rs:447
 msgid "Close Split Tab?"
 msgstr "Boʻlingan varaq yopilsinmi?"
 
-#: rustconn/src/session_group_window.rs:829
+#: rustconn/src/session_group_window.rs:828
 msgid "This ends all {} sessions in this split."
 msgstr "Bu shu bo'lingan ko'rinishdagi barcha {} seansni tugatadi."
 
-#: rustconn/src/session_group_window.rs:1152
+#: rustconn/src/session_group_window.rs:1149
 msgid "Tab Broadcast active — keystrokes mirrored to {} tabs in this window"
 msgstr ""
 "Translatsiya faol — tugma bosishlar shu oynadagi {} varaqqa aks ettiriladi"
@@ -14063,11 +14089,11 @@ msgstr "Sinxronlash xatosi: {}"
 msgid "Connecting"
 msgstr "Ulanmoqda"
 
-#: rustconn/src/sidebar/view.rs:1104 rustconn/src/terminal/tab_labels.rs:684
+#: rustconn/src/sidebar/view.rs:1104 rustconn/src/terminal/tab_labels.rs:748
 msgid "Shared with AI assistants, read-only"
 msgstr "SI yordamchilari bilan ulashilgan, faqat oʻqish"
 
-#: rustconn/src/sidebar/view.rs:1108 rustconn/src/terminal/tab_labels.rs:689
+#: rustconn/src/sidebar/view.rs:1108 rustconn/src/terminal/tab_labels.rs:753
 msgid "Shared with AI assistants, who can type in it"
 msgstr "SI yordamchilari bilan ulashilgan, ular unda yoza oladi"
 
@@ -14128,7 +14154,7 @@ msgstr "Sevimlilarga qo‘shish"
 msgid "Duplicate as Range…"
 msgstr "Oraliq sifatida nusxalash…"
 
-#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1600
+#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1655
 msgid "Duplicate via Wizard…"
 msgstr "Sehrgar orqali nusxalash…"
 
@@ -14138,7 +14164,7 @@ msgstr "Yangi seans ochish"
 
 #: rustconn/src/sidebar_ui.rs:586 rustconn/src/split_view/adapter.rs:213
 #: rustconn/src/split_view/adapter.rs:1510
-#: rustconn/src/terminal/tab_menu.rs:1561
+#: rustconn/src/terminal/tab_menu.rs:1616
 msgid "Move to New Window"
 msgstr "Yangi oynaga koʻchirish"
 
@@ -14150,17 +14176,17 @@ msgstr "Parchani bajarish…"
 msgid "Session Log…"
 msgstr "Seans jurnali…"
 
-#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1615
+#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1670
 msgid "Open SFTP"
 msgstr "SFTP ochish"
 
 #: rustconn/src/sidebar_ui.rs:622 rustconn/src/terminal/script_recorder.rs:210
-#: rustconn/src/terminal/tab_menu.rs:1683
+#: rustconn/src/terminal/tab_menu.rs:1738
 msgid "Edit Remote File…"
 msgstr "Masofaviy faylni tahrirlash…"
 
 #: rustconn/src/sidebar_ui.rs:637 rustconn/src/terminal/script_recorder.rs:197
-#: rustconn/src/terminal/tab_menu.rs:1664
+#: rustconn/src/terminal/tab_menu.rs:1719
 #: rustconn/src/terminal/tab_menu_hosted.rs:209
 msgid "Record Script…"
 msgstr "Skriptni yozib olish…"
@@ -14509,7 +14535,7 @@ msgstr "Havola ochilmadi: faqat oddiy http va https havolalarini ochish mumkin"
 msgid "Open link?"
 msgstr "Havola ochilsinmi?"
 
-#: rustconn/src/terminal/mod.rs:744 rustconn/src/terminal/tab_lifecycle.rs:35
+#: rustconn/src/terminal/mod.rs:749 rustconn/src/terminal/tab_lifecycle.rs:35
 msgid "Welcome"
 msgstr "Xush kelibsiz"
 
@@ -14582,15 +14608,15 @@ msgid "Press Enter again to reconnect"
 msgstr "Qayta ulanish uchun Enter tugmasini yana bosing"
 
 #: rustconn/src/terminal/session_lifecycle.rs:319
-#: rustconn/src/terminal/session_lifecycle.rs:821
+#: rustconn/src/terminal/session_lifecycle.rs:825
 msgid "Press R to reconnect, Q or Ctrl+D to close"
 msgstr "Qayta ulanish uchun R, yopish uchun Q yoki Ctrl+D tugmasini bosing"
 
-#: rustconn/src/terminal/session_lifecycle.rs:527
+#: rustconn/src/terminal/session_lifecycle.rs:531
 msgid "Reconnected at {}"
 msgstr "{} da qayta ulandi"
 
-#: rustconn/src/terminal/session_lifecycle.rs:805
+#: rustconn/src/terminal/session_lifecycle.rs:809
 msgid ""
 "Press R to reconnect, Q or Ctrl+D to close, or Enter twice for the suggested "
 "action"
@@ -14598,25 +14624,25 @@ msgstr ""
 "Qayta ulanish uchun R, yopish uchun Q yoki Ctrl+D, taklif qilingan amal "
 "uchun esa ikki marta Enter tugmasini bosing"
 
-#: rustconn/src/terminal/session_lifecycle.rs:827
-#: rustconn/src/terminal/session_lifecycle.rs:984
+#: rustconn/src/terminal/session_lifecycle.rs:831
+#: rustconn/src/terminal/session_lifecycle.rs:988
 msgid "Auto-reconnecting…"
 msgstr "Avtomatik qayta ulanish…"
 
-#: rustconn/src/terminal/session_lifecycle.rs:1024
-#: rustconn/src/terminal/session_lifecycle.rs:1034
+#: rustconn/src/terminal/session_lifecycle.rs:1028
+#: rustconn/src/terminal/session_lifecycle.rs:1038
 msgid "Auto-reconnecting (attempt {}/{})"
 msgstr "Avtomatik qayta ulanish (urinish {}/{})"
 
-#: rustconn/src/terminal/session_lifecycle.rs:1202
+#: rustconn/src/terminal/session_lifecycle.rs:1206
 msgid "Sign-in expired"
 msgstr "Kirish muddati tugadi"
 
-#: rustconn/src/terminal/session_lifecycle.rs:1211
+#: rustconn/src/terminal/session_lifecycle.rs:1215
 msgid "Log In to {}"
 msgstr "{} ga kirish"
 
-#: rustconn/src/terminal/session_lifecycle.rs:1215
+#: rustconn/src/terminal/session_lifecycle.rs:1219
 msgid "Run “{}” to sign in again in the browser"
 msgstr "Brauzerda qayta kirish uchun “{}” buyrugʻini ishga tushirish"
 
@@ -14685,7 +14711,7 @@ msgstr ""
 
 #. Translators: starts the tab tooltip line listing the sessions shown in a
 #. split view, e.g. "Panes: server_A, server_B". Keep it on one line.
-#: rustconn/src/terminal/split_title.rs:177
+#: rustconn/src/terminal/split_title.rs:272
 msgid "Panes:"
 msgstr "Panellar:"
 
@@ -14693,76 +14719,76 @@ msgstr "Panellar:"
 msgid "This session is shared read-only"
 msgstr "Bu seans faqat o‘qish uchun ulashilgan"
 
-#: rustconn/src/terminal/tab_menu.rs:151
+#: rustconn/src/terminal/tab_menu.rs:184
 msgid "Close Tab…"
 msgstr "Varaqni yopish…"
 
-#: rustconn/src/terminal/tab_menu.rs:217
+#: rustconn/src/terminal/tab_menu.rs:250
 msgid "Read Only"
 msgstr "Faqat oʻqish"
 
-#: rustconn/src/terminal/tab_menu.rs:218
+#: rustconn/src/terminal/tab_menu.rs:251
 msgid "Read and Write"
 msgstr "Oʻqish va yozish"
 
-#: rustconn/src/terminal/tab_menu.rs:232
+#: rustconn/src/terminal/tab_menu.rs:265
 msgid "Share with AI Assistant"
 msgstr "SI yordamchisi bilan ulashish"
 
-#: rustconn/src/terminal/tab_menu.rs:242
+#: rustconn/src/terminal/tab_menu.rs:275
 msgid "Shared with AI Assistant (Read and Write)"
 msgstr "SI yordamchisi bilan ulashilgan (oʻqish va yozish)"
 
-#: rustconn/src/terminal/tab_menu.rs:244
+#: rustconn/src/terminal/tab_menu.rs:277
 msgid "Shared with AI Assistant (Read Only)"
 msgstr "SI yordamchisi bilan ulashilgan (faqat oʻqish)"
 
-#: rustconn/src/terminal/tab_menu.rs:441
+#: rustconn/src/terminal/tab_menu.rs:474
 msgid "Set Tab Group"
 msgstr "Tab guruhini belgilash"
 
-#: rustconn/src/terminal/tab_menu.rs:449
+#: rustconn/src/terminal/tab_menu.rs:482
 msgid "New group name…"
 msgstr "Yangi guruh nomi…"
 
-#: rustconn/src/terminal/tab_menu.rs:454
+#: rustconn/src/terminal/tab_menu.rs:487
 msgid "Enter a group name for this tab"
 msgstr "Ushbu tab uchun guruh nomini kiriting"
 
-#: rustconn/src/terminal/tab_menu.rs:459
+#: rustconn/src/terminal/tab_menu.rs:492
 msgid "Existing groups:"
 msgstr "Mavjud guruhlar:"
 
-#: rustconn/src/terminal/tab_menu.rs:487
+#: rustconn/src/terminal/tab_menu.rs:520
 msgid "or enter a new name:"
 msgstr "yoki yangi nom kiriting:"
 
-#: rustconn/src/terminal/tab_menu.rs:503 rustconn/src/terminal/tab_menu.rs:1187
+#: rustconn/src/terminal/tab_menu.rs:536 rustconn/src/terminal/tab_menu.rs:1224
 #: rustconn/src/window/batch_edit.rs:63
 msgid "Apply"
 msgstr "Qo'llash"
 
-#: rustconn/src/terminal/tab_menu.rs:782
+#: rustconn/src/terminal/tab_menu.rs:815
 msgid "Close all tabs in group “{}”?"
 msgstr "“{}” guruhidagi barcha yorliqlar yopilsinmi?"
 
-#: rustconn/src/terminal/tab_menu.rs:790 rustconn/src/terminal/tab_menu.rs:1501
+#: rustconn/src/terminal/tab_menu.rs:823 rustconn/src/terminal/tab_menu.rs:1556
 msgid "Close All in Group"
 msgstr "Guruhdagi hammasini yopish"
 
-#: rustconn/src/terminal/tab_menu.rs:1094
+#: rustconn/src/terminal/tab_menu.rs:1128
 msgid "Command finished needs a few lines on the server"
-msgstr "“Command finished” serverda bir necha qatorni talab qiladi"
+msgstr "«Buyruq tugadi» serverda bir nechta qatorni talab qiladi"
 
-#: rustconn/src/terminal/tab_menu.rs:1095
+#: rustconn/src/terminal/tab_menu.rs:1129
 msgid "Copy Lines"
 msgstr "Qatorlarni nusxalash"
 
-#: rustconn/src/terminal/tab_menu.rs:1168
+#: rustconn/src/terminal/tab_menu.rs:1205
 msgid "Rename Tab"
 msgstr "Varaqni nomini o‘zgartirish"
 
-#: rustconn/src/terminal/tab_menu.rs:1170
+#: rustconn/src/terminal/tab_menu.rs:1207
 msgid ""
 "The label names this tab only. Leave it empty to go back to the tab's own "
 "name."
@@ -14770,103 +14796,103 @@ msgstr ""
 "Yorliq faqat shu varaqni nomlaydi. Varaqning oʻz nomiga qaytish uchun uni "
 "boʻsh qoldiring."
 
-#: rustconn/src/terminal/tab_menu.rs:1176
-#: rustconn/src/terminal/tab_menu.rs:1183
+#: rustconn/src/terminal/tab_menu.rs:1213
+#: rustconn/src/terminal/tab_menu.rs:1220
 msgid "Tab name"
 msgstr "Varaq nomi"
 
-#: rustconn/src/terminal/tab_menu.rs:1301
+#: rustconn/src/terminal/tab_menu.rs:1356
 msgid "Save Output"
 msgstr "Chiqishni saqlash"
 
-#: rustconn/src/terminal/tab_menu.rs:1307
+#: rustconn/src/terminal/tab_menu.rs:1362
 msgid "Text files"
 msgstr "Matn fayllari"
 
-#: rustconn/src/terminal/tab_menu.rs:1333
+#: rustconn/src/terminal/tab_menu.rs:1388
 msgid "Output saved"
 msgstr "Chiqish saqlandi"
 
-#: rustconn/src/terminal/tab_menu.rs:1343
+#: rustconn/src/terminal/tab_menu.rs:1398
 msgid "Could not save output"
 msgstr "Chiqishni saqlab bo'lmadi"
 
-#: rustconn/src/terminal/tab_menu.rs:1394
+#: rustconn/src/terminal/tab_menu.rs:1449
 msgid "Move to New Window on {}"
 msgstr "Monitorda yangi oynaga koʻchirish {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1414
+#: rustconn/src/terminal/tab_menu.rs:1469
 msgid "Monitor {} ({})"
 msgstr "Monitor {} ({})"
 
-#: rustconn/src/terminal/tab_menu.rs:1415
+#: rustconn/src/terminal/tab_menu.rs:1470
 msgid "Monitor {}"
 msgstr "Monitor {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1473
+#: rustconn/src/terminal/tab_menu.rs:1528
 msgid "Unpin Tab"
 msgstr "Varaqni bo'shatish"
 
-#: rustconn/src/terminal/tab_menu.rs:1475
+#: rustconn/src/terminal/tab_menu.rs:1530
 msgid "Pin Tab"
 msgstr "Varaqni mahkamlash"
 
-#: rustconn/src/terminal/tab_menu.rs:1487
+#: rustconn/src/terminal/tab_menu.rs:1542
 #: rustconn/src/terminal/tab_menu_hosted.rs:165
 msgid "Rename Tab…"
 msgstr "Varaqni nomini o‘zgartirish…"
 
-#: rustconn/src/terminal/tab_menu.rs:1497
+#: rustconn/src/terminal/tab_menu.rs:1552
 msgid "Set Group…"
 msgstr "Guruhni belgilash…"
 
-#: rustconn/src/terminal/tab_menu.rs:1499
+#: rustconn/src/terminal/tab_menu.rs:1554
 msgid "Remove from Group"
 msgstr "Guruhdan olib tashlash"
 
-#: rustconn/src/terminal/tab_menu.rs:1511
+#: rustconn/src/terminal/tab_menu.rs:1566
 msgid "Remove from Tab Broadcast"
 msgstr "Translatsiyadan olib tashlash"
 
-#: rustconn/src/terminal/tab_menu.rs:1513
+#: rustconn/src/terminal/tab_menu.rs:1568
 msgid "Add to Tab Broadcast"
 msgstr "Translatsiyaga qoʻshish"
 
-#: rustconn/src/terminal/tab_menu.rs:1548
+#: rustconn/src/terminal/tab_menu.rs:1603
 msgid "Split with Other Tabs…"
 msgstr "Boshqa tablar bilan boʻlish…"
 
-#: rustconn/src/terminal/tab_menu.rs:1592
+#: rustconn/src/terminal/tab_menu.rs:1647
 #: rustconn/src/terminal/tab_menu_hosted.rs:175
 msgid "Duplicate Tab"
 msgstr "Varaqni nusxalash"
 
-#: rustconn/src/terminal/tab_menu.rs:1606
+#: rustconn/src/terminal/tab_menu.rs:1661
 msgid "Edit Connection…"
 msgstr "Ulanishni tahrirlash…"
 
-#: rustconn/src/terminal/tab_menu.rs:1638
+#: rustconn/src/terminal/tab_menu.rs:1693
 #: rustconn/src/terminal/tab_menu_hosted.rs:194
 msgid "Save Output…"
 msgstr "Chiqishni saqlash…"
 
-#: rustconn/src/terminal/tab_menu.rs:1697
+#: rustconn/src/terminal/tab_menu.rs:1752
 msgid "Close Others"
 msgstr "Boshqalarni yopish"
 
-#: rustconn/src/terminal/tab_menu.rs:1702
+#: rustconn/src/terminal/tab_menu.rs:1757
 msgid "Close to the Left"
 msgstr "Chapdagilarni yopish"
 
-#: rustconn/src/terminal/tab_menu.rs:1703
+#: rustconn/src/terminal/tab_menu.rs:1758
 msgid "Close to the Right"
 msgstr "O'ngdagilarni yopish"
 
-#: rustconn/src/terminal/tab_menu.rs:1707
+#: rustconn/src/terminal/tab_menu.rs:1762
 msgid "Close All Ungrouped"
 msgstr "Guruhlashtirilmaganlarni yopish"
 
-#: rustconn/src/terminal/tab_menu.rs:1711
+#: rustconn/src/terminal/tab_menu.rs:1766
 msgid "Close All Tabs"
 msgstr "Barcha varaqlarni yopish"
 
@@ -14875,7 +14901,7 @@ msgid "Info"
 msgstr "Ma'lumot"
 
 #: rustconn/src/toast.rs:365 rustconn/src/toast.rs:385
-#: rustconn/src/window/batch_edit.rs:258 rustconn/src/window/key_setup.rs:880
+#: rustconn/src/window/batch_edit.rs:258 rustconn/src/window/key_setup.rs:885
 msgid "Undo"
 msgstr "Bekor qilish"
 
@@ -14896,7 +14922,7 @@ msgid "Show Window"
 msgstr "Oynani ko’rsatish"
 
 #: rustconn/src/tray.rs:274 rustconn/src/tray.rs:647
-#: rustconn/src/window/sorting.rs:185
+#: rustconn/src/window/sorting.rs:189
 msgid "Favorites"
 msgstr "Sevimlilar"
 
@@ -14917,7 +14943,7 @@ msgstr "{} faol sessiya(lar)"
 msgid "An internal error interrupted the operation"
 msgstr "Ichki xato amalni to'xtatdi"
 
-#: rustconn/src/vault_ops.rs:50 rustconn/src/window/settings_glue.rs:440
+#: rustconn/src/vault_ops.rs:50 rustconn/src/window/settings_glue.rs:445
 msgid "Passphrase Does Not Open the Portable File"
 msgstr "Parol iborasi ko'chma faylni ochmaydi"
 
@@ -15167,7 +15193,7 @@ msgstr ""
 msgid "Jump Host Unavailable"
 msgstr "Oʻtish xosti mavjud emas"
 
-#: rustconn/src/window/clusters.rs:435 rustconn/src/window/rdp_vnc.rs:895
+#: rustconn/src/window/clusters.rs:435 rustconn/src/window/rdp_vnc.rs:896
 #: rustconn/src/window/session_start.rs:1264
 #: rustconn/src/window/session_start.rs:1330
 msgid "Connect Anyway"
@@ -15494,25 +15520,25 @@ msgstr ""
 "Bu seans boʻlingan koʻrinishda koʻrsatilgan. Avval uni oʻz varagʻiga "
 "qaytaring."
 
-#: rustconn/src/window/detach_actions.rs:281
-#: rustconn/src/window/detach_actions.rs:292
-#: rustconn/src/window/detach_actions.rs:299
-#: rustconn/src/window/detach_actions.rs:623
+#: rustconn/src/window/detach_actions.rs:335
+#: rustconn/src/window/detach_actions.rs:346
+#: rustconn/src/window/detach_actions.rs:353
+#: rustconn/src/window/detach_actions.rs:686
 msgid "Could not move the session to its own window."
 msgstr "Seansni oʻz oynasiga koʻchirib boʻlmadi."
 
-#: rustconn/src/window/detach_actions.rs:360
+#: rustconn/src/window/detach_actions.rs:419
 msgid "Could not move the session back to the main window."
 msgstr "Seansni asosiy oynaga qaytarib boʻlmadi."
 
-#: rustconn/src/window/detach_actions.rs:1063
-#: rustconn/src/window/detach_actions.rs:1087
+#: rustconn/src/window/detach_actions.rs:1127
+#: rustconn/src/window/detach_actions.rs:1151
 #: rustconn/src/window/group_broadcast.rs:464
 msgid "Tab Broadcast disabled — keystrokes go to the focused tab only"
 msgstr ""
 "Guruh translatsiyasi oʻchirildi — tugma bosishlar faqat faol varaqqa boradi"
 
-#: rustconn/src/window/detach_actions.rs:1112
+#: rustconn/src/window/detach_actions.rs:1176
 msgid "Tab Broadcast needs two or more terminal tabs"
 msgstr "Guruh translatsiyasi uchun kamida ikkita terminal yorligʻi kerak"
 
@@ -15639,10 +15665,12 @@ msgstr "tunnel oʻtadigan SSH ulanishi endi mavjud emas"
 #: rustconn/src/window/edit_actions.rs:1286
 msgid ""
 "The SOCKS proxy password variable ‘{}’ is not secret, so it was not used. "
-"Mark it as secret in Global Variables."
+"Mark it as secret where it is defined: in Global Variables or in the "
+"connection’s Local Variables."
 msgstr ""
 "SOCKS proksi parol o'zgaruvchisi ‘{}’ maxfiy emas, shuning uchun "
-"ishlatilmadi. Uni Global o'zgaruvchilarda maxfiy deb belgilang."
+"ishlatilmadi. Uni aniqlangan joyida maxfiy deb belgilang: Global "
+"o'zgaruvchilarda yoki ulanishning Mahalliy o'zgaruvchilarida."
 
 #: rustconn/src/window/edit_actions.rs:1292
 msgid "The SOCKS proxy password variable ‘{}’ has no value"
@@ -15656,8 +15684,8 @@ msgstr "SOCKS relesini ishga tushirib bo'lmadi: {}"
 #: rustconn/src/window/edit_actions.rs:1742
 #: rustconn/src/window/edit_actions.rs:2010
 #: rustconn/src/window/edit_actions.rs:2141
-#: rustconn/src/window/protocols.rs:1785 rustconn/src/window/protocols.rs:1843
-#: rustconn/src/window/protocols.rs:2215 rustconn/src/window/protocols.rs:2884
+#: rustconn/src/window/protocols.rs:1911 rustconn/src/window/protocols.rs:1969
+#: rustconn/src/window/protocols.rs:2341 rustconn/src/window/protocols.rs:3026
 msgid "Could not open the SSH tunnel: {}"
 msgstr "SSH tunnelini ochib boʻlmadi: {}"
 
@@ -16269,42 +16297,42 @@ msgstr "“{}” ulanishi qoʻshildi"
 msgid "Failed to add the connection"
 msgstr "Ulanishni qoʻshib boʻlmadi"
 
-#: rustconn/src/window/key_setup.rs:680
+#: rustconn/src/window/key_setup.rs:683
 msgid "The connection could not be read. Try again."
 msgstr "Ulanishni o'qib bo'lmadi. Qayta urinib ko'ring."
 
-#: rustconn/src/window/key_setup.rs:867
+#: rustconn/src/window/key_setup.rs:872
 msgid "The key works, but the connection could not be switched to it: {}"
 msgstr "Kalit ishlaydi, lekin ulanishni unga o'tkazib bo'lmadi: {}"
 
-#: rustconn/src/window/key_setup.rs:879
+#: rustconn/src/window/key_setup.rs:884
 msgid "'{}' now signs in with a key"
 msgstr "«{}» endi kalit bilan kiradi"
 
-#: rustconn/src/window/key_setup.rs:907 rustconn/src/window/wizard.rs:42
+#: rustconn/src/window/key_setup.rs:912 rustconn/src/window/wizard.rs:42
 #: rustconn/src/window/wizard.rs:86 rustconn/src/window/wizard.rs:276
 #: rustconn/src/window/wizard.rs:320 rustconn/src/window/wizard.rs:376
 #: rustconn/src/window/wizard.rs:380
 msgid "the application is busy"
 msgstr "ilova band"
 
-#: rustconn/src/window/key_setup.rs:911
+#: rustconn/src/window/key_setup.rs:916
 msgid "the connection no longer exists"
 msgstr "ulanish endi mavjud emas"
 
-#: rustconn/src/window/key_setup.rs:914
+#: rustconn/src/window/key_setup.rs:919
 msgid "the connection is not an SSH connection"
 msgstr "ulanish SSH ulanishi emas"
 
-#: rustconn/src/window/key_setup.rs:938
+#: rustconn/src/window/key_setup.rs:943
 msgid "Restored the previous sign-in settings for '{}'"
 msgstr "«{}» uchun oldingi kirish sozlamalari tiklandi"
 
-#: rustconn/src/window/key_setup.rs:945
+#: rustconn/src/window/key_setup.rs:950
 msgid "The previous sign-in settings could not be restored."
 msgstr "Oldingi kirish sozlamalarini tiklab bo'lmadi."
 
-#: rustconn/src/window/key_setup.rs:989
+#: rustconn/src/window/key_setup.rs:994
 msgid ""
 "Once the session is open and the host key is recorded, choose Set Up Key "
 "Authentication again."
@@ -16312,11 +16340,11 @@ msgstr ""
 "Seans ochilib, xost kaliti yozib olingach, yana «Kalit bilan "
 "autentifikatsiyani sozlash»ni tanlang."
 
-#: rustconn/src/window/key_setup.rs:1017
+#: rustconn/src/window/key_setup.rs:1022
 msgid "Delete Generated Key?"
 msgstr "Yaratilgan kalit o'chirilsinmi?"
 
-#: rustconn/src/window/key_setup.rs:1019
+#: rustconn/src/window/key_setup.rs:1024
 msgid ""
 "The key files are removed from this computer. If the public key was already "
 "installed, it stays in the server's authorized_keys."
@@ -16336,7 +16364,7 @@ msgstr "Notoʻgʻri parol iboralari juda koʻp. Kalit SSH agentiga qoʻshilmadi.
 msgid "Could not add the SSH key to the agent: {}"
 msgstr "SSH kalitini agentga qoʻshib boʻlmadi: {}"
 
-#: rustconn/src/window/local_shell.rs:199 rustconn/src/window/protocols.rs:567
+#: rustconn/src/window/local_shell.rs:199 rustconn/src/window/protocols.rs:676
 msgid "The command contains a NUL character and cannot be run"
 msgstr "Buyruqda NUL belgisi bor va uni bajarib bo‘lmaydi"
 
@@ -16369,11 +16397,11 @@ msgstr "Buyruq makrosi"
 msgid "“{}” was not sent. {}"
 msgstr "«{}» yuborilmadi. {}"
 
-#: rustconn/src/window/mc_launch.rs:73
+#: rustconn/src/window/mc_launch.rs:83
 msgid "Midnight Commander (mc) is not installed."
 msgstr "Midnight Commander (mc) o'rnatilmagan."
 
-#: rustconn/src/window/mc_launch.rs:125
+#: rustconn/src/window/mc_launch.rs:135
 msgid ""
 "The saved password for “{}” was refused. Type the password in the mc tab "
 "when mc waits for it."
@@ -16381,18 +16409,18 @@ msgstr ""
 "«{}» uchun saqlangan parol rad etildi. mc uni kutganda, parolni mc varag‘ida "
 "kiriting."
 
-#: rustconn/src/window/mc_launch.rs:132
+#: rustconn/src/window/mc_launch.rs:142
 msgid "Opening mc SFTP…"
 msgstr "mc SFTP ochilmoqda…"
 
-#: rustconn/src/window/mc_launch.rs:199
+#: rustconn/src/window/mc_launch.rs:209
 msgid ""
 "mc did not get a password from RustConn. Type it in the mc tab when mc waits "
 "for it."
 msgstr ""
 "mc RustConn’dan parol olmadi. mc uni kutganda, parolni mc varag‘ida kiriting."
 
-#: rustconn/src/window/mc_launch.rs:473
+#: rustconn/src/window/mc_launch.rs:483
 msgid ""
 "RustConn could not hand the password to mc. Type it in the mc tab when mc "
 "waits for it."
@@ -16400,11 +16428,11 @@ msgstr ""
 "RustConn parolni mc’ga uzata olmadi. mc uni kutganda, parolni mc varag‘ida "
 "kiriting."
 
-#: rustconn/src/window/mc_launch.rs:612
+#: rustconn/src/window/mc_launch.rs:622
 msgid "Password for {}"
 msgstr "{} uchun parol"
 
-#: rustconn/src/window/mc_launch.rs:614
+#: rustconn/src/window/mc_launch.rs:624
 msgid ""
 "Midnight Commander signs in to this server with it. RustConn keeps it only "
 "while this mc tab is open."
@@ -16412,29 +16440,29 @@ msgstr ""
 "Midnight Commander bu serverga u bilan kiradi. RustConn uni faqat ushbu mc "
 "varag‘i ochiq turganda saqlaydi."
 
-#: rustconn/src/window/mod.rs:438
+#: rustconn/src/window/mod.rs:444
 msgid "The jump host set for “{}” no longer exists."
 msgstr "«{}» uchun belgilangan oʻtish xosti endi mavjud emas."
 
-#: rustconn/src/window/mod.rs:442
+#: rustconn/src/window/mod.rs:448
 msgid "“{}” is set to use itself as its jump host."
 msgstr "«{}» oʻzini oʻtish xosti sifatida ishlatishga sozlangan."
 
-#: rustconn/src/window/mod.rs:454
+#: rustconn/src/window/mod.rs:460
 msgid "The setting is inherited from the group “{}”."
 msgstr "Sozlama «{}» guruhidan meros qilib olinadi."
 
-#: rustconn/src/window/mod.rs:459
+#: rustconn/src/window/mod.rs:465
 msgid "The setting is the Global Jump Host in Settings."
 msgstr "Bu sozlamalardagi global oʻtish xosti."
 
-#: rustconn/src/window/mod.rs:464
+#: rustconn/src/window/mod.rs:470
 msgid ""
 "Connecting to “{}” now reaches the server directly, without a jump host."
 msgstr ""
 "«{}» ga ulanish endi serverga oʻtish xostisiz toʻgʻridan-toʻgʻri yetadi."
 
-#: rustconn/src/window/mod.rs:468
+#: rustconn/src/window/mod.rs:474
 msgid ""
 "Connecting to “{}” now skips that jump host and uses only the rest of its "
 "configured route."
@@ -16442,19 +16470,19 @@ msgstr ""
 "«{}» ga ulanish endi oʻsha oʻtish xostini oʻtkazib yuboradi va faqat "
 "sozlangan marshrutning qolganidan foydalanadi."
 
-#: rustconn/src/window/mod.rs:526
+#: rustconn/src/window/mod.rs:532
 msgid "RustConn - {}"
 msgstr "RustConn — {}"
 
-#: rustconn/src/window/mod.rs:588
+#: rustconn/src/window/mod.rs:594
 msgid "Close RustConn?"
 msgstr "RustConn yopilsinmi?"
 
-#: rustconn/src/window/mod.rs:590
+#: rustconn/src/window/mod.rs:596
 msgid "{} session tab(s) are open. Active connections will be disconnected."
 msgstr "{} ta seans varag'i ochiq. Faol ulanishlar uziladi."
 
-#: rustconn/src/window/mod.rs:627
+#: rustconn/src/window/mod.rs:633
 msgid ""
 "Settings could not be read, so defaults are in use. The unreadable file was "
 "kept as {}."
@@ -16462,7 +16490,7 @@ msgstr ""
 "Sozlamalarni o'qib bo'lmadi, shuning uchun standart qiymatlar ishlatilmoqda. "
 "O'qib bo'lmaydigan fayl {} sifatida saqlandi."
 
-#: rustconn/src/window/mod.rs:632
+#: rustconn/src/window/mod.rs:638
 msgid ""
 "These settings were saved by a newer RustConn ({}). A backup is kept before "
 "they are changed."
@@ -16470,7 +16498,7 @@ msgstr ""
 "Ushbu sozlamalar yangiroq RustConn ({}) tomonidan saqlangan. Ular "
 "o'zgartirilishdan oldin zaxira nusxa saqlanadi."
 
-#: rustconn/src/window/mod.rs:657
+#: rustconn/src/window/mod.rs:663
 msgid "Cloud sync failed for '{}': {}"
 msgstr "'{}' uchun bulutli sinxronlash muvaffaqiyatsiz tugadi: {}"
 
@@ -17235,27 +17263,33 @@ msgstr "{} ta element ko'chirildi."
 msgid "Failed to move {} item(s):"
 msgstr "{} ta elementni ko'chirib bo'lmadi:"
 
-#: rustconn/src/window/protocols.rs:566
+#: rustconn/src/window/protocols.rs:421
+msgid "The host or user name starts with a dash, so it was not used"
+msgstr ""
+"Xost yoki foydalanuvchi nomi chiziqcha bilan boshlanadi, shuning uchun u "
+"ishlatilmadi"
+
+#: rustconn/src/window/protocols.rs:675
 msgid "Invalid variable: {}"
 msgstr "Yaroqsiz oʻzgaruvchi: {}"
 
-#: rustconn/src/window/protocols.rs:990
+#: rustconn/src/window/protocols.rs:1105
 msgid "Could not launch external viewer ‘{}’: {}"
 msgstr "Tashqi ko'ruvchini ‘{}’ ishga tushirib bo'lmadi: {}"
 
-#: rustconn/src/window/protocols.rs:1642
+#: rustconn/src/window/protocols.rs:1757
 msgid "Jump host unreachable, connecting through ‘{}’"
 msgstr "Oraliq xost mavjud emas, ‘{}’ orqali ulanilmoqda"
 
-#: rustconn/src/window/protocols.rs:1649
+#: rustconn/src/window/protocols.rs:1764
 msgid "No jump host responded, trying ‘{}’"
 msgstr "Hech bir oraliq xost javob bermadi, ‘{}’ sinab koʻrilmoqda"
 
-#: rustconn/src/window/protocols.rs:2290
+#: rustconn/src/window/protocols.rs:2416
 msgid "No SPICE viewer found. Install virt-viewer."
 msgstr "SPICE ko'ruvchisi topilmadi. virt-viewer o'rnating."
 
-#: rustconn/src/window/protocols.rs:2809
+#: rustconn/src/window/protocols.rs:2951
 msgid ""
 "evil-winrm was not found on this computer. Install it outside the Flatpak, "
 "from your distribution or with: gem install evil-winrm. It must be on the "
@@ -17268,7 +17302,7 @@ msgstr ""
 "o'zgaruvchisida bo'lishi kerak (buni faqat ~/.bashrc'da emas, ~/.profile'da "
 "belgilang)."
 
-#: rustconn/src/window/protocols.rs:2812
+#: rustconn/src/window/protocols.rs:2954
 msgid ""
 "evil-winrm cannot run inside the Snap. Connect to Windows over SSH instead, "
 "or use the Flatpak or a distribution package of RustConn"
@@ -17276,7 +17310,7 @@ msgstr ""
 "evil-winrm Snap ichida ishlay olmaydi. Buning o'rniga Windows'ga SSH orqali "
 "ulaning yoki RustConn'ning Flatpak yoki distributiv paketidan foydalaning"
 
-#: rustconn/src/window/protocols.rs:2815
+#: rustconn/src/window/protocols.rs:2957
 msgid ""
 "evil-winrm is not installed. Install your distribution's package, if it has "
 "one, or run: gem install --user-install evil-winrm. Add the bin folder of "
@@ -17290,27 +17324,27 @@ msgstr ""
 "kirish qobig'ingiz PATH ga qo'shing. macOS'da tizim Ruby'si o'rniga Homebrew "
 "Ruby'sidan (brew install ruby) foydalaning."
 
-#: rustconn/src/window/protocols.rs:3280
+#: rustconn/src/window/protocols.rs:3435
 msgid "Invalid config: {}"
 msgstr "Notoʻgʻri konfiguratsiya: {}"
 
-#: rustconn/src/window/protocols.rs:3303
+#: rustconn/src/window/protocols.rs:3458
 msgid "{} requires '{}' CLI tool"
 msgstr "{} uchun ‘{}’ CLI vositasi talab qilinadi"
 
-#: rustconn/src/window/protocols.rs:3477
+#: rustconn/src/window/protocols.rs:3632
 msgid "Install picocom for Serial connections"
 msgstr "Serial ulanishlar uchun picocom o'rnating"
 
-#: rustconn/src/window/protocols.rs:3663
+#: rustconn/src/window/protocols.rs:3818
 msgid "Install kubectl for Kubernetes connections"
 msgstr "Kubernetes ulanishlari uchun kubectl o'rnating"
 
-#: rustconn/src/window/protocols.rs:3679
+#: rustconn/src/window/protocols.rs:3834
 msgid "Configure pod and container for Kubernetes"
 msgstr "Kubernetes uchun pod va konteynerni sozlang"
 
-#: rustconn/src/window/protocols.rs:3914
+#: rustconn/src/window/protocols.rs:4069
 msgid "Install mosh for MOSH connections"
 msgstr "MOSH ulanishlari uchun mosh o’rnating"
 
@@ -17318,15 +17352,15 @@ msgstr "MOSH ulanishlari uchun mosh o’rnating"
 msgid "Warning: SSH agent socket {}: {}"
 msgstr "Ogohlantirish: SSH agent soketi {}: {}"
 
-#: rustconn/src/window/rdp_vnc.rs:393 rustconn/src/window/rdp_vnc.rs:1686
+#: rustconn/src/window/rdp_vnc.rs:394 rustconn/src/window/rdp_vnc.rs:1691
 msgid "SSH tunnel failed: {}"
 msgstr "SSH tunnel muvaffaqiyatsiz: {}"
 
-#: rustconn/src/window/rdp_vnc.rs:891
+#: rustconn/src/window/rdp_vnc.rs:892
 msgid "Use Legacy RDP Security?"
 msgstr "Eski RDP xavfsizligidan foydalanilsinmi?"
 
-#: rustconn/src/window/rdp_vnc.rs:893
+#: rustconn/src/window/rdp_vnc.rs:894
 msgid ""
 "This server only supports Standard RDP Security, which is weaker than TLS or "
 "Network Level Authentication. Continue with the external RDP client?"
@@ -17335,11 +17369,11 @@ msgstr ""
 "bo‘lgan standart RDP xavfsizligini qo‘llab-quvvatlaydi. Tashqi RDP mijozi "
 "bilan davom etilsinmi?"
 
-#: rustconn/src/window/rdp_vnc.rs:924 rustconn/src/window/rdp_vnc.rs:1241
+#: rustconn/src/window/rdp_vnc.rs:925 rustconn/src/window/rdp_vnc.rs:1242
 msgid "Certificate changed"
 msgstr "Sertifikat oʻzgardi"
 
-#: rustconn/src/window/rdp_vnc.rs:926 rustconn/src/window/rdp_vnc.rs:1243
+#: rustconn/src/window/rdp_vnc.rs:927 rustconn/src/window/rdp_vnc.rs:1244
 msgid "Accept new certificate"
 msgstr "Yangi sertifikatni qabul qilish"
 
@@ -17483,7 +17517,7 @@ msgid "Timed out"
 msgstr "Vaqt tugadi"
 
 #: rustconn/src/window/remote_script.rs:591
-#: rustconn/src/window/remote_script.rs:1534
+#: rustconn/src/window/remote_script.rs:1529
 msgid "Cancelled"
 msgstr "Bekor qilindi"
 
@@ -17585,37 +17619,37 @@ msgstr[0] ""
 "{} xostda kirish foydalanuvchilari nomidan ishga tushadi va oʻzgarishlarini "
 "qaytarib boʻlmaydi."
 
-#: rustconn/src/window/remote_script.rs:1758
+#: rustconn/src/window/remote_script.rs:1761
 msgid "Asked by {} — the answer is used for every host that asks it."
 msgstr "{} so'radi — javob uni so'ragan har bir host uchun ishlatiladi."
 
-#: rustconn/src/window/remote_script.rs:1763
+#: rustconn/src/window/remote_script.rs:1766
 msgid "Asked by {} — this answer is used for this host only."
 msgstr "{} so'radi — bu javob faqat shu host uchun ishlatiladi."
 
-#: rustconn/src/window/remote_script.rs:1792
+#: rustconn/src/window/remote_script.rs:1795
 msgid "[further output dropped]"
 msgstr "[keyingi chiqish tashlab yuborildi]"
 
-#: rustconn/src/window/remote_script.rs:1946
+#: rustconn/src/window/remote_script.rs:1949
 msgid "The output folder could not be created, so host output is not saved: {}"
 msgstr ""
 "Chiqish jildini yaratib boʻlmadi, shuning uchun xostlar chiqishi "
 "saqlanmaydi: {}"
 
-#: rustconn/src/window/remote_script.rs:1987
+#: rustconn/src/window/remote_script.rs:1990
 msgid "The output of {} could not be saved: {}"
 msgstr "{} chiqishini saqlab boʻlmadi: {}"
 
-#: rustconn/src/window/remote_script.rs:2035
+#: rustconn/src/window/remote_script.rs:2038
 msgid "Succeeded: {}, not succeeded: {}"
 msgstr "Muvaffaqiyatli: {}, muvaffaqiyatsiz: {}"
 
-#: rustconn/src/window/remote_script.rs:2055
+#: rustconn/src/window/remote_script.rs:2058
 msgid "Stop the Script?"
 msgstr "Skript to'xtatilsinmi?"
 
-#: rustconn/src/window/remote_script.rs:2057
+#: rustconn/src/window/remote_script.rs:2060
 msgid ""
 "It is stopped on every host still running it, and the window closes. Changes "
 "it has already made stay in place."
@@ -17623,15 +17657,15 @@ msgstr ""
 "Skript hali ishlayotgan barcha xostlarda to'xtatiladi va oyna yopiladi. U "
 "allaqachon kiritgan o'zgarishlar saqlanib qoladi."
 
-#: rustconn/src/window/remote_script.rs:2060
+#: rustconn/src/window/remote_script.rs:2063
 msgid "Keep Running"
 msgstr "Ishlashda davom etsin"
 
-#: rustconn/src/window/remote_script.rs:2061
+#: rustconn/src/window/remote_script.rs:2064
 msgid "Stop and Close"
 msgstr "To'xtatish va yopish"
 
-#: rustconn/src/window/remote_script.rs:2102
+#: rustconn/src/window/remote_script.rs:2105
 msgid "Script finished. {}"
 msgstr "Skript yakunlandi. {}"
 
@@ -17851,7 +17885,7 @@ msgstr "Yuboriladigan matn…"
 msgid "Append newline (press Enter)"
 msgstr "Yangi qator qo'shish (Enter bosing)"
 
-#: rustconn/src/window/settings_glue.rs:197
+#: rustconn/src/window/settings_glue.rs:202
 msgid ""
 "Settings were not saved. If you just restored a backup, restart RustConn and "
 "try again."
@@ -17859,15 +17893,15 @@ msgstr ""
 "Sozlamalar saqlanmadi. Agar siz hozirgina zaxira nusxasini tiklagan "
 "bo'lsangiz, RustConn'ni qayta ishga tushiring va qayta urinib ko'ring."
 
-#: rustconn/src/window/settings_glue.rs:224
+#: rustconn/src/window/settings_glue.rs:229
 msgid "Settings saved"
 msgstr "Sozlamalar saqlandi"
 
-#: rustconn/src/window/settings_glue.rs:261
+#: rustconn/src/window/settings_glue.rs:266
 msgid "Passphrase Not Saved on This Computer"
 msgstr "Parol iborasi bu kompyuterda saqlanmadi"
 
-#: rustconn/src/window/settings_glue.rs:263
+#: rustconn/src/window/settings_glue.rs:268
 msgid ""
 "The passphrase could not be encrypted for local storage, so it is kept for "
 "this session only and you will be asked for it again after a restart. Choose "
@@ -17879,7 +17913,7 @@ msgstr ""
 "so'raladi. Buning o'rniga «Tizim kalitlar shodasi»ni tanlang yoki RustConn "
 "o'z ma'lumotlar katalogiga yozishi mumkinligini tekshiring."
 
-#: rustconn/src/window/settings_glue.rs:442
+#: rustconn/src/window/settings_glue.rs:447
 msgid ""
 "The passphrase you saved does not decrypt the portable credential file, so "
 "none of the passwords in it can be read. Open Settings ▸ Secrets and enter "
@@ -17984,18 +18018,18 @@ msgstr "Snippetni bajarishdan oldin terminal seansini oching."
 msgid "Enter Variable Values"
 msgstr "O'zgaruvchi qiymatlarini kiriting"
 
-#: rustconn/src/window/sorting.rs:414
+#: rustconn/src/window/sorting.rs:418
 msgid "Moved into the collapsed group “{}”"
 msgstr "Yigʻilgan “{}” guruhiga koʻchirildi"
 
-#: rustconn/src/window/sorting.rs:502 rustconn/src/window/sorting.rs:523
+#: rustconn/src/window/sorting.rs:506 rustconn/src/window/sorting.rs:527
 msgid ""
 "Imported folders are managed by sync and their structure cannot be changed"
 msgstr ""
 "Import qilingan jildlar sinxronizatsiya tomonidan boshqariladi va ularning "
 "tuzilmasini oʻzgartirish mumkin emas"
 
-#: rustconn/src/window/sorting.rs:534
+#: rustconn/src/window/sorting.rs:538
 msgid "Cannot move a folder into one of its own subfolders"
 msgstr "Papkani oʻzining ichki papkalaridan biriga koʻchirib boʻlmaydi"
 
@@ -18226,6 +18260,13 @@ msgstr "Ulanishlar menejeri"
 #: rustconn/assets/io.github.totoshko88.RustConn.desktop:11
 msgid "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;connection;terminal;remote;kubernetes;k8s;serial;sftp;"
 msgstr "ssh;rdp;vnc;spice;mosh;telnet;zerotrust;ulanish;terminal;masofaviy;kubernetes;k8s;serial;sftp;"
+
+#~ msgid ""
+#~ "Passwords are stored in your password manager and not included in "
+#~ "exports. Export your credential structure separately if needed."
+#~ msgstr ""
+#~ "Parollar parol menejeringizda saqlanadi va eksportga kiritilmaydi. Kerak "
+#~ "bo'lsa, hisob ma'lumotlari tuzilmasini alohida eksport qiling."
 
 #~ msgid "Generate connections from a script"
 #~ msgstr "Skriptdan ulanishlarni yaratish"

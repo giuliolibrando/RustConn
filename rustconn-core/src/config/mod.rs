@@ -23,8 +23,8 @@ pub use settings::{
     SIDEBAR_ROW_MARGIN_MAX, SIDEBAR_ROW_MARGIN_MIN, SIDEBAR_WIDTH_DEFAULT, SIDEBAR_WIDTH_MAX,
     SIDEBAR_WIDTH_MIN, SecretBackendProfile, SecretBackendType, SecretSettings,
     SessionRestoreSettings, SessionToolbarHandlePosition, SidebarAutoAction, SidebarFontSize,
-    StartupAction, TerminalSettings, UiSettings, clamp_sidebar_width, remove_profile_data_dir,
-    sidebar_action_on_session_closed, sidebar_action_on_session_shown,
+    StartupAction, TabTitleFormat, TerminalSettings, UiSettings, clamp_sidebar_width,
+    remove_profile_data_dir, sidebar_action_on_session_closed, sidebar_action_on_session_shown,
 };
 pub use version_skew::is_newer_than_running;
 pub(crate) use version_skew::quarantine_file;
