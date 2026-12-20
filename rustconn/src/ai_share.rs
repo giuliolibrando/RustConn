@@ -10,11 +10,14 @@
 //!   time, the window shows what it wants to type and asks: **Allow Once**, or
 //!   **Allow Until Sharing Stops** for the rest of that share.
 //! - Before the server opens a connection or runs a command, the window asks
-//!   (the MCP client's own dialog is only the fallback when no window runs).
+//!   (the MCP client's own dialog is only the fallback when no window runs, or
+//!   when the window cannot tell that `rustconn-cli` is asking), and names the
+//!   program that asks.
 //!
 //! Every share, answer and keystroke batch goes to the activity record: kept
 //! in memory for **AI Assistant Activity**, and appended to
-//! `ai-activity.log` in the configuration directory.
+//! `ai-activity.log` in the configuration directory. The file keeps how many
+//! characters were typed, not the text.
 //!
 //! The shares belong to the application, not to one window, so a tab keeps its
 //! share when it moves to a window of its own; every window that shows shared
@@ -34,7 +37,7 @@ use adw::prelude::*;
 use gtk4::{gio, glib};
 use libadwaita as adw;
 use rustconn_core::terminal_share::{
-    self, ConfirmAction, DEFAULT_LINES, Request, Response, Server, SharedTerminal,
+    self, ConfirmAction, DEFAULT_LINES, Peer, Request, Response, Server, SharedTerminal,
     USER_ANSWER_TIMEOUT, last_lines,
 };
 use uuid::Uuid;
@@ -186,15 +189,18 @@ fn ensure_server() -> Result<(), String> {
     }
     let path = terminal_share::socket_path(rustconn_core::config::config_dir_override().as_deref())
         .map_err(|e| e.to_string())?;
-    let (sender, receiver) = async_channel::unbounded::<(Request, SyncSender<Response>)>();
-    let handler: terminal_share::Handler = Arc::new(move |request| {
+    let (sender, receiver) = async_channel::unbounded::<(Request, Peer, SyncSender<Response>)>();
+    let handler: terminal_share::Handler = Arc::new(move |request, peer| {
         let wait = if request.may_ask_user() {
             USER_ANSWER_TIMEOUT + ANSWER_TIMEOUT
         } else {
             ANSWER_TIMEOUT
         };
         let (reply, answer) = std::sync::mpsc::sync_channel(1);
-        if sender.send_blocking((request, reply)).is_err() {
+        if sender
+            .send_blocking((request, peer.clone(), reply))
+            .is_err()
+        {
             return Response::Error {
                 message: "RustConn is closing".to_string(),
             };
@@ -208,8 +214,8 @@ fn ensure_server() -> Result<(), String> {
     let server = Server::start(path, handler).map_err(|e| e.to_string())?;
     tracing::info!(socket = %server.path().display(), "serving AI assistants");
     glib::spawn_future_local(async move {
-        while let Ok((request, reply)) = receiver.recv().await {
-            handle(request, Rc::new(RefCell::new(Some(reply))));
+        while let Ok((request, peer, reply)) = receiver.recv().await {
+            handle(request, &peer, Rc::new(RefCell::new(Some(reply))));
         }
     });
     SERVER.with_borrow_mut(|slot| *slot = Some(server));
@@ -228,7 +234,7 @@ fn error(reply: &Reply, message: String) {
 
 /// Answers a request, at once or once the user has. Entries whose terminal is
 /// gone (the tab closed) are dropped first.
-fn handle(request: Request, reply: Reply) {
+fn handle(request: Request, peer: &Peer, reply: Reply) {
     let gone: Vec<Uuid> = SHARED.with_borrow(|shared| {
         shared
             .iter()
@@ -251,7 +257,7 @@ fn handle(request: Request, reply: Reply) {
             answer(&reply, read(&session, lines.unwrap_or(DEFAULT_LINES)));
         }
         Request::Send { session, text } => send(&session, text, reply),
-        Request::Confirm { action } => confirm(&action, reply),
+        Request::Confirm { action } => confirm(&action, peer, reply),
     }
 }
 
@@ -399,10 +405,18 @@ fn send(session: &str, text: String, reply: Reply) {
 
 fn type_into(terminal: &Terminal, info: &SharedTerminal, text: &str, reply: &Reply) {
     terminal.feed_child(text.as_bytes());
-    record(&i18n_f(
-        "Typed into “{}”: {}",
-        &[&info.name, &one_line(&visible_keys(text))],
-    ));
+    // What was typed stays in this session's view only: it can hold anything
+    // the assistant typed, so the file keeps its length.
+    record_apart(
+        &i18n_f(
+            "Typed into “{}”: {}",
+            &[&info.name, &one_line(&visible_keys(text))],
+        ),
+        &i18n_f(
+            "Typed {} characters into “{}”",
+            &[&text.chars().count().to_string(), &info.name],
+        ),
+    );
     answer(
         reply,
         Response::Sent {
@@ -412,7 +426,9 @@ fn type_into(terminal: &Terminal, info: &SharedTerminal, text: &str, reply: &Rep
 }
 
 /// Asks the user whether the MCP server may open a connection or run a command.
-fn confirm(action: &ConfirmAction, reply: Reply) {
+/// The socket only lets `rustconn-cli` ask; the dialog names the program, so
+/// the user can tell their own from one they did not expect.
+fn confirm(action: &ConfirmAction, peer: &Peer, reply: Reply) {
     let (body, code, verb, destructive, what) = match action {
         ConfirmAction::Open { name, detail } => (
             i18n_f("An AI assistant wants to open “{}” ({}).", &[name, detail]),
@@ -432,6 +448,7 @@ fn confirm(action: &ConfirmAction, reply: Reply) {
             format!("{command} @ {}", hosts.join(", ")),
         ),
     };
+    let body = format!("{body}\n\n{}", i18n_f("Asked by {}", &[&peer.describe()]));
     let dialog = adw::AlertDialog::new(Some(&i18n("Allow the AI Assistant?")), Some(&body));
     if let Some(code) = code {
         dialog.set_extra_child(Some(&code_view(&code)));
@@ -535,19 +552,24 @@ fn one_line(text: &str) -> String {
 
 /// Adds `what` to the activity record, with the time.
 fn record(what: &str) {
+    record_apart(what, what);
+}
+
+/// Adds `shown` to this session's activity view and `kept` to
+/// `ai-activity.log`, with the time.
+fn record_apart(shown: &str, kept: &str) {
     let time = glib::DateTime::now_local()
         .and_then(|now| now.format("%Y-%m-%d %H:%M:%S"))
         .map(|time| time.to_string())
         .unwrap_or_default();
-    let line = format!("{time}  {what}");
     ACTIVITY.with_borrow_mut(|activity| {
         if activity.len() == ACTIVITY_KEPT {
             activity.pop_front();
         }
-        activity.push_back(line.clone());
+        activity.push_back(format!("{time}  {shown}"));
     });
     if let Some(path) = activity_file()
-        && let Err(e) = append(&path, &line)
+        && let Err(e) = append(&path, &format!("{time}  {kept}"))
     {
         tracing::warn!(%e, path = %path.display(), "AI activity: not written to the file");
     }

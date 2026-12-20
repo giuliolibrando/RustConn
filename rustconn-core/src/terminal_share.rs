@@ -9,7 +9,14 @@
 //! connection or runs a command. The socket lives in a directory
 //! only this user can enter (`$XDG_RUNTIME_DIR`, or a `0700` directory of
 //! their own under `/tmp` on macOS), and the window also checks that whoever
-//! connects runs as the same user.
+//! connects runs as the same user. It asks the user to confirm an action only
+//! for a `rustconn-cli` program (see [`Peer`]), so another program cannot put
+//! a question of its own in front of the user.
+//!
+//! In a Flatpak each instance has its own `$XDG_RUNTIME_DIR`, so the socket
+//! goes under `$XDG_RUNTIME_DIR/app/<app id>`, the directory Flatpak shares
+//! between the instances of one app and the host. A snap's apps share one
+//! `$XDG_RUNTIME_DIR` already.
 //!
 //! The wire format is one JSON [`Request`] per line, answered by one JSON
 //! [`Response`] line.
@@ -43,6 +50,8 @@ const IO_TIMEOUT: Duration = Duration::from_secs(5);
 pub const USER_ANSWER_TIMEOUT: Duration = Duration::from_secs(120);
 /// How often the accept loop looks whether it should stop.
 const ACCEPT_POLL: Duration = Duration::from_millis(200);
+/// The id of RustConn's Flatpak, under which a Flatpak window serves.
+const FLATPAK_APP_ID: &str = "io.github.totoshko88.RustConn";
 
 /// What the MCP server asks the window.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -144,6 +153,12 @@ pub enum Response {
         /// The terminal.
         terminal: SharedTerminal,
     },
+    /// The window does not ask the user for this program: only a request
+    /// from `rustconn-cli` gets a question in the window.
+    Unverified {
+        /// Why, naming the program when the system says which it is.
+        message: String,
+    },
     /// The request could not be answered.
     Error {
         /// Why.
@@ -204,13 +219,11 @@ pub fn socket_path(config_dir_override: Option<&Path>) -> Result<PathBuf, ShareE
 /// directory someone else made in its place is never trusted.
 fn socket_dir() -> Result<PathBuf, ShareError> {
     let uid = nix::unistd::getuid().as_raw();
-    let dir = match std::env::var_os("XDG_RUNTIME_DIR")
-        .map(PathBuf::from)
-        .filter(|dir| dir.is_dir())
-    {
-        Some(runtime) => runtime.join("rustconn"),
-        None => PathBuf::from(format!("/tmp/rustconn-{uid}")),
-    };
+    let dir = choose_dir(
+        runtime_dir().as_deref(),
+        std::env::var("FLATPAK_ID").ok().as_deref(),
+        uid,
+    );
     match std::fs::DirBuilder::new().mode(0o700).create(&dir) {
         Ok(()) => {}
         Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {}
@@ -218,6 +231,68 @@ fn socket_dir() -> Result<PathBuf, ShareError> {
     }
     check_private_dir(&dir, uid)?;
     Ok(dir)
+}
+
+/// `$XDG_RUNTIME_DIR`, when it is set and a directory.
+fn runtime_dir() -> Option<PathBuf> {
+    std::env::var_os("XDG_RUNTIME_DIR")
+        .map(PathBuf::from)
+        .filter(|dir| dir.is_dir())
+}
+
+/// Where the socket goes: `<runtime>/rustconn`; in a Flatpak (`flatpak_id`),
+/// `<runtime>/app/<flatpak_id>/rustconn`, which Flatpak shares between the
+/// app's instances (the window and `flatpak run --command=rustconn-cli`); and
+/// without a runtime directory (macOS), `/tmp/rustconn-<uid>`.
+fn choose_dir(runtime: Option<&Path>, flatpak_id: Option<&str>, uid: u32) -> PathBuf {
+    match (runtime, flatpak_id.filter(|id| is_app_id(id))) {
+        (Some(runtime), Some(id)) => runtime.join("app").join(id).join("rustconn"),
+        (Some(runtime), None) => runtime.join("rustconn"),
+        (None, _) => PathBuf::from(format!("/tmp/rustconn-{uid}")),
+    }
+}
+
+/// A Flatpak app id such as `io.github.totoshko88.RustConn`: dotted names of
+/// letters, digits, `_` and `-`, so it cannot step out of `app/`.
+fn is_app_id(id: &str) -> bool {
+    id.split('.').count() >= 2
+        && id.split('.').all(|part| {
+            !part.is_empty()
+                && part
+                    .chars()
+                    .all(|c| c.is_ascii_alphanumeric() || c == '_' || c == '-')
+        })
+}
+
+/// Outside a Flatpak, the directory a Flatpak window of RustConn serves from,
+/// so that a `rustconn-cli` installed on the host finds it.
+fn flatpak_dir_from_host(runtime: Option<&Path>, flatpak_id: Option<&str>) -> Option<PathBuf> {
+    if flatpak_id.is_some() {
+        return None;
+    }
+    runtime.map(|runtime| runtime.join("app").join(FLATPAK_APP_ID).join("rustconn"))
+}
+
+/// The socket a client should talk to: [`socket_path`], or, when nothing is
+/// there and RustConn runs as a Flatpak, the socket of the Flatpak window.
+///
+/// # Errors
+///
+/// As [`socket_path`].
+pub fn client_socket_path(config_dir_override: Option<&Path>) -> Result<PathBuf, ShareError> {
+    let path = socket_path(config_dir_override)?;
+    if path.exists() {
+        return Ok(path);
+    }
+    let uid = nix::unistd::getuid().as_raw();
+    let flatpak = flatpak_dir_from_host(
+        runtime_dir().as_deref(),
+        std::env::var("FLATPAK_ID").ok().as_deref(),
+    )
+    .filter(|dir| check_private_dir(dir, uid).is_ok())
+    .and_then(|dir| path.file_name().map(|name| dir.join(name)))
+    .filter(|candidate| candidate.exists());
+    Ok(flatpak.unwrap_or(path))
 }
 
 /// The directory is a real directory (not a link), owned by `uid`, and closed
@@ -280,7 +355,102 @@ pub fn request(path: &Path, request: &Request) -> Result<Response, ShareError> {
 }
 
 /// Answers requests on the window's side; called on the server's thread.
-pub type Handler = Arc<dyn Fn(Request) -> Response + Send + Sync>;
+pub type Handler = Arc<dyn Fn(Request, &Peer) -> Response + Send + Sync>;
+
+/// Decides whether the window may ask the user to confirm an action for the
+/// program at the other end; [`Peer::is_rustconn_cli`] unless a test says
+/// otherwise.
+pub type ConfirmCheck = fn(&Peer) -> bool;
+
+/// The program at the other end of a request.
+///
+/// Any program running as this user can reach the socket. Only the window's
+/// question is kept for `rustconn-cli`: the user would read a question another
+/// program put there as one from their assistant. This tells programs apart by
+/// their executable, so it stops a different program, not one that copies or
+/// renames `rustconn-cli`; such a program could run `rustconn-cli` itself.
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+pub struct Peer {
+    /// The executable, when the system says which it is: not for a process in
+    /// another PID namespace, such as another Flatpak instance.
+    pub program: Option<PathBuf>,
+}
+
+impl Peer {
+    /// The program at the other end of `stream`.
+    #[must_use]
+    pub fn of(stream: &UnixStream) -> Self {
+        Self {
+            program: peer_pid(stream).and_then(program_of),
+        }
+    }
+
+    /// Whether the request comes from a `rustconn-cli` executable (any file
+    /// whose name starts with `rustconn-cli`, such as `rustconn-cli-dev`)
+    /// that is still on disk.
+    #[must_use]
+    pub fn is_rustconn_cli(&self) -> bool {
+        self.program
+            .as_deref()
+            .and_then(Path::file_name)
+            .and_then(|name| name.to_str())
+            .is_some_and(|name| name.starts_with("rustconn-cli") && !name.ends_with(" (deleted)"))
+    }
+
+    /// The program for a message: its path, or a word that it is not known.
+    #[must_use]
+    pub fn describe(&self) -> String {
+        self.program.as_deref().map_or_else(
+            || "a program RustConn cannot identify".to_string(),
+            |path| path.display().to_string(),
+        )
+    }
+}
+
+/// The process id at the other end of `stream`, when the system gives one
+/// that means something here (not 0, as for a process in another PID
+/// namespace).
+fn peer_pid(stream: &UnixStream) -> Option<i32> {
+    #[cfg(any(target_os = "linux", target_os = "android"))]
+    let pid = nix::sys::socket::getsockopt(stream, nix::sys::socket::sockopt::PeerCredentials)
+        .ok()
+        .map(|cred| cred.pid());
+    #[cfg(target_vendor = "apple")]
+    let pid = nix::sys::socket::getsockopt(stream, nix::sys::socket::sockopt::LocalPeerPid).ok();
+    #[cfg(not(any(target_os = "linux", target_os = "android", target_vendor = "apple")))]
+    let pid: Option<i32> = {
+        let _ = stream;
+        None
+    };
+    pid.filter(|pid| *pid > 0)
+}
+
+/// The executable of process `pid`.
+fn program_of(pid: i32) -> Option<PathBuf> {
+    #[cfg(any(target_os = "linux", target_os = "android"))]
+    {
+        std::fs::read_link(format!("/proc/{pid}/exe")).ok()
+    }
+    #[cfg(target_vendor = "apple")]
+    {
+        // `ps` prints the path the process was started from, as the kernel
+        // keeps it; there is no safe call for it in the standard library.
+        let output = std::process::Command::new("/bin/ps")
+            .args(["-p", &pid.to_string(), "-o", "comm="])
+            .stdin(std::process::Stdio::null())
+            .stderr(std::process::Stdio::null())
+            .output()
+            .ok()
+            .filter(|output| output.status.success())?;
+        let path = PathBuf::from(String::from_utf8_lossy(&output.stdout).trim());
+        path.is_absolute().then_some(path)
+    }
+    #[cfg(not(any(target_os = "linux", target_os = "android", target_vendor = "apple")))]
+    {
+        let _ = pid;
+        None
+    }
+}
 
 /// A running socket server. Dropping it stops the server and removes the
 /// socket file.
@@ -303,6 +473,20 @@ impl Server {
     /// The I/O error of binding the socket, or [`std::io::ErrorKind::AddrInUse`]
     /// when another window serves it.
     pub fn start(path: PathBuf, handler: Handler) -> std::io::Result<Self> {
+        Self::start_checking(path, handler, Peer::is_rustconn_cli)
+    }
+
+    /// [`Server::start`], with `may_confirm` deciding for which programs the
+    /// window asks the user to confirm an action.
+    ///
+    /// # Errors
+    ///
+    /// As [`Server::start`].
+    pub fn start_checking(
+        path: PathBuf,
+        handler: Handler,
+        may_confirm: ConfirmCheck,
+    ) -> std::io::Result<Self> {
         if UnixStream::connect(&path).is_ok() {
             return Err(std::io::Error::new(
                 std::io::ErrorKind::AddrInUse,
@@ -317,7 +501,7 @@ impl Server {
         let stopping = Arc::clone(&stop);
         let thread = std::thread::Builder::new()
             .name("ai-terminal-share".to_string())
-            .spawn(move || accept_loop(&listener, &stopping, &handler))?;
+            .spawn(move || accept_loop(&listener, &stopping, &handler, may_confirm))?;
         Ok(Self {
             path,
             stop,
@@ -345,7 +529,12 @@ impl Drop for Server {
     }
 }
 
-fn accept_loop(listener: &UnixListener, stop: &AtomicBool, handler: &Handler) {
+fn accept_loop(
+    listener: &UnixListener,
+    stop: &AtomicBool,
+    handler: &Handler,
+    may_confirm: ConfirmCheck,
+) {
     while !stop.load(Ordering::Relaxed) {
         match listener.accept() {
             Ok((stream, _)) => {
@@ -353,7 +542,7 @@ fn accept_loop(listener: &UnixListener, stop: &AtomicBool, handler: &Handler) {
                 let spawned = std::thread::Builder::new()
                     .name("ai-terminal-request".to_string())
                     .spawn(move || {
-                        if let Err(e) = serve_one(&stream, &handler) {
+                        if let Err(e) = serve_one(&stream, &handler, may_confirm) {
                             tracing::debug!(%e, "AI terminal share: a request failed");
                         }
                     });
@@ -372,7 +561,11 @@ fn accept_loop(listener: &UnixListener, stop: &AtomicBool, handler: &Handler) {
     }
 }
 
-fn serve_one(stream: &UnixStream, handler: &Handler) -> std::io::Result<()> {
+fn serve_one(
+    stream: &UnixStream,
+    handler: &Handler,
+    may_confirm: ConfirmCheck,
+) -> std::io::Result<()> {
     stream.set_nonblocking(false)?;
     stream.set_read_timeout(Some(IO_TIMEOUT))?;
     stream.set_write_timeout(Some(IO_TIMEOUT))?;
@@ -380,7 +573,24 @@ fn serve_one(stream: &UnixStream, handler: &Handler) -> std::io::Result<()> {
         let mut line = String::new();
         BufReader::new(stream.take(MAX_REQUEST_BYTES)).read_line(&mut line)?;
         match serde_json::from_str::<Request>(&line) {
-            Ok(request) => handler(request),
+            Ok(request) => {
+                let peer = Peer::of(stream);
+                if matches!(request, Request::Confirm { .. }) && !may_confirm(&peer) {
+                    tracing::warn!(
+                        program = %peer.describe(),
+                        "AI terminal share: a confirmation not asked by rustconn-cli"
+                    );
+                    Response::Unverified {
+                        message: format!(
+                            "RustConn asks the user only for rustconn-cli, and this \
+                             request came from {}",
+                            peer.describe()
+                        ),
+                    }
+                } else {
+                    handler(request, &peer)
+                }
+            }
             Err(e) => Response::Error {
                 message: format!("not a request: {e}"),
             },
@@ -429,7 +639,7 @@ mod tests {
     use super::*;
 
     fn handler() -> Handler {
-        Arc::new(|request| match request {
+        Arc::new(|request, _peer| match request {
             Request::List => Response::Terminals {
                 terminals: vec![SharedTerminal {
                     id: "1".to_string(),
@@ -496,7 +706,7 @@ mod tests {
             .tempdir_in("/tmp")
             .expect("dir");
         let path = dir.path().join("s.sock");
-        let _server = Server::start(path.clone(), handler()).expect("server");
+        let _server = Server::start_checking(path.clone(), handler(), |_| true).expect("server");
         let asking = {
             let path = path.clone();
             std::thread::spawn(move || {
@@ -619,5 +829,121 @@ mod tests {
             request(&path, &send),
             Ok(Response::Error { message }) if message == expected
         ));
+    }
+
+    fn peer(path: &str) -> Peer {
+        Peer {
+            program: Some(PathBuf::from(path)),
+        }
+    }
+
+    #[test]
+    fn only_a_rustconn_cli_program_may_ask_for_a_confirmation() {
+        assert!(peer("/usr/bin/rustconn-cli").is_rustconn_cli());
+        assert!(peer("/home/u/.local/bin/rustconn-cli-dev").is_rustconn_cli());
+        assert!(peer("/snap/rustconn/12/usr/bin/rustconn-cli").is_rustconn_cli());
+        assert!(!peer("/usr/bin/rustconn").is_rustconn_cli());
+        assert!(!peer("/usr/bin/python3").is_rustconn_cli());
+        assert!(!peer("/tmp/rustconn-cli/evil").is_rustconn_cli());
+        assert!(!peer("/usr/bin/rustconn-cli (deleted)").is_rustconn_cli());
+        assert!(!Peer::default().is_rustconn_cli());
+    }
+
+    #[test]
+    fn the_peer_is_the_program_that_connected() {
+        let dir = tempfile::Builder::new()
+            .permissions(std::fs::Permissions::from_mode(0o700))
+            .tempdir_in("/tmp")
+            .expect("dir");
+        let path = dir.path().join("s.sock");
+        let echo: Handler = Arc::new(|_request, peer| Response::Error {
+            message: peer.describe(),
+        });
+        let _server = Server::start(path.clone(), echo).expect("server");
+        let Response::Error { message } = request(&path, &Request::List).expect("answer") else {
+            panic!("expected the peer back");
+        };
+        let me = std::env::current_exe().expect("exe");
+        assert_eq!(
+            Path::new(&message).file_name(),
+            me.file_name(),
+            "the server saw {message}"
+        );
+    }
+
+    #[test]
+    fn a_confirmation_from_another_program_is_not_shown() {
+        let dir = tempfile::Builder::new()
+            .permissions(std::fs::Permissions::from_mode(0o700))
+            .tempdir_in("/tmp")
+            .expect("dir");
+        let path = dir.path().join("s.sock");
+        // The default check: this test binary is not rustconn-cli.
+        let _server = Server::start(path.clone(), handler()).expect("server");
+        let answer = request(
+            &path,
+            &Request::Confirm {
+                action: ConfirmAction::Open {
+                    name: "web".to_string(),
+                    detail: "SSH web.example".to_string(),
+                },
+            },
+        )
+        .expect("answer");
+        let Response::Unverified { message } = answer else {
+            panic!("expected Unverified, got {answer:?}");
+        };
+        assert!(message.contains("rustconn-cli"), "{message}");
+        // Other requests still reach the window.
+        assert!(matches!(
+            request(&path, &Request::List),
+            Ok(Response::Terminals { .. })
+        ));
+    }
+
+    #[test]
+    fn the_socket_directory_follows_flatpak_and_the_runtime_directory() {
+        let run = Path::new("/run/user/1000");
+        assert_eq!(
+            choose_dir(Some(run), None, 1000),
+            PathBuf::from("/run/user/1000/rustconn")
+        );
+        assert_eq!(
+            choose_dir(Some(run), Some("io.github.totoshko88.RustConn"), 1000),
+            PathBuf::from("/run/user/1000/app/io.github.totoshko88.RustConn/rustconn")
+        );
+        // A snap sets its own runtime directory, shared by its apps.
+        assert_eq!(
+            choose_dir(Some(Path::new("/run/user/1000/snap.rustconn")), None, 1000),
+            PathBuf::from("/run/user/1000/snap.rustconn/rustconn")
+        );
+        assert_eq!(
+            choose_dir(None, None, 501),
+            PathBuf::from("/tmp/rustconn-501")
+        );
+        // An id that could leave app/ is not used.
+        for bad in ["../..", "a/b.c", "single", "a..b", ""] {
+            assert_eq!(
+                choose_dir(Some(run), Some(bad), 1000),
+                PathBuf::from("/run/user/1000/rustconn"),
+                "{bad}"
+            );
+        }
+    }
+
+    #[test]
+    fn a_host_cli_looks_for_a_flatpak_window() {
+        let run = Path::new("/run/user/1000");
+        assert_eq!(
+            flatpak_dir_from_host(Some(run), None),
+            Some(PathBuf::from(
+                "/run/user/1000/app/io.github.totoshko88.RustConn/rustconn"
+            ))
+        );
+        assert_eq!(
+            flatpak_dir_from_host(Some(run), Some("io.github.totoshko88.RustConn")),
+            None
+        );
+        assert_eq!(flatpak_dir_from_host(None, None), None);
     }
 }

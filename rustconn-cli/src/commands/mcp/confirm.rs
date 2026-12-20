@@ -61,8 +61,9 @@ impl Pending {
 }
 
 /// Told to the assistant when its client cannot ask the user anything.
-const CANNOT_ASK: &str = "RustConn is not running, so it cannot ask the user to \
-    confirm this, and this MCP client cannot ask either (it does not support \
+const CANNOT_ASK: &str = "RustConn cannot ask the user to confirm this (it is not \
+    running, or it cannot tell that the request comes from rustconn-cli, as between \
+    two Flatpak instances), and this MCP client cannot ask either (it does not support \
     elicitation). Ask the user to open RustConn, then try again: it will ask in its \
     window.";
 

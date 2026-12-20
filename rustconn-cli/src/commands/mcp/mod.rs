@@ -217,6 +217,11 @@ impl RustConnMcp {
                         "The user did not allow it in the RustConn window".to_string(),
                     ));
                 }
+                // The window would not ask for this program (in a Flatpak it
+                // cannot see which program asks): the client asks instead.
+                Ok(terminal_share::Response::Unverified { message }) => {
+                    tracing::info!(%message, "the window did not ask; asking through the client");
+                }
                 Ok(other) => {
                     return Some(failure(format!(
                         "RustConn answered something unexpected: {other:?}"
@@ -643,7 +648,7 @@ impl RustConnMcp {
             .clone()
             .or_else(rustconn_core::config::config_dir_override);
         tokio::task::spawn_blocking(move || {
-            let path = terminal_share::socket_path(config_dir.as_deref())?;
+            let path = terminal_share::client_socket_path(config_dir.as_deref())?;
             terminal_share::request(&path, &request)
         })
         .await
