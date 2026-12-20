@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rustconn 0.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 15:13+0100\n"
+"POT-Creation-Date: 2026-12-20 10:23+0100\n"
 "PO-Revision-Date: 2026-04-30 14:42+0800\n"
 "Last-Translator: GaaChun <zeonsinsang@163.com>\n"
 "Language-Team: Chinese(Simplified)\n"
@@ -18,67 +18,71 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: rustconn/src/ai_share.rs:161
+#: rustconn/src/ai_share.rs:164
 msgid "Shared “{}” with Read and Write"
 msgstr "已以读写方式共享“{}”"
 
-#: rustconn/src/ai_share.rs:163
+#: rustconn/src/ai_share.rs:166
 msgid "Shared “{}” read-only"
 msgstr "已以只读方式共享“{}”"
 
-#: rustconn/src/ai_share.rs:176
+#: rustconn/src/ai_share.rs:179
 msgid "Stopped sharing “{}”"
 msgstr "已停止共享“{}”"
 
-#: rustconn/src/ai_share.rs:361
+#: rustconn/src/ai_share.rs:367
 msgid "Let the AI Assistant Type?"
 msgstr "允许 AI 助手输入吗？"
 
-#: rustconn/src/ai_share.rs:363
+#: rustconn/src/ai_share.rs:369
 msgid ""
 "An AI assistant wants to type this into “{}”. It runs with the rights of "
 "that session."
 msgstr "一个 AI 助手想在“{}”中输入以下内容。它将以该会话的权限运行。"
 
-#: rustconn/src/ai_share.rs:368 rustconn/src/ai_share.rs:439
+#: rustconn/src/ai_share.rs:374 rustconn/src/ai_share.rs:456
 msgid "Deny"
 msgstr "拒绝"
 
-#: rustconn/src/ai_share.rs:369
+#: rustconn/src/ai_share.rs:375
 msgid "Allow Once"
 msgstr "允许一次"
 
-#: rustconn/src/ai_share.rs:370
+#: rustconn/src/ai_share.rs:376
 msgid "Allow Until Sharing Stops"
 msgstr "允许直到停止共享"
 
-#: rustconn/src/ai_share.rs:380
+#: rustconn/src/ai_share.rs:386
 msgid "Did not allow typing into “{}”"
 msgstr "未允许在“{}”中输入"
 
-#: rustconn/src/ai_share.rs:390
+#: rustconn/src/ai_share.rs:396
 msgid "Allowed typing into “{}” until sharing stops"
 msgstr "已允许在“{}”中输入，直到停止共享"
 
-#: rustconn/src/ai_share.rs:403
+#: rustconn/src/ai_share.rs:412
 msgid "Typed into “{}”: {}"
 msgstr "已在“{}”中输入：{}"
 
-#: rustconn/src/ai_share.rs:418
+#: rustconn/src/ai_share.rs:416
+msgid "Typed {} characters into “{}”"
+msgstr "已输入 {} 个字符至“{}”"
+
+#: rustconn/src/ai_share.rs:434
 msgid "An AI assistant wants to open “{}” ({})."
 msgstr "一个 AI 助手想打开“{}”（{}）。"
 
-#: rustconn/src/ai_share.rs:420 rustconn/src/dialogs/install_client.rs:234
+#: rustconn/src/ai_share.rs:436 rustconn/src/dialogs/install_client.rs:234
 #: rustconn/src/dialogs/workspace.rs:134 rustconn/src/terminal/link_open.rs:342
 #: rustconn/src/window/mc_launch.rs:626
 msgid "Open"
 msgstr "打开"
 
-#: rustconn/src/ai_share.rs:426
+#: rustconn/src/ai_share.rs:442
 msgid "An AI assistant wants to run this command on {}:"
 msgstr "一个 AI 助手想在 {} 上运行此命令："
 
-#: rustconn/src/ai_share.rs:430 rustconn/src/dialogs/script.rs:257
+#: rustconn/src/ai_share.rs:446 rustconn/src/dialogs/script.rs:257
 #: rustconn/src/embedded_rdp/mod.rs:1316
 #: rustconn/src/window/remote_script.rs:970
 #: rustconn/src/window/remote_script.rs:1377
@@ -86,38 +90,42 @@ msgstr "一个 AI 助手想在 {} 上运行此命令："
 msgid "Run"
 msgstr "运行"
 
-#: rustconn/src/ai_share.rs:435
+#: rustconn/src/ai_share.rs:451
+msgid "Asked by {}"
+msgstr "请求来自 {}"
+
+#: rustconn/src/ai_share.rs:452
 msgid "Allow the AI Assistant?"
 msgstr "允许 AI 助手吗？"
 
-#: rustconn/src/ai_share.rs:454
+#: rustconn/src/ai_share.rs:471
 msgid "Allowed: {}"
 msgstr "已允许：{}"
 
-#: rustconn/src/ai_share.rs:456
+#: rustconn/src/ai_share.rs:473
 msgid "Did not allow: {}"
 msgstr "未允许：{}"
 
-#: rustconn/src/ai_share.rs:574
+#: rustconn/src/ai_share.rs:600
 msgid "Nothing yet."
 msgstr "暂无内容。"
 
-#: rustconn/src/ai_share.rs:579
+#: rustconn/src/ai_share.rs:605
 msgid "What AI assistants did through RustConn since it started, newest last."
 msgstr "自 RustConn 启动以来 AI 助手通过它所做的操作，最新的在最后。"
 
-#: rustconn/src/ai_share.rs:582
+#: rustconn/src/ai_share.rs:608
 msgid ""
 "What AI assistants did through RustConn since it started, newest last. The "
 "full record is in {}."
 msgstr ""
 "自 RustConn 启动以来 AI 助手通过它所做的操作，最新的在最后。完整记录位于 {}。"
 
-#: rustconn/src/ai_share.rs:587 rustconn/src/window/ui.rs:326
+#: rustconn/src/ai_share.rs:613 rustconn/src/window/ui.rs:326
 msgid "AI Assistant Activity"
 msgstr "AI 助手活动"
 
-#: rustconn/src/ai_share.rs:589 rustconn/src/alert.rs:15
+#: rustconn/src/ai_share.rs:615 rustconn/src/alert.rs:15
 #: rustconn/src/app.rs:2477 rustconn/src/dialogs/credential_transfer.rs:643
 #: rustconn/src/dialogs/credential_transfer.rs:652
 #: rustconn/src/dialogs/credential_transfer.rs:719
@@ -132,7 +140,7 @@ msgstr "AI 助手活动"
 #: rustconn/src/dialogs/terminal_search.rs:151
 #: rustconn/src/dialogs/tunnel_builder/mod.rs:640
 #: rustconn/src/dialogs/widgets.rs:1159 rustconn/src/split_view/adapter.rs:1560
-#: rustconn/src/terminal/tab_menu.rs:786 rustconn/src/vault_ops.rs:65
+#: rustconn/src/terminal/tab_menu.rs:794 rustconn/src/vault_ops.rs:65
 #: rustconn/src/window/mod.rs:595
 #: rustconn/src/window/network_tools/share.rs:260
 #: rustconn/src/window/network_tools/share.rs:622
@@ -180,8 +188,8 @@ msgstr "关闭"
 #: rustconn/src/terminal/split_close.rs:112
 #: rustconn/src/terminal/split_close.rs:405
 #: rustconn/src/terminal/split_close.rs:453
-#: rustconn/src/terminal/tab_menu.rs:494 rustconn/src/terminal/tab_menu.rs:785
-#: rustconn/src/terminal/tab_menu.rs:1178 rustconn/src/vault_ops.rs:315
+#: rustconn/src/terminal/tab_menu.rs:502 rustconn/src/terminal/tab_menu.rs:793
+#: rustconn/src/terminal/tab_menu.rs:1186 rustconn/src/vault_ops.rs:315
 #: rustconn/src/window/batch_edit.rs:61 rustconn/src/window/clusters.rs:379
 #: rustconn/src/window/clusters.rs:434
 #: rustconn/src/window/connection_dialogs.rs:1011
@@ -631,7 +639,7 @@ msgstr "在终端中运行一次以登录此账户"
 #: rustconn/src/embedded_session_toolbar.rs:1266
 #: rustconn/src/embedded_session_toolbar.rs:1276
 #: rustconn/src/monitor_mode.rs:97 rustconn/src/sidebar_ui.rs:306
-#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1618
+#: rustconn/src/terminal/config.rs:417 rustconn/src/terminal/tab_menu.rs:1626
 #: rustconn/src/terminal/tab_menu_hosted.rs:183
 #: rustconn/src/window/connection_details.rs:151
 msgid "Copy"
@@ -925,7 +933,7 @@ msgstr "向右拆分"
 #: rustconn/src/dialogs/shortcuts.rs:232 rustconn/src/sidebar_ui.rs:580
 #: rustconn/src/split_view/adapter.rs:216
 #: rustconn/src/terminal/split_close.rs:454
-#: rustconn/src/terminal/tab_menu.rs:1545
+#: rustconn/src/terminal/tab_menu.rs:1553
 msgid "Remove Split"
 msgstr "移除拆分"
 
@@ -951,13 +959,13 @@ msgstr "切换标签页"
 
 #: rustconn/src/dialogs/command_palette.rs:708 rustconn/src/sidebar_ui.rs:632
 #: rustconn/src/terminal/script_recorder.rs:202
-#: rustconn/src/terminal/tab_menu.rs:1666
+#: rustconn/src/terminal/tab_menu.rs:1674
 #: rustconn/src/terminal/tab_menu_hosted.rs:219
 msgid "Share Session (read-only)"
 msgstr "共享会话（只读）"
 
 #: rustconn/src/dialogs/command_palette.rs:709
-#: rustconn/src/terminal/tab_menu.rs:231 rustconn/src/terminal/tab_menu.rs:1664
+#: rustconn/src/terminal/tab_menu.rs:239 rustconn/src/terminal/tab_menu.rs:1672
 #: rustconn/src/terminal/tab_menu_hosted.rs:217
 #: rustconn/src/window/network_tools/share.rs:258
 #: rustconn/src/window/network_tools/share.rs:621
@@ -966,14 +974,14 @@ msgstr "停止共享"
 
 #: rustconn/src/dialogs/command_palette.rs:710
 #: rustconn/src/terminal/script_recorder.rs:192
-#: rustconn/src/terminal/tab_menu.rs:1652
+#: rustconn/src/terminal/tab_menu.rs:1660
 #: rustconn/src/terminal/tab_menu_hosted.rs:205
 msgid "Stop Script Recording"
 msgstr "停止录制脚本"
 
 #: rustconn/src/dialogs/command_palette.rs:711
 #: rustconn/src/terminal/script_recorder.rs:206
-#: rustconn/src/terminal/tab_menu.rs:1682
+#: rustconn/src/terminal/tab_menu.rs:1690
 msgid "Start TFTP Server"
 msgstr "启动 TFTP 服务器"
 
@@ -982,7 +990,7 @@ msgid "Edit Remote File"
 msgstr "编辑远程文件"
 
 #: rustconn/src/dialogs/command_palette.rs:713
-#: rustconn/src/terminal/tab_menu.rs:1632
+#: rustconn/src/terminal/tab_menu.rs:1640
 #: rustconn/src/terminal/tab_menu_hosted.rs:195
 msgid "Terminal Theme…"
 msgstr "终端主题…"
@@ -1096,7 +1104,7 @@ msgstr "保存终端输出到文件"
 
 #: rustconn/src/dialogs/connection/advanced_tab.rs:344
 #: rustconn/src/dialogs/settings/monitoring_tab.rs:172
-#: rustconn/src/terminal/tab_menu.rs:1529
+#: rustconn/src/terminal/tab_menu.rs:1537
 #: rustconn/src/terminal/tab_menu_hosted.rs:171
 msgid "Activity Monitor"
 msgstr "活动监视器"
@@ -12682,7 +12690,7 @@ msgstr "CMD（管理员）"
 #: rustconn/src/embedded_rdp/mod.rs:704 rustconn/src/embedded_vnc/ui.rs:89
 #: rustconn/src/split_view/adapter.rs:204 rustconn/src/terminal/config.rs:652
 #: rustconn/src/terminal/session_lifecycle.rs:833
-#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1458
+#: rustconn/src/terminal/spawn.rs:196 rustconn/src/terminal/tab_menu.rs:1466
 msgid "Reconnect"
 msgstr "重连"
 
@@ -13631,7 +13639,7 @@ msgstr "添加到收藏"
 msgid "Duplicate as Range…"
 msgstr "按范围复制…"
 
-#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1592
+#: rustconn/src/sidebar_ui.rs:516 rustconn/src/terminal/tab_menu.rs:1600
 msgid "Duplicate via Wizard…"
 msgstr "通过向导复制…"
 
@@ -13641,7 +13649,7 @@ msgstr "打开新会话"
 
 #: rustconn/src/sidebar_ui.rs:586 rustconn/src/split_view/adapter.rs:213
 #: rustconn/src/split_view/adapter.rs:1510
-#: rustconn/src/terminal/tab_menu.rs:1553
+#: rustconn/src/terminal/tab_menu.rs:1561
 msgid "Move to New Window"
 msgstr "移动到新窗口"
 
@@ -13653,17 +13661,17 @@ msgstr "执行代码片段…"
 msgid "Session Log…"
 msgstr "会话日志…"
 
-#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1607
+#: rustconn/src/sidebar_ui.rs:620 rustconn/src/terminal/tab_menu.rs:1615
 msgid "Open SFTP"
 msgstr "打开 SFTP"
 
 #: rustconn/src/sidebar_ui.rs:622 rustconn/src/terminal/script_recorder.rs:210
-#: rustconn/src/terminal/tab_menu.rs:1675
+#: rustconn/src/terminal/tab_menu.rs:1683
 msgid "Edit Remote File…"
 msgstr "编辑远程文件…"
 
 #: rustconn/src/sidebar_ui.rs:637 rustconn/src/terminal/script_recorder.rs:197
-#: rustconn/src/terminal/tab_menu.rs:1656
+#: rustconn/src/terminal/tab_menu.rs:1664
 #: rustconn/src/terminal/tab_menu_hosted.rs:209
 msgid "Record Script…"
 msgstr "录制脚本…"
@@ -14198,166 +14206,166 @@ msgstr "只读"
 msgid "Read and Write"
 msgstr "读写"
 
-#: rustconn/src/terminal/tab_menu.rs:224
+#: rustconn/src/terminal/tab_menu.rs:232
 msgid "Share with AI Assistant"
 msgstr "与 AI 助手共享"
 
-#: rustconn/src/terminal/tab_menu.rs:234
+#: rustconn/src/terminal/tab_menu.rs:242
 msgid "Shared with AI Assistant (Read and Write)"
 msgstr "已与 AI 助手共享（读写）"
 
-#: rustconn/src/terminal/tab_menu.rs:236
+#: rustconn/src/terminal/tab_menu.rs:244
 msgid "Shared with AI Assistant (Read Only)"
 msgstr "已与 AI 助手共享（只读）"
 
-#: rustconn/src/terminal/tab_menu.rs:433
+#: rustconn/src/terminal/tab_menu.rs:441
 msgid "Set Tab Group"
 msgstr "设置标签组"
 
-#: rustconn/src/terminal/tab_menu.rs:441
+#: rustconn/src/terminal/tab_menu.rs:449
 msgid "New group name…"
 msgstr "新组名称…"
 
-#: rustconn/src/terminal/tab_menu.rs:446
+#: rustconn/src/terminal/tab_menu.rs:454
 msgid "Enter a group name for this tab"
 msgstr "输入此标签页的组名称"
 
-#: rustconn/src/terminal/tab_menu.rs:451
+#: rustconn/src/terminal/tab_menu.rs:459
 msgid "Existing groups:"
 msgstr "现有组："
 
-#: rustconn/src/terminal/tab_menu.rs:479
+#: rustconn/src/terminal/tab_menu.rs:487
 msgid "or enter a new name:"
 msgstr "或输入新名称："
 
-#: rustconn/src/terminal/tab_menu.rs:495 rustconn/src/terminal/tab_menu.rs:1179
+#: rustconn/src/terminal/tab_menu.rs:503 rustconn/src/terminal/tab_menu.rs:1187
 #: rustconn/src/window/batch_edit.rs:63
 msgid "Apply"
 msgstr "应用"
 
-#: rustconn/src/terminal/tab_menu.rs:774
+#: rustconn/src/terminal/tab_menu.rs:782
 msgid "Close all tabs in group “{}”?"
 msgstr "关闭组“{}”中的所有标签页？"
 
-#: rustconn/src/terminal/tab_menu.rs:782 rustconn/src/terminal/tab_menu.rs:1493
+#: rustconn/src/terminal/tab_menu.rs:790 rustconn/src/terminal/tab_menu.rs:1501
 msgid "Close All in Group"
 msgstr "关闭组内所有"
 
-#: rustconn/src/terminal/tab_menu.rs:1086
+#: rustconn/src/terminal/tab_menu.rs:1094
 msgid "Command finished needs a few lines on the server"
 msgstr "“Command finished”需要在服务器上添加几行"
 
-#: rustconn/src/terminal/tab_menu.rs:1087
+#: rustconn/src/terminal/tab_menu.rs:1095
 msgid "Copy Lines"
 msgstr "复制这些行"
 
-#: rustconn/src/terminal/tab_menu.rs:1160
+#: rustconn/src/terminal/tab_menu.rs:1168
 msgid "Rename Tab"
 msgstr "重命名标签页"
 
-#: rustconn/src/terminal/tab_menu.rs:1162
+#: rustconn/src/terminal/tab_menu.rs:1170
 msgid ""
 "The label names this tab only. Leave it empty to go back to the tab's own "
 "name."
 msgstr "此标签仅用于命名此标签页。留空可恢复标签页的原有名称。"
 
-#: rustconn/src/terminal/tab_menu.rs:1168
-#: rustconn/src/terminal/tab_menu.rs:1175
+#: rustconn/src/terminal/tab_menu.rs:1176
+#: rustconn/src/terminal/tab_menu.rs:1183
 msgid "Tab name"
 msgstr "标签页名称"
 
-#: rustconn/src/terminal/tab_menu.rs:1293
+#: rustconn/src/terminal/tab_menu.rs:1301
 msgid "Save Output"
 msgstr "保存输出"
 
-#: rustconn/src/terminal/tab_menu.rs:1299
+#: rustconn/src/terminal/tab_menu.rs:1307
 msgid "Text files"
 msgstr "文本文件"
 
-#: rustconn/src/terminal/tab_menu.rs:1325
+#: rustconn/src/terminal/tab_menu.rs:1333
 msgid "Output saved"
 msgstr "输出已保存"
 
-#: rustconn/src/terminal/tab_menu.rs:1335
+#: rustconn/src/terminal/tab_menu.rs:1343
 msgid "Could not save output"
 msgstr "无法保存输出"
 
-#: rustconn/src/terminal/tab_menu.rs:1386
+#: rustconn/src/terminal/tab_menu.rs:1394
 msgid "Move to New Window on {}"
 msgstr "移动到指定显示器的新窗口 {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1406
+#: rustconn/src/terminal/tab_menu.rs:1414
 msgid "Monitor {} ({})"
 msgstr "显示器 {}（{}）"
 
-#: rustconn/src/terminal/tab_menu.rs:1407
+#: rustconn/src/terminal/tab_menu.rs:1415
 msgid "Monitor {}"
 msgstr "显示器 {}"
 
-#: rustconn/src/terminal/tab_menu.rs:1465
+#: rustconn/src/terminal/tab_menu.rs:1473
 msgid "Unpin Tab"
 msgstr "取消固定标签页"
 
-#: rustconn/src/terminal/tab_menu.rs:1467
+#: rustconn/src/terminal/tab_menu.rs:1475
 msgid "Pin Tab"
 msgstr "固定标签页"
 
-#: rustconn/src/terminal/tab_menu.rs:1479
+#: rustconn/src/terminal/tab_menu.rs:1487
 #: rustconn/src/terminal/tab_menu_hosted.rs:165
 msgid "Rename Tab…"
 msgstr "重命名标签页…"
 
-#: rustconn/src/terminal/tab_menu.rs:1489
+#: rustconn/src/terminal/tab_menu.rs:1497
 msgid "Set Group…"
 msgstr "设置组…"
 
-#: rustconn/src/terminal/tab_menu.rs:1491
+#: rustconn/src/terminal/tab_menu.rs:1499
 msgid "Remove from Group"
 msgstr "从组中移除"
 
-#: rustconn/src/terminal/tab_menu.rs:1503
+#: rustconn/src/terminal/tab_menu.rs:1511
 msgid "Remove from Tab Broadcast"
 msgstr "移出广播"
 
-#: rustconn/src/terminal/tab_menu.rs:1505
+#: rustconn/src/terminal/tab_menu.rs:1513
 msgid "Add to Tab Broadcast"
 msgstr "加入广播"
 
-#: rustconn/src/terminal/tab_menu.rs:1540
+#: rustconn/src/terminal/tab_menu.rs:1548
 msgid "Split with Other Tabs…"
 msgstr "与其他标签页拆分…"
 
-#: rustconn/src/terminal/tab_menu.rs:1584
+#: rustconn/src/terminal/tab_menu.rs:1592
 #: rustconn/src/terminal/tab_menu_hosted.rs:175
 msgid "Duplicate Tab"
 msgstr "复制标签页"
 
-#: rustconn/src/terminal/tab_menu.rs:1598
+#: rustconn/src/terminal/tab_menu.rs:1606
 msgid "Edit Connection…"
 msgstr "编辑连接…"
 
-#: rustconn/src/terminal/tab_menu.rs:1630
+#: rustconn/src/terminal/tab_menu.rs:1638
 #: rustconn/src/terminal/tab_menu_hosted.rs:194
 msgid "Save Output…"
 msgstr "保存输出…"
 
-#: rustconn/src/terminal/tab_menu.rs:1689
+#: rustconn/src/terminal/tab_menu.rs:1697
 msgid "Close Others"
 msgstr "关闭其他"
 
-#: rustconn/src/terminal/tab_menu.rs:1694
+#: rustconn/src/terminal/tab_menu.rs:1702
 msgid "Close to the Left"
 msgstr "关闭左侧"
 
-#: rustconn/src/terminal/tab_menu.rs:1695
+#: rustconn/src/terminal/tab_menu.rs:1703
 msgid "Close to the Right"
 msgstr "关闭右侧"
 
-#: rustconn/src/terminal/tab_menu.rs:1699
+#: rustconn/src/terminal/tab_menu.rs:1707
 msgid "Close All Ungrouped"
 msgstr "关闭所有未分组"
 
-#: rustconn/src/terminal/tab_menu.rs:1703
+#: rustconn/src/terminal/tab_menu.rs:1711
 msgid "Close All Tabs"
 msgstr "关闭所有标签页"
 
